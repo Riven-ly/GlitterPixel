@@ -181,8 +181,8 @@ namespace GlitterPixel
         {
             if(!ForcedDoubleGuide)return;
             if(!shortTap||!DoubleTargetContains(point)){forcedTapAt=-1;return;}
-            float now=Time.unscaledTime,limit=48*CanvasScale;
-            if(forcedTapAt>=0&&now-forcedTapAt<.3f&&(point-forcedTapPosition).sqrMagnitude<=limit*limit)
+            float now=GlitterTouchInput.UnscaledTime,limit=48*CanvasScale;
+            if(forcedTapAt>=0&&now-forcedTapAt<DoubleTapInterval&&(point-forcedTapPosition).sqrMagnitude<=limit*limit)
             {
                 int group=State.Board.Groups[navigationTarget];forcedTapAt=-1;Click();SelectGroupCore(group,false,true,true);
                 if(Selected==group)NavigationDoubleSelected();return;

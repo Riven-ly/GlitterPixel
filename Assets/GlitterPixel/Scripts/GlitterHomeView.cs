@@ -39,7 +39,7 @@ namespace GlitterPixel
         void Update(){if(!Ready)return;Layout();RefreshButtons();}
         void Place(RectTransform rect,Rect box)
         {
-            var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
+            var size=((RectTransform)root).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
             float anchorX=Mathf.LerpUnclamped(rect.anchorMin.x,rect.anchorMax.x,rect.pivot.x),anchorY=Mathf.LerpUnclamped(rect.anchorMin.y,rect.anchorMax.y,rect.pivot.y);
             float left=(size.x-1080*u)*anchorX,extra=(size.y-1920*u)*(1-anchorY);
             GlitterUILayout.SetRect(rect,new Rect(left+box.x*u,box.y*u+extra,box.width*u,box.height*u));
@@ -54,9 +54,9 @@ namespace GlitterPixel
             GlitterUILayout.SetRect(progressTexture.rectTransform,new Rect(Vector2.zero,progressTrack.rect.size));
             Place(progressText.rectTransform,progressTextRect);Place(galleryEntry,galleryRect);
             var rect=playRect;if(Hard)rect.y+=10.5f;Place(playVisual.rectTransform,rect);rect.height=156;Place((RectTransform)playButton.transform,rect);
-            var canvas=(RectTransform)transform;float u=Mathf.Min(canvas.rect.width/1080,canvas.rect.height/1920);Rect safe=Screen.safeArea;var topLeft=GlitterArtworkCoordinates.Point(canvas,new Vector2(safe.xMin,safe.yMax));var bottomRight=GlitterArtworkCoordinates.Point(canvas,new Vector2(safe.xMax,safe.yMin));
-            GlitterUILayout.SetRect(settingsEntry,new Rect(bottomRight.x-147*u,topLeft.y+21*u,120*u,120*u));
-            GlitterUILayout.SetRect((RectTransform)coinBalance.transform,new Rect(bottomRight.x-408*u,topLeft.y+45*u,240*u,69*u));coinBalance.Layout();
+            var size=((RectTransform)root).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
+            GlitterUILayout.SetRect(settingsEntry,new Rect(size.x-147*u,21*u,120*u,120*u));
+            GlitterUILayout.SetRect((RectTransform)coinBalance.transform,new Rect(size.x-408*u,45*u,240*u,69*u));coinBalance.Layout();
             GlitterUILayout.SetRect((RectTransform)previewButton.transform,new Rect(Vector2.one*34.5f*u,previewRoot.rect.size-Vector2.one*69*u));
         }
     }

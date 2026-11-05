@@ -15,8 +15,8 @@ namespace GlitterPixel
         }
         bool ToolGuideReleaseAt(Vector2 point)
         {
-            if(Input.touchCount==0)return Input.GetMouseButtonUp(0);
-            for(int i=0;i<Input.touchCount;i++){var touch=Input.GetTouch(i);if((touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)&&touch.position==point)return true;}return false;
+            if(GlitterTouchInput.TouchCount==0)return GlitterTouchInput.MouseAllowed&&Input.GetMouseButtonUp(0);
+            for(int i=0;i<GlitterTouchInput.TouchCount;i++){var touch=GlitterTouchInput.GetTouch(i);if((touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)&&touch.position==point)return true;}return false;
         }
         public bool GuideBlocksPoint(Vector2 point)
         {
@@ -31,22 +31,23 @@ namespace GlitterPixel
             if(!ToolIntroCaptureInput)return;
             if(!toolIntroTargetMode||Armed!=toolIntroId)
             {
-                if(Input.touchCount==0&&Input.GetMouseButtonDown(0)&&toolIntroVisible&&ScreenRect(ToolIntroButton.transform).Contains(Input.mousePosition))toolGuideEntryFrame=Time.frameCount;
-                for(int i=0;i<Input.touchCount;i++)
-                {var touch=Input.GetTouch(i);if(touch.phase==TouchPhase.Began&&toolIntroVisible&&ScreenRect(ToolIntroButton.transform).Contains(touch.position))toolGuideEntryFrame=Time.frameCount;}
+                if(GlitterTouchInput.MouseAllowed&&GlitterTouchInput.TouchCount==0&&Input.GetMouseButtonDown(0)&&toolIntroVisible&&ScreenRect(ToolIntroButton.transform).Contains(Input.mousePosition))toolGuideEntryFrame=Time.frameCount;
+                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
+                {var touch=GlitterTouchInput.GetTouch(i);if(touch.phase==TouchPhase.Began&&toolIntroVisible&&ScreenRect(ToolIntroButton.transform).Contains(touch.position))toolGuideEntryFrame=Time.frameCount;}
                 return;
             }
-            if(Input.touchCount>0)
+            if(GlitterTouchInput.TouchCount>0)
             {
-                for(int i=0;i<Input.touchCount;i++)
+                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
                 {
-                    var touch=Input.GetTouch(i);
+                    var touch=GlitterTouchInput.GetTouch(i);
                     if(touch.phase==TouchPhase.Began)ToolGuideTargetPress(touch.position,touch.fingerId,true);
                     else if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)ToolGuideTargetRelease(touch.position,touch.fingerId,touch.phase==TouchPhase.Canceled);
                     else if(toolGuideOwnedPointer==touch.fingerId)ToolGuideTargetMove(touch.position);
                 }
                 return;
             }
+            if(!GlitterTouchInput.MouseAllowed)return;
             Vector2 point=Input.mousePosition;
             if(Input.GetMouseButtonDown(0))ToolGuideTargetPress(point,-1,false);
             if(toolGuideOwnedPointer==-1)ToolGuideTargetMove(point);

@@ -1,0 +1,22 @@
+{
+    "passed": true,
+    "doubleTap": true,
+    "canceled": true,
+    "profileRestored": true,
+    "sourceCleared": true,
+    "stage": 99,
+    "queued": 6,
+    "taps": 2,
+    "beforeCount": 0,
+    "afterCount": 0,
+    "initialGroup": 0,
+    "targetGroup": 5,
+    "selectedGroup": 5,
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\00f33d30e4fb4b3b894458ecd4cf7b9a\\player.json",
+    "error": "",
+    "sdkCounts": "PASS Simulator received=2/2; queued source delivered=0/0; legacy Input observed=0/0; pending=0; active=False native frames=[8:0/Began/taps=1;9:0/Ended/taps=1;10:0/Began/taps=2;11:0/Ended/taps=2]",
+    "point": {
+        "x": 642.0,
+        "y": 1424.0721435546875
+    }
+}

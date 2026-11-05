@@ -67,20 +67,22 @@ namespace GlitterPixel
         }
         void ReadInput()
         {
-            if(Input.touchSupported)
+            if(GlitterTouchInput.TouchCount>0||GlitterTouchInput.TouchSupported)
             {
-                for(int i=0;i<Input.touchCount;i++)
+                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
                 {
-                    var touch=Input.GetTouch(i);
+                    var touch=GlitterTouchInput.GetTouch(i);
                     if(touch.phase==TouchPhase.Began&&!PointerDown&&Contains(touch.position))BeginPointer(touch.position,touch.fingerId);
                     else if(PointerDown&&touch.fingerId==activePointer)
                     {
                         if(touch.phase==TouchPhase.Moved)MovePointer(touch.position);
-                        else if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)EndPointer(touch.position,touch.fingerId);
+                        else if(touch.phase==TouchPhase.Ended)EndPointer(touch.position,touch.fingerId);
+                        else if(touch.phase==TouchPhase.Canceled)CancelPointer();
                     }
                 }
                 return;
             }
+            if(!GlitterTouchInput.MouseAllowed)return;
             var mouse=(Vector2)Input.mousePosition;
             if(Input.GetMouseButtonDown(0)&&Contains(mouse))BeginPointer(mouse,-1);
             if(PointerDown&&activePointer==-1)

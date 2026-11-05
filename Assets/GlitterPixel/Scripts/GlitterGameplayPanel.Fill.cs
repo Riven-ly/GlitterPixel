@@ -121,8 +121,9 @@ namespace GlitterPixel
             }
             if(tutorialPhase==3)return;
             i=rawIndex;if(!State.CanFill(i)||!allowDoubleTap){ClearDoubleTap();return;}
-            float now=Time.unscaledTime;
-            if(doubleTime>=0&&now-doubleTime<.3f&&(screen-doublePosition).magnitude<=48*CanvasScale&&State.Board.Groups[i]!=Selected)
+            float now=GlitterTouchInput.UnscaledTime;
+            float pressTime=boardInput.PointerActive?boardInput.PointerDownTime:now;
+            if(doubleTime>=0&&pressTime>=doubleTime&&pressTime-doubleTime<DoubleTapInterval&&(screen-doublePosition).magnitude<=48*CanvasScale&&State.Board.Groups[i]!=Selected)
             {int group=State.Board.Groups[i];SelectGroupCore(group,true,true,true);if(Selected==group)NavigationDoubleSelected();ClearDoubleTap();return;}
             doubleTime=now;doublePosition=screen;
         }

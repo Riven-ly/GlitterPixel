@@ -91,19 +91,20 @@ namespace GlitterPixel
         void Release(){if(barPressed){barDragging=barPressed=false;pointerId=-2;}else EndPointer();}
         void ReadInput()
         {
-            if(Input.touchCount>0)
+            if(GlitterTouchInput.TouchCount>0)
             {
-                for(int i=0;i<Input.touchCount;i++)
+                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
                 {
-                    var touch=Input.GetTouch(i);
+                    var touch=GlitterTouchInput.GetTouch(i);
                     if(touch.phase==TouchPhase.Began&&pointerId==-2)Press(touch.position,touch.fingerId,true);
                     else if(touch.fingerId==pointerId)
                     {if(touch.phase==TouchPhase.Moved)Motion(touch.position);else if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)Release();}
                 }
                 return;
             }
+            if(!GlitterTouchInput.MouseAllowed)return;
             var mouse=(Vector2)Input.mousePosition;
-            bool touchDrag=Input.touchSupported;
+            bool touchDrag=GlitterTouchInput.TouchSupported;
 #if UNITY_EDITOR
             touchDrag=true; // Editor mouse previews the Android touchscreen path.
 #endif
@@ -124,7 +125,7 @@ namespace GlitterPixel
         {
             if(Page<=0)return;GlitterUILayout.SetRect(bar,new Rect(View.rect.width-12,0,12,Page));
             GlitterUILayout.SetRect(thumb,new Rect(0,ThumbOffset,12,ThumbSize));
-            bool hover=!Input.touchSupported&&GlitterUICoordinates.RectangleContainsScreenPoint(thumb,Input.mousePosition);
+            bool hover=GlitterTouchInput.MouseAllowed&&!GlitterTouchInput.TouchSupported&&GlitterUICoordinates.RectangleContainsScreenPoint(thumb,Input.mousePosition);
             thumbGraphic.color=barDragging?new Color(.75f,.75f,.75f,.75f):hover?new Color(1,1,1,.75f):new Color(1,1,1,.4f);
         }
         void OnDisable(){Ready=false;InputBlocked=true;ResetMotion();}

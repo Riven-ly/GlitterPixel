@@ -18,11 +18,11 @@ namespace GlitterPixel
         {
             if(!gameObject.activeInHierarchy)return;ReserveDoubleHandoff();
             bool capture=ForcedDoubleGuide&&!Modal&&applicationFocused&&!applicationPaused;SetGuideCapture(capture||ToolIntroCaptureInput);if(!capture){if(ForcedDoubleGuide)ResetForcedPointer();ProcessToolGuideInput();TrackNavigationInput();return;}
-            if(Input.touchCount>0)
+            if(GlitterTouchInput.TouchCount>0)
             {
-                for(int i=0;i<Input.touchCount;i++)
+                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
                 {
-                    var touch=Input.GetTouch(i);
+                    var touch=GlitterTouchInput.GetTouch(i);
                     if(touch.phase==TouchPhase.Began)
                     {
                         forcedTouches.Add(touch.fingerId);
@@ -38,6 +38,7 @@ namespace GlitterPixel
                 }
                 return;
             }
+            if(!GlitterTouchInput.MouseAllowed)return;
             Vector2 point=Input.mousePosition;
             if(Input.GetMouseButtonDown(0))
             {if(forcedTouches.Count>0||forcedPressed){forcedCancelled=true;forcedTapAt=-1;}else ForcedGuidePress(point);}
@@ -47,22 +48,22 @@ namespace GlitterPixel
         }
         void TrackNavigationInput()
         {
-            if(!Input.GetMouseButton(0))navigationHeldMouse=false;
+            if(!GlitterTouchInput.MouseAllowed||!Input.GetMouseButton(0))navigationHeldMouse=false;
             bool available=!Completing&&!Modal&&!board.ButtonZoomActive&&!board.IsHintMove&&!skinSwitching&&applicationFocused&&!applicationPaused;
-            for(int i=0;i<Input.touchCount;i++)
+            for(int i=0;i<GlitterTouchInput.TouchCount;i++)
             {
-                var touch=Input.GetTouch(i);if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)navigationTouches.Remove(touch.fingerId);
+                var touch=GlitterTouchInput.GetTouch(i);if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)navigationTouches.Remove(touch.fingerId);
                 else if(available&&touch.phase==TouchPhase.Began&&(!ToolIntroCaptureInput||ToolGuideEntryPass(touch.position))){navigationTouches.Add(touch.fingerId);NavigationPointerPressed();}
             }
             if(!available)return;
-            if(Input.touchCount==0&&Input.GetMouseButtonDown(0)&&(!ToolIntroCaptureInput||ToolGuideEntryPass(Input.mousePosition))){navigationHeldMouse=true;NavigationPointerPressed();}
-            if(Input.mouseScrollDelta!=Vector2.zero&&!ToolIntroCaptureInput)NavigationScrollInput();
+            if(GlitterTouchInput.MouseAllowed&&GlitterTouchInput.TouchCount==0&&Input.GetMouseButtonDown(0)&&(!ToolIntroCaptureInput||ToolGuideEntryPass(Input.mousePosition))){navigationHeldMouse=true;NavigationPointerPressed();}
+            if(GlitterTouchInput.MouseAllowed&&Input.mouseScrollDelta!=Vector2.zero&&!ToolIntroCaptureInput)NavigationScrollInput();
         }
         void ForcedGuidePress(Vector2 point)
-        {forcedPressed=true;forcedCancelled=!DoubleTargetContains(point);forcedDownPosition=point;forcedDownAt=Time.unscaledTime;if(forcedCancelled)forcedTapAt=-1;}
+        {forcedPressed=true;forcedCancelled=!DoubleTargetContains(point);forcedDownPosition=point;forcedDownAt=GlitterTouchInput.UnscaledTime;if(forcedCancelled)forcedTapAt=-1;}
         void ForcedGuideRelease(Vector2 point,bool cancelled=false)
         {
-            bool accept=forcedPressed&&!forcedCancelled&&!cancelled&&(point-forcedDownPosition).magnitude<=12&&Time.unscaledTime-forcedDownAt<.3f;forcedPressed=false;
+            bool accept=forcedPressed&&!forcedCancelled&&!cancelled&&(point-forcedDownPosition).magnitude<=12&&GlitterTouchInput.UnscaledTime-forcedDownAt<.3f;forcedPressed=false;
             if(accept)HandleForcedDoubleTap(point);else forcedTapAt=-1;
         }
     }

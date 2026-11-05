@@ -63,6 +63,7 @@
     <Compile Include="Assets\Editor\GlitterCompletionCoinAndroidPermission.cs" />
     <Compile Include="Assets\Editor\GlitterProgressSlotsComparison.cs" />
     <Compile Include="Assets\Editor\tool\CustomToolEditor.cs" />
+    <Compile Include="Assets\Editor\GlitterSimulatorInputPlugin.cs" />
     <Compile Include="Assets\Editor\GlitterSaveCodecBaseline.cs" />
     <Compile Include="Assets\Editor\GlitterRegressionChecks.cs" />
     <Compile Include="Assets\Editor\GlitterProjectMaintenance.cs" />
@@ -70,6 +71,7 @@
     <Compile Include="Assets\Editor\GlitterDevelopmentConsole.cs" />
     <Compile Include="Assets\Editor\GlitterProfileStorageChecks.cs" />
     <Compile Include="Assets\Editor\GlitterCompletionRules.cs" />
+    <Compile Include="Assets\Editor\GlitterSimulatorInputValidation.cs" />
     <Compile Include="Assets\Editor\GlitterOwnedUIValidation.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -28,11 +28,14 @@ namespace GlitterPixel
         }
         internal void TrackIdleHintInput()
         {
-            for(int i=0;i<Input.touchCount;i++){var touch=Input.GetTouch(i);IdleTouchEvent(touch.fingerId,touch.phase);}
-            for(int button=0;button<3;button++)
-            {if(Input.GetMouseButtonDown(button))IdleMouseButton(button,true);if(Input.GetMouseButtonUp(button))IdleMouseButton(button,false);}
-            IdleMouseMotion(Input.mousePosition);
-            if(Input.mouseScrollDelta!=Vector2.zero)ResetIdleHint();
+            for(int i=0;i<GlitterTouchInput.TouchCount;i++){var touch=GlitterTouchInput.GetTouch(i);IdleTouchEvent(touch.fingerId,touch.phase);}
+            if(GlitterTouchInput.MouseAllowed)
+            {
+                for(int button=0;button<3;button++)
+                {if(Input.GetMouseButtonDown(button))IdleMouseButton(button,true);if(Input.GetMouseButtonUp(button))IdleMouseButton(button,false);}
+                IdleMouseMotion(Input.mousePosition);
+                if(Input.mouseScrollDelta!=Vector2.zero)ResetIdleHint();
+            }
             for(int button=0;button<20;button++)
             {var key=(KeyCode)((int)KeyCode.JoystickButton0+button);if(Input.GetKeyDown(key)||Input.GetKeyUp(key))ResetIdleHint();}
         }

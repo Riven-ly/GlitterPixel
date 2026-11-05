@@ -119,7 +119,9 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterJudgmentStreak.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryScroll.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterData.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\GlitterSimulatorBaseInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPaletteScroll.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\GlitterTouchInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionCoinBalance.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPaletteItem.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterGameplayContracts.cs" />

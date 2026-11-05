@@ -1,0 +1,39 @@
+{
+    "active": false,
+    "completed": true,
+    "allPassed": false,
+    "doubleTapSelectedTarget": false,
+    "originalPaused": false,
+    "wasPressing": false,
+    "stage": 0,
+    "lastInjectedFrame": -1,
+    "lastObservedFrame": -1,
+    "initialSelected": 0,
+    "finalSelected": 0,
+    "targetCell": -1,
+    "targetGroup": -1,
+    "countBefore": 0,
+    "countAfter": 0,
+    "startedEditorTime": 23948.7327376,
+    "firstDownTime": 0.0,
+    "firstUpTime": 0.0,
+    "secondDownTime": 0.0,
+    "secondUpTime": 0.0,
+    "betweenUps": 0.0,
+    "firstHold": 0.0,
+    "secondHold": 0.0,
+    "targetScreen": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "targetPhysical": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "simulator": "Simulator",
+    "profile": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\8c106f984453479890225f85836b07d9\\player.json",
+    "error": "System.InvalidOperationException: No visible other-color cell outside the selected color's Nearest radius was found.\r\n  at GlitterPixel.Editor.GlitterSimulatorInputValidation.Tick () [0x0014e] in D:\\AA_GlitterPixel\\Git_GlitterPixel\\Assets\\Editor\\GlitterSimulatorInputValidation.cs:127 ",
+    "restorationError": "",
+    "scope": "Temporary ConsolePreview profile; existing Simulator touch backend; no saved scene or production source changes. Down/Up injection spans player frames.",
+    "samples": []
+}

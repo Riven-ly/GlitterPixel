@@ -72,6 +72,8 @@ namespace GlitterPixel
         string presentingId="";
         int toolCell=-1;
         float toolStarted,doubleTime=-1,lastPlaced=-100,lastCheckpoint,displayedProgress;
+        const float DoubleTapInterval=1f;
+        bool DoubleTapPressPending=>doubleTime>=0&&boardInput.PointerActive&&boardInput.PointerDownTime>=doubleTime&&boardInput.PointerDownTime-doubleTime<DoubleTapInterval;
         Vector2 doublePosition,toolSourceScreen;
         public string PresentingTool=>presentingId;
         public float ToolAge=>presentingId.Length==0?-1:Time.unscaledTime-toolStarted;
@@ -180,7 +182,7 @@ namespace GlitterPixel
             boardInput.InputBlocked=InputBlocked;boardInput.GesturesBlocked=GesturesBlocked;
             paletteMotion.Blocked=Modal||Completing||TutorialCapturesPointer;
             if(guideInput==null)ReadGuideInput();
-            if(doubleTime>=0&&(now-doubleTime>=.3f||Modal||board.Moving||Completing))ClearDoubleTap();
+            if(doubleTime>=0&&(GlitterTouchInput.UnscaledTime-doubleTime>=DoubleTapInterval&&!DoubleTapPressPending||Modal||board.Moving||Completing))ClearDoubleTap();
             float wheel=Input.mouseScrollDelta.y;if(wheel!=0&&!GesturesBlocked){board.RequestWheelZoom(Mathf.Pow(1.2f,wheel));OnManualZoom();}
             TickFlights(now);
             if(now-lastCheckpoint>=10){session.Save();lastCheckpoint=now;}

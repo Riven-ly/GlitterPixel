@@ -39,6 +39,8 @@ Toast 和完成烟花虽然位于 Layer2，仍不阻塞玩法输入。FloatingHi
 
 所有界面直接按 1080 × 1920 布局，并挂在对应的场景分层下。不存在额外的 ContentSpace、逻辑坐标兼容组件或整体 1.5 倍缩放。控件坐标转换使用本地 RectTransform 和 Canvas 绑定的主相机。
 
+Device Simulator 在编辑器中通过公开的触摸事件接入 `GlitterTouchInput`，按原始顺序保留每次按下和抬起。EventSystem 的临时输入适配器与棋盘、教程、色盘使用同一帧触摸快照，避免两套来源重复触发；切走模拟器时先取消手势。普通 Game 和真机继续读取 Unity Input。快速双击回归入口为 Verification → Simulator queued double tap (isolated profile)。
+
 锚点按功能设置：顶部信息使用顶边锚点，底部操作区使用底边锚点，弹窗主卡片居中，背景、遮罩与可扩展视口使用拉伸；滚动内容和网格单元保留排布所需的左上原点。`GlitterUILayout` 仅把原布局坐标换算为实际父 RectTransform 下的 anchoredPosition 和尺寸，不修改控件锚点。安全区域由用户处理，本次未新增安全区策略。
 
 验证入口：Glitter Pixel → Verification → Owned UI static / Owned UI runtime (isolated profile)。运行验证使用临时档案，结束后恢复原来的场景与存档入口。
