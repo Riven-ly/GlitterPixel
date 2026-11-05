@@ -9,10 +9,9 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterGalleryPanel : MaskableGraphic
     {
-        public GlitterApp app;
-        public float radius=16,borderWidth=4,shadowSize=2;
+        public float radius=24,borderWidth=6,shadowSize=3;
         public int cornerDetail=8;
-        public Vector2 shadowOffset=new Vector2(0,2);
+        public Vector2 shadowOffset=new Vector2(0,3);
         public Color borderColor=new Color32(216,190,245,255),shadowColor=new Color(.42f,.25f,.58f,.24f);
         Vector2 Point(int corner,int detail,float growth,float styleGrowth,float r,Vector2 offset)
         {
@@ -32,7 +31,7 @@ namespace GlitterPixel
         }
         protected override void OnPopulateMesh(VertexHelper vh)
         {
-            vh.Clear();float r=Mathf.Min(radius,Mathf.Min(rectTransform.rect.width,rectTransform.rect.height)*.5f),aa=1/app.canvas.scaleFactor;
+            vh.Clear();float r=Mathf.Min(radius,Mathf.Min(rectTransform.rect.width,rectTransform.rect.height)*.5f),aa=1/GlitterUICoordinates.PixelsPerUnit(transform);
             if(shadowSize>0)
             {
                 var clear=shadowColor;clear.a=0;Rounded(vh,0,shadowSize,0,shadowColor,clear,false,r,shadowOffset);Rounded(vh,0,0,0,shadowColor,shadowColor,true,r,shadowOffset);

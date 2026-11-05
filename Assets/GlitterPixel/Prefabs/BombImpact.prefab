@@ -65,7 +65,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: 768a18e6523678044b8c5a82a94cdb54, type: 3}
   preset:
     name: quan1
@@ -86,8 +85,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 0.8
-    scaleMax: 0.8
+    scaleMin: 1.2
+    scaleMax: 1.2
     angleMin: 0
     angleMax: 0
     angularMin: 0
@@ -100,7 +99,7 @@ MonoBehaviour:
     animSpeedMax: 0
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 1
@@ -256,7 +255,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: f97de44722ad19d418e418d201bd4f3d, type: 3}
   preset:
     name: quan3
@@ -277,8 +275,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 1
-    scaleMax: 1
+    scaleMin: 1.5
+    scaleMax: 1.5
     angleMin: -76.9
     angleMax: 46.2
     angularMin: 0
@@ -291,7 +289,7 @@ MonoBehaviour:
     animSpeedMax: 2
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 1
@@ -374,7 +372,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: 24f708500fde70846bab507cecd8803a, type: 3}
   preset:
     name: guang2
@@ -395,8 +392,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 0.7
-    scaleMax: 0.7
+    scaleMin: 1.05
+    scaleMax: 1.05
     angleMin: -52.3
     angleMax: 64.6
     angularMin: 0
@@ -409,7 +406,7 @@ MonoBehaviour:
     animSpeedMax: 0
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 1
@@ -502,7 +499,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: 24f708500fde70846bab507cecd8803a, type: 3}
   preset:
     name: guang3
@@ -523,8 +519,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 3
-    scaleMax: 3
+    scaleMin: 4.5
+    scaleMax: 4.5
     angleMin: -52.3
     angleMax: 64.6
     angularMin: 0
@@ -537,7 +533,7 @@ MonoBehaviour:
     animSpeedMax: 0
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 0
@@ -626,7 +622,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: 24f708500fde70846bab507cecd8803a, type: 3}
   preset:
     name: effcet_daoju_zd
@@ -647,8 +642,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 1.5
-    scaleMax: 1.5
+    scaleMin: 2.25
+    scaleMax: 2.25
     angleMin: 0
     angleMax: 0
     angularMin: 0
@@ -661,7 +656,7 @@ MonoBehaviour:
     animSpeedMax: 0
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 1
@@ -754,7 +749,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: 77675830477830a499ee4552bb80b318, type: 3}
   preset:
     name: quan2
@@ -775,8 +769,8 @@ MonoBehaviour:
     transformScale: {x: 1, y: 1}
     speedMin: 0
     speedMax: 0
-    scaleMin: 1.4
-    scaleMax: 1.4
+    scaleMin: 2.1
+    scaleMax: 2.1
     angleMin: -76.9
     angleMax: 46.2
     angularMin: 0
@@ -789,7 +783,7 @@ MonoBehaviour:
     animSpeedMax: 2
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 0
@@ -882,7 +876,6 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  app: {fileID: 0}
   particleTexture: {fileID: 2800000, guid: e75933a93dc1efb43bc8a9c107808a57, type: 3}
   preset:
     name: lizi
@@ -901,23 +894,23 @@ MonoBehaviour:
     gravity: {x: 0, y: 0}
     position: {x: 0, y: 0}
     transformScale: {x: 1, y: 1}
-    speedMin: 59.81
-    speedMax: 117.53
-    scaleMin: 0.1
-    scaleMax: 0.4
+    speedMin: 89.715004
+    speedMax: 176.295
+    scaleMin: 0.15
+    scaleMax: 0.6
     angleMin: -18.4
     angleMax: 0
     angularMin: 0
     angularMax: 0
-    dampingMin: 3.077
-    dampingMax: 7.565
+    dampingMin: 4.6155
+    dampingMax: 11.3475
     radialMin: 0
     radialMax: 0
     animSpeedMin: 0
     animSpeedMax: 0
     animOffsetMin: 0
     animOffsetMax: 0
-    emissionRadius: 1
+    emissionRadius: 1.5
     emissionExtent: {x: 0, y: 0}
     emissionShape: 0
     blendMode: 0

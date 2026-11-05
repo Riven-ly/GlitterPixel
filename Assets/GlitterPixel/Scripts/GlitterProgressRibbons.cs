@@ -20,28 +20,33 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterProgressRibbons : MaskableGraphic
     {
-        public GlitterApp app;
+        public RectTransform coordinateSpace;
+        readonly List<GlitterRibbon> ribbons=new List<GlitterRibbon>();
+        public event Action<int> MilestoneArrived;
+        public event Action ClearedForLayout;
+        public event Action<string,float> SoundRequested;
+        Vector2 DesignPoint(Vector2 screen){GlitterUICoordinates.ScreenPointToLocalPointInRectangle(coordinateSpace,screen,out var p);return new Vector2(p.x-coordinateSpace.rect.xMin,coordinateSpace.rect.yMax-p.y);}
         public GlitterRibbonEffectSlot[] effects;
         readonly Queue<GlitterRibbon> queued=new Queue<GlitterRibbon>();
         public int QueuedCount=>queued.Count;
-        public bool Processing=>app.Ribbons.Count>0||queued.Count>0;
+        public bool Processing=>ribbons.Count>0||queued.Count>0;
         public bool Launch(Vector2 source,Vector2 target,int index)
         {
-            if(!gameObject.activeInHierarchy||!Finite(source)||!Finite(target))return false;
-            var canvasRect=(RectTransform)app.canvas.transform;float u=Mathf.Min(canvasRect.rect.width/720,canvasRect.rect.height/1280);source=app.DesignPoint(source);target=app.DesignPoint(target);
-            var trail=new GlitterRibbon{source=source,target=target,control=(source+target)*.5f+new Vector2((index%2==0?-160:160)*u,0),scale=u,index=index};
+            if(coordinateSpace==null||!gameObject.activeInHierarchy||!Finite(source)||!Finite(target))return false;
+            var canvasRect=coordinateSpace;float u=Mathf.Min(canvasRect.rect.width/1080,canvasRect.rect.height/1920);source=DesignPoint(source);target=DesignPoint(target);
+            var trail=new GlitterRibbon{source=source,target=target,control=(source+target)*.5f+new Vector2((index%2==0?-240:240)*u,0),scale=u,index=index};
             for(int i=0;i<=64;i++){float t=i/64f,q=1-t;trail.path[i]=source*q*q+trail.control*2*q*t+target*t*t;if(i>0)trail.length+=Vector2.Distance(trail.path[i-1],trail.path[i]);trail.lengths[i]=trail.length;}
-            if(app.Ribbons.Count<12)StartTrail(trail);else queued.Enqueue(trail);SetVerticesDirty();return true;
+            if(ribbons.Count<12)StartTrail(trail);else queued.Enqueue(trail);SetVerticesDirty();return true;
         }
         static bool Finite(Vector2 p)=>!float.IsInfinity(p.x)&&!float.IsInfinity(p.y)&&!float.IsNaN(p.x)&&!float.IsNaN(p.y);
         void StartTrail(GlitterRibbon trail)
         {
-            app.Ribbons.Add(trail);app.PlaySound("assets/audio/sfx/progressbar_trail",.7f);
-            var slot=Array.Find(effects,e=>!e.active);slot.trail=trail;slot.active=true;slot.arrived=false;slot.age=0;foreach(var emitter in slot.flight)emitter.Play(trail.source,trail.scale,true);
+            ribbons.Add(trail);SoundRequested?.Invoke("assets/audio/sfx/progressbar_trail",.7f);
+            var slot=Array.Find(effects,e=>e!=null&&!e.active)??Array.Find(effects,e=>e!=null&&e.arrived);if(slot==null)throw new InvalidOperationException("Progress ribbons require twelve effect slots.");slot.trail=trail;slot.active=true;slot.arrived=false;slot.age=0;foreach(var emitter in slot.flight)emitter.Play(trail.source,trail.scale,true);
         }
         public void Clear()
         {
-            if(app!=null)app.Ribbons.Clear();queued.Clear();
+            ribbons.Clear();queued.Clear();
             if(effects!=null)foreach(var slot in effects)
             {
                 if(slot==null)continue;slot.active=false;
@@ -53,18 +58,18 @@ namespace GlitterPixel
         protected override void OnRectTransformDimensionsChange()
         {
             base.OnRectTransformDimensionsChange();
-            if(Application.isPlaying&&isActiveAndEnabled&&app!=null&&app.canvas!=null&&app.canvas.isActiveAndEnabled)app.ClearProgressFlights();
+            if(Application.isPlaying&&isActiveAndEnabled&&coordinateSpace!=null&&coordinateSpace.gameObject.activeInHierarchy)ClearedForLayout?.Invoke();
         }
         public void Tick(float delta)
         {
-            foreach(var trail in app.Ribbons)
+            foreach(var trail in ribbons)
             {
                 trail.age+=delta;if(trail.age>=.7f&&!trail.arrived)
                 {
-                    trail.arrived=true;var slot=Array.Find(effects,e=>e.active&&e.trail==trail);slot.arrived=true;foreach(var emitter in slot.flight){emitter.Move(trail.target);emitter.StopEmitting();}foreach(var emitter in slot.arrival)emitter.Play(trail.target,trail.scale,false);app.progressView.CompleteFlight(trail.index);
+                    trail.arrived=true;var slot=Array.Find(effects,e=>e.active&&e.trail==trail);slot.arrived=true;foreach(var emitter in slot.flight){emitter.Move(trail.target);emitter.StopEmitting();}foreach(var emitter in slot.arrival)emitter.Play(trail.target,trail.scale,false);MilestoneArrived?.Invoke(trail.index);
                 }
             }
-            app.Ribbons.RemoveAll(t=>t.age>=.85f);while(app.Ribbons.Count<12&&queued.Count>0)StartTrail(queued.Dequeue());SetVerticesDirty();
+            ribbons.RemoveAll(t=>t.age>=.85f);while(ribbons.Count<12&&queued.Count>0)StartTrail(queued.Dequeue());SetVerticesDirty();
             foreach(var slot in effects)
             {
                 if(!slot.active)continue;slot.age+=delta;var trail=slot.trail;
@@ -74,19 +79,19 @@ namespace GlitterPixel
         }
         Vector2 Local(Vector2 point)
         {
-            var canvas=(RectTransform)app.canvas.transform;var local=new Vector2(canvas.rect.xMin+point.x,canvas.rect.yMax-point.y);return rectTransform.InverseTransformPoint(canvas.TransformPoint(local));
+            var canvas=coordinateSpace;var local=new Vector2(canvas.rect.xMin+point.x,canvas.rect.yMax-point.y);return rectTransform.InverseTransformPoint(canvas.TransformPoint(local));
         }
         protected override void OnPopulateMesh(VertexHelper vh)
         {
-            vh.Clear();if(app==null)return;
-            foreach(var trail in app.Ribbons)
+            vh.Clear();if(coordinateSpace==null)return;
+            foreach(var trail in ribbons)
             {
-                float head=trail.length*GlitterRibbon.Ease(trail.age/.7f),tail=Mathf.Max(trail.length*GlitterRibbon.Ease((trail.age-.15f)/.7f),head-400*trail.scale),length=head-tail;if(length<.01f)continue;
+                float head=trail.length*GlitterRibbon.Ease(trail.age/.7f),tail=Mathf.Max(trail.length*GlitterRibbon.Ease((trail.age-.15f)/.7f),head-600*trail.scale),length=head-tail;if(length<.01f)continue;
                 var points=new Vector2[21];for(int i=0;i<=20;i++)points[i]=trail.Point(head-length*i/20);
                 float fade=1-Mathf.Clamp01((trail.age-.7f)/.15f);float[] across={-1,-.96f,0,.96f,1};int offset=vh.currentVertCount;
                 for(int i=0;i<=20;i++)
                 {
-                    var tangent=(i==0?points[0]-points[1]:i==20?points[19]-points[20]:points[i-1]-points[i+1]).normalized;var normal=new Vector2(tangent.y,-tangent.x);float ratio=i/20f,width=Mathf.Lerp(24,2,ratio)*trail.scale*.5f,t=Mathf.Clamp01((ratio-.45f)/.55f),alpha=.8f*(1-t*t*(3-2*t))*fade;
+                    var tangent=(i==0?points[0]-points[1]:i==20?points[19]-points[20]:points[i-1]-points[i+1]).normalized;var normal=new Vector2(tangent.y,-tangent.x);float ratio=i/20f,width=Mathf.Lerp(36,3,ratio)*trail.scale*.5f,t=Mathf.Clamp01((ratio-.45f)/.55f),alpha=.8f*(1-t*t*(3-2*t))*fade;
                     for(int column=0;column<5;column++){Color color=Color.Lerp(new Color32(223,255,170,255),new Color32(255,203,0,255),Mathf.Abs(across[column]));color.a=column==0||column==4?0:alpha;vh.AddVert(Local(points[i]+normal*width*across[column]),color,Vector2.zero);}
                     if(i>0)for(int column=0;column<4;column++){int current=offset+i*5+column,previous=current-5;vh.AddTriangle(previous,current,previous+1);vh.AddTriangle(previous+1,current,current+1);}
                 }

@@ -5,7 +5,10 @@ namespace GlitterPixel
 {
     public sealed class GlitterPaletteScroll : MonoBehaviour
     {
-        public GlitterApp app;
+        public GlitterPaletteItem[] items=Array.Empty<GlitterPaletteItem>();
+        public int Selected {get;set;}=-1;
+        public bool Blocked {get;set;}=true;
+        public event Action<int> GroupSelected;
         public RectTransform content;
         public GlitterPaletteEdgeGraphic edgeGraphic;
         public float Offset { get; private set; }
@@ -21,7 +24,7 @@ namespace GlitterPixel
             get
             {
                 if(PointerDown||Dragging||autoPending||autoActive||FlingActive)return true;
-                foreach(var item in app.paletteItems)if(item.gameObject.activeInHierarchy&&item.TutorialTransitionActive)return true;return false;
+                foreach(var item in items)if(item.gameObject.activeInHierarchy&&item.TutorialTransitionActive)return true;return false;
             }
         }
         public float LeftStrength { get; private set; }
@@ -33,18 +36,18 @@ namespace GlitterPixel
         bool clickCanceled,autoActive,autoPending;
         static float[] spline;
         RectTransform View=>(RectTransform)transform;
-        float PhysicalPerLogical=>Screen.width/((RectTransform)app.canvas.transform).rect.width;
+        float PhysicalPerLogical=>GlitterUICoordinates.PixelsPerUnit(View);
         float Density=>(Screen.dpi>0?Screen.dpi:160)/160f;
-        public float MaxOffset=>Mathf.Max(0,144+110*Mathf.Max(0,VisibleCount-1)-View.rect.width);
+        public float MaxOffset=>Mathf.Max(0,216+165*Mathf.Max(0,VisibleCount-1)-View.rect.width);
         int VisibleCount
         {
-            get{int count=0;for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g))count++;return count;}
+            get{int count=0;for(int g=0;g<items.Length;g++)if(Visible(g))count++;return count;}
         }
-        bool Visible(int group)=>!app.State.Hidden[group]||app.paletteItems[group].Removing;
+        bool Visible(int group)=>!items[group].Hidden||items[group].Removing;
         void Update()
         {
-            if(app.State==null)return;
-            if(app.Modal||app.Completing||app.TutorialCapturesPointer){if(PointerDown)CancelPointer();}
+            if(items==null||items.Length==0)return;
+            if(Blocked){if(PointerDown)CancelPointer();}
             else
             {
 #if UNITY_EDITOR
@@ -59,7 +62,7 @@ namespace GlitterPixel
                 if(LeftStrength<.01f)LeftStrength=0;if(RightStrength<.01f)RightStrength=0;
                 if(FlingActive)UpdateFling(dt);else if(autoActive)UpdateAuto(dt);
             }
-            RefreshLayout();content.anchoredPosition=new Vector2(-Offset+EdgePull,-8);
+            RefreshLayout();content.anchoredPosition=new Vector2(-Offset+EdgePull,-12);
             edgeGraphic.SetStrength(LeftStrength,RightStrength);
         }
         void ReadInput()
@@ -88,12 +91,12 @@ namespace GlitterPixel
         }
         bool Contains(Vector2 screen)
         {
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(View,screen,null,out var local);
-            return local.x>=0&&local.x<View.rect.width&&local.y<=6&&local.y>=-View.rect.height;
+            GlitterUICoordinates.ScreenPointToLocalPointInRectangle(View,screen,out var local);
+            return local.x>=0&&local.x<View.rect.width&&local.y<=9&&local.y>=-View.rect.height;
         }
         int Hit(Vector2 screen)
         {
-            for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g)&&RectTransformUtility.RectangleContainsScreenPoint((RectTransform)app.paletteItems[g].transform,screen,null))return g;
+            for(int g=0;g<items.Length;g++)if(Visible(g)&&GlitterUICoordinates.RectangleContainsScreenPoint((RectTransform)items[g].transform,screen))return g;
             return -1;
         }
         public void BeginPointer(Vector2 screen,int pointer)
@@ -105,7 +108,7 @@ namespace GlitterPixel
         }
         public void MovePointer(Vector2 screen)
         {
-            var delta=(screen-previousPointer)/app.CanvasScale;previousPointer=screen;
+            var delta=(screen-previousPointer)/PhysicalPerLogical;previousPointer=screen;
             double now=Time.realtimeSinceStartupAsDouble,seconds=now-lastSample;
             if(seconds>.0001&&seconds<=.1)velocity=Mathf.Lerp(velocity,delta.x/(float)seconds,1-Mathf.Exp(-(float)seconds/.04f));
             lastSample=now;
@@ -118,10 +121,10 @@ namespace GlitterPixel
         public void EndPointer(Vector2 screen,int pointer)
         {
             if(!PointerDown||pointer!=activePointer)return;
-            if(!Dragging&&!clickCanceled&&pressedGroup>=0){app.SelectGroup(pressedGroup,true);autoPending=true;}
+            if(!Dragging&&!clickCanceled&&pressedGroup>=0){GroupSelected?.Invoke(pressedGroup);autoPending=true;}
             bool fling=Dragging;float idle=(float)(Time.realtimeSinceStartupAsDouble-lastSample);velocity*=Mathf.Exp(-idle/.04f);
             float release=-velocity;PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;
-            if(fling&&Mathf.Abs(EdgePull)<=.5f)StartFling(release);
+            if(fling&&Mathf.Abs(EdgePull)<=.75f)StartFling(release);
         }
         void CancelPointer()
         {PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;}
@@ -130,22 +133,22 @@ namespace GlitterPixel
             autoActive=autoPending=false;autoVelocity=edgeVelocity=0;float remaining=delta;
             if(EdgePull>0&&remaining<0){float consumed=Mathf.Min(EdgePull,-remaining);EdgePull-=consumed;remaining+=consumed;}
             else if(EdgePull<0&&remaining>0){float consumed=Mathf.Min(-EdgePull,remaining);EdgePull+=consumed;remaining-=consumed;}
-            if(EdgePull>0&&remaining>0){AddPull(true,remaining);Pulse(true,Mathf.Abs(EdgePull)/34);return;}
-            if(EdgePull<0&&remaining<0){AddPull(false,-remaining);Pulse(false,Mathf.Abs(EdgePull)/34);return;}
+            if(EdgePull>0&&remaining>0){AddPull(true,remaining);Pulse(true,Mathf.Abs(EdgePull)/51);return;}
+            if(EdgePull<0&&remaining<0){AddPull(false,-remaining);Pulse(false,Mathf.Abs(EdgePull)/51);return;}
             float requested=Offset-remaining,max=MaxOffset;
-            if(requested<0){AddPull(true,-requested);Pulse(true,Mathf.Abs(EdgePull)/34);}
-            else if(requested>max){AddPull(false,requested-max);Pulse(false,Mathf.Abs(EdgePull)/34);}
+            if(requested<0){AddPull(true,-requested);Pulse(true,Mathf.Abs(EdgePull)/51);}
+            else if(requested>max){AddPull(false,requested-max);Pulse(false,Mathf.Abs(EdgePull)/51);}
             Offset=Mathf.Clamp(requested,0,max);
         }
         void AddPull(bool left,float distance)
         {
-            float normalized=Mathf.Clamp01(Mathf.Abs(EdgePull)/34),resistance=.36f*(1-normalized)*(1-normalized);
-            EdgePull=Mathf.Clamp(EdgePull+(left?1:-1)*Mathf.Max(distance,0)*resistance,-34,34);
+            float normalized=Mathf.Clamp01(Mathf.Abs(EdgePull)/51),resistance=.36f*(1-normalized)*(1-normalized);
+            EdgePull=Mathf.Clamp(EdgePull+(left?1:-1)*Mathf.Max(distance,0)*resistance,-51,51);
         }
         void Kick(bool left,float overflow)
         {
-            float direction=left?1:-1,kick=Mathf.Min(34*.48f,Mathf.Max(7,overflow*.2f));
-            EdgePull=direction*Mathf.Max(Mathf.Abs(EdgePull),kick);edgeVelocity=direction*Mathf.Min(140,overflow*.35f);
+            float direction=left?1:-1,kick=Mathf.Min(51*.48f,Mathf.Max(10.5f,overflow*.2f));
+            EdgePull=direction*Mathf.Max(Mathf.Abs(EdgePull),kick);edgeVelocity=direction*Mathf.Min(210,overflow*.35f);
         }
         void Pulse(bool left,float amount)
         {
@@ -156,10 +159,10 @@ namespace GlitterPixel
         void UpdateEdge(float dt)
         {
             if(PointerDown)return;
-            if(Mathf.Abs(EdgePull)<=.01f&&Mathf.Abs(edgeVelocity)<=.01f){EdgePull=edgeVelocity=0;return;}
+            if(Mathf.Abs(EdgePull)<=.015f&&Mathf.Abs(edgeVelocity)<=.015f){EdgePull=edgeVelocity=0;return;}
             float step=Mathf.Clamp(dt,0,.05f),omega=Mathf.Sqrt(760),combined=edgeVelocity+omega*EdgePull,decay=Mathf.Exp(-omega*step);
             EdgePull=(EdgePull+combined*step)*decay;edgeVelocity=(edgeVelocity-omega*combined*step)*decay;
-            float strength=Mathf.Clamp01(Mathf.Abs(EdgePull)/34)*.75f;
+            float strength=Mathf.Clamp01(Mathf.Abs(EdgePull)/51)*.75f;
             if(EdgePull>0)LeftStrength=Mathf.Max(LeftStrength,strength);else if(EdgePull<0)RightStrength=Mathf.Max(RightStrength,strength);
         }
         static void PrepareSpline()
@@ -188,7 +191,7 @@ namespace GlitterPixel
             double coefficient=9.80665*39.37*(density*160)*.84,deceleration=Math.Log(.35*Math.Abs(physical)/(.015*coefficient));
             flingDuration=(float)Math.Exp(deceleration/(2.358201815-1));
             flingDistance=Mathf.Sign(physical)*(float)(.015*coefficient*Math.Exp(2.358201815/(2.358201815-1)*deceleration))/PhysicalPerLogical;
-            flingStart=Offset;flingElapsed=0;FlingActive=flingDuration>0&&Mathf.Abs(flingDistance)>.5f;
+            flingStart=Offset;flingElapsed=0;FlingActive=flingDuration>0&&Mathf.Abs(flingDistance)>.75f;
         }
         void UpdateFling(float dt)
         {
@@ -205,14 +208,14 @@ namespace GlitterPixel
         {
             float step=Mathf.Clamp(dt,0,.05f),omega=Mathf.Sqrt(1500),error=Offset-autoTarget,combined=autoVelocity+omega*error,decay=Mathf.Exp(-omega*step);
             Offset=Mathf.Clamp(autoTarget+(error+combined*step)*decay,0,MaxOffset);autoVelocity=(autoVelocity-omega*combined*step)*decay;
-            if(Mathf.Abs(Offset-autoTarget)<=.25f&&Mathf.Abs(autoVelocity)<=1){Offset=autoTarget;autoVelocity=0;autoActive=false;}
+            if(Mathf.Abs(Offset-autoTarget)<=.375f&&Mathf.Abs(autoVelocity)<=1.5f){Offset=autoTarget;autoVelocity=0;autoActive=false;}
         }
         void StartAuto(int slot)
         {
-            float center=72+slot*110-Offset,width=View.rect.width;
-            if(center-55>=0&&center+55<=width){autoActive=false;autoVelocity=0;return;}
-            autoTarget=Mathf.Clamp(72+slot*110-width*.5f,0,MaxOffset);
-            if(Mathf.Abs(Offset-autoTarget)<=.25f){Offset=autoTarget;autoActive=false;autoVelocity=0;}
+            float center=108+slot*165-Offset,width=View.rect.width;
+            if(center-82.5f>=0&&center+82.5f<=width){autoActive=false;autoVelocity=0;return;}
+            autoTarget=Mathf.Clamp(108+slot*165-width*.5f,0,MaxOffset);
+            if(Mathf.Abs(Offset-autoTarget)<=.375f){Offset=autoTarget;autoActive=false;autoVelocity=0;}
             else{FlingActive=false;autoVelocity=0;autoActive=true;}
         }
         public void EnsureSelectedVisible(){autoPending=true;}
@@ -220,17 +223,17 @@ namespace GlitterPixel
         {
             CancelPointer();autoActive=autoPending=FlingActive=false;autoVelocity=edgeVelocity=0;EdgePull=LeftStrength=RightStrength=0;
             if(!preserveOffset)Offset=0;else Offset=Mathf.Clamp(Offset,0,MaxOffset);
-            lastSelected=preserveOffset?app.Selected:-2;lastSlot=-2;
-            content.anchoredPosition=new Vector2(-Offset,-8);
+            lastSelected=preserveOffset?Selected:-2;lastSlot=-2;
+            content.anchoredPosition=new Vector2(-Offset,-12);
         }
         public void RefreshLayout()
         {
-            bool changed=app.Selected!=lastSelected;
-            if(changed){lastSelected=app.Selected;autoActive=false;autoPending=true;}
+            bool changed=Selected!=lastSelected;
+            if(changed){lastSelected=Selected;autoActive=false;autoPending=true;}
             int slot=0,selectedSlot=-1;
-            for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g))
-            {app.paletteItems[g].SetSlot(slot);if(g==app.Selected)selectedSlot=slot;slot++;}
-            content.sizeDelta=new Vector2(Mathf.Max(View.rect.width,144+110*Mathf.Max(0,slot-1)),182);
+            for(int g=0;g<items.Length;g++)if(Visible(g))
+            {items[g].SetSlot(slot);if(g==Selected)selectedSlot=slot;slot++;}
+            content.sizeDelta=new Vector2(Mathf.Max(View.rect.width,216+165*Mathf.Max(0,slot-1)),273);
             Offset=Mathf.Clamp(Offset,0,MaxOffset);
             if(selectedSlot!=lastSlot){lastSlot=selectedSlot;autoPending=true;}
             if(selectedSlot<0)autoPending=false;

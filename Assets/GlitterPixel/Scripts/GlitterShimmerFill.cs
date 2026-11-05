@@ -10,7 +10,8 @@ namespace GlitterPixel
 
     public sealed class GlitterShimmerFill : MonoBehaviour
     {
-        public GlitterApp app;
+        GlitterBoardVisualFrame frame;
+        public void Present(GlitterBoardVisualFrame value){frame=value;foreach(var slot in landingSlots)foreach(var g in slot.emitters)if(g.FollowCell>=0)g.SetAnchor(frame.ScreenCenter(g.FollowCell),frame.Zoom);}
         public Material liquidTemplate;
         public Image[] liquidSlots;
         public GlitterShimmerLandingSlot[] landingSlots;
@@ -26,15 +27,24 @@ namespace GlitterPixel
         readonly Stack<int> free=new Stack<int>();
         int order,candidateCursor;
         float credit=1,budgetAt=-1;
+        Material[] ownedMaterials;
+        bool initialized;
         public int PendingCount
         {get {int n=0;foreach(var e in events)if(!e.launch)n+=e.cells.Count-e.cursor;return n;}}
         public int VisibleCount=>flights.Count;
-        void Awake()
+        public void InitializeAfterUIBinding()
         {
-            for(int i=0;i<liquidSlots.Length;i++){liquidSlots[i].material=new Material(liquidTemplate);liquidSlots[i].gameObject.SetActive(false);free.Push(i);}
+            if(initialized)return;
+            if(liquidSlots==null||landingSlots==null||liquidTemplate==null)throw new InvalidOperationException("Bind shimmer UI slots and material before initialization.");
+            for(int i=0;i<liquidSlots.Length;i++)if(liquidSlots[i]==null)throw new InvalidOperationException("A shimmer UI slot is missing.");
+            ownedMaterials=new Material[liquidSlots.Length];free.Clear();
+            for(int i=0;i<liquidSlots.Length;i++){ownedMaterials[i]=new Material(liquidTemplate);liquidSlots[i].material=ownedMaterials[i];liquidSlots[i].gameObject.SetActive(false);free.Push(i);}
+            initialized=true;
         }
+        public void EnsureInitialized()=>InitializeAfterUIBinding();
         public void Schedule(List<int> targets,int count,int group,float at,float interval,int batch,Vector2 source,float size,Color color)
         {
+            EnsureInitialized();
             for(int start=0;start<count;start+=batch)
             {
                 var cells=targets.GetRange(start,Math.Min(batch,count-start));float launchAt=at+(start/batch)*interval;
@@ -45,6 +55,7 @@ namespace GlitterPixel
         }
         public void Tick(float now,List<int> arrived,ref Vector2 source)
         {
+            EnsureInitialized();
             foreach(var land in landingSlots)if(land.until>=0&&now>=land.until){foreach(var g in land.emitters)g.Stop();land.until=-1;}
             for(int i=flights.Count-1;i>=0;i--)if(now-flights[i].origin.at>=.44f)
             {liquidSlots[flights[i].slot].gameObject.SetActive(false);free.Push(flights[i].slot);flights.RemoveAt(i);}
@@ -57,14 +68,14 @@ namespace GlitterPixel
                 {
                     if(now<e.at+.3f)candidates.Add(new Event{at=e.at,cells=cells,source=e.source,size=e.size,color=e.color,group=e.group});
                 }
-                else foreach(int i in cells)if(app.State.Arrive(i)){arrived.Add(i);app.board.OnArrival(i,false);source=e.source;}
+                else foreach(int i in cells){arrived.Add(i);source=e.source;}
                 e.cursor+=take;consumed+=take;if(e.cursor==e.cells.Count)events.RemoveAt(0);
             }
             LaunchSamples(candidates,now);UpdateFlights(now);
         }
         void LaunchSamples(List<Event> candidates,float now)
         {
-            if(candidates.Count==0||!app.gamePage.activeInHierarchy)return;
+            if(candidates.Count==0||!gameObject.activeInHierarchy)return;
             if(budgetAt<0)budgetAt=now;credit=Mathf.Min(4,credit+Mathf.Max(now-budgetAt,0)*128);budgetAt=now;
             int budget=Math.Min(Mathf.FloorToInt(credit),64-flights.Count);if(budget<=0)return;
             int[] counts=new int[candidates.Count];int assigned=0,cursor=candidateCursor%candidates.Count,misses=0;
@@ -81,16 +92,16 @@ namespace GlitterPixel
             }
         }
         Vector2 Local(Vector2 screen,RectTransform layer)
-        {RectTransformUtility.ScreenPointToLocalPointInRectangle(layer,screen,null,out var local);return local;}
+        {GlitterUICoordinates.ScreenPointToLocalPointInRectangle(layer,screen,out var local);return local;}
         void UpdateFlights(float now)
         {
             foreach(var f in flights)
             {
                 var image=liquidSlots[f.slot];var r=image.rectTransform;var layer=(RectTransform)r.parent;
                 float elapsed=now-f.origin.at,t=Mathf.Clamp01(elapsed/.3f),ease=t*t*(3-2*t),motion=Mathf.Sin(t*Mathf.PI),settle=Mathf.Clamp01((elapsed-.3f)/.14f);
-                Vector2 start=Local(f.origin.source,layer),target=Local(app.board.ScreenCenter(f.cell),layer),bend=Vector2.up*Mathf.Min(36,Vector2.Distance(start,target)*.08f);
+                Vector2 start=Local(f.origin.source,layer),target=Local(frame.ScreenCenter(f.cell),layer),bend=Vector2.up*Mathf.Min(54,Vector2.Distance(start,target)*.08f);
                 Vector2 center=Vector2.Lerp(start,target,ease)+4*ease*(1-ease)*bend,tangent=target-start+4*(1-2*ease)*bend;
-                float side=Mathf.Lerp(f.origin.size*.52f,app.board.CellSize,ease);var proportions=new Vector2(1-.12f*motion,1+.32f*motion);
+                float side=Mathf.Lerp(f.origin.size*.52f,frame.CellSize,ease);var proportions=new Vector2(1-.12f*motion,1+.32f*motion);
                 if(elapsed>=.3f)
                 {
                     if(!f.landed){f.landed=true;Landing(f.cell,f.origin.color,now);}
@@ -106,16 +117,21 @@ namespace GlitterPixel
             foreach(var slot in landingSlots)if(slot.until<0)
             {
                 float duration=0;foreach(var graphic in slot.emitters)
-                {graphic.color=color;graphic.Play(app.board.ScreenCenter(cell),app.board.BaseCell/64,cell,true);duration=Mathf.Max(duration,graphic.preset.lifetime);}
+                {graphic.color=color;graphic.Play(frame.ScreenCenter(cell),frame.BaseCell/96,cell,true);duration=Mathf.Max(duration,graphic.preset.lifetime);}
                 slot.until=now+duration+.1f;break;
             }
         }
         public void Clear()
         {
-            events.Clear();foreach(var f in flights){liquidSlots[f.slot].gameObject.SetActive(false);free.Push(f.slot);}flights.Clear();
-            foreach(var slot in landingSlots){foreach(var graphic in slot.emitters)graphic.Stop();slot.until=-1;}
+            events.Clear();foreach(var f in flights){if(liquidSlots!=null&&f.slot<liquidSlots.Length&&liquidSlots[f.slot]!=null)liquidSlots[f.slot].gameObject.SetActive(false);free.Push(f.slot);}flights.Clear();
+            if(landingSlots!=null)foreach(var slot in landingSlots){if(slot==null)continue;if(slot.emitters!=null)foreach(var graphic in slot.emitters)if(graphic!=null)graphic.Stop();slot.until=-1;}
             credit=1;budgetAt=-1;candidateCursor=order=0;
         }
-        void OnDestroy(){foreach(var image in liquidSlots)Destroy(image.material);}
+        void OnDestroy()
+        {
+            if(ownedMaterials==null)return;
+            foreach(var material in ownedMaterials)if(material!=null)
+            {if(Application.isPlaying)Destroy(material);else DestroyImmediate(material);}
+        }
     }
 }

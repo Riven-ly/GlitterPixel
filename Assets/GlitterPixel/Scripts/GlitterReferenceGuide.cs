@@ -8,7 +8,6 @@ namespace GlitterPixel
     public sealed class GlitterReferenceGuide : MonoBehaviour
     {
         public enum Gesture { Tap, DoubleTap, Pinch, Point, Approach, Text }
-        public Canvas canvas;
         public RectTransform design,panel;
         public Text label;
         public RawImage[] hands;
@@ -31,18 +30,18 @@ namespace GlitterPixel
 
         public void Present(Gesture gesture,string message,Vector2 targetScreen,Vector2 centerScreen)
         {
-            gameObject.SetActive(true);design.gameObject.SetActive(true);Layout();Mode=gesture;Elapsed=0;HandsVisible=true;ColorSelection=false;AnimateHands=true;
+            GlitterUIVisibility.SetActive(gameObject,true);design.gameObject.SetActive(true);Layout();Mode=gesture;Elapsed=0;HandsVisible=true;ColorSelection=false;AnimateHands=true;
             artSize=new Vector2(172,192);artAnchor=new Vector2(44,20);handOffset=Vector2.zero;
             focus.gameObject.SetActive(false);actionRows.gameObject.SetActive(false);panel.gameObject.SetActive(true);panel.sizeDelta=new Vector2(900,200);
             label.gameObject.SetActive(true);SetLabelRect(new Vector2(30,27));FitText(message,30,gesture==Gesture.Pinch?60:44);
             SetGeometry(targetScreen,centerScreen);DrawHands();
         }
-        public void Hide(){gameObject.SetActive(false);}
-        public void SetVisualVisible(bool visible){if(visible&&!design.gameObject.activeSelf)Elapsed=0;if(visible)gameObject.SetActive(true);design.gameObject.SetActive(visible);}
+        public void Hide(){GlitterUIVisibility.SetActive(gameObject,false);}
+        public void SetVisualVisible(bool visible){if(visible&&!design.gameObject.activeSelf)Elapsed=0;if(visible)GlitterUIVisibility.SetActive(gameObject,true);design.gameObject.SetActive(visible);}
         public void SetHandsVisible(bool visible){HandsVisible=visible;DrawHands();}
         public void ResumeDemo(float elapsed){Elapsed=elapsed;SetHandsVisible(true);}
         public void SetHandArt(float scale){artSize=new Vector2(172,192)*scale;artAnchor=new Vector2(44,20)*scale;DrawHands();}
-        public void SetHandOffset(Vector2 screenOffset){handOffset=new Vector2(screenOffset.x,-screenOffset.y)/(canvas.scaleFactor*Factor);}
+        public void SetHandOffset(Vector2 screenOffset){handOffset=new Vector2(screenOffset.x,-screenOffset.y)/GlitterUICoordinates.PixelsPerUnit(design);}
         public void Compact(string message,float width=600,float height=144)
         {
             panel.sizeDelta=new Vector2(width,height);SetLabelRect(new Vector2(30,28));
@@ -77,8 +76,8 @@ namespace GlitterPixel
             }
         }
         public Vector2 ToDesign(Vector2 screen)
-        {RectTransformUtility.ScreenPointToLocalPointInRectangle(design,screen,null,out var local);return new Vector2(local.x,-local.y);}
-        public Vector2 ToScreen(Vector2 point)=>RectTransformUtility.WorldToScreenPoint(null,design.TransformPoint(new Vector3(point.x,-point.y)));
+        {GlitterUICoordinates.ScreenPointToLocalPointInRectangle(design,screen,out var local);return new Vector2(local.x,-local.y);}
+        public Vector2 ToScreen(Vector2 point)=>GlitterUICoordinates.WorldToScreenPoint(design,design.TransformPoint(new Vector3(point.x,-point.y)));
         public void SetGeometry(Vector2 targetScreen,Vector2 centerScreen)
         {
             Layout();target=ToDesign(targetScreen);var center=ToDesign(centerScreen);var half=panel.sizeDelta*.5f;
@@ -97,7 +96,7 @@ namespace GlitterPixel
         }
         void Layout()
         {
-            var view=((RectTransform)canvas.transform).rect.size;Factor=Mathf.Min(view.x/1080,view.y/1920);
+            var view=((RectTransform)transform).rect.size;Factor=Mathf.Min(view.x/1080,view.y/1920);
             design.localScale=Vector3.one*Factor;design.anchoredPosition=new Vector2((view.x-1080*Factor)*.5f,-(view.y-1920*Factor)*.5f);
         }
         void SetLabelRect(Vector2 padding)

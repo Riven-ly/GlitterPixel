@@ -1,0 +1,363 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Threading;
+
+namespace GlitterPixel
+{
+    public sealed class GlitterToolGrant
+    {
+        public string Id, Tool;
+        public int Amount, PreviousCount;
+        public bool Purchased;
+    }
+
+    /// <summary>Owns game rules and persisted state. Presentation never writes the profile or commits cells.</summary>
+    public sealed partial class GlitterGameSession : IGlitterGameplaySession, IGlitterTutorialProgress, IDisposable
+    {
+        sealed class Authorization { public long Session; public string Tool; public int Cell; }
+        sealed class FillOperation { public long Session; public readonly HashSet<int> Pending = new HashSet<int>(); }
+        readonly Dictionary<long, Authorization> tools = new Dictionary<long, Authorization>();
+        readonly Dictionary<long, Authorization> hints = new Dictionary<long, Authorization>();
+        readonly Dictionary<long, FillOperation> operations = new Dictionary<long, FillOperation>();
+        readonly GlitterJudgmentStreak judgment = new GlitterJudgmentStreak();
+        readonly GlitterOnePassColors onePass = new GlitterOnePassColors();
+        readonly GlitterProgressSaveQueue saves = new GlitterProgressSaveQueue();
+        readonly GlitterLevelPreparation preparation = new GlitterLevelPreparation();
+        GlitterLevelSave record;
+        long nextToken, nextOperation;
+        int combo, skinRevision;
+        bool disposed, savePending, boardFilled, finalized;
+        double checkpoint;
+        string skin, variant;
+        GlitterCompletionData completion;
+
+        public GlitterConfig Config { get; }
+        public GlitterPlayer Player { get; }
+        public GlitterLevel[] Levels { get; }
+        public GlitterProgressStore ProgressStore { get; }
+        public GlitterArtworkCache ArtworkCache { get; }
+        public GlitterArtworkJob CurrentArtworkJob { get; private set; }
+        public GlitterLevelPreparation LevelPreparation => preparation;
+        public GlitterLaunchEntries LaunchEntries { get; }
+        public string ProfileDirectory { get; }
+        public long SessionId { get; private set; }
+        public GlitterState State { get; private set; }
+        public GlitterLevel CurrentLevel => State == null ? null : Levels[LevelIndex];
+        public int LevelIndex { get; private set; }
+        public int UnlockedLevel => Player.currentLevel + 1;
+        public int Selected { get; private set; } = -1;
+        public int Coins => Player.coins;
+        public string Skin => skin ?? Player.skin;
+        public string GemVariant => variant ?? Player.gemVariant;
+        public bool Sound => Player.sound;
+        public bool Vibration => Player.vibration;
+        public bool Highlight => Player.highlight;
+        public bool AutoSwitch => Player.autoSwitch;
+        public bool WasSavedAttempt { get; private set; }
+        public bool HasCompletedBoard => State != null && State.Complete;
+        public bool IsGameplayActive { get; private set; }
+        public bool Paused { get; private set; }
+        public bool InputBlocked { get; private set; }
+        public double AttemptElapsed => record?.elapsed ?? 0;
+        public int HintUses => record?.hintUses ?? 0;
+        public bool ProgressContextActive => IsGameplayActive;
+        public IGlitterTutorialProgress Tutorials => this;
+        public int NavigationVersion => Player.navigationVersion;
+
+        public event Action<GlitterFillCommitted> FillCommitted;
+        public event Action<GlitterFillArrived> FillArrived;
+        public event Action<GlitterColorCompleted> ColorCompleted;
+        public event Action<int> SelectionChanged;
+        public event Action InventoryChanged, PreferencesChanged, LevelLoaded, BoardFilled;
+        public event Action<int> WalletChanged;
+
+        public GlitterGameSession(int campaign)
+        {
+            Config = GlitterConfig.Load();
+            Player = GlitterPlayer.Load(Config);
+            Levels = GlitterLevel.Load(campaign);
+            ProfileDirectory = Path.GetDirectoryName(Player.ProfilePath);
+            ArtworkCache = new GlitterArtworkCache(ProfileDirectory);
+            ProgressStore = new GlitterProgressStore(ProfileDirectory, Player, ArtworkCache);
+            LaunchEntries = new GlitterLaunchEntries(Player, Player.Save);
+            bool userArguments = false;
+            foreach (string argument in Environment.GetCommandLineArgs())
+            {
+                if (argument == "--") { userArguments = true; continue; }
+                if (userArguments && argument.StartsWith("--skin-entry=", StringComparison.Ordinal))
+                    LaunchEntries.Apply(argument.Substring("--skin-entry=".Length));
+            }
+        }
+
+        public int ResolveHomeIndex()
+        {
+            int index = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
+            while (index < Levels.Length - 1)
+            {
+                var level = Levels[index]; var saved = Player.Level(level);
+                var board = preparation.Load(level);
+                if (!new GlitterState(board, ProgressStore.Load(level, board, saved).Order).Complete) break;
+                Player.RecordCompletion(saved, index, Levels.Length, level.IsHard ? Config.HardLevelCoinReward : Config.NormalLevelCoinReward, Config.CompletionAdMultiplier);
+                Player.Save();
+                int next = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
+                if (next <= index) break;
+                index = next;
+            }
+            return index;
+        }
+
+        public void LoadLevel(int index, bool gameplay = true)
+        {
+            Save(); EndProgress();
+            LaunchEntries.Release(this); if (gameplay) LaunchEntries.Acquire(this);
+            SessionId++; tools.Clear(); hints.Clear(); operations.Clear();
+            LevelIndex = Math.Max(0, Math.Min(index, Levels.Length - 1));
+            var level = Levels[LevelIndex]; record = Player.Level(level);
+            var raw = preparation.Load(level);
+            State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
+            record.order = State.Order.ToArray(); record.RestoreLegacyReceipt(level, Config);
+            WasSavedAttempt = !record.completed && !record.lastAttemptReplayed && (record.attempted || record.elapsed > 0 || record.hintUses > 0);
+            if (gameplay) { record.attempted = true; record.lastAttemptReplayed = false; }
+            IsGameplayActive = gameplay; InputBlocked = false; boardFilled = false; finalized = false; completion = null;
+            CurrentArtworkJob = null; combo = skinRevision = 0; checkpoint = 0;
+            var style = State.Complete && gameplay ? ArtworkCache.ResolveStyle(level, record) : new GlitterCompletedStyle(Player.skin, Player.gemVariant, false);
+            skin = style.Skin; variant = style.Variant;
+            judgment.Reset(); onePass.Restore(record.onePass ?? new GlitterOnePassSnapshot(), level.CacheFingerprint, raw.Pixels.Select(p => p.Count).ToArray(), State.GroupCount);
+            Selected = onePass.ActiveGroup >= 0 ? onePass.ActiveGroup : State.NextGroup(-1);
+            saves.Begin(); if (gameplay) StoreOnePass();
+            LevelLoaded?.Invoke();
+        }
+
+        public void Tick(float seconds)
+        {
+            if (disposed) return;
+            preparation.Tick(); ArtworkCache.Tick(); saves.Tick();
+            TickFloating(seconds);
+            if (savePending && IsGameplayActive && State != null)
+            { savePending = false; saves.Enqueue(Payload()); }
+            if (IsGameplayActive && !Paused && !InputBlocked && State != null && !State.Complete)
+                record.elapsed += Math.Max(0, seconds);
+            checkpoint += Math.Max(0, seconds);
+            if (checkpoint >= 10) { checkpoint = 0; Save(); }
+        }
+
+        public void SetPaused(bool paused) { Paused = paused; if (paused) Save(); }
+        public void SetInputBlocked(bool blocked) => InputBlocked = blocked;
+        public void SetGameplayActive(bool active)
+        {
+            if (IsGameplayActive == active) return;
+            if (!active) { Save(); EndProgress(); }
+            else { saves.Begin(); IsGameplayActive = true; }
+        }
+        public int CountTool(string id) => Player.Count(id);
+        public bool ToolUnlocked(string id) => Math.Max(Player.currentLevel + 1, LevelIndex + 1) >= Config.Unlock(id);
+
+        public void SelectGroup(int group, bool manual)
+        {
+            if (State == null || group < -1 || group >= State.Board.Pixels.Length || group >= 0 && State.Hidden[group]) return;
+            if (onePass.SelectColor(group, manual)) { if (manual) combo = 0; StoreOnePass(); Player.Save(); }
+            judgment.SelectColor(group); Selected = group; SelectionChanged?.Invoke(group);
+        }
+
+        public bool TryFill(int seed, string tool, long requestId)
+        {
+            if (!CanAct || !State.CanFill(seed) || !string.IsNullOrEmpty(tool) || State.Board.Groups[seed] != Selected) return false;
+            return CommitFill(GlitterRules.Connected(State, seed), seed, "", requestId);
+        }
+
+        bool CanAct => IsGameplayActive && !Paused && !InputBlocked && State != null && !State.Complete;
+        public long BeginTool(string id, int cell)
+        {
+            if (!CanAct || id == "hint" || !ToolUnlocked(id) || Player.Count(id) <= 0 || !State.CanFill(cell)) return 0;
+            long token = ++nextToken; tools.Add(token, new Authorization { Session = SessionId, Tool = id, Cell = cell }); return token;
+        }
+        public bool CommitTool(long token)
+        {
+            if (!tools.TryGetValue(token, out var authorization)) return false;
+            tools.Remove(token);
+            if (authorization.Session != SessionId || !CanAct || !State.CanFill(authorization.Cell) || Player.Count(authorization.Tool) <= 0) return false;
+            var targets = GlitterRules.ToolTargets(State, authorization.Tool, authorization.Cell);
+            if (targets.Count == 0) return false;
+            Player.Change(authorization.Tool, -1); Player.Save();
+            Tutorials.AddToolRecord("use_" + authorization.Tool); InventoryChanged?.Invoke();
+            return CommitFill(targets, authorization.Cell, authorization.Tool, token);
+        }
+        public void CancelTool(long token) => tools.Remove(token);
+        public long BeginHint(int cell)
+        {
+            if (!CanAct || !ToolUnlocked("hint") || Player.hints <= 0 || !State.CanFill(cell)) return 0;
+            long token = ++nextToken; hints.Add(token, new Authorization { Session = SessionId, Tool = "hint", Cell = cell }); return token;
+        }
+        public bool CommitHint(long token)
+        {
+            if (!hints.TryGetValue(token, out var authorization)) return false;
+            hints.Remove(token);
+            if (authorization.Session != SessionId || !CanAct || !State.CanFill(authorization.Cell) || Player.hints <= 0) return false;
+            Player.hints--; record.hintUses++; Player.Save(); InventoryChanged?.Invoke(); return true;
+        }
+        public void CancelHint(long token) => hints.Remove(token);
+
+        bool CommitFill(List<int> source, int seed, string tool, long requestId)
+        {
+            var targets = source.Where(State.CanFill).GroupBy(cell => State.Board.Groups[cell]).SelectMany(group => group).ToArray();
+            if (targets.Length == 0) return false;
+            int primary = State.Board.Groups[seed];
+            var before = targets.Select(cell => (int)State.Board.Groups[cell]).Distinct().ToDictionary(group => group, group => State.GroupCount[group]);
+            foreach (int cell in targets) State.Commit(cell);
+            if (tool.Length == 0)
+            {
+                judgment.RecordBlock(primary, State.IsComplete(primary));
+                if (LevelIndex >= 1 && judgment.UnassignedCompletedCount(primary) >= 6) judgment.SetCompletedTier(primary, ++combo);
+            }
+            foreach (int group in before.Keys)
+            { onePass.BeginFill(group, before[group], tool.Length == 0 || group == Selected); onePass.FinishFill(group, State.IsComplete(group)); }
+            StoreOnePass(); QueueSave();
+            long operationId = ++nextOperation;
+            var operation = new FillOperation { Session = SessionId }; foreach (int cell in targets) operation.Pending.Add(cell);
+            operations.Add(operationId, operation);
+            FillCommitted?.Invoke(new GlitterFillCommitted { SessionId = SessionId, OperationId = operationId, RequestId = requestId, Seed = seed, Group = primary, Tool = tool, Targets = targets });
+            return true;
+        }
+
+        public void AcknowledgeArrival(long sessionId, long operationId, int[] cells)
+        {
+            if (sessionId != SessionId || cells == null || !operations.TryGetValue(operationId, out var operation) || operation.Session != sessionId) return;
+            var arrived = new List<int>();
+            foreach (int cell in cells) if (operation.Pending.Remove(cell) && State.Arrive(cell)) arrived.Add(cell);
+            if (operation.Pending.Count == 0) operations.Remove(operationId);
+            if (arrived.Count == 0) return;
+            FillArrived?.Invoke(new GlitterFillArrived { SessionId = SessionId, OperationId = operationId, Cells = arrived.ToArray() });
+            foreach (int group in arrived.Select(cell => (int)State.Board.Groups[cell]).Distinct())
+            {
+                if (State.Hidden[group] || !State.IsComplete(group) || State.VisibleCount[group] < State.Board.Pixels[group].Count) continue;
+                State.Hidden[group] = true;
+                ColorCompleted?.Invoke(new GlitterColorCompleted { Group = group, CompletedBlocks = judgment.TakeCompletedCount(group), JudgmentTier = judgment.TakeCompletedTier(group) });
+                if (!AutoSwitch && Selected == group) { Selected = -1; SelectionChanged?.Invoke(-1); }
+            }
+            if (!boardFilled && State.Complete && State.Visible >= State.Board.Total) { boardFilled = true; BoardFilled?.Invoke(); }
+        }
+
+        public void SettlePending()
+        {
+            foreach (var pending in operations.Select(pair => new { pair.Key, Cells = pair.Value.Pending.ToArray() }).ToArray())
+                AcknowledgeArrival(SessionId, pending.Key, pending.Cells);
+            State?.Settle();
+        }
+
+        public GlitterCompletionData FinalizeCompletion()
+        {
+            if (State == null || !State.Complete || State.Visible < State.Board.Total) return null;
+            if (finalized) return completion;
+            finalized = true;
+            if (string.IsNullOrEmpty(record.completionSkin))
+            {
+                record.completionSkin = Skin; record.completionVariant = Skin == "gem" ? GemVariant : GlitterArtworkCache.DefaultVariant(Skin); record.completionStyleInferred = false;
+            }
+            var frozen = ArtworkCache.ResolveStyle(CurrentLevel, record);
+            CurrentArtworkJob = ArtworkCache.Ensure(CurrentLevel, State.Board, frozen.Skin);
+            var summary = new GlitterCompletionSummary(record.elapsed, CurrentLevel.fill_steps, Config.AverageFillStepSeconds, onePass.MaxCombo, onePass.Grade, Skin, UnityEngine.Random.Range);
+            Player.RecordCompletion(record, LevelIndex, Levels.Length, CurrentLevel.IsHard ? Config.HardLevelCoinReward : Config.NormalLevelCoinReward, Config.CompletionAdMultiplier);
+            Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
+            completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Receipt = record.CompletionReceipt, Wallet = Player.coins, OfferBonus = record.CompletionReceipt != null && record.CompletionReceipt.ad_multiplier > 1 && LevelIndex + 1 >= Config.CompletionAdUnlockLevel };
+            if (LevelIndex + 1 < Levels.Length) preparation.Request(Levels[LevelIndex + 1]);
+            return completion;
+        }
+
+        public bool CollectCompletion(bool bonus, out int amount)
+        {
+            amount = 0;
+            var receipt = record?.CompletionReceipt;
+            if (!finalized || receipt == null || receipt.settled) return false;
+            if (bonus)
+            {
+                if (LevelIndex + 1 < Config.CompletionAdUnlockLevel || !receipt.ClaimBonus(ref Player.coins)) return false;
+                record.bonusGranted = true; amount = receipt.@base * receipt.ad_multiplier;
+            }
+            else { receipt.settled = true; amount = receipt.@base; }
+            record.coinsCollected = true; Player.Save(); WalletChanged?.Invoke(Player.coins); return true;
+        }
+
+        public bool TryGrantTool(string id, bool purchased, out GlitterToolGrant grant)
+        {
+            grant = null;
+            if (!IsGameplayActive || State == null || State.Complete || !ToolUnlocked(id) || Player.Count(id) > 0) return false;
+            int price = purchased ? Config.Price(id) : 0;
+            if (Player.coins < price) return false;
+            grant = GrantTool(id, Config.Reward(id), purchased, price); return true;
+        }
+        public GlitterToolGrant GrantTool(string id, int amount, bool purchased = false, int price = 0)
+        {
+            if (amount <= 0 || price < 0 || Player.coins < price) return null;
+            int previous = Player.Count(id); Player.coins -= price; Player.Change(id, amount); Player.Save();
+            var grant = new GlitterToolGrant { Id = Guid.NewGuid().ToString("N"), Tool = id, Amount = amount, PreviousCount = previous, Purchased = purchased };
+            InventoryChanged?.Invoke(); WalletChanged?.Invoke(Player.coins); return grant;
+        }
+
+        public void SetPreference(string setting, bool value)
+        {
+            switch (setting)
+            {
+                case "sound": Player.sound = value; break;
+                case "vibration": Player.vibration = value; break;
+                case "highlight": Player.highlight = value; break;
+                case "autoSwitch": Player.autoSwitch = value; break;
+                default: throw new ArgumentException("Unknown preference: " + setting);
+            }
+            Player.Save(); PreferencesChanged?.Invoke();
+        }
+        public bool SelectSkin(string selectedSkin, string gemVariant = null)
+        {
+            if (selectedSkin != "gem" && selectedSkin != "yarn" && selectedSkin != "shimmer") return false;
+            Player.skin = selectedSkin; if (!string.IsNullOrEmpty(gemVariant)) Player.gemVariant = gemVariant;
+            skin = Player.skin; variant = Player.gemVariant; tools.Clear(); hints.Clear(); SettlePending();
+            LaunchEntries.ActiveSelectionAccepted();
+            skinRevision++; QueueSave(); Player.Save(); PreferencesChanged?.Invoke(); return true;
+        }
+
+        public void Restart()
+        {
+            if (State == null) return;
+            EndProgress(); ProgressStore.ClearProgress(CurrentLevel.level_id);
+            record.order = Array.Empty<int>(); record.maxCombo = record.onePassColors = 0; record.onePass = new GlitterOnePassSnapshot();
+            record.replayCount++; record.lastAttemptReplayed = true; record.attempted = false; State = null; Player.Save(); LoadLevel(LevelIndex, true);
+        }
+
+        GlitterProgressPayload Payload()
+        {
+            var order = State.Order.ToArray();
+            return new GlitterProgressPayload { Directory = ProgressStore.DirectoryFor(CurrentLevel.level_id), LevelId = CurrentLevel.level_id, Width = State.Board.Width, Height = State.Board.Height, Order = order, Bits = GlitterProgressSlots.BitsFromOrder(State.Board.Width, State.Board.Height, order), Completed = State.Complete, SkinRevision = skinRevision };
+        }
+        void MirrorProgress() { record.order = State.Order.ToArray(); record.skin = Player.skin; }
+        void StoreOnePass()
+        {
+            record.onePass = onePass.Snapshot(CurrentLevel.CacheFingerprint); record.onePassColors = onePass.CompletedCount; record.maxCombo = onePass.MaxCombo;
+        }
+        void QueueSave()
+        { if (!IsGameplayActive || State == null) return; MirrorProgress(); savePending = true; Player.Save(); }
+        public void Save()
+        {
+            if (!IsGameplayActive || State == null || record == null) return;
+            MirrorProgress(); Player.Save(); savePending = false; saves.SaveNow(Payload(), false);
+        }
+        void EndProgress() { savePending = false; saves.CancelWaitingAndWait(); IsGameplayActive = false; }
+
+        public async Task<GlitterArtworkExportResult> ExportCompletionAsync(bool saving, CancellationToken cancellation = default)
+        {
+            var job = CurrentArtworkJob;
+            if (job == null) return new GlitterArtworkExportResult { Error = "No completed artwork." };
+            while (!job.Completed) { cancellation.ThrowIfCancellationRequested(); await Task.Yield(); }
+            cancellation.ThrowIfCancellationRequested();
+            if (!job.Success) return new GlitterArtworkExportResult { Error = job.Error };
+            string name = (saving ? "image_" : "glitter_pixel_") + DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() + ".png";
+            return saving ? await GlitterPlatformArtwork.Save(job.CompletionPath, name, ProfileDirectory) : await GlitterPlatformArtwork.Share(job.CompletionPath, name);
+        }
+        public void Dispose()
+        {
+            if (disposed) return;
+            Save(); EndProgress(); LaunchEntries.Release(this); ArtworkCache.Finish(); preparation.Finish(); disposed = true;
+        }
+    }
+}

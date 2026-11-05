@@ -6,7 +6,6 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterGalleryDetailEffect : MaskableGraphic
     {
-        public GlitterApp app;
         public double Elapsed {get;private set;}
         readonly GlitterGalleryDetailGeometry geometry=new GlitterGalleryDetailGeometry();
         public void Begin(){Elapsed=0;SetVerticesDirty();}
@@ -14,10 +13,10 @@ namespace GlitterPixel
         Vector2 Local(Vector2 point)=>new Vector2(rectTransform.rect.xMin+point.x,rectTransform.rect.yMax-point.y);
         protected override void OnPopulateMesh(VertexHelper vh)
         {
-            vh.Clear();geometry.Build(Elapsed,rectTransform.rect.size*.5f+new Vector2(0,-25));
+            vh.Clear();geometry.Build(Elapsed,rectTransform.rect.size*.5f+new Vector2(0,-37.5f));
             foreach(var command in geometry.Commands)
             {
-                if(command.type=="line"){GlitterGalleryLines.Draw(vh,rectTransform,command.a,command.b,command.width,command.color,.5f/app.canvas.scaleFactor);continue;}
+                if(command.type=="line"){GlitterGalleryLines.Draw(vh,rectTransform,command.a,command.b,command.width,command.color,.5f/GlitterUICoordinates.PixelsPerUnit(transform));continue;}
                 int start=vh.currentVertCount;for(int i=0;i<command.count;i++)vh.AddVert(Local(command.points[i]),command.colors[i],Vector2.zero);
                 for(int i=0;i<command.indices.Length;i+=3)vh.AddTriangle(start+command.indices[i],start+command.indices[i+1],start+command.indices[i+2]);
             }

@@ -13,6 +13,6 @@ namespace GlitterPixel
         public void OnPointerUp(PointerEventData e){held=false;icon.SetPressed(false);}
         public void OnPointerEnter(PointerEventData e){if(held&&button.IsInteractable())icon.SetPressed(true);}
         public void OnPointerExit(PointerEventData e){icon.SetPressed(false);}
-        void OnDisable(){held=false;icon.SetPressed(false);}
+        void OnDisable(){held=false;if(icon!=null)icon.SetPressed(false);}
     }
 }

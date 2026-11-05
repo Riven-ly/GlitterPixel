@@ -12,7 +12,7 @@ namespace GlitterPixel
         public string name,texture,source;
         public int amount=8,columns=1,rows=1;
         public float lifetime=1,lifetimeRandomness,explosiveness,preprocess,spread=45,randomness;
-        public Vector2 direction=Vector2.right,gravity=new Vector2(0,980),position,transformScale=Vector2.one;
+        public Vector2 direction=Vector2.right,gravity=new Vector2(0,1470),position,transformScale=Vector2.one;
         public float speedMin,speedMax,scaleMin=1,scaleMax=1,angleMin,angleMax,angularMin,angularMax,dampingMin,dampingMax,radialMin,radialMax;
         public float animSpeedMin,animSpeedMax,animOffsetMin,animOffsetMax,emissionRadius;
         public Vector2 emissionExtent;
@@ -28,7 +28,6 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterParticleGraphic : MaskableGraphic
     {
-        public GlitterApp app;
         public Texture2D particleTexture;
         public GlitterParticlePreset preset=new GlitterParticlePreset();
         public override Texture mainTexture=>particleTexture!=null?particleTexture:s_WhiteTexture;
@@ -41,9 +40,12 @@ namespace GlitterPixel
         float started,displayScale=1,simulated;
         int followCell=-1;
         bool playing,follow;
+        public int FollowCell=>follow?followCell:-1;
+        public void SetAnchor(Vector2 screen,float zoom){if(!follow)return;source=screen;followZoom=zoom;}
+        float followZoom=1;
         public void Play(Vector2 screen,float scale=1,int cell=-1,bool followBoard=false)
         {
-            started=Time.unscaledTime;source=screen;displayScale=scale;followCell=cell;follow=followBoard;
+            started=Time.unscaledTime;followZoom=1;source=screen;displayScale=scale;followCell=cell;follow=followBoard;
             particles.Clear();var rng=new System.Random(unchecked((int)(started*1000)+preset.name.GetHashCode()));
             Func<float,float,float> random=(a,b)=>Mathf.Lerp(a,b,(float)rng.NextDouble());
             for(int i=0;i<preset.amount;i++)
@@ -98,8 +100,8 @@ namespace GlitterPixel
         {
             vh.Clear();if(!playing||particleTexture==null)return;
             Vector2 origin=source;float scale=displayScale;
-            if(follow&&app!=null&&app.State!=null&&followCell>=0){origin=app.board.ScreenCenter(followCell);scale*=app.board.Zoom;}
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform,origin,null,out var center);
+            if(follow)scale*=followZoom;
+            GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rectTransform,origin,out var center);
             float age=Time.unscaledTime-started+preset.preprocess;int frameCount=Mathf.Max(1,preset.columns*preset.rows);
             foreach(var p in particles)
             {

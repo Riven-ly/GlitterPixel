@@ -6,8 +6,7 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterGalleryCloseGraphic : MaskableGraphic
     {
-        public GlitterApp app;
         protected override void OnPopulateMesh(VertexHelper vh)
-        {vh.Clear();float feather=.5f/app.canvas.scaleFactor;GlitterGalleryLines.Draw(vh,rectTransform,new Vector2(20,20),new Vector2(44,44),6,Color.white,feather);GlitterGalleryLines.Draw(vh,rectTransform,new Vector2(44,20),new Vector2(20,44),6,Color.white,feather);}
+        {vh.Clear();float feather=.5f/GlitterUICoordinates.PixelsPerUnit(transform);GlitterGalleryLines.Draw(vh,rectTransform,new Vector2(30,30),new Vector2(66,66),9,Color.white,feather);GlitterGalleryLines.Draw(vh,rectTransform,new Vector2(66,30),new Vector2(30,66),9,Color.white,feather);}
     }
 }

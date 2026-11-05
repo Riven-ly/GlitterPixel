@@ -15,7 +15,8 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterRibbonParticleGraphic : MaskableGraphic
     {
-        public GlitterApp app;
+        [Tooltip("Local native UI root whose top-left pixel coordinates are passed to Play.")]
+        public RectTransform coordinateSpace;
         public Texture2D particleTexture;
         public GlitterRibbonEmitterPreset preset;
         public override Texture mainTexture=>particleTexture;
@@ -90,14 +91,16 @@ namespace GlitterPixel
                 p.tint=preset.color*Ramp(preset.ramp,tv);p.scale=Mathf.Max(.00001f,Curve(preset.scaleCurve,tv)*Mathf.LerpUnclamped(preset.scaleMin,preset.scaleMax,p.scaleRandom));p.position+=p.velocity*(float)localDelta;
             }
         }
+        RectTransform Space=>coordinateSpace!=null?coordinateSpace:rectTransform;
         Vector2 Local(Vector2 point)
-        {var canvas=(RectTransform)app.canvas.transform;return rectTransform.InverseTransformPoint(canvas.TransformPoint(new Vector2(canvas.rect.xMin+point.x,canvas.rect.yMax-point.y)));}
+        {var space=Space;return rectTransform.InverseTransformPoint(space.TransformPoint(new Vector2(space.rect.xMin+point.x,space.rect.yMax-point.y)));}
         protected override void OnPopulateMesh(VertexHelper vh)
         {
             vh.Clear();if(!playing)return;var order=new List<Particle>(particles);if(preset.drawOrder==1)order.Sort((a,b)=>b.age.CompareTo(a.age));
+            float physicalScale=preset.localCoords?uiScale:1/GlitterUICoordinates.PixelsPerUnit(Space);
             foreach(var p in order)
             {
-                if(!p.active)continue;Vector2 position=preset.localCoords?origin+(preset.position+p.position)*preset.transformScale*uiScale:p.position;float scale=p.scale*(preset.localCoords?uiScale:1/app.canvas.scaleFactor);var size=new Vector2(particleTexture.width,particleTexture.height)*scale*.5f;
+                if(!p.active)continue;Vector2 position=preset.localCoords?origin+(preset.position+p.position)*preset.transformScale*uiScale:p.position;float scale=p.scale*physicalScale;var size=new Vector2(particleTexture.width,particleTexture.height)*scale*.5f;
                 var right=new Vector2(Mathf.Cos(p.rotation),-Mathf.Sin(p.rotation))*size.x;var down=new Vector2(Mathf.Sin(p.rotation),Mathf.Cos(p.rotation))*size.y;if(preset.localCoords){right*=preset.transformScale;down*=preset.transformScale;}
                 int n=vh.currentVertCount;vh.AddVert(Local(position-right-down),p.tint,new Vector2(0,1));vh.AddVert(Local(position+right-down),p.tint,new Vector2(1,1));vh.AddVert(Local(position+right+down),p.tint,new Vector2(1,0));vh.AddVert(Local(position-right+down),p.tint,new Vector2(0,0));vh.AddTriangle(n,n+1,n+2);vh.AddTriangle(n,n+2,n+3);
             }

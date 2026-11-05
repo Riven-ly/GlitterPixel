@@ -1,0 +1,783 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_duplicate_gameobject",
+        "gameObjectPath": "Root",
+        "gameObject": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_remove_component",
+        "gameObjectPath": "Root",
+        "gameObject": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "removed": true,
+        "componentType": "UnityEngine.UI.Image",
+        "remainingCount": 0
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_remove_component",
+        "gameObjectPath": "Root",
+        "gameObject": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "removed": true,
+        "componentType": "UnityEngine.CanvasRenderer",
+        "remainingCount": 0
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_add_component",
+        "gameObjectPath": "Root",
+        "gameObject": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.CanvasGroup",
+        "componentIndex": 0
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_transform",
+        "gameObjectPath": "Root",
+        "gameObject": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_add_component",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_Animation",
+        "valueSet": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_Animations.Array.size",
+        "valueSet": "2"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_Animations.Array.data[0]",
+        "valueSet": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_Animations.Array.data[1]",
+        "valueSet": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_PlayAutomatically",
+        "valueSet": "True"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "UnityEngine.Animation",
+        "componentIndex": 0,
+        "propertyPath": "m_WrapMode",
+        "valueSet": "0"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterToolUnlockedPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "componentType": "GlitterPixel.GlitterToolUnlockedPanel",
+        "componentIndex": 0,
+        "propertyPath": "panelAnim",
+        "valueSet": ":UnityEngine.Animation[0]"
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_parent",
+        "gameObjectPath": "Root/UnlockCard",
+        "gameObject": "UnlockCard",
+        "parentPath": "Root",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 5,
+        "localPosition": {
+          "x": 72,
+          "y": -543,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 72,
+          "y": -543
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 1
+        },
+        "anchorMax": {
+          "x": 0,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 936,
+          "y": 780
+        }
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "skill": "prefab_set_transform",
+        "gameObjectPath": "Root/UnlockCard",
+        "gameObject": "UnlockCard",
+        "parentPath": "Root",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 5,
+        "localPosition": {
+          "x": 72,
+          "y": -543,
+          "z": 0
+        },
+        "localEulerAngles": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 72,
+          "y": -543
+        },
+        "anchorMin": {
+          "x": 0,
+          "y": 1
+        },
+        "anchorMax": {
+          "x": 0,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0,
+          "y": 1
+        },
+        "sizeDelta": {
+          "x": 936,
+          "y": 780
+        }
+      }
+    ]
+  },
+  "workflowEndMs": 4
+}

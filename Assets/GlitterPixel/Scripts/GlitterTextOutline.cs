@@ -8,7 +8,7 @@ namespace GlitterPixel
     public sealed class GlitterTextOutline : BaseMeshEffect
     {
         public Color stroke=Color.white;
-        public float radius=4;
+        public float radius=6;
         readonly List<UIVertex> original=new List<UIVertex>();
         readonly List<UIVertex> mesh=new List<UIVertex>();
         public override void ModifyMesh(VertexHelper helper)

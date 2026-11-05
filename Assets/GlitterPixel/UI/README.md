@@ -1,0 +1,40 @@
+# GlitterPixel UI
+
+场景保留 GameManager、UIManager、AudioManager、事件系统，以及 Canvas 和七个空分层。Canvas 使用现有 Main Camera 渲染，不创建独立 UI 相机。基础设施使用场景独立节点；界面不保存在场景中。
+
+Canvas 为 Screen Space Camera，CanvasScaler 为 1080 × 1920、Expand。
+
+| 节点 | Canvas 排序 |
+| --- | ---: |
+| LobbyScene | 10 |
+| GameScene | 200 |
+| Layer1 | 500 |
+| PlayerInfoUI | 600 |
+| Layer2 | 700 |
+| GoldFlyLayer | 800 |
+| TransitionMask | 1000 |
+
+按界面功能选择分层：完整页面使用 LobbyScene 或 GameScene；常规弹窗和 Toast 使用 Layer2。Layer1 仅供玩家信息（PlayerInfo）相关弹窗使用，当前 14 个面板中没有这类弹窗。PlayerInfoUI 保留为玩家信息本体层，与 Layer1 的弹窗用途分开。
+
+| 分层 | 面板 |
+| --- | --- |
+| LobbyScene | GlitterHomePanel、GlitterGalleryPanelController |
+| GameScene | GlitterGameplayPanel、GlitterCompletionPanel、GlitterFloatingHintPanel |
+| Layer1 | 当前无面板，仅预留给 PlayerInfo 相关弹窗 |
+| PlayerInfoUI | 当前无面板，保留给玩家信息本体 |
+| Layer2 | GlitterArtworkDetailPanel、GlitterSettingsPanel、GlitterSkinPickerPanel、GlitterToolPurchasePanel、GlitterToolReceiptPanel、GlitterToolUnlockedPanel、GlitterToastPanel、GlitterCompletionFireworksPanel |
+| GoldFlyLayer | GlitterGoldFlightPanel |
+
+Toast 和完成烟花虽然位于 Layer2，仍不阻塞玩法输入。FloatingHint 是玩法内的奖励入口，保留在 GameScene，弹窗打开时暂停并隐藏；金币飞行动画使用 GoldFlyLayer，以显示在常规弹窗上方。
+
+`Assets/Resources/UI/Panel` 保存 14 个可独立打开的页面、弹窗和覆盖界面，文件名与具体控制器的 PanelKey 一致（例如 `GlitterHomePanel.prefab`），由框架的 `Resources.Load("UI/Panel/" + key)` 加载。`Owned` 保存 8 个玩法页拥有的教程与特效预制体，它们以嵌套预制体组成 Gameplay，由玩法页管理。所有控件引用直接保存在各自的预制体里；显示和命中排序统一由场景分层 Canvas 管理。
+
+`GlitterGameManager` 和 `GlitterGameSession` 负责业务状态、填色提交与到达确认、道具库存、设置、奖励事务及存档，没有页面或 UGUI 控件字段。页面只维护自己的显示状态，不直接写玩家档案。
+
+界面之间通过语义请求和数据交互。例如 Gallery 请求打开一件作品，Detail 自己管理详情控件；Completion 发送金额和起终点坐标，GoldFly 返回到达事件。页面之间不保存彼此的组件或 Transform。
+
+`Assets/Scripts/Manager` 的 UIManager、UIBase 是框架入口。打开界面直接调用 `UIManager.Instance.OpenUI<T>(data)`，预制体走默认 Resources 路径。`GlitterUIFlow` 位于 UIManager 节点，负责界面路由和转发业务命令。首次打开时传入对应页面数据，不修补控件字段。没有反射引用回填、字段路径配置表或原来的 GlitterApp。
+
+所有界面直接按 1080 × 1920 布局，并挂在对应的场景分层下。不存在额外的 ContentSpace、逻辑坐标兼容组件或整体 1.5 倍缩放。控件坐标转换使用本地 RectTransform 和 Canvas 绑定的主相机。
+
+验证入口：Glitter Pixel → Verification → Owned UI static / Owned UI runtime (isolated profile)。运行验证使用临时档案，结束后恢复原来的场景与存档入口。

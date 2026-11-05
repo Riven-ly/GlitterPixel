@@ -6,7 +6,7 @@ namespace GlitterPixel
     [ExecuteAlways, RequireComponent(typeof(CanvasRenderer))] public sealed class GlitterRing : MaskableGraphic
     {
         [Range(0,1)] public float progress;
-        public float thickness=4;
+        public float thickness=6;
         public Color track=new Color32(58,53,63,255),fill=new Color32(52,255,78,255);
         protected override void OnPopulateMesh(VertexHelper vh)
         {
@@ -15,7 +15,7 @@ namespace GlitterPixel
         void Arc(VertexHelper vh,float fraction,int points,Color tint)
         {
             var rect=rectTransform.rect;float radius=Mathf.Min(rect.width,rect.height)*.4f;
-            float aa=canvas!=null?1/canvas.scaleFactor:1;
+            float aa=1/GlitterUICoordinates.PixelsPerUnit(rectTransform);
             for(int i=0;i<points-1;i++)
             {
                 float a=Mathf.PI*.5f-i*Mathf.PI*2*fraction/(points-1),b=Mathf.PI*.5f-(i+1)*Mathf.PI*2*fraction/(points-1);

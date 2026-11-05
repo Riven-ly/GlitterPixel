@@ -17,17 +17,17 @@ namespace GlitterPixel
 
     public sealed class GlitterGalleryCard : MonoBehaviour
     {
-        public GlitterGalleryView gallery;
         public int index;
         public Button button;
         public RawImage artwork;
         public RectTransform artworkClip;
         public Text caption;
         public GlitterGalleryEntry Entry {get;private set;}
-        public void Show(GlitterGalleryEntry entry)
+        public event System.Action<int> Activated;
+        public void Show(GlitterGalleryEntry entry,Material grayMaterial)
         {
-            Entry=entry;button.interactable=entry.Completed;caption.text="Level "+(index+1);
-            artwork.material=entry.Completed?null:gallery.grayMaterial;SetPreview(null,entry.Status);
+            Entry=entry;index=entry.Index;button.interactable=entry.Completed;caption.text="Level "+(index+1);
+            artwork.material=entry.Completed?null:grayMaterial;SetPreview(null,entry.Status);
         }
         public void SetPreview(Texture2D texture,string status)
         {
@@ -36,6 +36,6 @@ namespace GlitterPixel
             var box=artworkClip.rect.size;float scale=Mathf.Min(box.x/texture.width,box.y/texture.height);
             artwork.rectTransform.sizeDelta=new Vector2(texture.width,texture.height)*scale;
         }
-        public void Activate()=>gallery.OpenArtwork(index);
+        public void Activate(){if(Entry!=null&&Entry.Completed&&button&&button.interactable)Activated?.Invoke(index);}
     }
 }

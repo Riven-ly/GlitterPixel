@@ -1,0 +1,114 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "skill": "prefab_add_component",
+        "gameObjectPath": "Shade",
+        "gameObject": "Shade",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "componentType": "UnityEngine.CanvasGroup",
+        "componentIndex": 0
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "skill": "prefab_set_serialized_property",
+        "gameObjectPath": "",
+        "gameObject": "GlitterArtworkDetailPanel",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "componentType": "GlitterPixel.GlitterGalleryDetailView",
+        "componentIndex": 0,
+        "propertyPath": "shadeOpacity",
+        "valueSet": "Shade:UnityEngine.CanvasGroup[0]"
+      }
+    ]
+  },
+  "workflowEndMs": 2
+}

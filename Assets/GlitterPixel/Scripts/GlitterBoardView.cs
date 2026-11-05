@@ -183,10 +183,6 @@ namespace GlitterPixel
         {
             Zoom=zoomGoal=zoom;Pan=rawPan=pan;Moving=Rebounding=elastic=pinching=wheelZoom=false;zoomVelocity=0;afterMove=null;ApplyTransform();DisplayMaterial.SetFloat("scale",zoom);
         }
-        public void SetAllRevealed(bool shown)
-        {
-            for(int i=0;i<State.Arrived.Length;i++)State.Arrived[i]=shown&&State.Committed[i];dirty=true;
-        }
         void Update()
         {
             if(State==null||DisplayMaterial==null)return;
@@ -291,13 +287,13 @@ namespace GlitterPixel
         }
         public Vector2Int ScreenCell(Vector2 screen)
         {
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(image.rectTransform,screen,null,out var local);
+            GlitterUICoordinates.ScreenPointToLocalPointInRectangle(image.rectTransform,screen,out var local);
             return new Vector2Int(Mathf.FloorToInt(local.x/CellSize+State.Board.Width*.5f),Mathf.FloorToInt(-local.y/CellSize+State.Board.Height*.5f));
         }
         public Vector2 ScreenCenter(int index)
         {
             var p=State.Board.Cell(index);var point=new Vector3((p.x+.5f-State.Board.Width*.5f)*CellSize,(State.Board.Height*.5f-p.y-.5f)*CellSize,0);
-            return RectTransformUtility.WorldToScreenPoint(null,image.rectTransform.TransformPoint(point));
+            return GlitterUICoordinates.WorldToScreenPoint(image.rectTransform,image.rectTransform.TransformPoint(point));
         }
         public Vector2 ClampPan(Vector2 value,float zoom)
         {
@@ -307,8 +303,8 @@ namespace GlitterPixel
         public Vector4 PanBounds(float zoom)
         {
             var b=State.Board;float z=Mathf.Max(BaseCell*zoom,.0001f);
-            float minX=b.Bounds.xMin-b.Width*.5f+1/z,maxX=b.Bounds.xMax-b.Width*.5f-1/z;
-            float minY=b.Bounds.yMin-b.Height*.5f+1/z,maxY=b.Bounds.yMax-b.Height*.5f-1/z;
+            float minX=b.Bounds.xMin-b.Width*.5f+1.5f/z,maxX=b.Bounds.xMax-b.Width*.5f-1.5f/z;
+            float minY=b.Bounds.yMin-b.Height*.5f+1.5f/z,maxY=b.Bounds.yMax-b.Height*.5f-1.5f/z;
             if(minX>maxX)minX=maxX=0;if(minY>maxY)minY=maxY=0;return new Vector4(minX,minY,maxX,maxY);
         }
         public void MoveTo(float zoom,Vector2 pan,float seconds,bool hint,Action done=null,bool logarithmic=false,bool linear=false,float renderInterval=0)
@@ -321,14 +317,14 @@ namespace GlitterPixel
         public void SetTutorialView(){zoomGoal=Zoom;rawPan=Pan;ApplyTransform();}
         public void ClearHint()
         {
-            HintTarget=-1;HintStarted=0;DisplayMaterial.SetFloat("hint_pulse_on",0);DisplayMaterial.SetVector("flashing_pixel",new Vector4(-1,-1,0,0));DisplayMaterial.SetFloat("flashing_intensity",0);
+            HintTarget=-1;HintStarted=0;if(DisplayMaterial==null)return;DisplayMaterial.SetFloat("hint_pulse_on",0);DisplayMaterial.SetVector("flashing_pixel",new Vector4(-1,-1,0,0));DisplayMaterial.SetFloat("flashing_intensity",0);
         }
         public void BeginPan()
         {Rebounding=false;elastic=true;rawPan=Pan;}
         public void EndPan()
         {
             elastic=pinching=false;var target=ClampPan(Pan,Zoom);
-            if(Vector2.Distance(Pan,target)*CellSize<=.5f){Pan=rawPan=target;Rebounding=false;return;}
+            if(Vector2.Distance(Pan,target)*CellSize<=.75f){Pan=rawPan=target;Rebounding=false;return;}
             reboundFrom=Pan;reboundTo=target;reboundAt=Time.unscaledTime;Rebounding=true;
         }
         Vector2 ElasticPan()
@@ -342,7 +338,7 @@ namespace GlitterPixel
         }
         public void Pinch(float ratio,Vector2 screen,Vector2 designDelta)
         {
-            if(!elastic)BeginPan();pinching=true;RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport,screen,null,out var focal);
+            if(!elastic)BeginPan();pinching=true;GlitterUICoordinates.ScreenPointToLocalPointInRectangle(viewport,screen,out var focal);
             float target=Mathf.Clamp(Zoom*ratio,.9f,MaxZoom);var offset=new Vector2(focal.x,-focal.y);
             rawPan+=offset/(BaseCell*Zoom)-offset/(BaseCell*target)-new Vector2(designDelta.x,-designDelta.y)/(BaseCell*target);
             Zoom=zoomGoal=target;wheelZoom=false;zoomVelocity=0;Pan=ElasticPan();ApplyTransform();

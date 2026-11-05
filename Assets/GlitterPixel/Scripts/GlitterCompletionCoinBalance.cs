@@ -30,14 +30,14 @@ namespace GlitterPixel
 
     public sealed class GlitterCompletionCoinBalance : MonoBehaviour
     {
-        public GlitterApp app;
         public RectTransform background,icon,amountClip;
         public Text amount;
         public bool Held {get;private set;}
         public int Balance {get;private set;}
         public float Pulse {get;private set;}
         RectTransform Root=>(RectTransform)transform;
-        public Vector2 CoinCenter=>app.DesignPoint(RectTransformUtility.WorldToScreenPoint(null,Root.TransformPoint(new Vector2(Root.rect.xMin,Root.rect.yMax)+new Vector2(28,-23)*(Root.rect.height/46))));
+        public Vector2 CoinScreenCenter=>GlitterUICoordinates.WorldToScreenPoint(Root,Root.TransformPoint(new Vector2(Root.rect.xMin,Root.rect.yMax)+new Vector2(42,-34.5f)*(Root.rect.height/69)));
+        public Vector2 CoinCenter=>CoinScreenCenter;
         public void Setup(GlitterCompletionReceipt receipt,int wallet)
         {ResetPresentation();Held=receipt!=null&&!receipt.settled;SetBalance(Held?receipt.BeforeCollection(wallet):wallet);}
         public void WalletChanged(int wallet){if(!Held)SetBalance(wallet);}
@@ -48,11 +48,11 @@ namespace GlitterPixel
         void Update(){if(Pulse>0)Pulse=Mathf.Max(0,Pulse-Time.unscaledDeltaTime/.18f);Layout();}
         public void Layout()
         {
-            float u=Root.rect.height/46,w=Mathf.Max(1,Root.rect.width-68*u),wave=Mathf.Sin(Pulse*Mathf.PI);
-            background.anchoredPosition=new Vector2(26*u,0);background.sizeDelta=new Vector2(Root.rect.width-26*u,Root.rect.height);
-            icon.pivot=new Vector2(.5f,.5f);icon.anchoredPosition=new Vector2(28,-23)*u;icon.sizeDelta=Vector2.one*54*u;icon.localScale=Vector3.one*(1+.13f*wave);
-            amountClip.anchoredPosition=new Vector2(55,2.5f)*u;amountClip.sizeDelta=new Vector2(w,Root.rect.height);
-            amount.rectTransform.pivot=new Vector2(.5f,.5f);amount.rectTransform.sizeDelta=amountClip.sizeDelta;amount.rectTransform.anchoredPosition=new Vector2(w*.5f,-Root.rect.height*.5f);amount.fontSize=Mathf.Max(1,Mathf.RoundToInt(32*u));amount.transform.localScale=Vector3.one*(1+.055f*wave);
+            float u=Root.rect.height/69,w=Mathf.Max(1,Root.rect.width-102*u),wave=Mathf.Sin(Pulse*Mathf.PI);
+            background.anchoredPosition=new Vector2(39*u,0);background.sizeDelta=new Vector2(Root.rect.width-39*u,Root.rect.height);
+            icon.pivot=new Vector2(.5f,.5f);icon.anchoredPosition=new Vector2(42,-34.5f)*u;icon.sizeDelta=Vector2.one*81*u;icon.localScale=Vector3.one*(1+.13f*wave);
+            amountClip.anchoredPosition=new Vector2(82.5f,3.75f)*u;amountClip.sizeDelta=new Vector2(w,Root.rect.height);
+            amount.rectTransform.pivot=new Vector2(.5f,.5f);amount.rectTransform.sizeDelta=amountClip.sizeDelta;amount.rectTransform.anchoredPosition=new Vector2(w*.5f,-Root.rect.height*.5f);amount.fontSize=Mathf.Max(1,Mathf.RoundToInt(48*u));amount.transform.localScale=Vector3.one*(1+.055f*wave);
         }
     }
 }

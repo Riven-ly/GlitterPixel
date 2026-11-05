@@ -1,0 +1,235 @@
+{
+  "status": "dryRun",
+  "wire": "v2",
+  "valid": true,
+  "skill": {
+    "name": "prefab_edit_batch",
+    "category": "Prefab",
+    "operation": [
+      "Modify",
+      "Delete"
+    ],
+    "mode": "full",
+    "riskLevel": "high",
+    "longRunning": false,
+    "flags": [
+      "tracksWorkflow",
+      "mutatesAssets"
+    ]
+  },
+  "parameters": [
+    {
+      "name": "prefabPath",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null
+    },
+    {
+      "name": "steps",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null
+    }
+  ],
+  "validation": {
+    "missingParams": null,
+    "unknownParams": null,
+    "typeErrors": null,
+    "semanticErrors": null,
+    "missingPackages": null,
+    "warnings": [
+      "A later prefab operation depends on an earlier edit; its target and values will be validated on isolated contents at execution."
+    ]
+  },
+  "impact": {
+    "readOnly": false,
+    "tracksWorkflow": true,
+    "operation": [
+      "Modify",
+      "Delete"
+    ],
+    "mutatesScene": false,
+    "mutatesAssets": true,
+    "mayTriggerReload": false,
+    "mayEnterPlayMode": false,
+    "riskLevel": "high"
+  },
+  "authorization": {
+    "allowed": true,
+    "blockedBy": null,
+    "currentMode": "bypass",
+    "allowlisted": false,
+    "hint": "Bypass mode — every skill runs without approval."
+  },
+  "steps": [
+    {
+      "action": "prefab_duplicate_gameobject",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Shade"
+    },
+    {
+      "action": "prefab_remove_component",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root"
+    },
+    {
+      "action": "prefab_remove_component",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root"
+    },
+    {
+      "action": "prefab_remove_component",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root"
+    },
+    {
+      "action": "prefab_add_component",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root"
+    },
+    {
+      "action": "prefab_add_component",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_parent",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "SkinList"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList"
+    }
+  ],
+  "changes": {
+    "create": [],
+    "modify": [
+      {
+        "action": "prefab_duplicate_gameobject",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Shade"
+      },
+      {
+        "action": "prefab_remove_component",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root"
+      },
+      {
+        "action": "prefab_remove_component",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root"
+      },
+      {
+        "action": "prefab_remove_component",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root"
+      },
+      {
+        "action": "prefab_add_component",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root"
+      },
+      {
+        "action": "prefab_add_component",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_parent",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "SkinList"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList"
+      }
+    ],
+    "delete": []
+  },
+  "note": "No execution performed"
+}

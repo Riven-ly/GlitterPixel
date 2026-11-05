@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace GlitterPixel
 {
-    // GalleryPreviewLoader's single-worker/cache/owner lifecycle. GPU publication is main-thread only.
+    // Single-worker preview cache. Session tokens and value events keep it independent of any view.
     public sealed class GlitterGalleryPreviewLoader
     {
         public sealed class Item
@@ -21,9 +21,11 @@ namespace GlitterPixel
         readonly Dictionary<string,Value> cache=new Dictionary<string,Value>();
         readonly Dictionary<string,Item> wanted=new Dictionary<string,Item>();
         readonly Dictionary<string,int> revision=new Dictionary<string,int>();
+        readonly Dictionary<int,Texture2D> delivered=new Dictionary<int,Texture2D>();
         readonly Queue<Item> queue=new Queue<Item>();
         readonly List<Value> retired=new List<Value>();
-        GlitterGalleryView owner;
+        int session;
+        bool attached;
         Work active;
         long clock;
         public const int BaseBudget=16*1024*1024;
@@ -32,14 +34,18 @@ namespace GlitterPixel
         public int UploadCount {get;private set;}
         public int EvictionCount {get;private set;}
         public int DiscardCount {get;private set;}
-        public bool Attached=>owner!=null;
+        public bool Attached=>attached;
+        public int Session=>session;
+        public event Action<int,int,Texture2D,string> PreviewReady;
+        public event Action<int,int> PreviewEvicted;
+        public event Action<int> SelectionInvalidated;
         public bool Busy=>active!=null||queue.Count>0;
         public bool Loading=>active!=null;
         public Item[] Selected=>wanted.Values.ToArray();
         public int Budget=>Math.Max(BaseBudget,wanted.Values.Where(item=>item.Visible).Sum(item=>item.Completed?512*512*4*4/3:256*256*4));
         public GlitterGalleryPreviewLoader(GlitterArtworkCache artworkCache)=>artwork=artworkCache;
-        public void Attach(GlitterGalleryView view){owner=view;wanted.Clear();queue.Clear();}
-        public void Detach(GlitterGalleryView view){if(owner!=view)return;owner=null;wanted.Clear();queue.Clear();}
+        public int Attach(){session++;attached=true;wanted.Clear();queue.Clear();delivered.Clear();return session;}
+        public void Detach(int token){if(!attached||token!=session)return;attached=false;session++;wanted.Clear();queue.Clear();delivered.Clear();}
         static string Identity(string path)
         {
             if(string.IsNullOrEmpty(path)||!File.Exists(path))return "0:-1";
@@ -52,9 +58,9 @@ namespace GlitterPixel
             // C# cache merges the original cover marker into mapping.json (cover_version).
             return item.Level.level_id+"|"+item.Source+"|"+version+"|"+Identity(item.files.Cover)+"|"+Identity(item.files.Completion)+"|"+Identity(item.files.Mapping);
         }
-        public void Select(GlitterGalleryView view,IEnumerable<Item> items)
+        public void Select(int token,IEnumerable<Item> items)
         {
-            if(owner!=view)return;wanted.Clear();queue.Clear();
+            if(!attached||token!=session)return;wanted.Clear();queue.Clear();
             foreach(var item in items){item.Key=Key(item);wanted[item.Key]=item;}
             foreach(var item in wanted.Values)
             {
@@ -70,12 +76,17 @@ namespace GlitterPixel
                 string victim=null;long oldest=long.MaxValue;
                 foreach(var pair in cache)
                 {if(wanted.TryGetValue(pair.Key,out var selected)&&selected.Visible)continue;if(pair.Value.Last<oldest){oldest=pair.Value.Last;victim=pair.Key;}}
-                if(victim==null)return false;var value=cache[victim];cache.Remove(victim);UsedBytes-=value.Bytes;EvictionCount++;owner?.PreviewEvicted(value.Index);retired.Add(value);
+                if(victim==null)return false;var value=cache[victim];cache.Remove(victim);UsedBytes-=value.Bytes;EvictionCount++;EvictDelivery(value);retired.Add(value);
             }
             return true;
         }
         void Deliver(Item item,Value value)
-        {if(owner!=null&&wanted.ContainsKey(item.Key))owner.PreviewReady(item.Index,value.Texture,value.Status);}
+        {if(attached&&wanted.ContainsKey(item.Key)){delivered[item.Index]=value.Texture;PreviewReady?.Invoke(session,item.Index,value.Texture,value.Status);}}
+        void EvictDelivery(Value value)
+        {
+            if(!attached||!delivered.TryGetValue(value.Index,out var texture)||texture!=value.Texture)return;
+            delivered.Remove(value.Index);PreviewEvicted?.Invoke(session,value.Index);
+        }
         static GlitterGalleryPreviewImage Read(Item item)
         {
             if(!item.files.Ready)return null;
@@ -94,7 +105,7 @@ namespace GlitterPixel
         {
             var work=active;active=null;var item=work.item;
             if(!wanted.ContainsKey(item.Key)||Key(item)!=item.Key)
-            {DiscardCount++;if(source!=null)retired.Add(new Value{Texture=source,Source=true});owner?.SchedulePreviews();return;}
+            {DiscardCount++;if(source!=null)retired.Add(new Value{Texture=source,Source=true});if(attached)SelectionInvalidated?.Invoke(session);return;}
             if(image==null&&source==null)return;int bytes=image!=null?image.UnityData.Length:source.width*source.height*4;
             if(!Trim(bytes)){if(source!=null)retired.Add(new Value{Texture=source,Source=true});return;}
             Texture2D texture=source;
@@ -122,15 +133,15 @@ namespace GlitterPixel
         {
             revision.TryGetValue(levelId,out int old);revision[levelId]=old+1;
             foreach(var key in cache.Where(pair=>pair.Value.Id==levelId).Select(pair=>pair.Key).ToArray())
-            {var value=cache[key];cache.Remove(key);UsedBytes-=value.Bytes;retired.Add(value);}
+            {var value=cache[key];cache.Remove(key);UsedBytes-=value.Bytes;EvictDelivery(value);retired.Add(value);}
         }
         public void ReleaseWhenUnused(Texture2D texture)=>retired.Add(new Value{Texture=texture});
         void ReleaseRetired()
         {
             for(int i=retired.Count-1;i>=0;i--)
             {
-                var value=retired[i];if(cache.Values.Any(other=>other.Texture==value.Texture)||owner!=null&&owner.cards.Any(card=>card.artwork.texture==value.Texture))continue;
-                if(value.Texture!=null){if(value.Source)Resources.UnloadAsset(value.Texture);else UnityEngine.Object.Destroy(value.Texture);}retired.RemoveAt(i);
+                var value=retired[i];if(cache.Values.Any(other=>other.Texture==value.Texture)||delivered.Values.Any(texture=>texture==value.Texture))continue;
+                if(value.Texture!=null){if(value.Source)Resources.UnloadAsset(value.Texture);else if(Application.isPlaying)UnityEngine.Object.Destroy(value.Texture);else UnityEngine.Object.DestroyImmediate(value.Texture);}retired.RemoveAt(i);
             }
         }
         public void Dispose()
@@ -138,7 +149,7 @@ namespace GlitterPixel
             if(active!=null&&active.worker!=null)active.worker.Wait();
             if(active!=null&&active.source!=null)
             {var request=active.source;if(request.isDone){if(request.asset!=null)retired.Add(new Value{Texture=request.asset as Texture2D,Source=true});}else request.completed+=_=>{if(request.asset!=null)Resources.UnloadAsset(request.asset);};}
-            active=null;queue.Clear();wanted.Clear();owner=null;retired.AddRange(cache.Values);cache.Clear();UsedBytes=0;ReleaseRetired();
+            active=null;queue.Clear();wanted.Clear();delivered.Clear();attached=false;session++;retired.AddRange(cache.Values);cache.Clear();UsedBytes=0;ReleaseRetired();
         }
     }
 }

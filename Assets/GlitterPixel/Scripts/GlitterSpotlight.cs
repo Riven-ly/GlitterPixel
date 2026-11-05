@@ -5,7 +5,7 @@ namespace GlitterPixel
 {
     [ExecuteAlways, RequireComponent(typeof(CanvasRenderer))] public sealed class GlitterSpotlight : MaskableGraphic
     {
-        public Rect hole=new Rect(10,10,120,120);
+        public Rect hole=new Rect(15,15,180,180);
         protected override void OnPopulateMesh(VertexHelper vh)
         {
             vh.Clear();Rect r=rectTransform.rect;float left=r.xMin+hole.x,top=r.yMax-hole.y;

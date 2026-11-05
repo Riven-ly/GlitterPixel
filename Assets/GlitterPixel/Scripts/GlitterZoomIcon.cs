@@ -5,17 +5,17 @@ namespace GlitterPixel
     [ExecuteAlways, RequireComponent(typeof(CanvasRenderer))] public sealed class GlitterZoomIcon : MaskableGraphic
     {
         public enum View { Live, ZoomIn, FullPicture }
-        public GlitterApp app;
+        public bool ShouldResetZoom {get;set;}
         public View view;
         bool pressed,lastReset;
         public void SetPressed(bool value){if(pressed==value)return;pressed=value;SetVerticesDirty();}
         protected override void OnPopulateMesh(VertexHelper vh)
         {
-            vh.Clear();bool reset=view==View.FullPicture||view==View.Live&&app!=null&&app.board.ShouldResetZoom;var c=rectTransform.rect.center;float u=rectTransform.rect.width/80;
-            float scale=Vector2.Distance(RectTransformUtility.WorldToScreenPoint(null,rectTransform.TransformPoint(Vector3.zero)),RectTransformUtility.WorldToScreenPoint(null,rectTransform.TransformPoint(Vector3.right)));
-            float aa=1/scale;var rect=new Rect(c-Vector2.one*28*u,Vector2.one*56*u);float radius=Mathf.Min(Mathf.Floor(28*u+.5f),rect.width*.5f),border=Mathf.Max(1,Mathf.Floor(u+.5f));
-            var shadowRect=rect;shadowRect.position+=new Vector2(0,-(pressed?1:2)*u);Color shadow=new Color(.12f,.14f,.18f,.12f),transparentShadow=new Color(.12f,.14f,.18f,0);
-            Rounded(vh,shadowRect,radius,Grow(shadowRect,Mathf.Floor((pressed?2:4)*u+.5f)),shadowRect,shadow,transparentShadow,false);
+            vh.Clear();bool reset=view==View.FullPicture||view==View.Live&&ShouldResetZoom;var c=rectTransform.rect.center;float u=rectTransform.rect.width/120;
+            float scale=Vector2.Distance(GlitterUICoordinates.WorldToScreenPoint(rectTransform,rectTransform.TransformPoint(Vector3.zero)),GlitterUICoordinates.WorldToScreenPoint(rectTransform,rectTransform.TransformPoint(Vector3.right)));
+            float aa=1/scale;var rect=new Rect(c-Vector2.one*42*u,Vector2.one*84*u);float radius=Mathf.Min(Mathf.Floor(42*u+.5f),rect.width*.5f),border=Mathf.Max(1.5f,1.5f*u);
+            var shadowRect=rect;shadowRect.position+=new Vector2(0,-(pressed?1.5f:3)*u);Color shadow=new Color(.12f,.14f,.18f,.12f),transparentShadow=new Color(.12f,.14f,.18f,0);
+            Rounded(vh,shadowRect,radius,Grow(shadowRect,Mathf.Floor((pressed?3:6)*u+.5f)),shadowRect,shadow,transparentShadow,false);
             Rounded(vh,shadowRect,radius,shadowRect,shadowRect,shadow,shadow,true);
             var background=pressed?new Color32(246,247,249,255):new Color32(255,255,255,255);Color edge=new Color32(226,228,232,255);
             var inner=Grow(rect,-border);var borderStyle=Grow(rect,-aa);var innerColored=Grow(inner,aa*.5f);var innerTransparent=Grow(inner,-aa*.5f);
@@ -27,9 +27,9 @@ namespace GlitterPixel
             Color ink=new Color32(64,66,72,255);
             foreach(var p in new[]{new Vector2(-1,-1),new Vector2(-1,1),new Vector2(1,-1),new Vector2(1,1)})
             {
-                Vector2 innerPoint=c+p*5*u,outerPoint=c+p*14*u,tip=reset?innerPoint:outerPoint,tail=reset?outerPoint:innerPoint,towardTail=reset?p:-p;
-                Stroke(vh,new[]{tail,tip},3.4f*u,aa,ink);
-                Stroke(vh,new[]{tip+new Vector2(towardTail.x*7*u,0),tip,tip+new Vector2(0,towardTail.y*7*u)},3.4f*u,aa,ink);
+                Vector2 innerPoint=c+p*7.5f*u,outerPoint=c+p*21*u,tip=reset?innerPoint:outerPoint,tail=reset?outerPoint:innerPoint,towardTail=reset?p:-p;
+                Stroke(vh,new[]{tail,tip},5.1f*u,aa,ink);
+                Stroke(vh,new[]{tip+new Vector2(towardTail.x*10.5f*u,0),tip,tip+new Vector2(0,towardTail.y*10.5f*u)},5.1f*u,aa,ink);
             }
         }
         // Uniform-corner specialization of Godot 4.7.2 StyleBoxFlat (MIT notice in ThirdParty).
@@ -61,6 +61,6 @@ namespace GlitterPixel
                 if(n>0)for(int band=0;band<3;band++){int p=start+(n-1)*4+band,q=start+n*4+band;vh.AddTriangle(p,p+1,q);vh.AddTriangle(p+1,q+1,q);}
             }
         }
-        void Update(){bool reset=view==View.FullPicture||view==View.Live&&app!=null&&app.board.ShouldResetZoom;if(reset!=lastReset){lastReset=reset;SetVerticesDirty();}}
+        void Update(){bool reset=view==View.FullPicture||view==View.Live&&ShouldResetZoom;if(reset!=lastReset){lastReset=reset;SetVerticesDirty();}}
     }
 }

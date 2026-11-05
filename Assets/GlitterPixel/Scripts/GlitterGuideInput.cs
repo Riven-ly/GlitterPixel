@@ -1,14 +1,13 @@
+using System;
 using UnityEngine;
-
 namespace GlitterPixel
 {
     [DefaultExecutionOrder(-2000)]
-    public sealed class GlitterGuideInput : MonoBehaviour
+    public sealed class GlitterGuideInput:MonoBehaviour
     {
-        public GlitterApp app;
+        public event Action InputTick,KeyboardInput;
         void Awake(){useGUILayout=false;}
-        void Update(){if(app.State!=null){app.TrackIdleHintInput();app.CaptureGuideInput();}}
-        void OnGUI()
-        {if(app.State!=null&&(Event.current.type==EventType.KeyDown||Event.current.type==EventType.KeyUp))app.IdleKeyboardInput();}
+        void Update()=>InputTick?.Invoke();
+        void OnGUI(){if(Event.current.type==EventType.KeyDown||Event.current.type==EventType.KeyUp)KeyboardInput?.Invoke();}
     }
 }

@@ -9,8 +9,7 @@ namespace GlitterPixel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class GlitterCompletionActionPanel : MaskableGraphic
     {
-        public GlitterApp app;
-        public float radius=24,shadowSize=5,antiAliasSize=1;
+        public float radius=36,shadowSize=7.5f,antiAliasSize=1;
         public int cornerDetail=8;
         public Color shadowColor=new Color(.18f,.11f,.25f,.22f);
         Vector2 Point(int corner,int detail,float growth,float r)
@@ -27,7 +26,7 @@ namespace GlitterPixel
         protected override void OnPopulateMesh(VertexHelper vh)
         {
             vh.Clear();float r=Mathf.Min(radius,Mathf.Min(rectTransform.rect.width,rectTransform.rect.height)*.5f);var transparentShadow=shadowColor;transparentShadow.a=0;Rounded(vh,0,shadowSize,shadowColor,transparentShadow,false,r);Rounded(vh,0,0,shadowColor,shadowColor,true,r);
-            float aa=antiAliasSize/app.canvas.scaleFactor;Rounded(vh,-aa*.5f,-aa*.5f,color,color,true,r);var transparent=color;transparent.a=0;Rounded(vh,-aa*.5f,aa*.5f,color,transparent,false,r);
+            float aa=antiAliasSize/GlitterUICoordinates.PixelsPerUnit(rectTransform);Rounded(vh,-aa*.5f,-aa*.5f,color,color,true,r);var transparent=color;transparent.a=0;Rounded(vh,-aa*.5f,aa*.5f,color,transparent,false,r);
         }
     }
 }

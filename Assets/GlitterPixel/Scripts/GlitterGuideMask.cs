@@ -8,9 +8,10 @@ namespace GlitterPixel
     {
         public Material template;
         Material instance;
-        protected override void OnEnable(){base.OnEnable();instance=new Material(template);material=instance;}
+        protected override void OnEnable(){base.OnEnable();if(template!=null){instance=new Material(template);material=instance;}}
         public void SetHole(Rect hole)
         {
+            if(instance==null)return;
             Vector2 size=rectTransform.rect.size;instance.SetVector("mask_size",new Vector4(size.x,size.y,0,0));
             instance.SetVector("focus_center",new Vector4(hole.center.x,hole.center.y,0,0));instance.SetVector("focus_half_size",new Vector4(hole.width*.5f,hole.height*.5f,0,0));
             instance.SetFloat("corner_radius",Mathf.Min(hole.width,hole.height)*.16f);

@@ -8,7 +8,9 @@ namespace GlitterPixel
     [DefaultExecutionOrder(-60)]
     public sealed class GlitterGalleryScroll : MonoBehaviour,IScrollHandler
     {
-        public GlitterGalleryView gallery;
+        public RectTransform content;
+        public bool Ready,InputBlocked;
+        public event System.Action<float> OffsetChanged;
         public RectTransform bar,thumb;
         public GlitterGalleryPanel thumbGraphic;
         public float Offset {get;private set;}
@@ -28,16 +30,16 @@ namespace GlitterPixel
         [System.NonSerialized] public bool ObservationInputHeld;
 #endif
         RectTransform View=>(RectTransform)transform;
-        float Area=>Mathf.Max(0,Page-8);
-        float ThumbSize=>Total>0?Page/Total*Area+8:Page;
+        float Area=>Mathf.Max(0,Page-12);
+        float ThumbSize=>Total>0?Page/Total*Area+12:Page;
         float ThumbOffset=>Total>0?Area*Offset/Total:0;
         public void SetRange(float total,float page)
         {Total=total;Page=page;bar.gameObject.SetActive(total>page);SetOffset(Offset);RefreshBar();}
         public void SetOffset(float offset)
-        {float value=Mathf.Clamp(offset,0,MaxOffset);bool changed=value!=Offset;Offset=value;gallery.content.anchoredPosition=new Vector2(0,Offset);RefreshBar();if(changed)gallery.OffsetChanged(Offset);}
+        {float value=Mathf.Clamp(offset,0,MaxOffset);bool changed=value!=Offset;Offset=value;content.anchoredPosition=new Vector2(0,Offset);RefreshBar();if(changed)OffsetChanged?.Invoke(Offset);}
         public void Wheel(float amount)=>SetOffset(Offset-Page/8*amount);
-        public void OnScroll(PointerEventData data){if(!gallery.InputBlocked)Wheel(data.scrollDelta.y);}
-        Vector2 Local(Vector2 screen){RectTransformUtility.ScreenPointToLocalPointInRectangle(View,screen,null,out var value);return value;}
+        public void OnScroll(PointerEventData data){if(Ready&&!InputBlocked)Wheel(data.scrollDelta.y);}
+        Vector2 Local(Vector2 screen){GlitterUICoordinates.ScreenPointToLocalPointInRectangle(View,screen,out var value);return value;}
         public void BeginPointer(Vector2 screen,int id)
         {
             CancelDrag();clickCanceled=false;pointerId=id;lastPointer=Local(screen);
@@ -46,7 +48,7 @@ namespace GlitterPixel
         public void MovePointer(Vector2 screen)
         {
             if(!Touching||Decelerating)return;var local=Local(screen);var delta=local-lastPointer;if(delta==Vector2.zero)return;float motion=delta.y;lastPointer=local;accum+=motion;
-            if(BeyondDeadzone||Mathf.Abs(accum)>10)
+            if(BeyondDeadzone||Mathf.Abs(accum)>15)
             {
                 if(!BeyondDeadzone){BeyondDeadzone=true;clickCanceled=true;accum=motion;}
                 SetOffset(dragFrom+accum);sinceMotion=0;
@@ -60,18 +62,18 @@ namespace GlitterPixel
             if(Decelerating)
             {
                 float position=Offset+Speed*delta;bool stop=position<0||position>MaxOffset;SetOffset(position);
-                float speed=Mathf.Abs(Speed)-1000*delta;if(speed<0)stop=true;Speed=(Speed<0?-1:1)*speed;if(stop)CancelDrag();
+                float speed=Mathf.Abs(Speed)-1500*delta;if(speed<0)stop=true;Speed=(Speed<0?-1:1)*speed;if(stop)CancelDrag();
             }
             else
             {if(sinceMotion==0||sinceMotion>.1f){Speed=(accum-lastAccum)/delta;lastAccum=accum;}sinceMotion+=delta;}
         }
         void CancelDrag(){Touching=Decelerating=BeyondDeadzone=false;Speed=accum=lastAccum=dragFrom=0;pointerId=-2;}
         public void ResetMotion(){CancelDrag();barDragging=barPressed=false;clickCanceled=false;}
-        bool Inside(Vector2 screen)=>RectTransformUtility.RectangleContainsScreenPoint(View,screen,null);
+        bool Inside(Vector2 screen)=>GlitterUICoordinates.RectangleContainsScreenPoint(View,screen);
         void Press(Vector2 screen,int id,bool allowTouch)
         {
             if(!Inside(screen))return;
-            if(bar.gameObject.activeSelf&&RectTransformUtility.RectangleContainsScreenPoint(bar,screen,null))
+            if(bar.gameObject.activeSelf&&GlitterUICoordinates.RectangleContainsScreenPoint(bar,screen))
             {
                 ResetMotion();clickCanceled=true;barPressed=true;pointerId=id;float y=-Local(screen).y;
                 if(y<ThumbOffset)SetOffset(Offset-Page);
@@ -111,7 +113,7 @@ namespace GlitterPixel
         }
         void Update()
         {
-            if(gallery.InputBlocked){CancelDrag();barDragging=barPressed=false;RefreshBar();return;}
+            if(!Ready||InputBlocked){CancelDrag();barDragging=barPressed=false;RefreshBar();return;}
 #if UNITY_EDITOR
             if(!ObservationInputHeld)
 #endif
@@ -120,12 +122,12 @@ namespace GlitterPixel
         }
         void RefreshBar()
         {
-            if(Page<=0)return;bar.anchoredPosition=new Vector2(View.rect.width-8,0);bar.sizeDelta=new Vector2(8,Page);
-            thumb.anchoredPosition=new Vector2(0,-ThumbOffset);thumb.sizeDelta=new Vector2(8,ThumbSize);
-            bool hover=!Input.touchSupported&&RectTransformUtility.RectangleContainsScreenPoint(thumb,Input.mousePosition,null);
+            if(Page<=0)return;bar.anchoredPosition=new Vector2(View.rect.width-12,0);bar.sizeDelta=new Vector2(12,Page);
+            thumb.anchoredPosition=new Vector2(0,-ThumbOffset);thumb.sizeDelta=new Vector2(12,ThumbSize);
+            bool hover=!Input.touchSupported&&GlitterUICoordinates.RectangleContainsScreenPoint(thumb,Input.mousePosition);
             thumbGraphic.color=barDragging?new Color(.75f,.75f,.75f,.75f):hover?new Color(1,1,1,.75f):new Color(1,1,1,.4f);
         }
-        void OnDisable()=>ResetMotion();
+        void OnDisable(){Ready=false;InputBlocked=true;ResetMotion();}
         void OnApplicationPause(bool paused){if(paused)ResetMotion();}
         void OnApplicationFocus(bool focused){if(!focused)ResetMotion();}
     }
