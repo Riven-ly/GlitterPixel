@@ -36,12 +36,13 @@ namespace GlitterPixel.Editor
                 }
             }
             CheckProgressSlots();
+            CheckGameDataReset();
             var profile=JObject.Parse(GlitterProfileStorageChecks.Run());
             Require(profile.Value<bool?>("allPassed")==true,"Profile storage checks failed: "+profile);
             string result=new JObject
             {
                 ["allPassed"]=true,["campaigns"]=3,["levels"]=levelCount,
-                ["boards"]=boards.Count,["progressSlotsPassed"]=true,["profileStoragePassed"]=true
+                ["boards"]=boards.Count,["progressSlotsPassed"]=true,["profileStoragePassed"]=true,["gameDataResetPassed"]=true
             }.ToString(Newtonsoft.Json.Formatting.None);
             Debug.Log("[GlitterPixel] Regression checks: "+result);
             return result;
@@ -116,6 +117,69 @@ namespace GlitterPixel.Editor
                 if(Directory.Exists(directory))Directory.Delete(directory,true);
             }
         }
+
+        static void CheckGameDataReset()
+        {
+            string checksRoot=Path.GetFullPath(Path.Combine(Path.GetTempPath(),"GlitterPixelRegressionChecks"));
+            string directory=Path.GetFullPath(Path.Combine(checksRoot,Guid.NewGuid().ToString("N")));
+            Directory.CreateDirectory(directory);
+            try
+            {
+                var config=new GlitterConfig{InitialCoins=231,TipBoosteramount=5,BombBoosteramount=7,MagicWandBoosteramount=9};
+                string profileDirectory=Path.Combine(directory,"profile"),path=Path.Combine(profileDirectory,"player.json");
+                var player=GlitterPlayer.Load(config,path);player.coins=999;player.hints=0;player.currentLevel=12;player.tutorialDone=true;player.Save();
+                player.coins=888;player.Save();File.WriteAllText(path+".tmp","unfinished write");
+                foreach(string relative in new[]{"Progress/level/pixel_art_progress_a.bin","Progress/level/pixel_art_progress_b.bin","Progress/level/board_identity.json","Progress/level/mapping_stats_reset_pending.json","Progress/level/level_stats.json","Artwork/level/gem_v1/screenshot.png","Artwork/level/pixel_art_progress.png","Artwork/level/mapping.json","Artwork/Exports/pending.png"})
+                    WriteResetFixture(Path.Combine(profileDirectory,relative),"cache fixture");
+                string exported=Path.Combine(profileDirectory,"SavedArtwork","keep.png"),unrelated=Path.Combine(profileDirectory,"notes.txt"),neighbor=Path.Combine(directory,"neighbor","player.json");
+                WriteResetFixture(exported,"exported artwork");WriteResetFixture(unrelated,"unrelated file");WriteResetFixture(neighbor,"neighbor profile");
+
+                global::GlitterPixelSaveResetFiles.Delete(path);
+                Require(!File.Exists(path)&&!File.Exists(path+".bak")&&!File.Exists(path+".tmp"),"Game reset left a primary, backup or temporary profile.");
+                Require(!Directory.Exists(Path.Combine(profileDirectory,"Progress"))&&!Directory.Exists(Path.Combine(profileDirectory,"Artwork")),"Game reset left progress or artwork caches.");
+                Require(File.ReadAllText(exported)=="exported artwork"&&File.ReadAllText(unrelated)=="unrelated file"&&File.ReadAllText(neighbor)=="neighbor profile","Game reset changed exported artwork, unrelated files or another profile.");
+                var fresh=GlitterPlayer.Load(config,path);
+                Require(!fresh.LoadedFromBackup&&fresh.LoadedProfilePath==""&&fresh.coins==231&&fresh.hints==5&&fresh.bombs==7&&fresh.magic==9&&fresh.currentLevel==0&&!fresh.tutorialDone&&fresh.levels.Count==0,"Game reset did not restore configured defaults or resurrected a backup.");
+                global::GlitterPixelSaveResetFiles.Delete(path);
+                Require(File.ReadAllText(exported)=="exported artwork"&&File.ReadAllText(unrelated)=="unrelated file"&&File.ReadAllText(neighbor)=="neighbor profile","Repeated game reset changed preserved files.");
+
+                string missingDirectory=Path.Combine(directory,"does-not-exist"),missingPath=Path.Combine(missingDirectory,"player.json");
+                global::GlitterPixelSaveResetFiles.Delete(missingPath);
+                Require(!Directory.Exists(missingDirectory),"Resetting a missing profile created its directory.");
+
+                string invalidPath=Path.Combine(directory,"wrong-name","other.json"),invalidCache=Path.Combine(directory,"wrong-name","Progress","keep.bin");
+                WriteResetFixture(invalidPath,"wrong-name profile");WriteResetFixture(invalidCache,"wrong-name cache");bool rejected=false;
+                try{global::GlitterPixelSaveResetFiles.Delete(invalidPath);}catch(ArgumentException){rejected=true;}
+                Require(rejected&&File.ReadAllText(invalidPath)=="wrong-name profile"&&File.ReadAllText(invalidCache)=="wrong-name cache","Game reset did not reject an unexpected profile filename before deleting files.");
+
+                string formal=Path.Combine(directory,"adjacent","formal","player.json"),preview=Path.Combine(directory,"adjacent","preview","player.json");
+                WriteResetFixture(formal,"formal profile");WriteResetFixture(preview,"preview profile");WriteResetFixture(preview+".bak","preview backup");
+                string previewCache=Path.Combine(Path.GetDirectoryName(preview),"Progress","level","preview.bin");WriteResetFixture(previewCache,"preview progress");
+                global::GlitterPixelSaveResetFiles.Delete(preview);
+                Require(!File.Exists(preview)&&!File.Exists(preview+".bak")&&!File.Exists(previewCache)&&File.ReadAllText(formal)=="formal profile","Resetting a captured preview path changed its adjacent formal profile.");
+
+                // Unix permits unlinking open files, so only Windows can verify this deletion failure contract.
+                if(Application.platform==RuntimePlatform.WindowsEditor)
+                {
+                    string locked=Path.Combine(directory,"locked","player.json");WriteResetFixture(locked,"locked profile");bool failed=false;
+                    using(var stream=new FileStream(locked,FileMode.Open,FileAccess.ReadWrite,FileShare.None))
+                    {
+                        try{global::GlitterPixelSaveResetFiles.Delete(locked);}catch(IOException){failed=true;}catch(UnauthorizedAccessException){failed=true;}
+                        Require(failed&&File.Exists(locked),"Game reset swallowed a locked-profile deletion failure.");
+                    }
+                    Require(File.ReadAllText(locked)=="locked profile","Failed game reset changed the locked profile.");
+                    global::GlitterPixelSaveResetFiles.Delete(locked);Require(!File.Exists(locked),"Game reset did not succeed after the profile lock was released.");
+                }
+            }
+            finally
+            {
+                if(!string.Equals(Path.GetDirectoryName(directory),checksRoot,StringComparison.OrdinalIgnoreCase))throw new InvalidOperationException("Unexpected game reset cleanup path.");
+                if(Directory.Exists(directory))Directory.Delete(directory,true);
+            }
+        }
+
+        static void WriteResetFixture(string path,string content)
+        {Directory.CreateDirectory(Path.GetDirectoryName(path));File.WriteAllText(path,content);}
 
         [MenuItem("Glitter Pixel/Verification/Build regression checks")]
         static void RunFromMenu()=>Run();
