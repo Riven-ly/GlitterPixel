@@ -39,8 +39,22 @@ namespace GlitterPixel
             app.Ribbons.Add(trail);app.PlaySound("assets/audio/sfx/progressbar_trail",.7f);
             var slot=Array.Find(effects,e=>!e.active);slot.trail=trail;slot.active=true;slot.arrived=false;slot.age=0;foreach(var emitter in slot.flight)emitter.Play(trail.source,trail.scale,true);
         }
-        public void Clear(){app.Ribbons.Clear();queued.Clear();foreach(var slot in effects){slot.active=false;foreach(var emitter in slot.flight)emitter.Stop();foreach(var emitter in slot.arrival)emitter.Stop();}SetVerticesDirty();}
-        protected override void OnRectTransformDimensionsChange(){base.OnRectTransformDimensionsChange();if(Application.isPlaying)app.ClearProgressFlights();}
+        public void Clear()
+        {
+            if(app!=null)app.Ribbons.Clear();queued.Clear();
+            if(effects!=null)foreach(var slot in effects)
+            {
+                if(slot==null)continue;slot.active=false;
+                if(slot.flight!=null)foreach(var emitter in slot.flight)if(emitter!=null)emitter.Stop();
+                if(slot.arrival!=null)foreach(var emitter in slot.arrival)if(emitter!=null)emitter.Stop();
+            }
+            SetVerticesDirty();
+        }
+        protected override void OnRectTransformDimensionsChange()
+        {
+            base.OnRectTransformDimensionsChange();
+            if(Application.isPlaying&&isActiveAndEnabled&&app!=null&&app.canvas!=null&&app.canvas.isActiveAndEnabled)app.ClearProgressFlights();
+        }
         public void Tick(float delta)
         {
             foreach(var trail in app.Ribbons)

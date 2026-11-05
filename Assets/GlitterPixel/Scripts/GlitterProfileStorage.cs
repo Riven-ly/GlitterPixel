@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Text;
 using Newtonsoft.Json;
@@ -13,10 +14,18 @@ namespace GlitterPixel
     {
         public const int FormatVersion=2;
         static GlitterPlayer Fresh(GlitterConfig config)=>new GlitterPlayer{version=FormatVersion,coins=config.InitialCoins,hints=config.TipBoosteramount,bombs=config.BombBoosteramount,magic=config.MagicWandBoosteramount};
+        static int ReadVersion(JObject json)
+        {
+            var property=json.Property("version");if(property==null)return 0;
+            var value=property.Value;
+            if(value.Type!=JTokenType.Integer||!int.TryParse(value.ToString(Formatting.None),NumberStyles.None,CultureInfo.InvariantCulture,out int version))
+                throw new InvalidDataException("The player profile version must be a non-negative 32-bit integer.");
+            return version;
+        }
         static GlitterPlayer Read(string path,GlitterConfig config)
         {
             var json=JObject.Parse(File.ReadAllText(path));if(!json.HasValues)throw new InvalidDataException("The player profile is empty.");
-            var player=Fresh(config);bool missingSkin=json.Property("skin")==null;int originalVersion=json.Property("version")==null?0:(int)json["version"];
+            var player=Fresh(config);bool missingSkin=json.Property("skin")==null;int originalVersion=ReadVersion(json);
             if(missingSkin)player.skin="gem";JsonUtility.FromJsonOverwrite(json.ToString(Formatting.None),player);player.LoadedSchemaVersion=originalVersion;
             if(missingSkin){player.skin="gem";player.navigationSuppressedOnUpgrade=true;}
             else if(player.skin!="gem"&&player.skin!="yarn"&&player.skin!="shimmer")player.skin="gem";

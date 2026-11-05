@@ -61,12 +61,15 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\GlitterPixel\Editor\GlitterPaletteAuthoring.cs" />
+    <Compile Include="Assets\GlitterPixel\Editor\GlitterRegressionChecks.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterIdentityPrimaryComparison.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterSaveCodecBaseline.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterGalleryAuthoring.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterProgressSlotsComparison.cs" />
+    <Compile Include="Assets\GlitterPixel\Editor\GlitterProfileStorageChecks.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterStaticUIRepair.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterToolAuthoring.cs" />
+    <Compile Include="Assets\GlitterPixel\Editor\GlitterProgressLifecycleChecks.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterCompletionCoinsAuthoring.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterProfileBootstrapObservationMenu.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterFloatingAuthoring.cs" />
@@ -79,6 +82,7 @@
     <Compile Include="Assets\GlitterPixel\Editor\GlitterTutorialAuthoring.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterPreferencesAuthoring.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterLevelClockComparison.cs" />
+    <Compile Include="Assets\GlitterPixel\Editor\GlitterProjectMaintenance.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterProgressRecoveryComparison.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterStaticUIBuilder.cs" />
     <Compile Include="Assets\GlitterPixel\Editor\GlitterFillVerification.cs" />
@@ -518,10 +522,6 @@
     </Reference>
     <Reference Include="DOTween">
       <HintPath>Assets\Plugins\Demigiant\DOTween\DOTween.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="DOTweenUpgradeManager">
-      <HintPath>Assets\Plugins\Demigiant\DOTween\Editor\DOTweenUpgradeManager.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="nunit.framework">

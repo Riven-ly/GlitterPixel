@@ -21,6 +21,7 @@ namespace GlitterPixel
         public bool Processing {get;private set;}
         public float[] Pulses {get;}=new float[3];
         float from,age,duration=.42f;int feedbackIndex=-1;
+        bool rendering;
         static readonly Rect[] Ink={new Rect(8,9,33,27),new Rect(12,0,31,32),new Rect(13,6,37,29)};
         static readonly float[] Milestones={.3f,.6f,.9f};
         public void SetProgress(float value,bool animate=true,float seconds=.42f)
@@ -56,7 +57,15 @@ namespace GlitterPixel
             Processing=active;
             Render();
         }
-        float Unit=>Mathf.Min(((RectTransform)GetComponentInParent<Canvas>().transform).rect.width/720,((RectTransform)GetComponentInParent<Canvas>().transform).rect.height/1280);
+        float Unit
+        {
+            get
+            {
+                var canvas=GetComponentInParent<Canvas>(true);
+                var rect=canvas!=null?canvas.transform as RectTransform:null;
+                return rect!=null?Mathf.Min(rect.rect.width/720,rect.rect.height/1280):1;
+            }
+        }
         public Vector2 MilestoneScreen(int index)
         {
             var rect=(RectTransform)transform;float u=Unit,width=Mathf.Max(rect.rect.width-28*u,1);
@@ -70,6 +79,13 @@ namespace GlitterPixel
         {rect.sizeDelta=size;rect.anchoredPosition=new Vector2(position.x,-position.y);}
         public void Render()
         {
+            // Rect changes can settle ribbon flights and request another render synchronously.
+            if(rendering||app==null||app.canvas==null||!app.canvas.isActiveAndEnabled||track==null||fill==null||feedbackImage==null||caption==null||
+               nodes==null||nodes.Length<3||dividers==null||dividers.Length<3||locked==null||locked.Length<3||reached==null||reached.Length<3||feedback==null||feedback.Length<3)return;
+            for(int i=0;i<3;i++)if(nodes[i]==null||dividers[i]==null)return;
+            rendering=true;
+            try
+            {
             var canvasRect=(RectTransform)app.canvas.transform;float unit=Mathf.Min(canvasRect.rect.width/720,canvasRect.rect.height/1280);Rect safe=Screen.safeArea;Vector2 safeTop=app.DesignPoint(new Vector2(safe.xMin,safe.yMax)),safeBottom=app.DesignPoint(new Vector2(safe.xMax,safe.yMin));float center=(safeTop.x+safeBottom.x)*.5f;
             float progressWidth=Mathf.Min(Mathf.Clamp((safeBottom.x-safeTop.x-320*unit)*.75f,1,276*unit),Mathf.Max(2*Mathf.Min(center-safeTop.x-116*unit,safeBottom.x-204*unit-center),1));RectAt((RectTransform)transform,new Vector2(center-progressWidth*.5f,safeTop.y),new Vector2(progressWidth,102*unit));
             float u=Unit,width=Mathf.Max(((RectTransform)transform).rect.width-28*u,1);RectAt(track.rectTransform,new Vector2(14,38)*u,new Vector2(width,30*u));RectAt(fill.rectTransform,new Vector2(14,38)*u,new Vector2(width,30*u));fill.fillAmount=Displayed;
@@ -85,7 +101,9 @@ namespace GlitterPixel
                 float phase=Pulses[feedbackIndex]/.65f;Vector2 size=new Vector2(208,144)*u*.7f*(.9f+Mathf.Sin((1-phase)*Mathf.PI)*.1f),anchor=new Vector2(((RectTransform)transform).rect.width*.5f,(145-(1-phase)*22)*u);feedbackImage.sprite=feedback[feedbackIndex];feedbackImage.color=new Color(1,1,1,Mathf.Min(phase*4,1));RectAt(feedbackImage.rectTransform,anchor-size*.5f,size);
             }
             caption.text=Mathf.FloorToInt(Displayed*100+.00001f)+"%";
-            int fontSize=Mathf.Max(12,Mathf.RoundToInt(25*u));caption.fontSize=fontSize;RectAt(caption.rectTransform,new Vector2(0,88*u-fontSize*1.1f),new Vector2(progressWidth,fontSize*1.5f));caption.GetComponent<GlitterTextOutline>().radius=Mathf.Max(1,Mathf.RoundToInt(4*u));
+            int fontSize=Mathf.Max(12,Mathf.RoundToInt(25*u));caption.fontSize=fontSize;RectAt(caption.rectTransform,new Vector2(0,88*u-fontSize*1.1f),new Vector2(progressWidth,fontSize*1.5f));var outline=caption.GetComponent<GlitterTextOutline>();if(outline!=null)outline.radius=Mathf.Max(1,Mathf.RoundToInt(4*u));
+            }
+            finally{rendering=false;}
         }
     }
 }
