@@ -9,6 +9,19 @@ namespace GlitterPixel.Editor
 {
     public static class GlitterProjectMaintenance
     {
+        [MenuItem("Glitter Pixel/Project/Configure 2D Built-in editing")]
+        public static void Configure2DEditing()
+        {
+            if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode before changing the default editing mode.");
+            EditorSettings.defaultBehaviorMode=EditorBehaviorMode.Mode2D;
+            EditorSettings.spritePackerMode=SpritePackerMode.SpriteAtlasV2;
+            var view=SceneView.lastActiveSceneView;if(view!=null){view.in2DMode=true;view.Repaint();}
+            AssetDatabase.SaveAssets();
+            if(EditorSettings.defaultBehaviorMode!=EditorBehaviorMode.Mode2D||EditorSettings.spritePackerMode!=SpritePackerMode.SpriteAtlasV2)
+                throw new InvalidOperationException("2D editor settings were not applied.");
+            Debug.Log("[GlitterPixel] 2D editing configured: Mode2D and Sprite Atlas V2.");
+        }
+
         [MenuItem("Glitter Pixel/Project/Configure Android architectures")]
         public static void ConfigureAndroid()
         {
