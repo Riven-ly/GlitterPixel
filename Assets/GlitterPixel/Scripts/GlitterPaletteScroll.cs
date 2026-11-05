@@ -1,0 +1,242 @@
+using System;
+using UnityEngine;
+
+namespace GlitterPixel
+{
+    public sealed class GlitterPaletteScroll : MonoBehaviour
+    {
+        public GlitterApp app;
+        public RectTransform content;
+        public GlitterPaletteEdgeGraphic edgeGraphic;
+        public float Offset { get; private set; }
+        public float EdgePull { get; private set; }
+        public bool PointerDown { get; private set; }
+        public bool Dragging { get; private set; }
+        public bool FlingActive { get; private set; }
+#if UNITY_EDITOR
+        [NonSerialized] public bool ObservationInputHeld;
+#endif
+        public bool TutorialTransitionActive
+        {
+            get
+            {
+                if(PointerDown||Dragging||autoPending||autoActive||FlingActive)return true;
+                foreach(var item in app.paletteItems)if(item.gameObject.activeInHierarchy&&item.TutorialTransitionActive)return true;return false;
+            }
+        }
+        public float LeftStrength { get; private set; }
+        public float RightStrength { get; private set; }
+        float velocity,edgeVelocity,autoVelocity,autoTarget,flingStart,flingDistance,flingDuration,flingElapsed;
+        double lastSample;
+        Vector2 previousPointer,pendingDelta;
+        int activePointer=-1,pressedGroup=-1,lastSelected=-2,lastSlot=-2;
+        bool clickCanceled,autoActive,autoPending;
+        static float[] spline;
+        RectTransform View=>(RectTransform)transform;
+        float PhysicalPerLogical=>Screen.width/((RectTransform)app.canvas.transform).rect.width;
+        float Density=>(Screen.dpi>0?Screen.dpi:160)/160f;
+        public float MaxOffset=>Mathf.Max(0,144+110*Mathf.Max(0,VisibleCount-1)-View.rect.width);
+        int VisibleCount
+        {
+            get{int count=0;for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g))count++;return count;}
+        }
+        bool Visible(int group)=>!app.State.Hidden[group]||app.paletteItems[group].Removing;
+        void Update()
+        {
+            if(app.State==null)return;
+            if(app.Modal||app.Completing||app.TutorialCapturesPointer){if(PointerDown)CancelPointer();}
+            else
+            {
+#if UNITY_EDITOR
+                if(!ObservationInputHeld)
+#endif
+                ReadInput();
+            }
+            float dt=Time.unscaledDeltaTime;UpdateEdge(dt);
+            if(!PointerDown)
+            {
+                float decay=Mathf.Exp(-Mathf.Max(dt,0)/.16f);LeftStrength*=decay;RightStrength*=decay;
+                if(LeftStrength<.01f)LeftStrength=0;if(RightStrength<.01f)RightStrength=0;
+                if(FlingActive)UpdateFling(dt);else if(autoActive)UpdateAuto(dt);
+            }
+            RefreshLayout();content.anchoredPosition=new Vector2(-Offset+EdgePull,-8);
+            edgeGraphic.SetStrength(LeftStrength,RightStrength);
+        }
+        void ReadInput()
+        {
+            if(Input.touchSupported)
+            {
+                for(int i=0;i<Input.touchCount;i++)
+                {
+                    var touch=Input.GetTouch(i);
+                    if(touch.phase==TouchPhase.Began&&!PointerDown&&Contains(touch.position))BeginPointer(touch.position,touch.fingerId);
+                    else if(PointerDown&&touch.fingerId==activePointer)
+                    {
+                        if(touch.phase==TouchPhase.Moved)MovePointer(touch.position);
+                        else if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)EndPointer(touch.position,touch.fingerId);
+                    }
+                }
+                return;
+            }
+            var mouse=(Vector2)Input.mousePosition;
+            if(Input.GetMouseButtonDown(0)&&Contains(mouse))BeginPointer(mouse,-1);
+            if(PointerDown&&activePointer==-1)
+            {
+                if(Input.GetMouseButton(0)&&mouse!=previousPointer)MovePointer(mouse);
+                if(Input.GetMouseButtonUp(0))EndPointer(mouse,-1);
+            }
+        }
+        bool Contains(Vector2 screen)
+        {
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(View,screen,null,out var local);
+            return local.x>=0&&local.x<View.rect.width&&local.y<=6&&local.y>=-View.rect.height;
+        }
+        int Hit(Vector2 screen)
+        {
+            for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g)&&RectTransformUtility.RectangleContainsScreenPoint((RectTransform)app.paletteItems[g].transform,screen,null))return g;
+            return -1;
+        }
+        public void BeginPointer(Vector2 screen,int pointer)
+        {
+            if(PointerDown)return;
+            PointerDown=true;Dragging=false;pendingDelta=Vector2.zero;clickCanceled=false;activePointer=pointer;
+            autoActive=FlingActive=false;autoVelocity=edgeVelocity=velocity=0;
+            previousPointer=screen;pressedGroup=Hit(screen);lastSample=Time.realtimeSinceStartupAsDouble;
+        }
+        public void MovePointer(Vector2 screen)
+        {
+            var delta=(screen-previousPointer)/app.CanvasScale;previousPointer=screen;
+            double now=Time.realtimeSinceStartupAsDouble,seconds=now-lastSample;
+            if(seconds>.0001&&seconds<=.1)velocity=Mathf.Lerp(velocity,delta.x/(float)seconds,1-Mathf.Exp(-(float)seconds/.04f));
+            lastSample=now;
+            if(Dragging){ApplyScroll(delta.x);return;}
+            pendingDelta+=delta;float slop=8*Density/PhysicalPerLogical;
+            if(!clickCanceled&&pendingDelta.magnitude>=slop){clickCanceled=true;pressedGroup=-1;}
+            if(Mathf.Abs(pendingDelta.x)<slop)return;
+            Dragging=true;pressedGroup=-1;ApplyScroll(pendingDelta.x);pendingDelta=Vector2.zero;
+        }
+        public void EndPointer(Vector2 screen,int pointer)
+        {
+            if(!PointerDown||pointer!=activePointer)return;
+            if(!Dragging&&!clickCanceled&&pressedGroup>=0){app.SelectGroup(pressedGroup,true);autoPending=true;}
+            bool fling=Dragging;float idle=(float)(Time.realtimeSinceStartupAsDouble-lastSample);velocity*=Mathf.Exp(-idle/.04f);
+            float release=-velocity;PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;
+            if(fling&&Mathf.Abs(EdgePull)<=.5f)StartFling(release);
+        }
+        void CancelPointer()
+        {PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;}
+        void ApplyScroll(float delta)
+        {
+            autoActive=autoPending=false;autoVelocity=edgeVelocity=0;float remaining=delta;
+            if(EdgePull>0&&remaining<0){float consumed=Mathf.Min(EdgePull,-remaining);EdgePull-=consumed;remaining+=consumed;}
+            else if(EdgePull<0&&remaining>0){float consumed=Mathf.Min(-EdgePull,remaining);EdgePull+=consumed;remaining-=consumed;}
+            if(EdgePull>0&&remaining>0){AddPull(true,remaining);Pulse(true,Mathf.Abs(EdgePull)/34);return;}
+            if(EdgePull<0&&remaining<0){AddPull(false,-remaining);Pulse(false,Mathf.Abs(EdgePull)/34);return;}
+            float requested=Offset-remaining,max=MaxOffset;
+            if(requested<0){AddPull(true,-requested);Pulse(true,Mathf.Abs(EdgePull)/34);}
+            else if(requested>max){AddPull(false,requested-max);Pulse(false,Mathf.Abs(EdgePull)/34);}
+            Offset=Mathf.Clamp(requested,0,max);
+        }
+        void AddPull(bool left,float distance)
+        {
+            float normalized=Mathf.Clamp01(Mathf.Abs(EdgePull)/34),resistance=.36f*(1-normalized)*(1-normalized);
+            EdgePull=Mathf.Clamp(EdgePull+(left?1:-1)*Mathf.Max(distance,0)*resistance,-34,34);
+        }
+        void Kick(bool left,float overflow)
+        {
+            float direction=left?1:-1,kick=Mathf.Min(34*.48f,Mathf.Max(7,overflow*.2f));
+            EdgePull=direction*Mathf.Max(Mathf.Abs(EdgePull),kick);edgeVelocity=direction*Mathf.Min(140,overflow*.35f);
+        }
+        void Pulse(bool left,float amount)
+        {
+            float v=Mathf.Clamp(amount,.08f,1);
+            if(left)LeftStrength=Mathf.Min(1,Mathf.Max(LeftStrength,v)+v*.12f);
+            else RightStrength=Mathf.Min(1,Mathf.Max(RightStrength,v)+v*.12f);
+        }
+        void UpdateEdge(float dt)
+        {
+            if(PointerDown)return;
+            if(Mathf.Abs(EdgePull)<=.01f&&Mathf.Abs(edgeVelocity)<=.01f){EdgePull=edgeVelocity=0;return;}
+            float step=Mathf.Clamp(dt,0,.05f),omega=Mathf.Sqrt(760),combined=edgeVelocity+omega*EdgePull,decay=Mathf.Exp(-omega*step);
+            EdgePull=(EdgePull+combined*step)*decay;edgeVelocity=(edgeVelocity-omega*combined*step)*decay;
+            float strength=Mathf.Clamp01(Mathf.Abs(EdgePull)/34)*.75f;
+            if(EdgePull>0)LeftStrength=Mathf.Max(LeftStrength,strength);else if(EdgePull<0)RightStrength=Mathf.Max(RightStrength,strength);
+        }
+        static void PrepareSpline()
+        {
+            if(spline!=null)return;spline=new float[101];
+            const double p1=.5*.35,p2=1-(1-.35);
+            for(int i=0;i<100;i++)
+            {
+                double alpha=i/100.0,lo=0,hi=1,x=0,c=0;
+                while(true)
+                {
+                    x=(lo+hi)*.5;c=3*x*(1-x);double t=c*((1-x)*p1+x*p2)+x*x*x;
+                    if(Math.Abs(t-alpha)<.00001)break;if(t>alpha)hi=x;else lo=x;
+                }
+                spline[i]=(float)(c*((1-x)*.5+x)+x*x*x);
+            }
+            spline[100]=1;
+        }
+        static float Spline(float t)
+        {PrepareSpline();float position=Mathf.Clamp01(t)*100;int i=Mathf.Min((int)Mathf.Floor(position),99);return Mathf.Lerp(spline[i],spline[i+1],position-i);}
+        void StartFling(float speed)
+        {
+            float physical=speed*PhysicalPerLogical,density=Density;
+            if(Mathf.Abs(physical)<50*density){FlingActive=false;return;}
+            physical=Mathf.Clamp(physical,-8000*density,8000*density);
+            double coefficient=9.80665*39.37*(density*160)*.84,deceleration=Math.Log(.35*Math.Abs(physical)/(.015*coefficient));
+            flingDuration=(float)Math.Exp(deceleration/(2.358201815-1));
+            flingDistance=Mathf.Sign(physical)*(float)(.015*coefficient*Math.Exp(2.358201815/(2.358201815-1)*deceleration))/PhysicalPerLogical;
+            flingStart=Offset;flingElapsed=0;FlingActive=flingDuration>0&&Mathf.Abs(flingDistance)>.5f;
+        }
+        void UpdateFling(float dt)
+        {
+            flingElapsed+=Mathf.Max(dt,0);float t=Mathf.Clamp01(flingElapsed/Mathf.Max(flingDuration,.0001f));
+            float requested=flingStart+flingDistance*Spline(t);Offset=Mathf.Clamp(requested,0,MaxOffset);
+            if(t>=1||!GlitterRules.GodotEqual(requested,Offset))
+            {
+                if(requested<0){Pulse(true,.85f);Kick(true,Offset-requested);}
+                else if(requested>MaxOffset){Pulse(false,.85f);Kick(false,requested-Offset);}
+                FlingActive=false;
+            }
+        }
+        void UpdateAuto(float dt)
+        {
+            float step=Mathf.Clamp(dt,0,.05f),omega=Mathf.Sqrt(1500),error=Offset-autoTarget,combined=autoVelocity+omega*error,decay=Mathf.Exp(-omega*step);
+            Offset=Mathf.Clamp(autoTarget+(error+combined*step)*decay,0,MaxOffset);autoVelocity=(autoVelocity-omega*combined*step)*decay;
+            if(Mathf.Abs(Offset-autoTarget)<=.25f&&Mathf.Abs(autoVelocity)<=1){Offset=autoTarget;autoVelocity=0;autoActive=false;}
+        }
+        void StartAuto(int slot)
+        {
+            float center=72+slot*110-Offset,width=View.rect.width;
+            if(center-55>=0&&center+55<=width){autoActive=false;autoVelocity=0;return;}
+            autoTarget=Mathf.Clamp(72+slot*110-width*.5f,0,MaxOffset);
+            if(Mathf.Abs(Offset-autoTarget)<=.25f){Offset=autoTarget;autoActive=false;autoVelocity=0;}
+            else{FlingActive=false;autoVelocity=0;autoActive=true;}
+        }
+        public void EnsureSelectedVisible(){autoPending=true;}
+        public void ResetMotion(bool preserveOffset)
+        {
+            CancelPointer();autoActive=autoPending=FlingActive=false;autoVelocity=edgeVelocity=0;EdgePull=LeftStrength=RightStrength=0;
+            if(!preserveOffset)Offset=0;else Offset=Mathf.Clamp(Offset,0,MaxOffset);
+            lastSelected=preserveOffset?app.Selected:-2;lastSlot=-2;
+            content.anchoredPosition=new Vector2(-Offset,-8);
+        }
+        public void RefreshLayout()
+        {
+            bool changed=app.Selected!=lastSelected;
+            if(changed){lastSelected=app.Selected;autoActive=false;autoPending=true;}
+            int slot=0,selectedSlot=-1;
+            for(int g=0;g<app.State.Hidden.Length;g++)if(Visible(g))
+            {app.paletteItems[g].SetSlot(slot);if(g==app.Selected)selectedSlot=slot;slot++;}
+            content.sizeDelta=new Vector2(Mathf.Max(View.rect.width,144+110*Mathf.Max(0,slot-1)),182);
+            Offset=Mathf.Clamp(Offset,0,MaxOffset);
+            if(selectedSlot!=lastSlot){lastSlot=selectedSlot;autoPending=true;}
+            if(selectedSlot<0)autoPending=false;
+            if(autoPending&&!Dragging&&!changed&&selectedSlot>=0){StartAuto(selectedSlot);autoPending=false;}
+        }
+        void OnDisable(){CancelPointer();}
+        void OnApplicationFocus(bool focused){if(!focused)CancelPointer();}
+    }
+}

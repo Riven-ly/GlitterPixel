@@ -1,0 +1,41 @@
+{
+	"items": [
+		{
+			"height": 58.0,
+			"text": "Saved to album",
+			"textWidth": 173.0,
+			"width": 310.0
+		},
+		{
+			"height": 58.0,
+			"text": "Saved to Artwork",
+			"textWidth": 193.0,
+			"width": 310.0
+		},
+		{
+			"height": 58.0,
+			"text": "Couldn't save. Try again.",
+			"textWidth": 276.0,
+			"width": 310.0
+		},
+		{
+			"height": 58.0,
+			"text": "Choose an app to share with.",
+			"textWidth": 327.0,
+			"width": 327.0
+		},
+		{
+			"height": 58.0,
+			"text": "Couldn't share. Try again.",
+			"textWidth": 287.0,
+			"width": 310.0
+		},
+		{
+			"height": 58.0,
+			"text": "Couldn't load. Try again.",
+			"textWidth": 274.0,
+			"width": 310.0
+		}
+	],
+	"source": "1.4101 Gallery feedback: font24, no border/shadow/margins/outline, original PanelContainer min size; tool4.8.dev"
+}

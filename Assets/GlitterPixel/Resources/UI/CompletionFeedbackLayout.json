@@ -1,0 +1,40 @@
+{
+	"defaults": {
+		"anti_aliasing": true,
+		"anti_aliasing_size": 1.0,
+		"corner_detail": 8
+	},
+	"items": [
+		{
+			"height": 58.0,
+			"text": "Saved to album",
+			"textWidth": 179.0,
+			"width": 310.0
+		},
+		{
+			"height": 58.0,
+			"text": "Couldn't save. Try again.",
+			"textWidth": 285.0,
+			"width": 317.0
+		},
+		{
+			"height": 58.0,
+			"text": "Choose an app to share with.",
+			"textWidth": 340.0,
+			"width": 372.0
+		},
+		{
+			"height": 58.0,
+			"text": "Couldn't share. Try again.",
+			"textWidth": 296.0,
+			"width": 328.0
+		},
+		{
+			"height": 58.0,
+			"text": "Saved to Artwork",
+			"textWidth": 201.0,
+			"width": 310.0
+		}
+	],
+	"source": "1.4101 completion_overlay action feedback PanelContainer/Label/StyleBoxFlat, same XQFont-3; native engine4.8.dev"
+}

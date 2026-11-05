@@ -1,0 +1,1204 @@
+{
+  "levels": [
+	{
+	  "level_id": "level_001",
+	  "artwork_id": "artwork_sy_0",
+	  "grid_width": 43,
+	  "grid_height": 38,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 13
+	},
+	{
+	  "level_id": "level_002",
+	  "artwork_id": "artwork_169",
+	  "grid_width": 59,
+	  "grid_height": 59,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 33
+	},
+	{
+	  "level_id": "level_003",
+	  "artwork_id": "artwork_171",
+	  "grid_width": 59,
+	  "grid_height": 59,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 32
+	},
+	{
+	  "level_id": "level_004",
+	  "artwork_id": "artwork_002",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 45
+	},
+	{
+	  "level_id": "level_005",
+	  "artwork_id": "artwork_172",
+	  "grid_width": 59,
+	  "grid_height": 59,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 35
+	},
+	{
+	  "level_id": "level_006",
+	  "artwork_id": "artwork_010",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 58
+	},
+	{
+	  "level_id": "level_007",
+	  "artwork_id": "artwork_170",
+	  "grid_width": 59,
+	  "grid_height": 59,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 68
+	},
+	{
+	  "level_id": "level_008",
+	  "artwork_id": "artwork_006",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 45
+	},
+	{
+	  "level_id": "level_009",
+	  "artwork_id": "artwork_sy_4",
+	  "grid_width": 54,
+	  "grid_height": 54,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 56
+	},
+	{
+	  "level_id": "level_010",
+	  "artwork_id": "artwork_005",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 61
+	},
+	{
+	  "level_id": "level_011",
+	  "artwork_id": "artwork_sy_2",
+	  "grid_width": 73,
+	  "grid_height": 62,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 60
+	},
+	{
+	  "level_id": "level_012",
+	  "artwork_id": "artwork_013",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 65
+	},
+	{
+	  "level_id": "level_013",
+	  "artwork_id": "artwork_011",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 82
+	},
+	{
+	  "level_id": "level_014",
+	  "artwork_id": "artwork_sy_1",
+	  "grid_width": 84,
+	  "grid_height": 73,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 70
+	},
+	{
+	  "level_id": "level_015",
+	  "artwork_id": "artwork_001",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 79
+	},
+	{
+	  "level_id": "level_016",
+	  "artwork_id": "artwork_121",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 95
+	},
+	{
+	  "level_id": "level_017",
+	  "artwork_id": "artwork_sy_3",
+	  "grid_width": 63,
+	  "grid_height": 63,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 48
+	},
+	{
+	  "level_id": "level_018",
+	  "artwork_id": "artwork_018",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 77
+	},
+	{
+	  "level_id": "level_019",
+	  "artwork_id": "artwork_021",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 71
+	},
+	{
+	  "level_id": "level_020",
+	  "artwork_id": "artwork_136",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 103
+	},
+	{
+	  "level_id": "level_021",
+	  "artwork_id": "artwork_168",
+	  "grid_width": 59,
+	  "grid_height": 59,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 48
+	},
+	{
+	  "level_id": "level_022",
+	  "artwork_id": "artwork_007",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 46
+	},
+	{
+	  "level_id": "level_023",
+	  "artwork_id": "artwork_009",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 69
+	},
+	{
+	  "level_id": "level_024",
+	  "artwork_id": "artwork_135",
+	  "grid_width": 92,
+	  "grid_height": 92,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 106
+	},
+	{
+	  "level_id": "level_025",
+	  "artwork_id": "artwork_078",
+	  "grid_width": 96,
+	  "grid_height": 96,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 48
+	},
+	{
+	  "level_id": "level_026",
+	  "artwork_id": "artwork_134",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 50
+	},
+	{
+	  "level_id": "level_027",
+	  "artwork_id": "artwork_073",
+	  "grid_width": 64,
+	  "grid_height": 64,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 53
+	},
+	{
+	  "level_id": "level_028",
+	  "artwork_id": "artwork_122",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 94
+	},
+	{
+	  "level_id": "level_029",
+	  "artwork_id": "artwork_012",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 74
+	},
+	{
+	  "level_id": "level_030",
+	  "artwork_id": "artwork_155",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 93
+	},
+	{
+	  "level_id": "level_031",
+	  "artwork_id": "artwork_064",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 67
+	},
+	{
+	  "level_id": "level_032",
+	  "artwork_id": "artwork_149",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 76
+	},
+	{
+	  "level_id": "level_033",
+	  "artwork_id": "artwork_071",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 82
+	},
+	{
+	  "level_id": "level_034",
+	  "artwork_id": "artwork_119",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 100
+	},
+	{
+	  "level_id": "level_035",
+	  "artwork_id": "artwork_074",
+	  "grid_width": 64,
+	  "grid_height": 64,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 46
+	},
+	{
+	  "level_id": "level_036",
+	  "artwork_id": "artwork_150",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 79
+	},
+	{
+	  "level_id": "level_037",
+	  "artwork_id": "artwork_019",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 79
+	},
+	{
+	  "level_id": "level_038",
+	  "artwork_id": "artwork_153",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 82
+	},
+	{
+	  "level_id": "level_039",
+	  "artwork_id": "artwork_077",
+	  "grid_width": 90,
+	  "grid_height": 90,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 105
+	},
+	{
+	  "level_id": "level_040",
+	  "artwork_id": "artwork_061",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 54
+	},
+	{
+	  "level_id": "level_041",
+	  "artwork_id": "artwork_029",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 92
+	},
+	{
+	  "level_id": "level_042",
+	  "artwork_id": "artwork_127",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 125
+	},
+	{
+	  "level_id": "level_043",
+	  "artwork_id": "artwork_037",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 124
+	},
+	{
+	  "level_id": "level_044",
+	  "artwork_id": "artwork_112",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 176
+	},
+	{
+	  "level_id": "level_045",
+	  "artwork_id": "artwork_090",
+	  "grid_width": 96,
+	  "grid_height": 87,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 99
+	},
+	{
+	  "level_id": "level_046",
+	  "artwork_id": "artwork_140",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 125
+	},
+	{
+	  "level_id": "level_047",
+	  "artwork_id": "artwork_067",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 152
+	},
+	{
+	  "level_id": "level_048",
+	  "artwork_id": "artwork_068",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 151
+	},
+	{
+	  "level_id": "level_049",
+	  "artwork_id": "artwork_166",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 205
+	},
+	{
+	  "level_id": "level_050",
+	  "artwork_id": "artwork_163",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 105
+	},
+	{
+	  "level_id": "level_051",
+	  "artwork_id": "artwork_075",
+	  "grid_width": 64,
+	  "grid_height": 64,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 97
+	},
+	{
+	  "level_id": "level_052",
+	  "artwork_id": "artwork_113",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 129
+	},
+	{
+	  "level_id": "level_053",
+	  "artwork_id": "artwork_097",
+	  "grid_width": 96,
+	  "grid_height": 96,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 139
+	},
+	{
+	  "level_id": "level_054",
+	  "artwork_id": "artwork_080",
+	  "grid_width": 119,
+	  "grid_height": 119,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 174
+	},
+	{
+	  "level_id": "level_055",
+	  "artwork_id": "artwork_076",
+	  "grid_width": 64,
+	  "grid_height": 64,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 77
+	},
+	{
+	  "level_id": "level_056",
+	  "artwork_id": "artwork_162",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 88
+	},
+	{
+	  "level_id": "level_057",
+	  "artwork_id": "artwork_051",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 108
+	},
+	{
+	  "level_id": "level_058",
+	  "artwork_id": "artwork_137",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 113
+	},
+	{
+	  "level_id": "level_059",
+	  "artwork_id": "artwork_033",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 142
+	},
+	{
+	  "level_id": "level_060",
+	  "artwork_id": "artwork_014",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 81
+	},
+	{
+	  "level_id": "level_061",
+	  "artwork_id": "artwork_062",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 105
+	},
+	{
+	  "level_id": "level_062",
+	  "artwork_id": "artwork_096",
+	  "grid_width": 90,
+	  "grid_height": 90,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 148
+	},
+	{
+	  "level_id": "level_063",
+	  "artwork_id": "artwork_118",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 156
+	},
+	{
+	  "level_id": "level_064",
+	  "artwork_id": "artwork_085",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 196
+	},
+	{
+	  "level_id": "level_065",
+	  "artwork_id": "artwork_087",
+	  "grid_width": 101,
+	  "grid_height": 102,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 96
+	},
+	{
+	  "level_id": "level_066",
+	  "artwork_id": "artwork_125",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 126
+	},
+	{
+	  "level_id": "level_067",
+	  "artwork_id": "artwork_167",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 169
+	},
+	{
+	  "level_id": "level_068",
+	  "artwork_id": "artwork_040",
+	  "grid_width": 128,
+	  "grid_height": 128,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 180
+	},
+	{
+	  "level_id": "level_069",
+	  "artwork_id": "artwork_070",
+	  "grid_width": 96,
+	  "grid_height": 96,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 215
+	},
+	{
+	  "level_id": "level_070",
+	  "artwork_id": "artwork_082",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 104
+	},
+	{
+	  "level_id": "level_071",
+	  "artwork_id": "artwork_024",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 154
+	},
+	{
+	  "level_id": "level_072",
+	  "artwork_id": "artwork_084",
+	  "grid_width": 97,
+	  "grid_height": 97,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 198
+	},
+	{
+	  "level_id": "level_073",
+	  "artwork_id": "artwork_039",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 185
+	},
+	{
+	  "level_id": "level_074",
+	  "artwork_id": "artwork_099",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 270
+	},
+	{
+	  "level_id": "level_075",
+	  "artwork_id": "artwork_126",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 118
+	},
+	{
+	  "level_id": "level_076",
+	  "artwork_id": "artwork_151",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 178
+	},
+	{
+	  "level_id": "level_077",
+	  "artwork_id": "artwork_095",
+	  "grid_width": 90,
+	  "grid_height": 90,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 218
+	},
+	{
+	  "level_id": "level_078",
+	  "artwork_id": "artwork_091",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 228
+	},
+	{
+	  "level_id": "level_079",
+	  "artwork_id": "artwork_108",
+	  "grid_width": 112,
+	  "grid_height": 112,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 262
+	},
+	{
+	  "level_id": "level_080",
+	  "artwork_id": "artwork_036",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 123
+	},
+	{
+	  "level_id": "level_081",
+	  "artwork_id": "artwork_130",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 162
+	},
+	{
+	  "level_id": "level_082",
+	  "artwork_id": "artwork_152",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 191
+	},
+	{
+	  "level_id": "level_083",
+	  "artwork_id": "artwork_089",
+	  "grid_width": 121,
+	  "grid_height": 131,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 217
+	},
+	{
+	  "level_id": "level_084",
+	  "artwork_id": "artwork_017",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 247
+	},
+	{
+	  "level_id": "level_085",
+	  "artwork_id": "artwork_094",
+	  "grid_width": 121,
+	  "grid_height": 121,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 128
+	},
+	{
+	  "level_id": "level_086",
+	  "artwork_id": "artwork_022",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 135
+	},
+	{
+	  "level_id": "level_087",
+	  "artwork_id": "artwork_034",
+	  "grid_width": 126,
+	  "grid_height": 126,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 181
+	},
+	{
+	  "level_id": "level_088",
+	  "artwork_id": "artwork_065",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 208
+	},
+	{
+	  "level_id": "level_089",
+	  "artwork_id": "artwork_104",
+	  "grid_width": 96,
+	  "grid_height": 96,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 251
+	},
+	{
+	  "level_id": "level_090",
+	  "artwork_id": "artwork_020",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 119
+	},
+	{
+	  "level_id": "level_091",
+	  "artwork_id": "artwork_139",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 122
+	},
+	{
+	  "level_id": "level_092",
+	  "artwork_id": "artwork_035",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 146
+	},
+	{
+	  "level_id": "level_093",
+	  "artwork_id": "artwork_032",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 177
+	},
+	{
+	  "level_id": "level_094",
+	  "artwork_id": "artwork_069",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 199
+	},
+	{
+	  "level_id": "level_095",
+	  "artwork_id": "artwork_030",
+	  "grid_width": 100,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 98
+	},
+	{
+	  "level_id": "level_096",
+	  "artwork_id": "artwork_147",
+	  "grid_width": 101,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 120
+	},
+	{
+	  "level_id": "level_097",
+	  "artwork_id": "artwork_063",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 148
+	},
+	{
+	  "level_id": "level_098",
+	  "artwork_id": "artwork_117",
+	  "grid_width": 100,
+	  "grid_height": 100,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 165
+	},
+	{
+	  "level_id": "level_099",
+	  "artwork_id": "artwork_066",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 3,
+	  "fill_steps": 190
+	},
+	{
+	  "level_id": "level_100",
+	  "artwork_id": "artwork_157",
+	  "grid_width": 101,
+	  "grid_height": 101,
+	  "category_ids": [
+        "campaign"
+	  ],
+	  "publish_at": "",
+	  "difficulty": 1,
+	  "fill_steps": 98
+	}
+  ]
+}

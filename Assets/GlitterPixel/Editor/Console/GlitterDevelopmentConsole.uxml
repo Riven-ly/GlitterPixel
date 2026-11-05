@@ -1,0 +1,54 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement class="console">
+        <ui:VisualElement class="header">
+            <ui:Label text="GLITTER PIXEL" class="eyebrow" />
+            <ui:Label text="开发控制台" class="title" />
+            <ui:Label name="session" class="muted" />
+        </ui:VisualElement>
+        <ui:ScrollView class="body">
+            <ui:Label text="跳关和引导复现均使用独立调试存档。复现按钮会重启 Play；停止运行后自动恢复之前的存档入口。" class="notice" />
+            <ui:VisualElement name="commands">
+                <ui:VisualElement class="section">
+                    <ui:Label text="关卡与外观" class="section-title" />
+                    <ui:DropdownField name="campaign" label="关卡组" />
+                    <ui:DropdownField name="skin" label="复现皮肤" />
+                    <ui:IntegerField name="level" label="目标关卡" value="1" />
+                    <ui:Label name="range" class="muted" />
+                    <ui:Button name="jump" text="跳转到指定关卡" class="primary" />
+                    <ui:VisualElement class="row">
+                        <ui:Button name="previous" text="上一关" />
+                        <ui:Button name="reload" text="重载当前关" />
+                        <ui:Button name="next" text="下一关" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="section">
+                    <ui:Label text="新手引导复现" class="section-title" />
+                    <ui:Label text="每次从对应前置状态进入真实引导，可直接在 Game 窗口操作。" class="muted" />
+                    <ui:Button name="first" text="首关完整流程：选色 → 聚焦 → 填色 → 双击换色" />
+                    <ui:Button name="double" text="自动换色后的双击换色提示 · 第 1 关" />
+                    <ui:Button name="pinch" text="双指缩放提示 · 第 2 关" />
+                    <ui:VisualElement class="row">
+                        <ui:Button name="zoom" text="缩放按钮说明" />
+                        <ui:Button name="zoom-reset" text="缩放后还原说明" />
+                    </ui:VisualElement>
+                    <ui:Button name="hint" text="Hint 提示道具引导" />
+                    <ui:Button name="bomb" text="Color Bomb 炸弹引导" />
+                    <ui:Button name="magic" text="Magic Wand 魔棒引导" />
+                    <ui:Button name="style" text="换肤提示 · 第 3 关" />
+                    <ui:Button name="style-chain" text="Hint → 完成首色 → 换肤提示 · 第 3 关" />
+                    <ui:Button name="idle" text="闲置缩放提示 · 按原等待时间触发" />
+                    <ui:Label text="缩放可用鼠标滚轮操作；Hint / 炸弹 / 魔棒会自动定位到配置中的解锁关，并准备可用库存。" class="muted" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="section">
+                <ui:Label text="当前状态" class="section-title" />
+                <ui:Label name="status" class="status" />
+                <ui:Label name="guide-status" class="muted" />
+                <ui:VisualElement class="row">
+                    <ui:Button name="game-view" text="打开 Game 窗口" />
+                    <ui:Button name="stop" text="停止运行 / 结束复现" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

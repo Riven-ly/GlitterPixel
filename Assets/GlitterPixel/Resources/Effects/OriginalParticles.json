@@ -1,0 +1,4589 @@
+{
+  "effects": [
+    {
+      "id": "an_mrss_gou",
+      "emitters": [
+        {
+          "name": "effect_quan",
+          "texture": "effect/textures/effect_quan",
+          "source": "effect/tscn/an_mrss_gou.tscn",
+          "amount": 1,
+          "lifetime": 0.6,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.79999995,
+          "scaleMax": 0.79999995,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 0.7058824,
+            "g": 0.69803923,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.32668328,
+              "value": 0.55357146,
+              "inSlope": 1.1245996,
+              "outSlope": 1.1245996
+            },
+            {
+              "time": 1.0,
+              "value": 0.77678573,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.2236842,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_lizi",
+          "source": "effect/tscn/an_mrss_gou.tscn",
+          "amount": 15,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.1,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": -0.00021362305
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 147.44,
+          "speedMax": 175.22,
+          "scaleMin": 0.19999999,
+          "scaleMax": 1.0,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 16.24,
+          "dampingMax": 16.24,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 17.299576,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.99778265,
+              "value": 16.87764,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "an_mrss_lh",
+      "emitters": [
+        {
+          "name": "guang1",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -10.5,
+            "y": -145.36133
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 3.0,
+          "scaleMax": 3.0,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 1.0728835e-05,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.16826922,
+              "inSlope": 0.0,
+              "outSlope": 2.5276709
+            },
+            {
+              "time": 0.25187033,
+              "value": 0.6009615,
+              "inSlope": 0.81564337,
+              "outSlope": 0.81564337
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/an_mrss_lh.tscn",
+          "amount": 30,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 800.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1800.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": -360.0,
+          "angleMax": 360.00003,
+          "angularMin": -106.070015,
+          "angularMax": 115.709984,
+          "dampingMin": 100.00001,
+          "dampingMax": 100.00001,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi2",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh.tscn",
+          "amount": 10,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1500.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "an_mrss_lh1",
+      "emitters": [
+        {
+          "name": "guang1",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh1.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -10.5,
+            "y": -145.36133
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 3.0,
+          "scaleMax": 3.0,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 1.0728835e-05,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.16826922,
+              "inSlope": 0.0,
+              "outSlope": 2.5276709
+            },
+            {
+              "time": 0.25187033,
+              "value": 0.6009615,
+              "inSlope": 0.81564337,
+              "outSlope": 0.81564337
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/an_mrss_lh1.tscn",
+          "amount": 30,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 800.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1800.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": -360.0,
+          "angleMax": 360.00003,
+          "angularMin": -106.070015,
+          "angularMax": 115.709984,
+          "dampingMin": 100.00001,
+          "dampingMax": 100.00001,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi2",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh1.tscn",
+          "amount": 10,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1500.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "an_mrss_lh2",
+      "emitters": [
+        {
+          "name": "guang1",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh2.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -10.5,
+            "y": -145.36133
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 3.0,
+          "scaleMax": 3.0,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 1.0728835e-05,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.16826922,
+              "inSlope": 0.0,
+              "outSlope": 2.5276709
+            },
+            {
+              "time": 0.25187033,
+              "value": 0.6009615,
+              "inSlope": 0.81564337,
+              "outSlope": 0.81564337
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/an_mrss_lh2.tscn",
+          "amount": 30,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 800.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1800.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": -360.0,
+          "angleMax": 360.00003,
+          "angularMin": -106.070015,
+          "angularMax": 115.709984,
+          "dampingMin": 100.00001,
+          "dampingMax": 100.00001,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi2",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/an_mrss_lh2.tscn",
+          "amount": 10,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 46.875,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.5,
+            "y": -61.034027
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 500.0,
+          "speedMax": 1500.0,
+          "scaleMin": 0.049999997,
+          "scaleMax": 0.29999998,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "effcet_daoju_mfb",
+      "emitters": [
+        {
+          "name": "effcet_daoju_mfb",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.5,
+          "scaleMax": 1.5,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 0.9724087,
+            "g": 0.57320625,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.32668328,
+              "value": 0.55357146,
+              "inSlope": 1.1245996,
+              "outSlope": 1.1245996
+            },
+            {
+              "time": 1.0,
+              "value": 0.77678573,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/tx_daoju_002",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 15,
+          "lifetime": 1.2,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.5,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 239.31,
+          "speedMax": 429.49,
+          "scaleMin": 0.1,
+          "scaleMax": 0.59999996,
+          "angleMin": -18.4,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 13.547,
+          "dampingMax": 27.009,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 64.87345
+            },
+            {
+              "time": 1.0,
+              "value": 27.426163,
+              "inSlope": 37.37944,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "guang",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 1,
+          "lifetime": 0.4,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 6.0,
+          "scaleMax": 6.0,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 0.9724087,
+            "g": 0.57320625,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.011086471,
+              "value": 0.0,
+              "inSlope": 2.5311224,
+              "outSlope": 2.5311224
+            },
+            {
+              "time": 1.0,
+              "value": 0.9553572,
+              "inSlope": 0.16237026,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi2",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 8,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 271.37,
+          "speedMax": 461.54,
+          "scaleMin": 0.19999999,
+          "scaleMax": 0.59999996,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 11.752,
+          "dampingMax": 11.752,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 49.602455
+            },
+            {
+              "time": 1.0,
+              "value": 44.303795,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi3",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 20,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.41,
+          "preprocess": 0.0,
+          "spread": 0.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.5,
+          "scaleMax": 1.5,
+          "angleMin": -57.89999,
+          "angleMax": 70.70001,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 6.821746
+            },
+            {
+              "time": 0.33167082,
+              "value": 0.889423,
+              "inSlope": 0.0756036,
+              "outSlope": 0.0756036
+            },
+            {
+              "time": 0.6474502,
+              "value": 0.16964293,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.8254364,
+              "value": 1.0,
+              "inSlope": 0.19605643,
+              "outSlope": 0.19605643
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -16.524786,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "quan1",
+          "texture": "effect/textures/tx_daoju_004",
+          "source": "effect/tscn/effcet_daoju_mfb.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 8.0,
+          "scaleMax": 8.0,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 0.6178754,
+            "b": 0.72286284,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.5099778,
+              "value": 0.6160337,
+              "inSlope": 0.56683755,
+              "outSlope": 0.56683755
+            },
+            {
+              "time": 1.0,
+              "value": 0.7088607,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.13277511,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effcet_daoju_zd",
+      "emitters": [
+        {
+          "name": "effcet_daoju_zd",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.5,
+          "scaleMax": 1.5,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 0.9724087,
+            "g": 0.57320625,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.32668328,
+              "value": 0.55357146,
+              "inSlope": 1.1245996,
+              "outSlope": 1.1245996
+            },
+            {
+              "time": 1.0,
+              "value": 0.77678573,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "guang3",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 3.0,
+          "scaleMax": 3.0,
+          "angleMin": -52.3,
+          "angleMax": 64.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 0.11473776,
+            "g": 0.067809805,
+            "b": 6.016344e-09,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.31645566,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1.0,
+              "value": 0.53586495,
+              "inSlope": 0.16237026,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.47966507,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "quan2",
+          "texture": "effect/textures/tx_daoju_008",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.4,
+          "scaleMax": 1.4,
+          "angleMin": -76.9,
+          "angleMax": 46.2,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 2.0,
+          "animSpeedMax": 2.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 3,
+          "rows": 2,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 0.5647059,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.5099778,
+              "value": 0.6160337,
+              "inSlope": 0.56683755,
+              "outSlope": 0.56683755
+            },
+            {
+              "time": 1.0,
+              "value": 0.7088607,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.13277511,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "quan3",
+          "texture": "effect/textures/tx_daoju_007",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.0,
+          "scaleMax": 1.0,
+          "angleMin": -76.9,
+          "angleMax": 46.2,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 2.0,
+          "animSpeedMax": 2.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 4,
+          "rows": 4,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 0.35047847,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 0.72607654,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/lh_lizi",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 15,
+          "lifetime": 1.2,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.5,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 59.81,
+          "speedMax": 117.53,
+          "scaleMin": 0.1,
+          "scaleMax": 0.4,
+          "angleMin": -18.4,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 3.077,
+          "dampingMax": 7.565,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 64.87345
+            },
+            {
+              "time": 1.0,
+              "value": 27.426163,
+              "inSlope": 37.37944,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "guang2",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.7,
+          "scaleMax": 0.7,
+          "angleMin": -52.3,
+          "angleMax": 64.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 0.7254902,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.9821429,
+              "inSlope": -0.31321013,
+              "outSlope": -0.31321013
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": 0.16237026,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.47966507,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "quan1",
+          "texture": "effect/textures/tx_daoju_006",
+          "source": "effect/tscn/effcet_daoju_zd.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.8,
+          "scaleMax": 0.8,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 0.5647059,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.5099778,
+              "value": 0.6160337,
+              "inSlope": 0.56683755,
+              "outSlope": 0.56683755
+            },
+            {
+              "time": 1.0,
+              "value": 0.7088607,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.13277511,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effcet_lhui_guang",
+      "emitters": [
+        {
+          "name": "lizi",
+          "texture": "effect/textures/lh_lizi",
+          "source": "effect/tscn/effcet_lhui_guang.tscn",
+          "amount": 6,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 1.0,
+          "preprocess": 0.0,
+          "spread": 0.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 2.0,
+            "y": 4.0
+          },
+          "transformScale": {
+            "x": 1.0,
+            "y": 1.0000001
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.19999999,
+          "scaleMax": 1.0,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 32.139996,
+          "radialMax": 71.42999,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": false,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 6.104967
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effcet_lhui_guang_2",
+      "emitters": [
+        {
+          "name": "effcet_lhui_guang2",
+          "texture": "effect/textures/lh_guang",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.5,
+          "scaleMax": 1.5,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 13.609984,
+            "g": 13.469126,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.32668328,
+              "value": 0.55357146,
+              "inSlope": 1.1245996,
+              "outSlope": 1.1245996
+            },
+            {
+              "time": 1.0,
+              "value": 0.77678573,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/lh_lizi",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 8,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 239.31,
+          "speedMax": 337.61,
+          "scaleMin": 0.19999999,
+          "scaleMax": 0.59999996,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 30.0,
+          "dampingMax": 30.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 64.87345
+            },
+            {
+              "time": 1.0,
+              "value": 27.426163,
+              "inSlope": 37.37944,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "effect_quan3",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 1,
+          "lifetime": 0.4,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 2.0,
+          "scaleMax": 2.0,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 13.609984,
+            "g": 13.469126,
+            "b": 0.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.019950122,
+              "value": 0.99999994,
+              "inSlope": 0.0,
+              "outSlope": -0.33822542
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -2.341002,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi2",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 8,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.2,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 271.37,
+          "speedMax": 284.19,
+          "scaleMin": 0.19999999,
+          "scaleMax": 0.59999996,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 11.752,
+          "dampingMax": 11.752,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 0.5058824,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 49.602455
+            },
+            {
+              "time": 1.0,
+              "value": 44.303795,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi3",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 3,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 1.0,
+          "preprocess": 0.0,
+          "spread": 0.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.5,
+          "scaleMax": 1.5,
+          "angleMin": -57.89999,
+          "angleMax": 70.70001,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 0.5058824,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 6.821746
+            },
+            {
+              "time": 0.33167082,
+              "value": 0.889423,
+              "inSlope": 0.0756036,
+              "outSlope": 0.0756036
+            },
+            {
+              "time": 0.64089775,
+              "value": 0.3701923,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.8254364,
+              "value": 1.0,
+              "inSlope": 0.19605643,
+              "outSlope": 0.19605643
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -16.524786,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "effect_quan4",
+          "texture": "effect/textures/effect_quan",
+          "source": "effect/tscn/effcet_lhui_guang_2.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.5,
+          "scaleMax": 1.5,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 0.039215688,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.32668328,
+              "value": 0.55357146,
+              "inSlope": 1.1245996,
+              "outSlope": 1.1245996
+            },
+            {
+              "time": 1.0,
+              "value": 0.77678573,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.20933014,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_jdt_tuowei",
+      "emitters": [
+        {
+          "name": "effect_jdt_tuowei",
+          "texture": "effect/textures/lh_guang",
+          "source": "effect/tscn/effect_jdt_tuowei.tscn",
+          "amount": 1,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.15,
+          "scaleMax": 0.15,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.006651886,
+              "value": 0.008928657,
+              "inSlope": 0.0,
+              "outSlope": 4.0738125
+            },
+            {
+              "time": 0.23946786,
+              "value": 0.74683535,
+              "inSlope": 1.1940103,
+              "outSlope": 1.1940103
+            },
+            {
+              "time": 0.7184035,
+              "value": 0.99999994,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -5.600121,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_jdt_tuowei2",
+      "emitters": [
+        {
+          "name": "effect_jdt_tuowei2",
+          "texture": "effect/textures/lh_lizi",
+          "source": "effect/tscn/effect_jdt_tuowei2.tscn",
+          "amount": 10,
+          "lifetime": 0.9,
+          "lifetimeRandomness": 0.66,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.3,
+          "spread": 180.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 50.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 31.97,
+          "speedMax": 86.6,
+          "scaleMin": 0.2,
+          "scaleMax": 0.6,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 9.402,
+          "dampingMax": 26.71,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 3,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 20.0,
+            "y": 0.2
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 7.294654
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "guang2",
+          "texture": "effect/textures/tx_daoju_005",
+          "source": "effect/tscn/effect_jdt_tuowei2.tscn",
+          "amount": 1,
+          "lifetime": 0.4,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.1,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1.0,
+            "y": 0.5
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.7,
+          "scaleMax": 0.7,
+          "angleMin": -52.3,
+          "angleMax": 64.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.9821429,
+              "inSlope": -0.31321013,
+              "outSlope": -0.31321013
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": 0.16237026,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "quan1",
+          "texture": "effect/textures/effect_guang3",
+          "source": "effect/tscn/effect_jdt_tuowei2.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.2,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.0,
+            "y": 2.0
+          },
+          "transformScale": {
+            "x": 0.8,
+            "y": 0.3
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.8,
+          "scaleMax": 0.8,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.5099778,
+              "value": 0.6160337,
+              "inSlope": 0.56683755,
+              "outSlope": 0.56683755
+            },
+            {
+              "time": 1.0,
+              "value": 0.7088607,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.13277511,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "effect_jinbi_lizi",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/effect_jdt_tuowei2.tscn",
+          "amount": 5,
+          "lifetime": 1.2,
+          "lifetimeRandomness": 1.0,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.3,
+          "spread": 180.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.0,
+            "y": 2.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.1,
+          "scaleMax": 0.3,
+          "angleMin": -107.4,
+          "angleMax": 120.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 9.402,
+          "dampingMax": 26.71,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 3,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 30.0,
+            "y": 4.0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 7.294654
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.4988914,
+              "value": 0.3928572,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_jinbi_lizi",
+      "emitters": [
+        {
+          "name": "effect_jinbi_lizi",
+          "texture": "effect/textures/lh_lizi",
+          "source": "effect/tscn/effect_jinbi_lizi.tscn",
+          "amount": 10,
+          "lifetime": 0.9,
+          "lifetimeRandomness": 0.66,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.3,
+          "spread": 180.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 50.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 31.97,
+          "speedMax": 86.6,
+          "scaleMin": 0.2,
+          "scaleMax": 0.6,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 9.402,
+          "dampingMax": 26.71,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 7.294654
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_mrss_guang",
+      "emitters": [
+        {
+          "name": "effect_mrss_guang",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 15,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.4,
+          "explosiveness": 1.0,
+          "randomness": 0.54,
+          "preprocess": 0.2,
+          "spread": 180.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 256.41,
+          "speedMax": 653.85,
+          "scaleMin": 0.19999999,
+          "scaleMax": 1.0,
+          "angleMin": -144.7,
+          "angleMax": 93.20001,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 78.846,
+          "dampingMax": 100.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 7.294654
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 4.345991,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1.0,
+              "value": 7.2995777,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_lizi",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 20,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 0.3,
+          "explosiveness": 1.0,
+          "randomness": 1.0,
+          "preprocess": 0.3,
+          "spread": 180.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 100.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": -22.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 220.0,
+          "speedMax": 546.0,
+          "scaleMin": 0.4,
+          "scaleMax": 1.2,
+          "angleMin": 0.0,
+          "angleMax": 0.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 63.034,
+          "dampingMax": 100.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 7.294654
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 4.0506325,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1.0,
+              "value": 8.6075945,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        },
+        {
+          "name": "guang1",
+          "texture": "effect/textures/effect_guang3",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 1,
+          "lifetime": 0.7,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": -22.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.1999999,
+          "scaleMax": 1.1999999,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 263.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.16826922,
+              "inSlope": 0.0,
+              "outSlope": 2.5276709
+            },
+            {
+              "time": 0.25187033,
+              "value": 0.6009615,
+              "inSlope": 0.81564337,
+              "outSlope": 0.81564337
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0035885167,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 0.2284689,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "quan1",
+          "texture": "effect/textures/effect_quan",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 1,
+          "lifetime": 0.8,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0.0,
+            "y": -22.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 2.3,
+          "scaleMax": 2.3,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 263.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 0.4862745
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.16826922,
+              "inSlope": 0.0,
+              "outSlope": 2.5276709
+            },
+            {
+              "time": 0.25187033,
+              "value": 0.6009615,
+              "inSlope": 0.81564337,
+              "outSlope": 0.81564337
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "guang2",
+          "texture": "effect/textures/effect_guang2",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 1,
+          "lifetime": 0.3,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 4.0,
+          "scaleMax": 4.0,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 263.6,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.6877637,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1.0,
+              "value": 0.1392405,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.69803923
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.06666667
+              }
+            }
+          ]
+        },
+        {
+          "name": "xx",
+          "texture": "effect/textures/effect_xx2",
+          "source": "effect/tscn/effect_mrss_guang.tscn",
+          "amount": 4,
+          "lifetime": 1.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.34,
+          "preprocess": 0.5,
+          "spread": 0.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.19999999,
+          "scaleMax": 1.0,
+          "angleMin": -144.7,
+          "angleMax": 93.20001,
+          "angularMin": -1.6093254e-05,
+          "angularMax": -1.6093254e-05,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 2,
+          "emissionRadius": 123.27,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 1,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.13216957,
+              "value": 0.009615421,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.27680796,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.42643392,
+              "value": 0.4134615,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.63591015,
+              "value": 0.80357146,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 0.77306724,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_mrss_guang_2",
+      "emitters": [
+        {
+          "name": "lizi",
+          "texture": "effect/textures/effect_lizi",
+          "source": "effect/tscn/effect_mrss_guang_2.tscn",
+          "amount": 6,
+          "lifetime": 1.88,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 1.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.0,
+            "y": -10.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.29999998,
+          "scaleMax": 0.79999995,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 90.000015,
+          "angularMin": -1.6093254e-05,
+          "angularMax": 64.289986,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 40.73,
+          "radialMax": 40.73,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": false,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            },
+            {
+              "time": 0.49641147,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "xx",
+          "texture": "effect/textures/effect_xx1",
+          "source": "effect/tscn/effect_mrss_guang_2.tscn",
+          "amount": 6,
+          "lifetime": 1.88,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 1.0,
+          "preprocess": 0.0,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": -2.0,
+            "y": -10.0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 0.29999998,
+          "scaleMax": 0.79999995,
+          "angleMin": 1.0728835e-05,
+          "angleMax": 90.000015,
+          "angularMin": -1.6093254e-05,
+          "angularMax": 64.289986,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 33.76,
+          "radialMax": 33.76,
+          "emissionShape": 6,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": false,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "ramp": [
+            {
+              "time": 0.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            },
+            {
+              "time": 0.49641147,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect_pifu_yanliao",
+      "emitters": [
+        {
+          "name": "effect_pifu_yanliao",
+          "texture": "effect/textures/shimmer_landing_glow_01",
+          "source": "effect/tscn/effect_pifu_yanliao.tscn",
+          "amount": 1,
+          "lifetime": 0.5,
+          "lifetimeRandomness": 0.0,
+          "explosiveness": 0.0,
+          "randomness": 0.0,
+          "preprocess": 0.1,
+          "spread": 45.0,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 0.0,
+          "speedMax": 0.0,
+          "scaleMin": 1.4,
+          "scaleMax": 1.4,
+          "angleMin": -360.0,
+          "angleMax": 360.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.0,
+          "dampingMax": 0.0,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 1.813428
+            },
+            {
+              "time": 0.5099778,
+              "value": 0.6160337,
+              "inSlope": 0.56683755,
+              "outSlope": 0.56683755
+            },
+            {
+              "time": 1.0,
+              "value": 0.7088607,
+              "inSlope": 0.1785085,
+              "outSlope": 0.0
+            }
+          ],
+          "ramp": [
+            {
+              "time": 0.541866,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              }
+            },
+            {
+              "time": 1.0,
+              "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "name": "lizi",
+          "texture": "effect/textures/shimmer_landing_glow_02",
+          "source": "effect/tscn/effect_pifu_yanliao.tscn",
+          "amount": 15,
+          "lifetime": 1.0,
+          "lifetimeRandomness": 1.0,
+          "explosiveness": 1.0,
+          "randomness": 0.0,
+          "preprocess": 0.5,
+          "spread": 180.0,
+          "direction": {
+            "x": 0.0,
+            "y": -1.0
+          },
+          "gravity": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "transformScale": {
+            "x": 1,
+            "y": 1
+          },
+          "speedMin": 50.0,
+          "speedMax": 80.0,
+          "scaleMin": 0.2,
+          "scaleMax": 0.4,
+          "angleMin": -360.0,
+          "angleMax": 360.0,
+          "angularMin": 0.0,
+          "angularMax": 0.0,
+          "dampingMin": 0.5,
+          "dampingMax": 1.5,
+          "radialMin": 0.0,
+          "radialMax": 0.0,
+          "emissionShape": 0,
+          "emissionRadius": 1.0,
+          "emissionExtent": {
+            "x": 0,
+            "y": 0
+          },
+          "animSpeedMin": 0.0,
+          "animSpeedMax": 0.0,
+          "animOffsetMin": 0.0,
+          "animOffsetMax": 0.0,
+          "oneShot": true,
+          "columns": 1,
+          "rows": 1,
+          "animLoop": false,
+          "blendMode": 0,
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "scaleCurve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0
+            },
+            {
+              "time": 1e-05,
+              "value": 0.0,
+              "inSlope": 4.7992682,
+              "outSlope": 4.7992682
+            },
+            {
+              "time": 0.23940149,
+              "value": 0.86607146,
+              "inSlope": 1.0617334,
+              "outSlope": 1.0617334
+            },
+            {
+              "time": 0.70573556,
+              "value": 1.0,
+              "inSlope": -0.67736465,
+              "outSlope": -0.67736465
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "inSlope": -4.654461,
+              "outSlope": 0.0
+            }
+          ],
+          "dampingCurve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 64.87345
+            },
+            {
+              "time": 1.0,
+              "value": 27.426163,
+              "inSlope": 37.37944,
+              "outSlope": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

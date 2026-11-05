@@ -1,0 +1,348 @@
+{
+	"balanceFits": [
+		{
+			"fits": true,
+			"text": "8K",
+			"width": 41.0
+		},
+		{
+			"fits": true,
+			"text": "8.8K",
+			"width": 70.0
+		},
+		{
+			"fits": true,
+			"text": "18K",
+			"width": 52.0
+		},
+		{
+			"fits": true,
+			"text": "18.8K",
+			"width": 81.0
+		},
+		{
+			"fits": true,
+			"text": "88K",
+			"width": 60.0
+		},
+		{
+			"fits": false,
+			"text": "88.8K",
+			"width": 89.0
+		},
+		{
+			"fits": true,
+			"text": "888K",
+			"width": 79.0
+		},
+		{
+			"fits": false,
+			"text": "888.8K",
+			"width": 109.0
+		},
+		{
+			"fits": true,
+			"text": "8M",
+			"width": 44.0
+		},
+		{
+			"fits": true,
+			"text": "8.8M",
+			"width": 73.0
+		},
+		{
+			"fits": true,
+			"text": "18M",
+			"width": 55.0
+		},
+		{
+			"fits": true,
+			"text": "18.8M",
+			"width": 85.0
+		},
+		{
+			"fits": true,
+			"text": "88M",
+			"width": 63.0
+		},
+		{
+			"fits": false,
+			"text": "88.8M",
+			"width": 93.0
+		},
+		{
+			"fits": true,
+			"text": "888M",
+			"width": 82.0
+		},
+		{
+			"fits": false,
+			"text": "888.8M",
+			"width": 112.0
+		},
+		{
+			"fits": true,
+			"text": "8B",
+			"width": 40.0
+		},
+		{
+			"fits": true,
+			"text": "8.8B",
+			"width": 69.0
+		},
+		{
+			"fits": true,
+			"text": "18B",
+			"width": 51.0
+		},
+		{
+			"fits": true,
+			"text": "18.8B",
+			"width": 80.0
+		},
+		{
+			"fits": true,
+			"text": "88B",
+			"width": 59.0
+		},
+		{
+			"fits": false,
+			"text": "88.8B",
+			"width": 89.0
+		},
+		{
+			"fits": true,
+			"text": "888B",
+			"width": 78.0
+		},
+		{
+			"fits": false,
+			"text": "888.8B",
+			"width": 108.0
+		},
+		{
+			"fits": true,
+			"text": "8T",
+			"width": 37.0
+		},
+		{
+			"fits": true,
+			"text": "8.8T",
+			"width": 67.0
+		},
+		{
+			"fits": true,
+			"text": "18T",
+			"width": 48.0
+		},
+		{
+			"fits": true,
+			"text": "18.8T",
+			"width": 78.0
+		},
+		{
+			"fits": true,
+			"text": "88T",
+			"width": 57.0
+		},
+		{
+			"fits": false,
+			"text": "88.8T",
+			"width": 86.0
+		},
+		{
+			"fits": true,
+			"text": "888T",
+			"width": 76.0
+		},
+		{
+			"fits": false,
+			"text": "888.8T",
+			"width": 105.0
+		},
+		{
+			"fits": true,
+			"text": "8Qa",
+			"width": 59.0
+		},
+		{
+			"fits": false,
+			"text": "8.8Qa",
+			"width": 89.0
+		},
+		{
+			"fits": true,
+			"text": "18Qa",
+			"width": 70.0
+		},
+		{
+			"fits": false,
+			"text": "18.8Qa",
+			"width": 100.0
+		},
+		{
+			"fits": true,
+			"text": "88Qa",
+			"width": 79.0
+		},
+		{
+			"fits": false,
+			"text": "88.8Qa",
+			"width": 108.0
+		},
+		{
+			"fits": false,
+			"text": "888Qa",
+			"width": 98.0
+		},
+		{
+			"fits": false,
+			"text": "888.8Qa",
+			"width": 127.0
+		},
+		{
+			"fits": true,
+			"text": "8Qi",
+			"width": 52.0
+		},
+		{
+			"fits": true,
+			"text": "8.8Qi",
+			"width": 81.0
+		},
+		{
+			"fits": true,
+			"text": "18Qi",
+			"width": 63.0
+		},
+		{
+			"fits": false,
+			"text": "18.8Qi",
+			"width": 92.0
+		},
+		{
+			"fits": true,
+			"text": "88Qi",
+			"width": 71.0
+		},
+		{
+			"fits": false,
+			"text": "88.8Qi",
+			"width": 101.0
+		},
+		{
+			"fits": false,
+			"text": "888Qi",
+			"width": 90.0
+		},
+		{
+			"fits": false,
+			"text": "888.8Qi",
+			"width": 120.0
+		}
+	],
+	"effects": [
+		{
+			"emitters": [
+				{
+					"alignY": false,
+					"amount": 10,
+					"angleMax": 0.0,
+					"angleMin": 0.0,
+					"angularMax": 0.0,
+					"angularMin": 0.0,
+					"animLoop": false,
+					"animOffsetMax": 0.0,
+					"animOffsetMin": 0.0,
+					"animSpeedMax": 0.0,
+					"animSpeedMin": 0.0,
+					"blendMode": 0,
+					"color": {
+						"a": 1.0,
+						"b": 1.0,
+						"g": 1.0,
+						"r": 1.0
+					},
+					"columns": 1,
+					"dampingCurve": [],
+					"dampingMax": 26.7099990844727,
+					"dampingMin": 9.40200042724609,
+					"direction": {
+						"x": 1.0,
+						"y": 0.0
+					},
+					"drawOrder": 1,
+					"emissionExtent": {
+						"x": 1.0,
+						"y": 1.0
+					},
+					"emissionRadius": 1.0,
+					"emissionShape": 0,
+					"explosiveness": 1.0,
+					"fixedFps": 30,
+					"fractionalDelta": true,
+					"gravity": {
+						"x": 0.0,
+						"y": 50.0
+					},
+					"lifetime": 0.9,
+					"lifetimeRandomness": 0.66,
+					"localCoords": true,
+					"name": ".",
+					"oneShot": true,
+					"position": {
+						"x": 0.0,
+						"y": 0.0
+					},
+					"preprocess": 0.3,
+					"radialMax": 0.0,
+					"radialMin": 0.0,
+					"ramp": [],
+					"randomness": 1.0,
+					"rows": 1,
+					"scaleCurve": [
+						{
+							"inSlope": 0.0,
+							"outSlope": 7.29465389251709,
+							"time": 0.0,
+							"value": 0.0
+						},
+						{
+							"inSlope": 1.0617333650589,
+							"outSlope": 1.0617333650589,
+							"time": 0.239401489496231,
+							"value": 0.866071462631226
+						},
+						{
+							"inSlope": -0.677364647388458,
+							"outSlope": -0.677364647388458,
+							"time": 0.705735564231873,
+							"value": 1.0
+						},
+						{
+							"inSlope": -4.65446090698242,
+							"outSlope": 0.0,
+							"time": 1.0,
+							"value": 0.0
+						}
+					],
+					"scaleMax": 0.600000023841858,
+					"scaleMin": 0.200000002980232,
+					"source": "effect/tscn/effect_jinbi_lizi.tscn",
+					"speedCurve": [],
+					"speedMax": 86.5999984741211,
+					"speedMin": 31.9699993133545,
+					"speedScale": 1.0,
+					"spread": 180.0,
+					"texture": "effect/textures/lh_lizi",
+					"transformScale": {
+						"x": 1.0,
+						"y": 1.0
+					}
+				}
+			],
+			"id": "effect_jinbi_lizi"
+		}
+	],
+	"source": "1.4101 effect_jinbi_lizi PackedScene including native defaults; coin_balance_format XQFont-3.ttf at32"
+}

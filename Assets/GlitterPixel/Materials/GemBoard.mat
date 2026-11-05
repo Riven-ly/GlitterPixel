@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GemBoard
+  m_Shader: {fileID: 4800000, guid: d7edb9560c2c7004c8a80ed728999377, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - digit_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - fill_progress_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - group_complete_splash_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - main_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - palette_gem_bg_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - palette_gem_highlight_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - pixel_data_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - splash_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - alpha_multiplier: 1
+    - board_color_planes: 1
+    - digit_scale: 0.8
+    - flashing_intensity: 0
+    - group_splash_columns: 6
+    - group_splash_rows: 5
+    - group_splash_scale: 1
+    - hint_pulse_on: 0
+    - max_scale: 8.583
+    - scale: 1
+    - settle_pending: 0
+    - splash_columns: 5
+    - splash_rows: 5
+    - splash_scale: 1
+    - using_property_on: 0
+    m_Colors:
+    - board_size: {r: 88, g: 88, b: 0, a: 0}
+    - board_viewport_uv_rect: {r: 0, g: 0, b: 1, a: 1}
+    - border_color: {r: 0.14901961, g: 0.14901961, b: 0.14901961, a: 1}
+    - dynamic_color: {r: 1, g: 1, b: 1, a: 1}
+    - flashing_color: {r: 1, g: 1, b: 1, a: 1}
+    - flashing_pixel: {r: -1, g: -1, b: 0, a: 0}
+  m_BuildTextureStacks: []

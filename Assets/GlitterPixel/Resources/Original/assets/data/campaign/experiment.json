@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "experiment_id": "campaign_order_v1",
+  "parameter_key": "ab_level_group",
+  "default_group": 0,
+  "active_groups": [0, 1, 2],
+  "catalogs": {
+	"0": "levelA.json",
+	"1": "levelB.json",
+	"2": "levelC.json"
+  }
+}

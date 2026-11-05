@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShimmerBoard
+  m_Shader: {fileID: 4800000, guid: 32c5c5b26c2e0b54a8654c17a44176a5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - digit_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - main_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - pixel_data_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - shimmer_noise_distance:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - shimmer_star_states:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - shimmer_star_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - alpha_multiplier: 1
+    - board_color_planes: 1
+    - digit_scale: 0.8
+    - flashing_intensity: 0
+    - hint_pulse_on: 0
+    - max_scale: 8.583
+    - scale: 1
+    - settle_pending: 0
+    - shimmer_group_index: -1
+    - shimmer_group_strength: 0
+    - shimmer_noise_count: 20
+    - shimmer_noise_strength: 1
+    - shimmer_radius_max: 0.025
+    - shimmer_radius_min: 0.014
+    - shimmer_star_states_enabled: 0
+    - shimmer_time: 0
+    - shimmer_wave: -1
+    - shimmer_wave_tail: 0
+    - using_property_on: 0
+    m_Colors:
+    - board_size: {r: 88, g: 88, b: 0, a: 0}
+    - board_viewport_uv_rect: {r: 0, g: 0, b: 1, a: 1}
+    - border_color: {r: 0.14901961, g: 0.14901961, b: 0.14901961, a: 1}
+    - dynamic_color: {r: 1, g: 1, b: 1, a: 1}
+    - flashing_color: {r: 1, g: 1, b: 1, a: 1}
+    - flashing_pixel: {r: -1, g: -1, b: 0, a: 0}
+  m_BuildTextureStacks: []
