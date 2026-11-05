@@ -11,7 +11,16 @@ namespace GlitterPixel
         public bool BlocksGameplayInput = true;
         static readonly HashSet<GlitterUIPanel> visible = new HashSet<GlitterUIPanel>();
         internal static event Action<GlitterUIPanel> Opening;
+        public static event Action BlockingOverlaysChanged;
+        static bool lastBlockingOverlay;
         bool closing;
+
+        static void NotifyBlockingOverlays()
+        {
+            bool blocked=AnyBlockingOverlay;
+            if(blocked==lastBlockingOverlay)return;
+            lastBlockingOverlay=blocked;BlockingOverlaysChanged?.Invoke();
+        }
 
         public static bool AnyBlockingOverlay
         {
@@ -28,6 +37,7 @@ namespace GlitterPixel
         {
             Opening?.Invoke(this);
             base.Open(data, onClosed);
+            NotifyBlockingOverlays();
         }
 
         public override void Hide()
@@ -35,11 +45,12 @@ namespace GlitterPixel
             if (!gameObject.activeSelf || closing) return;
             closing = true;
             base.Hide();
+            NotifyBlockingOverlays();
         }
 
-        protected virtual void OnEnable() { isOpen = true; closing = false; visible.Add(this); }
-        protected virtual void OnDisable() { isOpen = false; closing = false; visible.Remove(this); }
-        protected virtual void OnDestroy() { isOpen = false; closing = false; visible.Remove(this); }
+        protected virtual void OnEnable() { isOpen = true; closing = false; visible.Add(this); NotifyBlockingOverlays(); }
+        protected virtual void OnDisable() { isOpen = false; closing = false; visible.Remove(this); NotifyBlockingOverlays(); }
+        protected virtual void OnDestroy() { isOpen = false; closing = false; visible.Remove(this); NotifyBlockingOverlays(); }
     }
 
     public static class GlitterUIVisibility

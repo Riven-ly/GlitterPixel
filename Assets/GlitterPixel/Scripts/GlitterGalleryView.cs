@@ -5,8 +5,6 @@ using UnityEngine.UI;
 
 namespace GlitterPixel
 {
-    // Publish input-state values before the independent scroll component reads raw input (-60).
-    [DefaultExecutionOrder(-70)]
     public sealed partial class GlitterGalleryView : MonoBehaviour
     {
         public Transform root;
@@ -26,8 +24,6 @@ namespace GlitterPixel
         public event Action PreviewsChanged;
         public event Action BackRequested,Hidden;
         public event Action<IReadOnlyList<GlitterGalleryPreviewLoader.Item>> VisibleItemsRequested;
-        Vector2 lastSize;
-        float lastSafeTop;
         bool focusPending;
         bool previewsPending;
         bool externalBlocked;
@@ -44,16 +40,15 @@ namespace GlitterPixel
         {
             if(localConnected)return;
             foreach(var card in cards)card.Activated+=OpenArtwork;
-            scroll.OffsetChanged+=OffsetChanged;localConnected=true;
+            scroll.OffsetChanged+=OffsetChanged;GlitterUIPanel.BlockingOverlaysChanged+=PublishInput;localConnected=true;
         }
         void DisconnectLocal()
         {
             if(!localConnected)return;
             foreach(var card in cards)if(card)card.Activated-=OpenArtwork;
-            if(scroll)scroll.OffsetChanged-=OffsetChanged;localConnected=false;
+            if(scroll)scroll.OffsetChanged-=OffsetChanged;GlitterUIPanel.BlockingOverlaysChanged-=PublishInput;localConnected=false;
         }
         void PublishInput(){if(scroll){scroll.Ready=Ready;scroll.InputBlocked=InputBlocked;}}
-        void Update()=>PublishInput();
 
         public void Show(GlitterGallerySnapshot data)
         {
@@ -67,15 +62,14 @@ namespace GlitterPixel
             }
             PublishInput();scroll.ResetMotion();Layout();focusPending=true;SchedulePreviews();
         }
-        void LateUpdate()
+        void FlushPresentation()
         {
-            if(!Ready)return;
-            PublishInput();
-            var size=((RectTransform)transform).rect.size;float safe=SafeTop();
-            if(size!=lastSize||safe!=lastSafeTop)Layout();
+            Canvas.willRenderCanvases-=FlushPresentation;
+            if(!Ready||!isActiveAndEnabled){focusPending=previewsPending=false;return;}
             if(focusPending){focusPending=false;FocusLatest();}
-            if(previewsPending){previewsPending=false;RefreshPreviews();}
+            previewsPending=false;RefreshPreviews();
         }
+        void OnRectTransformDimensionsChange(){if(Ready)Layout();}
         float SafeTop()=>GlitterArtworkCoordinates.Point((RectTransform)transform,new Vector2(Screen.safeArea.xMin,Screen.safeArea.yMax)).y;
         static void Place(RectTransform rect,float x,float y,float w,float h)
         {GlitterUILayout.SetRect(rect,new Rect(x,y,w,h));}
@@ -92,7 +86,7 @@ namespace GlitterPixel
             float backAnchorX=Mathf.LerpUnclamped(backButton.anchorMin.x,backButton.anchorMax.x,backButton.pivot.x);
             Place(titleBase,(size.x-558*u)*.5f,safe+40.5f*u,558*u,91.5f*u);Place(backButton,(size.x-1080*u)*backAnchorX+39*u,safe+37.5f*u,96*u,96*u);
             float y=safe+226.5f*u;Place(viewport,0,y,size.x,Mathf.Max(1,size.y-y));
-            LayoutCards(size.x);scroll.SetRange(ContentHeight,viewport.rect.height);lastSize=size;lastSafeTop=safe;
+            LayoutCards(size.x);scroll.SetRange(ContentHeight,viewport.rect.height);
         }
         public void LayoutCards(float width)
         {
@@ -112,7 +106,8 @@ namespace GlitterPixel
         }
         public void OffsetChanged(float value)
         {PreviewsChanged?.Invoke();SchedulePreviews();}
-        public void SchedulePreviews(){if(Ready)previewsPending=true;}
+        public void SchedulePreviews()
+        {if(!Ready||previewsPending)return;previewsPending=true;Canvas.willRenderCanvases+=FlushPresentation;}
         void RefreshPreviews()
         {
             var visible=new List<GlitterGalleryPreviewLoader.Item>();var near=new List<GlitterGalleryPreviewLoader.Item>();
@@ -134,11 +129,11 @@ namespace GlitterPixel
             DetailRequested?.Invoke(index);
         }
         public void ReturnHome()
-        {if(InputBlocked)return;Transitioning=true;scroll.ResetMotion();BackRequested?.Invoke();}
+        {if(InputBlocked)return;Transitioning=true;PublishInput();scroll.ResetMotion();BackRequested?.Invoke();}
         public void SystemBack()=>ReturnHome();
         void OnDisable()
         {
-            bool wasReady=Ready;Ready=false;PublishInput();DisconnectLocal();focusPending=previewsPending=false;if(scroll!=null)scroll.ResetMotion();StopAllCoroutines();
+            bool wasReady=Ready;Ready=false;PublishInput();DisconnectLocal();Canvas.willRenderCanvases-=FlushPresentation;focusPending=previewsPending=false;if(scroll!=null)scroll.ResetMotion();StopAllCoroutines();
             if(cards!=null)foreach(var card in cards)if(card!=null&&card.artwork!=null)card.artwork.texture=null;
             if(wasReady)Hidden?.Invoke();
         }

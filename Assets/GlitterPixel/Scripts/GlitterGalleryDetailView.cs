@@ -65,10 +65,10 @@ namespace GlitterPixel
         {shadeOpacity.alpha=(float)Quad(Math.Min(OpenAge/.18,1));effectOpacity.alpha=(float)Quad(Math.Min(OpenAge/.28,1));panel.localScale=Vector3.one*(float)(.88+.12*Back(Math.Min(OpenAge/.28,1)));}
         void Update()
         {
-            if(!Showing)return;double delta=Time.unscaledDeltaTime;OpenAge+=delta;ApplyAnimation();
+            if(!Showing)return;double delta=Time.unscaledDeltaTime;bool opening=OpenAge<.28;OpenAge+=delta;if(opening)ApplyAnimation();
             if(FeedbackAge>=0){FeedbackAge+=delta;if(FeedbackAge>=2.2){FeedbackAge=-1;feedback.gameObject.SetActive(false);}else feedbackOpacity.alpha=FeedbackAge<2?1:1-(float)((FeedbackAge-2)/.2);}
-            Layout();
         }
+        void OnRectTransformDimensionsChange(){if(Showing)Layout();}
         void Place(RectTransform rect,Rect box)
         {
             var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920),left=(size.x-1080*u)*.5f,extra=(size.y-1920*u)*.5f;

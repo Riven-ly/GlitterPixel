@@ -21,7 +21,6 @@ namespace GlitterPixel
         public RectTransform message,reward;
         public Text messageText,amountText,nextText,bonusText;
         public CanvasGroup messageOpacity,rewardOpacity,nextOpacity,bonusOpacity;
-        public RectTransform coinHeader;
         public Image rewardIcon,rewardGlow;
         public UnityEvent shareRequested=new UnityEvent();
         public event Action InitialReplayRequested;
@@ -71,23 +70,23 @@ namespace GlitterPixel
         public void BeginCoinCollection(int amount){HasReward=false;amountText.text="x"+amount;rewardIcon.gameObject.SetActive(false);rewardGlow.gameObject.SetActive(false);Stage="coins";RefreshButtons();}
         void OnDisable()=>Hide();
         IEnumerator InitialReplay(){yield return new WaitForSecondsRealtime(.22f);InitialReplayRequested?.Invoke();}
-        IEnumerator Animate(float seconds,Action<float> apply)
+        IEnumerator Animate(float seconds,Action<float> apply,bool layout=false)
         {
-            double at=Now;while(true){float t=Mathf.Clamp01((float)((Now-at)/seconds));apply(t);if(t>=1)break;yield return null;}apply(1);
+            double at=Now;while(true){float t=Mathf.Clamp01((float)((Now-at)/seconds));apply(t);if(layout)Layout();if(t>=1)break;yield return null;}apply(1);if(layout)Layout();
         }
         IEnumerator UtilityEnter()
-        {yield return Animate(.22f,t=>{float e=OutQuad(t);utilityOffset=15*(1-e);foreach(var opacity in utilityOpacity)opacity.alpha=e;});}
+        {yield return Animate(.22f,t=>{float e=OutQuad(t);utilityOffset=15*(1-e);foreach(var opacity in utilityOpacity)opacity.alpha=e;},true);}
         IEnumerator Reveal()
         {
             yield return null;Stage="audio-cue";if(revealCueDelay>0)yield return new WaitForSecondsRealtime(revealCueDelay);
             CardsBeganAt=Elapsed;for(int i=0;i<3;i++)yield return RevealCard(i);
-            Stage="message-buttons";StartCoroutine(RevealMessage());if(HasReward){reward.gameObject.SetActive(true);StartCoroutine(Animate(.26f,t=>rewardScale=Mathf.LerpUnclamped(.86f,1,BackOut(t))));}
-            if(HasBonus)StartCoroutine(RevealBonus());yield return Animate(.28f,t=>{nextOffset=42*(1-BackOut(t));nextScale=Mathf.LerpUnclamped(.9f,1,BackOut(t));nextOpacity.alpha=BackOut(Mathf.Clamp01(t*.28f/.17f));});Ready=true;Stage="ready";RefreshButtons();
+            Stage="message-buttons";StartCoroutine(RevealMessage());if(HasReward){reward.gameObject.SetActive(true);StartCoroutine(Animate(.26f,t=>rewardScale=Mathf.LerpUnclamped(.86f,1,BackOut(t)),true));}
+            if(HasBonus)StartCoroutine(RevealBonus());yield return Animate(.28f,t=>{nextOffset=42*(1-BackOut(t));nextScale=Mathf.LerpUnclamped(.9f,1,BackOut(t));nextOpacity.alpha=BackOut(Mathf.Clamp01(t*.28f/.17f));},true);Ready=true;Stage="ready";RefreshButtons();
         }
         IEnumerator RevealCard(int index)
         {
             Stage="card"+index+"-enter";SoundRequested?.Invoke("assets/audio/sfx/result_stat_reveal_0"+(index+1),.7f);
-            yield return Animate(.22f,t=>{float e=BackOut(t);CardOffsets[index]=30*(1-e);CardScales[index]=Mathf.LerpUnclamped(.85f,1,e);cardOpacity[index].alpha=BackOut(Mathf.Clamp01(t*.22f/.15f));});
+            yield return Animate(.22f,t=>{float e=BackOut(t);CardOffsets[index]=30*(1-e);CardScales[index]=Mathf.LerpUnclamped(.85f,1,e);cardOpacity[index].alpha=BackOut(Mathf.Clamp01(t*.22f/.15f));},true);
             Stage="card"+index+"-value";
             if(index==0)yield return Animate(.4f,t=>{int value=Mathf.Clamp(Mathf.FloorToInt(summary.ElapsedSeconds*OutQuad(t)+.5f),0,summary.ElapsedSeconds);values[0].text=(value/60).ToString("00")+":"+(value%60).ToString("00");});
             else if(index==1)yield return Animate(.34f,t=>values[1].text=Mathf.Clamp(Mathf.FloorToInt(summary.MaxCombo*OutQuad(t)+.5f),0,summary.MaxCombo).ToString());
@@ -100,13 +99,13 @@ namespace GlitterPixel
             if(badges[index].gameObject.activeSelf)StartCoroutine(RevealBadge(index));Stage="card"+index+"-hold";yield return new WaitForSecondsRealtime(.08f);
         }
         IEnumerator RevealBadge(int index)
-        {yield return null;yield return Animate(.28f,t=>{float e=BackOut(t);badgeScales[index]=ControlScale(e);badgeRotations[index]=-14*(1-e);badgeOpacity[index].alpha=BackOut(Mathf.Clamp01(t*.28f/.12f));});}
+        {yield return null;yield return Animate(.28f,t=>{float e=BackOut(t);badgeScales[index]=ControlScale(e);badgeRotations[index]=-14*(1-e);badgeOpacity[index].alpha=BackOut(Mathf.Clamp01(t*.28f/.12f));},true);}
         IEnumerator RevealMessage()
-        {yield return Animate(.24f,t=>{messageOffset=18*(1-OutQuad(t));messageOpacity.alpha=OutQuad(Mathf.Clamp01(t*.24f/.2f));});}
+        {yield return Animate(.24f,t=>{messageOffset=18*(1-OutQuad(t));messageOpacity.alpha=OutQuad(Mathf.Clamp01(t*.24f/.2f));},true);}
         IEnumerator RevealBonus()
-        {yield return Animate(.28f,t=>{bonusOffset=42*(1-BackOut(t));bonusScale=Mathf.LerpUnclamped(.9f,1,BackOut(t));bonusOpacity.alpha=BackOut(Mathf.Clamp01(t*.28f/.17f));});}
+        {yield return Animate(.28f,t=>{bonusOffset=42*(1-BackOut(t));bonusScale=Mathf.LerpUnclamped(.9f,1,BackOut(t));bonusOpacity.alpha=BackOut(Mathf.Clamp01(t*.28f/.17f));},true);}
         internal void RefreshButtons(){next.interactable=Ready&&!interactionBlocked&&!collecting&&!continuing;bonus.interactable=Ready&&HasBonus&&HasReward&&!interactionBlocked&&!collecting&&!continuing;}
-        void Update(){if(!Showing)return;Layout();RefreshButtons();}
+        void OnRectTransformDimensionsChange(){if(Showing)Layout();}
         void Place(RectTransform rect,Rect box,float offset=0)
         {
             var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
@@ -124,8 +123,6 @@ namespace GlitterPixel
             Place(message,new Rect(81,1287,918,150),messageOffset);Place(reward,new Rect(450,1410,180,180));reward.localScale=Vector3.one*rewardScale;
             Place((RectTransform)next.transform,HasBonus?new Rect(99,1614,420,177):new Rect(255,1620,570,177),nextOffset);next.transform.localScale=Vector3.one*nextScale;Place((RectTransform)bonus.transform,new Rect(564,1614,420,177),bonusOffset);bonus.transform.localScale=Vector3.one*bonusScale;
             GlitterUILayout.SetSize(nextText.rectTransform,new Vector2(((RectTransform)next.transform).rect.width,((RectTransform)next.transform).rect.height*104/118));
-            var root=(RectTransform)transform;var size=root.rect.size;Rect safe=Screen.safeArea;Vector2 top=GlitterPanelGeometry.Point(root,new Vector2(safe.xMin,safe.yMax)),bottom=GlitterPanelGeometry.Point(root,new Vector2(safe.xMax,safe.yMin));float unit=Mathf.Min(size.x/1080,size.y/1920);
-            GlitterUILayout.SetRect(coinHeader,new Rect(bottom.x-258*unit,top.y+45*unit,240*unit,69*unit));
         }
     }
 }

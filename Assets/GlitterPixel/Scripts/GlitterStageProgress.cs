@@ -74,6 +74,7 @@ namespace GlitterPixel
         {
             if(!gameObject.activeInHierarchy)return false;var rect=(RectTransform)transform;GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rect,point,out Vector2 local);float u=Unit;return new Rect(rect.rect.xMin+3*u,rect.rect.yMax-141*u,Mathf.Max(rect.rect.width-6*u,1),126*u).Contains(local);
         }
+        void OnRectTransformDimensionsChange()=>Render();
         static void RectAt(RectTransform rect,Vector2 position,Vector2 size)
         {GlitterUILayout.SetRect(rect,new Rect(position,size));}
         public void Render()

@@ -1,0 +1,17 @@
+{
+    "passed": true,
+    "tutorialEntry": true,
+    "pendingEntry": true,
+    "transitionHudHidden": true,
+    "completionHudHidden": true,
+    "profileRestored": true,
+    "stage": 99,
+    "caseIndex": 3,
+    "completedCases": 3,
+    "walletBefore": 290,
+    "hintsBefore": 3,
+    "bombsBefore": 2,
+    "magicBefore": 2,
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\e8deb8d65622413086b94edacc81641e\\player.json",
+    "error": ""
+}

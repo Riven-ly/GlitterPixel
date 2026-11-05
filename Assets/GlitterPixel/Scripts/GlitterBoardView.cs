@@ -49,7 +49,6 @@ namespace GlitterPixel
         float groupStarted = -100, sweepStarted = -100, sweepDuration;
         int waveMin,waveSpan;
         int groupIndex = -1;
-        bool dirty = true;
         float fromZoom, toZoom, moveStarted, moveDuration;
         Vector2 fromPan, toPan;
         bool hintEase, logZoom,linearMove;
@@ -70,7 +69,7 @@ namespace GlitterPixel
             for(int i=0;i<progressBytes.Length;i++)progressBytes[i]=new Color32(255,0,0,255);
             progress.SetPixels32(progressBytes);progress.Apply(false);
             image.uvRect = new Rect(0,1,1,-1); image.texture = colors;
-            ChangeSkin(skin);RefreshData(); ApplyTransform();
+            ChangeSkin(skin);ApplyTransform();
         }
         Texture2D NewTexture(int w,int h,string label) => new Texture2D(w,h,TextureFormat.RGBA32,false,true)
             { name=label,filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Clamp };
@@ -107,14 +106,14 @@ namespace GlitterPixel
                 surface=new GlitterShimmerSurface(State,stars,DisplayMaterial);
             }
             cellEffects.Clear();groupEffects.Clear();groupIndex=-1;sweepStarted=-100;sweepActive=false;
-            for(int i=0;i<progressBytes.Length;i++)progressBytes[i]=new Color32(255,0,0,255);progress.SetPixels32(progressBytes);progress.Apply(false);dirty=true;ClearHint();
+            for(int i=0;i<progressBytes.Length;i++)progressBytes[i]=new Color32(255,0,0,255);progress.SetPixels32(progressBytes);progress.Apply(false);ClearHint();RefreshData();
         }
         void SetTexture(string key,string path)
         {
             var tex=GlitterAssets.Texture(path);
             if(tex==null)Debug.LogError("Missing original texture: "+path);else DisplayMaterial.SetTexture(key,tex);
         }
-        public void MarkDirty() => dirty=true;
+        public void MarkDirty() => RefreshData();
         int TextureIndex(int i) => (State.Board.Height-1-i/State.Board.Width)*State.Board.Width+i%State.Board.Width;
         public void RefreshData()
         {
@@ -129,13 +128,13 @@ namespace GlitterPixel
                 byte mode=State.Arrived[i]?(byte)0:State.Committed[i]?(byte)192:Highlight&&g==Selected&&!ToolArmed?(byte)255:(byte)128;
                 dataBytes[(h-1-y)*w+x]=g<0?new Color32():new Color32((byte)g,mode,0,255);
             }
-            colors.SetPixels32(colorBytes);colors.Apply(false);data.SetPixels32(dataBytes);data.Apply(false);dirty=false;
+            colors.SetPixels32(colorBytes);colors.Apply(false);data.SetPixels32(dataBytes);data.Apply(false);
         }
         public void OnArrival(int index,bool effect=true)
         {
-            dirty=true;if(effect&&Skin!="shimmer")cellEffects[index]=Time.unscaledTime;
+            if(effect&&Skin!="shimmer")cellEffects[index]=Time.unscaledTime;
         }
-        public void NotifyArrivals(IList<int> cells){if(Skin=="shimmer")surface.AddCells(cells,true);}
+        public void NotifyArrivals(IList<int> cells){RefreshData();if(Skin=="shimmer")surface.AddCells(cells,true);}
         public float GroupComplete(int group)
         {
             GroupFeedbackVersion++;
@@ -186,7 +185,6 @@ namespace GlitterPixel
         void Update()
         {
             if(State==null||DisplayMaterial==null)return;
-            if(dirty)RefreshData();
             float now=Time.unscaledTime;
             if(Skin=="shimmer")
             {

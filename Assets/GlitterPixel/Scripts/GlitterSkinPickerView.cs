@@ -10,13 +10,10 @@ namespace GlitterPixel
         public Text[] skinUseLabels;
         public Text skinStatus;
         public Sprite useTexture,inUseTexture;
-        Vector2 previousSize;
-        Rect previousSafe;
-        void Update(){if(((RectTransform)transform).rect.size!=previousSize||Screen.safeArea!=previousSafe)LayoutSkins();}
+        void OnRectTransformDimensionsChange(){if(skinCard)LayoutSkins();}
         public void LayoutSkins()
         {
             var root=(RectTransform)transform;var safe=Screen.safeArea;float pixels=GlitterUICoordinates.PixelsPerUnit(root);
-            previousSize=root.rect.size;previousSafe=safe;
             float width=safe.width/pixels,height=safe.height/pixels,unit=Mathf.Min(1,Mathf.Min(width/1020,height/(966+78)));
             var center=GlitterPanelGeometry.Point(root,safe.center);
             skinCard.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(skinCard,new Vector2(945,966));

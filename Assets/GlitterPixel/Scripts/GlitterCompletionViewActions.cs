@@ -34,7 +34,7 @@ namespace GlitterPixel
         }
         IEnumerator FeedbackTimeline()
         {
-            yield return Animate(.15f,t=>{float e=OutQuad(t);actionFeedbackOpacity.alpha=e;FeedbackOffset=12*(1-e);});yield return new WaitForSecondsRealtime(2.2f);yield return Animate(.25f,t=>actionFeedbackOpacity.alpha=1-OutQuad(t));actionFeedback.gameObject.SetActive(false);feedbackRoutine=null;
+            yield return Animate(.15f,t=>{float e=OutQuad(t);actionFeedbackOpacity.alpha=e;FeedbackOffset=12*(1-e);},true);yield return new WaitForSecondsRealtime(2.2f);yield return Animate(.25f,t=>actionFeedbackOpacity.alpha=1-OutQuad(t));actionFeedback.gameObject.SetActive(false);feedbackRoutine=null;
         }
         void LayoutActions()
         {

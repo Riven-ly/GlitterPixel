@@ -53,7 +53,16 @@ namespace GlitterPixel
         }
         void OnClicked()=>Selected?.Invoke(Group);
         public void ResetHidden(){removeAt=-1;hidden=true;selected=false;total=remaining=0;gameObject.SetActive(false);}
-        public void SetState(int count,int left,bool isSelected,string style,bool isHidden){total=count;remaining=left;selected=isSelected;hidden=isHidden;if(skin!=style){skin=style;ApplySkin();}}
+        public void SetState(int count,int left,bool isSelected,string style,bool isHidden)
+        {
+            total=count;remaining=left;selected=isSelected;hidden=isHidden;if(skin!=style){skin=style;ApplySkin();}
+            float now=Time.unscaledTime,target=selected?1:0;
+            if(selectionTarget!=target){selectionFrom=selectionValue;selectionTarget=target;selectionAt=now;}
+            if(remaining!=lastRemaining){if(lastRemaining>=0)lastRemainingAt=now;lastRemaining=remaining;}
+            float done=total>0?(float)(total-remaining)/total:0;if(ring.progress!=done){ring.progress=done;ring.SetVerticesDirty();}
+            int visible=Mathf.CeilToInt(remaining*5f/Mathf.Max(1,total));
+            for(int i=0;i<yarnLayers.Length;i++)yarnLayers[i].gameObject.SetActive(i<visible);
+        }
         public void ApplySkin()
         {
             gem.SetActive(skin=="gem");yarn.SetActive(skin=="yarn");shimmer.SetActive(skin=="shimmer");
@@ -74,8 +83,6 @@ namespace GlitterPixel
         {
             if(total<=0)return;
             float now=Time.unscaledTime;var rt=(RectTransform)transform;rt.anchoredPosition=new Vector2(LayoutAt(now),0);
-            float target=selected?1:0;
-            if(selectionTarget!=target){selectionFrom=selectionValue;selectionTarget=target;selectionAt=now;}
             selectionValue=Mathf.Lerp(selectionFrom,selectionTarget,Mathf.Clamp01((now-selectionAt)/.15f));
             float selectedScale=skin=="yarn"?.96f:.9f;
             float selectionScale=Mathf.Lerp(.8f,selectedScale,selectionValue),removal=RemovalProgress,scale=selectionScale*(1-removal*.5f);
@@ -84,10 +91,6 @@ namespace GlitterPixel
             var yc=yarnSelection.color;yc.a=selectionValue;yarnSelection.color=yc;
             var sc=shimmerSelection.color;sc.a=selectionValue;shimmerSelection.color=sc;
 
-            float done=total>0?(float)(total-remaining)/total:0;if(ring.progress!=done){ring.progress=done;ring.SetVerticesDirty();}
-            int visible=Mathf.CeilToInt(remaining*5f/Mathf.Max(1,total));
-            for(int i=0;i<yarnLayers.Length;i++)yarnLayers[i].gameObject.SetActive(i<visible);
-            if(remaining!=lastRemaining){if(lastRemaining>=0)lastRemainingAt=Time.unscaledTime;lastRemaining=remaining;}
             float t=(Time.unscaledTime-lastRemainingAt)/.22f;float angle=t<1?3*Mathf.Sin(t*Mathf.PI*4)*(1-t):0;
             if(skin=="yarn"){iconRoot.localRotation=Quaternion.Euler(0,0,-angle);yarnSelection.rectTransform.localRotation=Quaternion.Euler(0,0,angle);}
             else iconRoot.localRotation=Quaternion.identity;

@@ -19,7 +19,7 @@ namespace GlitterPixel
         }
         void OnFillCommitted(GlitterFillCommitted message)
         {
-            if(message.SessionId!=session.SessionId)return;
+            if(message.SessionId!=session.SessionId||silentPresentation)return;
             ClearDoubleTap();NavigationFill();if(!firstNextPending)DismissFirstNext();
             Vector2 source=requestSources.TryGetValue(message.RequestId,out var requested)?requested:toolSourceScreen;
             requestSources.Remove(message.RequestId);var targets=message.Targets.ToList();int group=message.Group;
@@ -52,12 +52,14 @@ namespace GlitterPixel
             board.NotifyArrivals(cells);float now=Time.unscaledTime;
             if(now-lastPlaced>=.04f){if(session.Skin!="yarn")PlaySound("assets/audio/sfx/gem_land",.7f);lastPlaced=now;}
             ProgressArrived(cells);
+            UpdatePaletteState();progressView.SetProgress(State.Progress,true,.12f);
         }
         void OnColorCompleted(GlitterColorCompleted message)
         {
             int group=message.Group;
             if(silentPresentation)return;
             paletteItems[group].BeginRemoval();
+            UpdatePaletteState();
             if(session.AutoSwitch&&Selected==group)StartCoroutine(AutoSelect(group,selectionGeneration,generation));
             else if(Selected==group)session.SelectGroup(-1,false);
             bool judged=LevelIndex>=1&&message.CompletedBlocks>=6&&message.JudgmentTier>0;

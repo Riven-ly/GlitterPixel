@@ -41,11 +41,14 @@ namespace GlitterPixel
         public void Setup(GlitterCompletionReceipt receipt,int wallet)
         {ResetPresentation();Held=receipt!=null&&!receipt.settled;SetBalance(Held?receipt.BeforeCollection(wallet):wallet);}
         public void WalletChanged(int wallet){if(!Held)SetBalance(wallet);}
+        public void Hold(){Held=true;}
         public void Release(int wallet){Held=false;SetBalance(wallet);}
-        public void AddArrival(int value){SetBalance(Balance+Math.Max(0,value));Pulse=1;}
+        public void AddArrival(int value){SetBalance(Balance+Math.Max(0,value));PlayPulse();}
+        public void PlayPulse(){Pulse=1;}
         public void SetBalance(int value){Balance=Math.Max(0,value);amount.text=GlitterCoinBalanceFormat.Compact(Balance);Layout();}
         public void ResetPresentation(){Held=false;Pulse=0;icon.localScale=amount.transform.localScale=Vector3.one;}
-        void Update(){if(Pulse>0)Pulse=Mathf.Max(0,Pulse-Time.unscaledDeltaTime/.18f);Layout();}
+        void Update(){if(Pulse<=0)return;Pulse=Mathf.Max(0,Pulse-Time.unscaledDeltaTime/.18f);Layout();}
+        void OnRectTransformDimensionsChange(){if(background&&icon&&amountClip&&amount)Layout();}
         public void Layout()
         {
             float u=Root.rect.height/69,w=Mathf.Max(1,Root.rect.width-102*u),wave=Mathf.Sin(Pulse*Mathf.PI);

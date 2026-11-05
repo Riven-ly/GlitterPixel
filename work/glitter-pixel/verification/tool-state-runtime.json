@@ -1,0 +1,17 @@
+{
+    "passed": true,
+    "lockedBefore": true,
+    "lockedAfterCompletion": true,
+    "lockedAfterRefresh": true,
+    "unlockedOnNext": true,
+    "inventoryImmediate": true,
+    "profileRestored": true,
+    "stage": 99,
+    "playerLevelBefore": 4,
+    "playerLevelAfter": 5,
+    "unlockedLevelAfter": 6,
+    "bombsBefore": 2,
+    "bombsAfter": 3,
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\985406c063dc4b579e779be0f0a153c4\\player.json",
+    "error": ""
+}

@@ -62,7 +62,8 @@ namespace GlitterPixel
             }
             return false;
         }
-        void Update(){LayoutSettings(fromHome);if(Tick(Time.unscaledDeltaTime))Closed?.Invoke();}
+        void Update(){if(Tick(Time.unscaledDeltaTime))Closed?.Invoke();}
+        void OnRectTransformDimensionsChange(){if(state!=0)LayoutSettings(fromHome);}
         public void SetToggle(int i,bool value,bool animate)
         {
             if(i<0||i>=4||i>=settingTracks.Length||i>=settingKnobs.Length)throw new ArgumentOutOfRangeException(nameof(i));

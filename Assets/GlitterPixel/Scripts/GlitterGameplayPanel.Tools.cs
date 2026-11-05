@@ -9,6 +9,7 @@ namespace GlitterPixel
     public sealed partial class GlitterGameplayPanel
     {
         static readonly string[] toolIds={"hint","bomb","magic"};
+        int toolAccessLevel;
         int hintGeneration;
         long toolToken,hintToken;
         void CancelHint(){if(hintToken!=0){session?.CancelHint(hintToken);hintToken=0;}}
@@ -24,8 +25,8 @@ namespace GlitterPixel
         {
             bool sameSession=session!=null&&receiptSession==session.SessionId;
             receiptPending=receiptPresentation=false;receiptTool="";RefreshInventory();
-            if(!arm||!sameSession||State.Complete||!isActiveAndEnabled||Modal||presenting||board.Moving||toolId=="hint"||Math.Max(session.UnlockedLevel,LevelIndex+1)<Config.Unlock(toolId)||session.CountTool(toolId)<=0)return;
-            ClearDoubleTap();Armed=toolId;board.ToolArmed=true;board.MarkDirty();ToolTutorialToolsChanged();
+            if(!arm||!sameSession||State.Complete||!isActiveAndEnabled||Modal||presenting||board.Moving||toolId=="hint"||toolAccessLevel<Config.Unlock(toolId)||session.CountTool(toolId)<=0)return;
+            ClearDoubleTap();Armed=toolId;board.ToolArmed=true;board.MarkDirty();ToolTutorialToolsChanged();RefreshInventory();
         }
         public string InventoryMarker(string id)=>receiptPending&&receiptTool==id?receiptMarker:session.CountTool(id)>0?session.CountTool(id).ToString():"+";
         public void Hint()=>UseTool("hint");
@@ -35,19 +36,19 @@ namespace GlitterPixel
         {
             LastInteraction=Time.unscaledTime;
             bool blocked=id=="hint"?applicationPaused||!gameObject.activeSelf||Completing||Modal||board.IsHintMove:InputBlocked;
-            if(blocked||tutorialPhase>0||Math.Max(session.UnlockedLevel,LevelIndex+1)<Config.Unlock(id))return;
+            if(blocked||tutorialPhase>0||toolAccessLevel<Config.Unlock(id))return;
             Click();
             if(session.CountTool(id)<=0){CancelTool();PurchaseRequested?.Invoke(id);return;}
             if(id=="hint"){UseHint();return;}
             ClearDoubleTap();Armed=Armed==id?"":id;board.ToolArmed=Armed.Length>0;board.MarkDirty();
-            ToolTutorialToolsChanged();
+            ToolTutorialToolsChanged();RefreshInventory();
         }
         void RefreshInventory()
         {
             if(session==null)return;
             for(int i=0;i<3;i++)
             {
-                string id=toolIds[i];bool unlocked=Math.Max(session.UnlockedLevel,LevelIndex+1)>=Config.Unlock(id);
+                string id=toolIds[i];bool unlocked=toolAccessLevel>=Config.Unlock(id);
                 toolIcons[i].gameObject.SetActive(unlocked);toolLocks[i].gameObject.SetActive(!unlocked);toolLockLabels[i].gameObject.SetActive(!unlocked);
                 toolLockLabels[i].text="Lv."+Config.Unlock(id);toolBadges[i].gameObject.SetActive(unlocked);
                 string marker=InventoryMarker(id);toolCounts[i].text=marker;toolCounts[i].gameObject.SetActive(marker!="+");toolCounts[i].fontSize=30;toolBadges[i].sprite=GlitterAssets.Sprite(marker=="+"?"assets/ui/gameplay/tools/stock_plus":"assets/ui/gameplay/img_hongdian");
@@ -121,7 +122,7 @@ namespace GlitterPixel
             toolGeneration++;presenting=false;presentingId=Armed="";
             if(board!=null){board.ToolArmed=false;board.MarkDirty();}
             if(toolEffectIcon!=null)toolEffectIcon.gameObject.SetActive(false);
-            audioFeedback?.StopTool();ToolTutorialToolsChanged();
+            audioFeedback?.StopTool();ToolTutorialToolsChanged();RefreshInventory();
         }
         void StopToolPresentation(){toolGeneration++;presentingId="";toolEffectIcon.gameObject.SetActive(false);audioFeedback?.StopTool();}
         void PlayToolCue(string path,float gain){audioFeedback?.StopTool();if(session.Sound)audioFeedback?.PlayTool(path,.7f*gain);}

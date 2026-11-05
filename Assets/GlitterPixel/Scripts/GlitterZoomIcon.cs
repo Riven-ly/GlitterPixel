@@ -5,9 +5,14 @@ namespace GlitterPixel
     [ExecuteAlways, RequireComponent(typeof(CanvasRenderer))] public sealed class GlitterZoomIcon : MaskableGraphic
     {
         public enum View { Live, ZoomIn, FullPicture }
-        public bool ShouldResetZoom {get;set;}
+        bool shouldResetZoom;
+        public bool ShouldResetZoom
+        {
+            get=>shouldResetZoom;
+            set{if(shouldResetZoom==value)return;shouldResetZoom=value;SetVerticesDirty();}
+        }
         public View view;
-        bool pressed,lastReset;
+        bool pressed;
         public void SetPressed(bool value){if(pressed==value)return;pressed=value;SetVerticesDirty();}
         protected override void OnPopulateMesh(VertexHelper vh)
         {
@@ -61,6 +66,8 @@ namespace GlitterPixel
                 if(n>0)for(int band=0;band<3;band++){int p=start+(n-1)*4+band,q=start+n*4+band;vh.AddTriangle(p,p+1,q);vh.AddTriangle(p+1,q+1,q);}
             }
         }
-        void Update(){bool reset=view==View.FullPicture||view==View.Live&&ShouldResetZoom;if(reset!=lastReset){lastReset=reset;SetVerticesDirty();}}
+#if UNITY_EDITOR
+        protected override void OnValidate(){base.OnValidate();SetVerticesDirty();}
+#endif
     }
 }

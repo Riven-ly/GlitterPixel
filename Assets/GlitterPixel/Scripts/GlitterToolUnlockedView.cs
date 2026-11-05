@@ -8,17 +8,14 @@ namespace GlitterPixel
         public RectTransform unlockCard;
         public Text unlockTitle,unlockDescription;
         public Image unlockIcon;
-        Vector2 previousSize;
-        Rect previousSafe;
         bool hasData;
-        void Update(){if(hasData&&(((RectTransform)transform).rect.size!=previousSize||Screen.safeArea!=previousSafe))LayoutUnlock();}
+        void OnRectTransformDimensionsChange(){if(hasData)LayoutUnlock();}
         public void Show(GlitterUnlockPanelData data)
         {
             unlockTitle.text=data.Title;unlockDescription.text=data.Description;unlockIcon.sprite=data.Icon;hasData=true;LayoutUnlock();
         }
         public void LayoutUnlock()
         {
-            previousSize=((RectTransform)transform).rect.size;previousSafe=Screen.safeArea;
             var settings=unlockTitle.GetGenerationSettings(new Vector2(15000,15000));settings.fontSize=63;settings.scaleFactor=1;
             float width=new TextGenerator().GetPreferredWidth(unlockTitle.text,settings);
             unlockTitle.fontSize=Mathf.Min(63,Mathf.Max(2,Mathf.FloorToInt(63*660/Mathf.Max(width,1))));

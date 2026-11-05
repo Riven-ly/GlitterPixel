@@ -247,6 +247,21 @@ namespace GlitterPixel
             State?.Settle();
         }
 
+#if UNITY_EDITOR
+        public bool DebugCompleteLevel()
+        {
+            if (!IsGameplayActive || State == null || finalized) return false;
+            // The Editor command also works while the Game view does not have focus.
+            for (int group = 0; group < State.Board.Pixels.Length; group++)
+            {
+                var targets = State.Board.Pixels[group].Where(State.CanFill).ToList();
+                if (targets.Count > 0) CommitFill(targets, targets[0], "", 0);
+            }
+            SettlePending();
+            return State.Complete && State.Visible >= State.Board.Total;
+        }
+#endif
+
         public GlitterCompletionData FinalizeCompletion()
         {
             if (State == null || !State.Complete || State.Visible < State.Board.Total) return null;

@@ -19,7 +19,6 @@ namespace GlitterPixel
         public Text progressLabel;
         public Image progressFill;
         public Image[] milestoneImages;
-        public Text[] coinLabels;
         public ScrollRect paletteScroll;
         public GlitterPaletteScroll paletteMotion;
         public RectTransform paletteContent;
@@ -43,6 +42,7 @@ namespace GlitterPixel
         public event Action<Vector2> FireworksRequested;
         public event Action FireworksCancellationRequested;
         public event Action<string,float> SoundRequested;
+        public event Action PresentationLayoutChanged;
         IGlitterGameplaySession session;
         IGlitterAudioFeedback audioFeedback;
         Button settingsClick,zoomClick,skinClick,cycleClick,hintClick,bombClick,magicClick;
@@ -146,17 +146,18 @@ namespace GlitterPixel
         {
             session.FillCommitted+=OnFillCommitted;session.FillArrived+=OnFillArrived;session.ColorCompleted+=OnColorCompleted;
             session.SelectionChanged+=OnSelectionChanged;session.LevelLoaded+=PresentLevel;session.BoardFilled+=OnBoardFilled;
-            session.InventoryChanged+=RefreshInventory;session.PreferencesChanged+=OnPreferencesChanged;session.WalletChanged+=OnWalletChanged;
+            session.InventoryChanged+=RefreshInventory;session.PreferencesChanged+=OnPreferencesChanged;
         }
         void DisconnectSession()
         {
             if(session==null)return;
             session.FillCommitted-=OnFillCommitted;session.FillArrived-=OnFillArrived;session.ColorCompleted-=OnColorCompleted;
             session.SelectionChanged-=OnSelectionChanged;session.LevelLoaded-=PresentLevel;session.BoardFilled-=OnBoardFilled;
-            session.InventoryChanged-=RefreshInventory;session.PreferencesChanged-=OnPreferencesChanged;session.WalletChanged-=OnWalletChanged;
+            session.InventoryChanged-=RefreshInventory;session.PreferencesChanged-=OnPreferencesChanged;
         }
         void PresentLevel()
         {
+            toolAccessLevel=Math.Max(session.UnlockedLevel,LevelIndex+1);
             generation++;toolGeneration++;selectionGeneration++;feedbackGeneration++;StopAllCoroutines();feedbacks=0;
             ClearVisualFlights();ClearProgressFlights();pendingFillSources.Clear();operationByCell.Clear();requestSources.Clear();
             Completing=presenting=false;presentingId=Armed="";toolToken=hintToken=0;toolEffectIcon.gameObject.SetActive(false);
@@ -168,7 +169,7 @@ namespace GlitterPixel
             else session.SelectGroup(-1,false);
             Selected=board.Selected=session.Selected;
             SetupPalette();progressView.SetProgress(State.Progress,false);displayedProgress=progressView.Displayed;
-            receiptPending=receiptPresentation=false;receiptTool="";OnWalletChanged(session.Coins);
+            receiptPending=receiptPresentation=false;receiptTool="";
             RefreshChrome();LastInteraction=lastCheckpoint=Time.unscaledTime;PrepareInitialToolTutorialView();SetupIdleHint(true);
             if(!Tutorials.Read(GlitterTutorialFlag.TutorialDone)&&LevelIndex==0&&State.Count>0){Tutorials.Mark(GlitterTutorialFlag.TutorialDone);session.Save();}
             if(!Tutorials.Read(GlitterTutorialFlag.TutorialDone)&&LevelIndex==0)BeginTutorial();
@@ -186,10 +187,15 @@ namespace GlitterPixel
             float wheel=Input.mouseScrollDelta.y;if(wheel!=0&&!GesturesBlocked){board.RequestWheelZoom(Mathf.Pow(1.2f,wheel));OnManualZoom();}
             TickFlights(now);
             if(now-lastCheckpoint>=10){session.Save();lastCheckpoint=now;}
-            progressView.SetProgress(State.Progress,true,.12f);progressView.Tick(Time.unscaledDeltaTime);displayedProgress=progressView.Displayed;progressRibbons.Tick(Time.unscaledDeltaTime);
-            judgmentFeedback.Tick();RefreshInventory();progressView.Render();UpdatePaletteState();UpdateToolPose();TickToolTutorial(Time.unscaledDeltaTime);TickHardIntro();TickNavigation();UpdateGuide();TickIdleHint(Time.unscaledDeltaTime);
+            progressView.Tick(Time.unscaledDeltaTime);displayedProgress=progressView.Displayed;progressRibbons.Tick(Time.unscaledDeltaTime);
+            judgmentFeedback.Tick();UpdateToolPose();TickToolTutorial(Time.unscaledDeltaTime);TickHardIntro();TickNavigation();UpdateGuide();TickIdleHint(Time.unscaledDeltaTime);
         }
         void LateUpdate(){if(session!=null&&State!=null)UpdateVisualFrames();}
+        void OnRectTransformDimensionsChange()
+        {
+            if(session==null||State==null)return;
+            progressView.Render();PresentationLayoutChanged?.Invoke();
+        }
         void ReadGuideInput(){if(session==null||State==null)return;TrackIdleHintInput();CaptureGuideInput();}
         void OnInteraction(){LastInteraction=Time.unscaledTime;ResetIdleHint();}
         void OnPaletteSelected(int group)=>SelectGroup(group,true);
@@ -218,16 +224,11 @@ namespace GlitterPixel
         {
             paletteMotion.Selected=Selected;
             for(int g=0;g<Math.Min(paletteItems.Length,State.Board.Pixels.Length);g++)paletteItems[g].SetState(State.Board.Pixels[g].Count,State.Board.Pixels[g].Count-State.VisibleCount[g],Selected==g,session.Skin,State.Hidden[g]);
+            paletteMotion.RefreshLayout();
         }
         void PlacePalette()=>paletteMotion.RefreshLayout();
         void EnsurePaletteVisible(int group)=>paletteMotion.EnsureSelectedVisible();
         void OnSelectionChanged(int group){Selected=board.Selected=group;board.MarkDirty();UpdatePaletteState();EnsurePaletteVisible(group);}
-        void OnWalletChanged(int coins)
-        {
-            if(coinLabels==null)return;
-            string value=coins<10000?coins.ToString():coins<1000000?(coins/1000f).ToString("0.#")+"K":(coins/1000000f).ToString("0.#")+"M";
-            foreach(var label in coinLabels)if(label!=null)label.text=value;
-        }
         public Vector2 DesignPoint(Vector2 screen)
         {var rt=(RectTransform)transform;GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rt,screen,out var p);return new Vector2(p.x-rt.rect.xMin,rt.rect.yMax-p.y);}
         public GlitterScreenTarget GetToolTarget(string id)
@@ -244,6 +245,7 @@ namespace GlitterPixel
             if(session==null)return;skinSwitching=silentPresentation=true;feedbackGeneration++;feedbacks=0;
             CancelTool();StopToolPresentation();hintGeneration++;CancelHint();boardInput.CancelForStyle();board.ClearHint();if(board.IsHintMove)board.CancelMove();
             judgmentFeedback.Stop();effects.ClearToolImpacts();ClearVisualFlights();ClearProgressFlights();session.SettlePending();pendingFillSources.Clear();
+            board.MarkDirty();UpdatePaletteState();progressView.SetProgress(State.Progress,false);
             if(Selected>=0&&State.Hidden[Selected])
             {
                 if(session.AutoSwitch&&!State.Complete)StartCoroutine(AutoSelect(Selected,selectionGeneration,generation));
@@ -255,7 +257,7 @@ namespace GlitterPixel
             if(session==null)return;
             if(board.Skin!=session.Skin||visualVariant!=session.GemVariant)
             {
-                if(!skinSwitching)PrepareForStyleChange();board.ChangeSkin(session.Skin);board.RefreshData();SetupPalette(true);board.Selected=Selected;
+                if(!skinSwitching)PrepareForStyleChange();board.ChangeSkin(session.Skin);SetupPalette(true);board.Selected=Selected;
             }
             board.Highlight=session.Highlight;board.MarkDirty();skinSwitching=silentPresentation=false;UpdateVisualFrames();
             if(State.Complete&&State.Visible>=State.Board.Total&&!Completing)OnBoardFilled();
@@ -264,7 +266,7 @@ namespace GlitterPixel
         {
             try
             {
-                if(session!=null){generation++;CancelTool();CancelHint();ClearDoubleTap();silentPresentation=true;session.SettlePending();session.Save();}
+                if(session!=null){generation++;CancelTool();ClearToolTutorial();CancelHint();ClearDoubleTap();silentPresentation=true;session.SettlePending();session.Save();}
             }
             finally
             {

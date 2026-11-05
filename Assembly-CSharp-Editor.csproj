@@ -66,9 +66,12 @@
     <Compile Include="Assets\Editor\GlitterSimulatorInputPlugin.cs" />
     <Compile Include="Assets\Editor\GlitterSaveCodecBaseline.cs" />
     <Compile Include="Assets\Editor\GlitterRegressionChecks.cs" />
+    <Compile Include="Assets\Editor\GlitterPlayerInfoValidation.cs" />
+    <Compile Include="Assets\Editor\GlitterDebugCompleteValidation.cs" />
     <Compile Include="Assets\Editor\GlitterProjectMaintenance.cs" />
     <Compile Include="Assets\Editor\GlitterDataVerification.cs" />
     <Compile Include="Assets\Editor\GlitterDevelopmentConsole.cs" />
+    <Compile Include="Assets\Editor\GlitterToolStateValidation.cs" />
     <Compile Include="Assets\Editor\GlitterProfileStorageChecks.cs" />
     <Compile Include="Assets\Editor\GlitterCompletionRules.cs" />
     <Compile Include="Assets\Editor\GlitterSimulatorInputValidation.cs" />

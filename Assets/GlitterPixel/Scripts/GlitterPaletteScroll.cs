@@ -62,7 +62,7 @@ namespace GlitterPixel
                 if(LeftStrength<.01f)LeftStrength=0;if(RightStrength<.01f)RightStrength=0;
                 if(FlingActive)UpdateFling(dt);else if(autoActive)UpdateAuto(dt);
             }
-            RefreshLayout();content.anchoredPosition=new Vector2(-Offset+EdgePull,-12);
+            content.anchoredPosition=new Vector2(-Offset+EdgePull,-12);
             edgeGraphic.SetStrength(LeftStrength,RightStrength);
         }
         void ReadInput()
@@ -128,6 +128,7 @@ namespace GlitterPixel
             bool fling=Dragging;float idle=(float)(Time.realtimeSinceStartupAsDouble-lastSample);velocity*=Mathf.Exp(-idle/.04f);
             float release=-velocity;PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;
             if(fling&&Mathf.Abs(EdgePull)<=.75f)StartFling(release);
+            else if(autoPending)RefreshLayout();
         }
         void CancelPointer()
         {PointerDown=Dragging=clickCanceled=false;activePointer=pressedGroup=-1;pendingDelta=Vector2.zero;lastSample=0;}
@@ -221,7 +222,7 @@ namespace GlitterPixel
             if(Mathf.Abs(Offset-autoTarget)<=.375f){Offset=autoTarget;autoActive=false;autoVelocity=0;}
             else{FlingActive=false;autoVelocity=0;autoActive=true;}
         }
-        public void EnsureSelectedVisible(){autoPending=true;}
+        public void EnsureSelectedVisible(){autoPending=true;RefreshLayout();}
         public void ResetMotion(bool preserveOffset)
         {
             CancelPointer();autoActive=autoPending=FlingActive=false;autoVelocity=edgeVelocity=0;EdgePull=LeftStrength=RightStrength=0;
@@ -240,8 +241,9 @@ namespace GlitterPixel
             Offset=Mathf.Clamp(Offset,0,MaxOffset);
             if(selectedSlot!=lastSlot){lastSlot=selectedSlot;autoPending=true;}
             if(selectedSlot<0)autoPending=false;
-            if(autoPending&&!Dragging&&!changed&&selectedSlot>=0){StartAuto(selectedSlot);autoPending=false;}
+            if(autoPending&&!Dragging&&selectedSlot>=0){StartAuto(selectedSlot);autoPending=false;}
         }
+        void OnRectTransformDimensionsChange(){if(content&&items!=null)RefreshLayout();}
         void OnDisable(){CancelPointer();}
         void OnApplicationFocus(bool focused){if(!focused)CancelPointer();}
     }

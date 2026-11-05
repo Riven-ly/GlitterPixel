@@ -11,8 +11,6 @@ namespace GlitterPixel
         public Text purchaseTitle,purchaseDescription,purchaseQuantity,purchasePrice,purchaseFree;
         public Button freeAction;
         readonly TextGenerator measure=new TextGenerator();
-        Vector2 previousSize;
-        Rect previousSafe;
         bool hasData,canAfford;
         RectTransform Root=>(RectTransform)transform;
         public void Show(GlitterPurchasePanelData data)
@@ -22,12 +20,7 @@ namespace GlitterPixel
             purchaseIcon.sprite=data.Icon;if(freeAction)freeAction.interactable=data.FreeAvailable;
             hasData=true;SetPurchaseReceiving(false);LayoutPurchase(data.Coins>=data.Price);
         }
-        void Update()
-        {
-            if(!hasData)return;
-            if(Root.rect.size==previousSize&&Screen.safeArea==previousSafe)return;
-            LayoutPurchase(canAfford);
-        }
+        void OnRectTransformDimensionsChange(){if(hasData)LayoutPurchase(canAfford);}
         static void Rect(RectTransform r,float x,float y,float width,float height)=>GlitterUILayout.SetRect(r,new UnityEngine.Rect(x,y,width,height));
         float Width(Text text,string value,int size)
         {var settings=text.GetGenerationSettings(new Vector2(15000,15000));settings.fontSize=size;settings.scaleFactor=1;return measure.GetPreferredWidth(value,settings);}
@@ -41,7 +34,7 @@ namespace GlitterPixel
         }
         public void LayoutPurchase(bool affordable)
         {
-            canAfford=affordable;previousSize=Root.rect.size;previousSafe=Screen.safeArea;
+            canAfford=affordable;
             purchaseTitle.fontSize=90;Rect(purchaseTitle.rectTransform,99,0,738,Mathf.Max(123,purchaseTitle.fontSize*1.5f));
             float description=GlitterLocalCardLayout.DescriptionHeight(purchaseDescription,99),extra=description-99;
             Rect(purchaseDescription.rectTransform,52.5f,459,831,description);GlitterUILayout.SetSize(purchaseCard,new Vector2(936,780+extra));

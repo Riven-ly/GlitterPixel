@@ -13,7 +13,6 @@ namespace GlitterPixel
         public Text progressText,levelText,hardLevelText,hardCaption;
         public Sprite normalPlay,hardPlay;
         public GlitterHomePreview preview;
-        public GlitterCompletionCoinBalance coinBalance;
         public bool Ready {get;private set;}
         public int LevelIndex {get;private set;}
         public float Progress {get;private set;}
@@ -31,12 +30,12 @@ namespace GlitterPixel
         public void Show(GlitterHomeSnapshot data)
         {
             if(data==null||data.PreviewState==null)throw new System.ArgumentException("Home requires a preview state.",nameof(data));
-            LevelIndex=data.Index;Hard=data.Hard;Progress=data.PreviewState.Progress;busy=data.Busy;Ready=true;progressText.text="Completed  "+Mathf.Clamp(Mathf.FloorToInt(Progress*100),0,100)+"%";levelText.text="Level "+(data.Index+1);hardLevelText.text="Level  "+(data.Index+1);hardCaption.text="Hard";levelText.gameObject.SetActive(!Hard);hardLevelText.gameObject.SetActive(Hard);hardCaption.gameObject.SetActive(Hard);playVisual.sprite=Hard?hardPlay:normalPlay;coinBalance.Setup(null,data.Coins);Layout();
+            LevelIndex=data.Index;Hard=data.Hard;Progress=data.PreviewState.Progress;busy=data.Busy;Ready=true;progressText.text="Completed  "+Mathf.Clamp(Mathf.FloorToInt(Progress*100),0,100)+"%";levelText.text="Level "+(data.Index+1);hardLevelText.text="Level  "+(data.Index+1);hardCaption.text="Hard";levelText.gameObject.SetActive(!Hard);hardLevelText.gameObject.SetActive(Hard);hardCaption.gameObject.SetActive(Hard);playVisual.sprite=Hard?hardPlay:normalPlay;Layout();
             if(previewState!=data.PreviewState||previewSkin!=data.Skin||preview.ProgressTexture==null||preview.ColoredCount!=data.PreviewState.Visible){preview.Initialize(data.PreviewState,data.Skin);previewState=data.PreviewState;previewSkin=data.Skin;}RefreshButtons();
         }
         public void RefreshButtons(){previewButton.interactable=playButton.interactable=Ready&&!busy;galleryButton.interactable=!busy;}
         void OnDisable()=>Ready=false;
-        void Update(){if(!Ready)return;Layout();RefreshButtons();}
+        void OnRectTransformDimensionsChange(){if(Ready)Layout();}
         void Place(RectTransform rect,Rect box)
         {
             var size=((RectTransform)root).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
@@ -56,7 +55,6 @@ namespace GlitterPixel
             var rect=playRect;if(Hard)rect.y+=10.5f;Place(playVisual.rectTransform,rect);rect.height=156;Place((RectTransform)playButton.transform,rect);
             var size=((RectTransform)root).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
             GlitterUILayout.SetRect(settingsEntry,new Rect(size.x-147*u,21*u,120*u,120*u));
-            GlitterUILayout.SetRect((RectTransform)coinBalance.transform,new Rect(size.x-408*u,45*u,240*u,69*u));coinBalance.Layout();
             GlitterUILayout.SetRect((RectTransform)previewButton.transform,new Rect(Vector2.one*34.5f*u,previewRoot.rect.size-Vector2.one*69*u));
         }
     }

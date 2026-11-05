@@ -18,9 +18,15 @@ namespace GlitterPixel.Editor
             skin = EditorGUILayout.Popup("皮肤", skin, Skins);
             if (GUILayout.Button("独立存档运行")) GlitterConsolePreview.Start(level, campaign, Skins[skin]);
             var flow = UnityEngine.Object.FindObjectOfType<GlitterUIFlow>();
+            var panel = EditorApplication.isPlaying && flow && flow.IsInitialized && flow.CurrentPage == "Gameplay"
+                ? UnityEngine.Object.FindObjectOfType<GlitterGameplayPanel>() : null;
             using (new EditorGUI.DisabledScope(!EditorApplication.isPlaying || !flow || !flow.IsInitialized))
             {
                 if (GUILayout.Button("跳转关卡")) flow.ShowGameplay(level - 1);
+                using (new EditorGUI.DisabledScope(!panel || !panel.CanDebugCompleteLevel))
+                {
+                    if (GUILayout.Button("快速过关")) panel.DebugCompleteLevel();
+                }
                 if (GUILayout.Button("返回大厅")) flow.ShowHome();
                 if (GUILayout.Button("打开图库")) flow.ShowGallery();
             }

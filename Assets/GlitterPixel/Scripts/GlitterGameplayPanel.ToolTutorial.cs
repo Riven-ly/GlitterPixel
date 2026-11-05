@@ -14,6 +14,7 @@ namespace GlitterPixel
         int toolIntroCell=-1,toolIntroEntryCell=-1;
         ToolIntroView toolIntroView;
         internal bool hardIntroActive;
+        public event Action ToolTutorialVisibilityChanged;
         struct ToolIntroView{public float zoom;public Vector2 pan;public int count,width,height;}
         bool ToolRecord(string id,string key)=>Tutorials.HasToolRecord("context_"+key+"_"+id);
         void SetToolRecord(string id,string key){string token="context_"+key+"_"+id;if(!Tutorials.HasToolRecord(token))Tutorials.AddToolRecord(token);}
@@ -28,12 +29,14 @@ namespace GlitterPixel
         Button ToolIntroButton=>toolButtons[Array.IndexOf(toolIds,toolIntroId)];
         void ClearToolTutorial()
         {
+            bool wasVisible=toolIntroVisible;
             toolIntroEligible.Clear();toolIntroPending.Clear();toolIntroId="";toolIntroMounted=toolIntroTargetMode=toolIntroEntryPrepared=toolIntroVisible=toolIntroHasView=false;
             toolIntroStable=toolIntroFade=0;toolIntroCell=toolIntroEntryCell=-1;referenceGuide.opacity.alpha=1;hardIntroActive=false;ResetToolGuideInput();
+            if(wasVisible)ToolTutorialVisibilityChanged?.Invoke();
         }
         void SetupToolTutorial(bool gameplay)
         {
-            if(!gameplay||Tutorials.Read(GlitterTutorialFlag.NavigationSuppressedOnUpgrade)||State.Complete||Math.Max(session.UnlockedLevel,LevelIndex+1)!=LevelIndex+1)return;
+            if(!gameplay||Tutorials.Read(GlitterTutorialFlag.NavigationSuppressedOnUpgrade)||State.Complete||toolAccessLevel!=LevelIndex+1)return;
             bool fresh=!hadSavedAttempt&&State.Count==0;
             foreach(string id in toolIds)if(LevelIndex+1==Config.Unlock(id)&&!ToolRecord(id,"learned")&&(fresh||ToolRecord(id,"offered")))
             {toolIntroEligible.Add(id);toolIntroPending.Add(id);}
@@ -50,7 +53,7 @@ namespace GlitterPixel
         void TickToolTutorial(float delta)
         {
             if(Completing){toolIntroPending.Clear();DismissToolTutorial();return;}
-            if(toolIntroId.Length>0&&(LevelIndex+1!=Config.Unlock(toolIntroId)||Math.Max(session.UnlockedLevel,LevelIndex+1)<Config.Unlock(toolIntroId)||session.CountTool(toolIntroId)<=0))DismissToolTutorial();
+            if(toolIntroId.Length>0&&(LevelIndex+1!=Config.Unlock(toolIntroId)||toolAccessLevel<Config.Unlock(toolIntroId)||session.CountTool(toolIntroId)<=0))DismissToolTutorial();
             if(toolIntroId.Length>0&&Armed.Length>0&&Armed!=toolIntroId)CancelTool();
             if(toolIntroTargetMode&&Armed!=toolIntroId&&!presenting){toolIntroTargetMode=false;MountToolTutorial();}
             if(toolIntroId.Length==0&&toolIntroPending.Count==0)return;
@@ -98,9 +101,11 @@ namespace GlitterPixel
         void SetToolTutorialVisible(bool visible)
         {
             if(!toolIntroMounted)return;
+            bool changed=toolIntroVisible!=visible;
             if(visible&&!toolIntroVisible){toolIntroFade=0;toolIntroRevealAt=Time.unscaledTime;referenceGuide.opacity.alpha=0;ResetIdleHint();}
             toolIntroVisible=visible;referenceGuide.SetVisualVisible(visible);
             if(visible)SetLocalActive(guidePanel,true);
+            if(changed)ToolTutorialVisibilityChanged?.Invoke();
         }
         void DismissToolTutorial()
         {
