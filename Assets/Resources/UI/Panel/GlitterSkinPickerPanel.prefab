@@ -86,9 +86,9 @@ RectTransform:
   - {fileID: 8494426667034529432}
   m_Father: {fileID: 3096792487738949015}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 540, y: -957}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 3}
   m_SizeDelta: {x: 945, y: 966}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6498631669427421621
@@ -186,6 +186,8 @@ MonoBehaviour:
   panelAnim: {fileID: 697953607426084241}
   BlocksGameplayInput: 1
   view: {fileID: 1354421497857038868}
+  closeButton: {fileID: 1356470791091764637}
+  shade: {fileID: 7594578024241851822}
 --- !u!114 &1354421497857038868
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -474,19 +476,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pressed:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1080525142172106847}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp
-        m_MethodName: OnClose
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1471228443381320215
 GameObject:
   m_ObjectHideFlags: 0
@@ -597,11 +587,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2791153686761939737}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52.5, y: -816}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 36}
   m_SizeDelta: {x: 840, y: 114}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &1367576596057776283
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -808,11 +798,11 @@ RectTransform:
   - {fileID: 8266556903862979790}
   m_Father: {fileID: 2791153686761939737}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 37.5, y: -105}
-  m_SizeDelta: {x: 870, y: 666}
-  m_Pivot: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 45}
+  m_SizeDelta: {x: -75, y: -300}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4323573955328080244
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1039,19 +1029,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4915995702373061586}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1080525142172106847}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp
-        m_MethodName: OnUseShimmer
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &3032064758846868934
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1339,19 +1317,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7947416511413979}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1080525142172106847}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp
-        m_MethodName: OnUseYarn
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &3733360773761843923
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1491,11 +1457,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2791153686761939737}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 855, y: 9}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 21, y: 9}
   m_SizeDelta: {x: 111, y: 111}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 1, y: 1}
 --- !u!222 &4333779749184781476
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1577,19 +1543,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2948289416600425306}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1080525142172106847}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp
-        m_MethodName: OnClose
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6012635947133051194
 GameObject:
   m_ObjectHideFlags: 0
@@ -2086,19 +2040,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 248865908453867494}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1080525142172106847}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp
-        m_MethodName: OnUseGem
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &89413174104395968
 CanvasGroup:
   m_ObjectHideFlags: 0

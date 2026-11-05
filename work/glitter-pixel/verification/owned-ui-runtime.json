@@ -36,7 +36,7 @@
     "skinsControlsVisible": true,
     "stage": 12,
     "localPanels": 7,
-    "persistentListeners": 119,
+    "persistentListeners": 0,
     "homeRequests": 1,
     "goldAmount": 10,
     "goldCoins": 10,
@@ -53,7 +53,7 @@
         "work/glitter-pixel/verification/native1080/1080x1920/native1080-gallery.png",
         "work/glitter-pixel/verification/native1080/1080x1920/native1080-detail.png"
     ],
-    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterOwnedUIRuntimeValidation\\920a4d62b8b340969c0967001be6eb3e\\player.json",
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterOwnedUIRuntimeValidation\\de5bb53a49544ab9b7669bf84c18e247\\player.json",
     "raycastHit": "CurrentLevelButton",
     "settingsTopHit": "CanvasRoot/Canvas/Layer2/GlitterSettingsPanel/Root/Panel/Close",
     "skinsTopHit": "CanvasRoot/Canvas/Layer2/GlitterSkinPickerPanel/Root/SkinList/Close",

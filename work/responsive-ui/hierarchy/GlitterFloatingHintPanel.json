@@ -1,0 +1,287 @@
+{
+  "status": "success",
+  "result": {
+    "total": 6,
+    "truncated": false,
+    "nodes": [
+      {
+        "gameObject": "GlitterFloatingHintPanel",
+        "gameObjectPath": "",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 4,
+        "localPosition": {
+          "x": 27.0,
+          "y": -216.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 27.0,
+          "y": -216.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 168.0,
+          "y": 168.0
+        }
+      },
+      {
+        "gameObject": "CircleBackdrop",
+        "gameObjectPath": "CircleBackdrop",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 84.0,
+          "y": -84.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 84.0,
+          "y": -84.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 168.0,
+          "y": 168.0
+        }
+      },
+      {
+        "gameObject": "Hint",
+        "gameObjectPath": "Hint",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 84.0,
+          "y": -84.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 84.0,
+          "y": -84.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 122.5,
+          "y": 122.5
+        }
+      },
+      {
+        "gameObject": "Timer",
+        "gameObjectPath": "Timer",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 84.0,
+          "y": -84.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 84.0,
+          "y": -84.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 147.0,
+          "y": 147.0
+        }
+      },
+      {
+        "gameObject": "RewardBadge",
+        "gameObjectPath": "RewardBadge",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 1,
+        "localPosition": {
+          "x": 114.0,
+          "y": -12.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 114.0,
+          "y": -12.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 42.0,
+          "y": 45.0
+        }
+      },
+      {
+        "gameObject": "RewardCount",
+        "gameObjectPath": "RewardBadge/RewardCount",
+        "parentPath": "RewardBadge",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 42.0,
+          "y": 45.0
+        }
+      }
+    ],
+    "success": true,
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab"
+  }
+}

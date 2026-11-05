@@ -1,0 +1,41 @@
+[
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/CloseButton",
+    "mode": "C",
+    "designSize": [
+      96,
+      96
+    ],
+    "designLowerLeft": [
+      939,
+      1449
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/DownloadButton",
+    "mode": "C",
+    "designSize": [
+      105,
+      105
+    ],
+    "designLowerLeft": [
+      108,
+      525
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/ShareButton",
+    "mode": "C",
+    "designSize": [
+      105,
+      105
+    ],
+    "designLowerLeft": [
+      867,
+      525
+    ]
+  }
+]

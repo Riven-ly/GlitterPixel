@@ -36,7 +36,8 @@ namespace GlitterPixel
             float top=Mathf.Max(safeTop.y+189,viewTop),bottom=Mathf.Min(safeBottom.y,paletteTop),unit=Mathf.Min(1,Mathf.Min((safeBottom.x-safeTop.x)/831,Mathf.Max(1,bottom-top)/489));
             Vector2 position=new Vector2((safeTop.x+safeBottom.x)*.5f-391.5f*unit,top+(bottom-top-453*unit)*.5f);
             float entered=Mathf.Clamp01(hardIntroElapsed/.14f);entered=1-Mathf.Pow(1-entered,2);float fade=1-Mathf.Clamp01((hardIntroElapsed-1.2f)/.2f);
-            hardIntroOpacity.alpha=Mathf.Min(entered,fade);hardIntroCard.localScale=Vector3.one*unit;position.y-=15*(1-entered)*unit;hardIntroCard.anchoredPosition=new Vector2(position.x,-position.y);
+            hardIntroOpacity.alpha=Mathf.Min(entered,fade);hardIntroCard.localScale=Vector3.one*unit;position.y-=15*(1-entered)*unit;
+            GlitterUILayout.SetPivotPosition(hardIntroCard,position+Vector2.Scale(hardIntroCard.rect.size,new Vector2(hardIntroCard.pivot.x,1-hardIntroCard.pivot.y))*unit);
         }
     }
 }

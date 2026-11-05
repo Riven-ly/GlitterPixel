@@ -39,7 +39,7 @@ namespace GlitterPixel
         // Textures belong to the artwork repository, so disabling a view only drops its reference.
         void ReleaseImage(){ownImage=null;}
         void FitImage()
-        {if(ownImage==null)return;var size=artworkClip.rect.size;float fit=Mathf.Min(size.x/ownImage.width,size.y/ownImage.height);artwork.rectTransform.sizeDelta=new Vector2(ownImage.width,ownImage.height)*fit;}
+        {if(ownImage==null)return;var size=artworkClip.rect.size;float fit=Mathf.Min(size.x/ownImage.width,size.y/ownImage.height);GlitterUILayout.SetSize(artwork.rectTransform,new Vector2(ownImage.width,ownImage.height)*fit);}
         public void SetLoading(bool visible,bool actionsWhenReady=true)
         {
             Loading=visible;loading.SetActive(visible);ActionsVisible=!visible&&actionsWhenReady;save.gameObject.SetActive(ActionsVisible);share.gameObject.SetActive(ActionsVisible);save.interactable=share.interactable=ActionsVisible;retry.gameObject.SetActive(!visible&&!actionsWhenReady);
@@ -72,10 +72,11 @@ namespace GlitterPixel
         void Place(RectTransform rect,Rect box)
         {
             var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920),left=(size.x-1080*u)*.5f,extra=(size.y-1920*u)*.5f;
-            rect.sizeDelta=box.size;rect.anchoredPosition=new Vector2(left+box.x*u+box.width*rect.pivot.x,-box.y*u-extra-box.height*(1-rect.pivot.y));
+            GlitterUILayout.SetSize(rect,box.size);
+            GlitterUILayout.SetPivotPosition(rect,new Vector2(left+box.x*u+box.width*rect.pivot.x,box.y*u+extra+box.height*(1-rect.pivot.y)));
         }
         public void Layout()
-        {Place(panel,new Rect(82.5f,423,915,999));Place(closeButton,new Rect(939,375,96,96));Place(saveButton,new Rect(108,1290,105,105));Place(shareButton,new Rect(867,1290,105,105));Place(feedback,new Rect(307.5f,1638,feedbackWidth,87));feedbackText.rectTransform.sizeDelta=new Vector2(feedbackWidth,87);FitImage();}
+        {Place(panel,new Rect(82.5f,423,915,999));Place(closeButton,new Rect(939,375,96,96));Place(saveButton,new Rect(108,1290,105,105));Place(shareButton,new Rect(867,1290,105,105));Place(feedback,new Rect(307.5f,1638,feedbackWidth,87));GlitterUILayout.SetSize(feedbackText.rectTransform,new Vector2(feedbackWidth,87));FitImage();}
         void OnDisable(){bool wasShowing=Showing;Hide();if(wasShowing)Hidden?.Invoke();}
     }
 }

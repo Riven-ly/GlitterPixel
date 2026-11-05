@@ -163,6 +163,7 @@ PlayerSettings:
   androidSupportedAspectRatio: 1
   androidMaxAspectRatio: 2.1
   applicationIdentifier:
+    Android: com.LocalReconstruction.GlitterPixel
     Standalone: com.LocalReconstruction.Glitter-Pixel
   buildNumber:
     Standalone: 0

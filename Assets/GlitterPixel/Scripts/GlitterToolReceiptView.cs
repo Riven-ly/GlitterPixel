@@ -51,13 +51,13 @@ namespace GlitterPixel
             var position=Vector2.Lerp(Vector2.Lerp(center,bend,ease),Vector2.Lerp(bend,destination,ease),ease);
             var iconSize=Vector2.Lerp(Vector2.one*300,destinationSize,ease);if(flight<=0)iconSize*=popScale;
             if(ending>0)iconSize*=1+.18f*Mathf.Sin(ending*Mathf.PI);
-            var icon=rewardIcon.rectTransform;icon.sizeDelta=iconSize;icon.anchoredPosition=new Vector2(position.x,-position.y);
+            var icon=rewardIcon.rectTransform;GlitterUILayout.SetSize(icon,iconSize);GlitterUILayout.SetPivotPosition(icon,position);
             receiptIconOpacity.alpha=1-ending;receiptShade.color=new Color(.12f,.08f,.19f,.5f*Mathf.Clamp01(age/.1f)*(1-ending));
-            rewardRays.anchoredPosition=new Vector2(center.x,-center.y);rewardRays.localScale=Vector3.one*popScale;
+            GlitterUILayout.SetPivotPosition(rewardRays,center);rewardRays.localScale=Vector3.one*popScale;
             rewardRays.localRotation=Quaternion.Euler(0,0,-age*.12f*Mathf.Rad2Deg);
             rewardRays.GetComponent<CanvasGroup>().alpha=1-Mathf.Clamp01(flight*6);
             float exit=Mathf.SmoothStep(0,1,Mathf.InverseLerp(0,.3f,flight));var badge=rewardAmount.rectTransform;
-            badge.anchoredPosition=new Vector2(center.x,-center.y-117-51+24*exit);badge.sizeDelta=new Vector2(240,102);
+            GlitterUILayout.SetPivotPosition(badge,center+new Vector2(0,168-24*exit));GlitterUILayout.SetSize(badge,new Vector2(240,102));
             badge.localScale=Vector3.one*popScale;receiptAmountOpacity.alpha=1-exit;
         }
     }

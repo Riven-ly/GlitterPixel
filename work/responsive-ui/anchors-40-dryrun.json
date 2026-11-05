@@ -1,0 +1,465 @@
+{
+  "status": "dryRun",
+  "wire": "v2",
+  "valid": true,
+  "skill": {
+    "name": "prefab_set_transform_batch",
+    "category": "Prefab",
+    "operation": [
+      "Modify"
+    ],
+    "mode": "full",
+    "riskLevel": "medium",
+    "longRunning": false,
+    "flags": [
+      "tracksWorkflow",
+      "mutatesAssets"
+    ]
+  },
+  "parameters": [
+    {
+      "name": "items",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null,
+      "description": "JSON array of {prefabPath, gameObjectPath? (omitted = root), posX/Y/Z?, rotX/Y/Z?, scaleX/Y/Z?, anchoredPosX/Y?, anchorMinX/Y?, anchorMaxX/Y?, pivotX/Y?, sizeDeltaX/Y?}, each as in prefab_set_transform: local axes, omitted axes keep their value, and the anchoredPos/anchorMin/anchorMax/pivot/sizeDelta fields need a RectTransform node."
+    }
+  ],
+  "validation": {
+    "missingParams": null,
+    "unknownParams": null,
+    "typeErrors": null,
+    "semanticErrors": null,
+    "missingPackages": null,
+    "warnings": null
+  },
+  "impact": {
+    "readOnly": false,
+    "tracksWorkflow": true,
+    "operation": [
+      "Modify"
+    ],
+    "mutatesScene": false,
+    "mutatesAssets": true,
+    "mayTriggerReload": false,
+    "mayEnterPlayMode": false,
+    "riskLevel": "medium"
+  },
+  "authorization": {
+    "allowed": true,
+    "blockedBy": null,
+    "currentMode": "bypass",
+    "allowlisted": false,
+    "hint": "Bypass mode — every skill runs without approval."
+  },
+  "steps": [
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "ComboBadge"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "RatingBadge"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "ResultMessage"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoins"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "ContinueButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CoinAdButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoinBalance"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoinBalance/Background"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoinBalance/AmountClip"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoinBalance/AmountClip/Amount"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": "CompletionCoinBalance/Coin"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Title"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Close"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/InnerPanel"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Exit"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Continue"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/Close"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/ComingSoon"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/SkinScroll"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/CoinBalance"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/Close"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/Title"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/Buy"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/FreeReward"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+      "gameObjectPath": "Root/UnlockCard"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+      "gameObjectPath": "Root/UnlockCard/Close"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+      "gameObjectPath": "Root/UnlockCard/Title"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/ArtworkPanel"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/Feedback"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/CloseButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/DownloadButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/ShareButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+      "gameObjectPath": "RewardRays"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+      "gameObjectPath": "Icon"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+      "gameObjectPath": "Amount"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToastPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+      "gameObjectPath": "CircleBackdrop"
+    }
+  ],
+  "changes": {
+    "create": [],
+    "modify": [
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "ComboBadge"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "RatingBadge"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "ResultMessage"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoins"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "ContinueButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CoinAdButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoinBalance"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoinBalance/Background"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoinBalance/AmountClip"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoinBalance/AmountClip/Amount"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": "CompletionCoinBalance/Coin"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Title"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Close"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/InnerPanel"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Exit"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Continue"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/Close"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/ComingSoon"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/SkinScroll"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/CoinBalance"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/Close"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/Title"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/Buy"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "gameObjectPath": "Root/UnlockCard"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "gameObjectPath": "Root/UnlockCard/Close"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "gameObjectPath": "Root/UnlockCard/Title"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/ArtworkPanel"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/Feedback"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/CloseButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/DownloadButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/ShareButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+        "gameObjectPath": "RewardRays"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+        "gameObjectPath": "Icon"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolReceiptPanel.prefab",
+        "gameObjectPath": "Amount"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToastPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+        "gameObjectPath": "CircleBackdrop"
+      }
+    ],
+    "delete": []
+  },
+  "note": "No execution performed"
+}

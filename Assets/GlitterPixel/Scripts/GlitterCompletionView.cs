@@ -107,22 +107,25 @@ namespace GlitterPixel
         {yield return Animate(.28f,t=>{bonusOffset=42*(1-BackOut(t));bonusScale=Mathf.LerpUnclamped(.9f,1,BackOut(t));bonusOpacity.alpha=BackOut(Mathf.Clamp01(t*.28f/.17f));});}
         internal void RefreshButtons(){next.interactable=Ready&&!interactionBlocked&&!collecting&&!continuing;bonus.interactable=Ready&&HasBonus&&HasReward&&!interactionBlocked&&!collecting&&!continuing;}
         void Update(){if(!Showing)return;Layout();RefreshButtons();}
-        void Place(RectTransform rect,Rect box,float anchor,float offset=0)
+        void Place(RectTransform rect,Rect box,float offset=0)
         {
-            var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920),left=(size.x-1080*u)*.5f,extra=size.y-1920*u;var wh=box.size*u;rect.sizeDelta=wh;rect.anchoredPosition=new Vector2(left+box.x*u+wh.x*rect.pivot.x,-(box.y*u+extra*anchor+offset+wh.y*(1-rect.pivot.y)));
+            var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);
+            float anchorX=Mathf.LerpUnclamped(rect.anchorMin.x,rect.anchorMax.x,rect.pivot.x),anchorY=Mathf.LerpUnclamped(rect.anchorMin.y,rect.anchorMax.y,rect.pivot.y);
+            float left=(size.x-1080*u)*anchorX,extra=(size.y-1920*u)*(1-anchorY);
+            GlitterUILayout.SetRect(rect,new Rect(left+box.x*u,box.y*u+extra+offset,box.width*u,box.height*u));
         }
         public void Layout()
         {
             LayoutActions();
-            const float content=.3f,score=.3f+.4f*27/117,messageAnchor=.3f+.4f*79/117,nextAnchor=.7f;
-            Place(pictureBase,new Rect(135,169.5f,810,810),content);Place(replaySlot,new Rect(135,169.5f,810,810),content);Place(pictureFrame,new Rect(112.5f,73.5f,855,933),content);
-            artwork.rectTransform.sizeDelta=replaySlot.rect.size;artwork.rectTransform.anchoredPosition=Vector2.zero;
-            Place((RectTransform)save.transform,new Rect(136.5f,873,105,105),content,utilityOffset);Place((RectTransform)replay.transform,new Rect(838.5f,171,105,105),content,utilityOffset);Place((RectTransform)share.transform,new Rect(838.5f,873,105,105),content,utilityOffset);
-            for(int i=0;i<3;i++){Place(cards[i],new Rect(88.5f+i*310.5f,1068,282,192),score,CardOffsets[i]);cards[i].localScale=Vector3.one*CardScales[i];Place(badges[i],new Rect(309+i*310.5f,1047,93,93),score);badges[i].localScale=Vector3.one*ControlScale(badgeScales[i]);badges[i].localEulerAngles=new Vector3(0,0,-badgeRotations[i]);}
-            Place(message,new Rect(81,1287,918,150),messageAnchor,messageOffset);Place(reward,new Rect(450,1410,180,180),nextAnchor);reward.localScale=Vector3.one*rewardScale;
-            Place((RectTransform)next.transform,HasBonus?new Rect(99,1614,420,177):new Rect(255,1620,570,177),nextAnchor,nextOffset);next.transform.localScale=Vector3.one*nextScale;Place((RectTransform)bonus.transform,new Rect(564,1614,420,177),nextAnchor,bonusOffset);bonus.transform.localScale=Vector3.one*bonusScale;
-            nextText.rectTransform.sizeDelta=new Vector2(((RectTransform)next.transform).rect.width,((RectTransform)next.transform).rect.height*104/118);
-            var root=(RectTransform)transform;var size=root.rect.size;Rect safe=Screen.safeArea;Vector2 top=GlitterPanelGeometry.Point(root,new Vector2(safe.xMin,safe.yMax)),bottom=GlitterPanelGeometry.Point(root,new Vector2(safe.xMax,safe.yMin));float unit=Mathf.Min(size.x/1080,size.y/1920);coinHeader.sizeDelta=new Vector2(240,69)*unit;coinHeader.anchoredPosition=new Vector2(bottom.x-258*unit,-(top.y+45*unit));
+            Place(pictureBase,new Rect(135,169.5f,810,810));Place(replaySlot,new Rect(135,169.5f,810,810));Place(pictureFrame,new Rect(112.5f,73.5f,855,933));
+            GlitterUILayout.SetRect(artwork.rectTransform,new Rect(Vector2.zero,replaySlot.rect.size));
+            Place((RectTransform)save.transform,new Rect(136.5f,873,105,105),utilityOffset);Place((RectTransform)replay.transform,new Rect(838.5f,171,105,105),utilityOffset);Place((RectTransform)share.transform,new Rect(838.5f,873,105,105),utilityOffset);
+            for(int i=0;i<3;i++){Place(cards[i],new Rect(88.5f+i*310.5f,1068,282,192),CardOffsets[i]);cards[i].localScale=Vector3.one*CardScales[i];Place(badges[i],new Rect(309+i*310.5f,1047,93,93));badges[i].localScale=Vector3.one*ControlScale(badgeScales[i]);badges[i].localEulerAngles=new Vector3(0,0,-badgeRotations[i]);}
+            Place(message,new Rect(81,1287,918,150),messageOffset);Place(reward,new Rect(450,1410,180,180));reward.localScale=Vector3.one*rewardScale;
+            Place((RectTransform)next.transform,HasBonus?new Rect(99,1614,420,177):new Rect(255,1620,570,177),nextOffset);next.transform.localScale=Vector3.one*nextScale;Place((RectTransform)bonus.transform,new Rect(564,1614,420,177),bonusOffset);bonus.transform.localScale=Vector3.one*bonusScale;
+            GlitterUILayout.SetSize(nextText.rectTransform,new Vector2(((RectTransform)next.transform).rect.width,((RectTransform)next.transform).rect.height*104/118));
+            var root=(RectTransform)transform;var size=root.rect.size;Rect safe=Screen.safeArea;Vector2 top=GlitterPanelGeometry.Point(root,new Vector2(safe.xMin,safe.yMax)),bottom=GlitterPanelGeometry.Point(root,new Vector2(safe.xMax,safe.yMin));float unit=Mathf.Min(size.x/1080,size.y/1920);
+            GlitterUILayout.SetRect(coinHeader,new Rect(bottom.x-258*unit,top.y+45*unit,240*unit,69*unit));
         }
     }
 }

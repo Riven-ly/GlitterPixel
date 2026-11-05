@@ -107,9 +107,9 @@ RectTransform:
   - {fileID: 2779311040258215548}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 850.5, y: -1164}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 310.5, y: -204}
   m_SizeDelta: {x: 282, y: 192}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7722431201326841568
@@ -196,11 +196,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 81, y: -1287}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -402}
   m_SizeDelta: {x: 918, y: 150}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6312774561500332220
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -376,10 +376,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2378924592432647095}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 69, y: -34.5}
-  m_SizeDelta: {x: 138, y: 69}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4244964884010475710
 CanvasRenderer:
@@ -455,11 +455,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 112.5, y: -73.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 886.5}
   m_SizeDelta: {x: 855, y: 933}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &2626749911968235130
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -703,9 +703,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1259415419176776796}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 42, y: -34.5}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 42, y: 0}
   m_SizeDelta: {x: 81, y: 81}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2076484662464602981
@@ -778,11 +778,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 135, y: -169.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 790.5}
   m_SizeDelta: {x: 810, y: 810}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &6989314177763611954
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -950,11 +950,11 @@ RectTransform:
   - {fileID: 2373085401857840494}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 540, y: -1708.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -837}
   m_SizeDelta: {x: 570, y: 177}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &4169650087840298548
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1036,19 +1036,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1149377294363578810}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5321933757650209107}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionPanel, Assembly-CSharp
-        m_MethodName: OnContinue
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &1221667769753326328
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1057,7 +1045,7 @@ CanvasGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3435642914813266263}
   m_Enabled: 1
-  m_Alpha: 1
+  m_Alpha: 0.97
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
@@ -1095,11 +1083,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 891, y: -223.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 351, y: 789}
   m_SizeDelta: {x: 105, y: 105}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &3261606821538001418
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1181,19 +1169,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3657392138988470739}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5321933757650209107}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionPanel, Assembly-CSharp
-        m_MethodName: OnReplay
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &6867684840067567770
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1316,9 +1292,9 @@ RectTransform:
   - {fileID: 2484984729131051099}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 540, y: -1164}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -204}
   m_SizeDelta: {x: 282, y: 192}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &812015930536663691
@@ -1405,11 +1381,11 @@ RectTransform:
   - {fileID: 2378924592432647095}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 822, y: -45}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -18, y: -45}
   m_SizeDelta: {x: 240, y: 69}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &7647692059364771655
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1459,9 +1435,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 355.5, y: -1093.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -184.5, y: -133.5}
   m_SizeDelta: {x: 93, y: 93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8567673338127607972
@@ -1638,11 +1614,11 @@ RectTransform:
   - {fileID: 4638376715438370333}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 135, y: -169.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 790.5}
   m_SizeDelta: {x: 810, y: 810}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &2735110290364859630
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1694,9 +1670,9 @@ RectTransform:
   - {fileID: 1056584886367690350}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 229.5, y: -1164}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -310.5, y: -204}
   m_SizeDelta: {x: 282, y: 192}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2140370862158648448
@@ -1781,11 +1757,11 @@ RectTransform:
   - {fileID: 3433604845588298036}
   m_Father: {fileID: 1259415419176776796}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 82.5, y: 3.75}
-  m_SizeDelta: {x: 138, y: 69}
-  m_Pivot: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 31.5, y: 3.75}
+  m_SizeDelta: {x: -102, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7001336512639428891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1834,11 +1810,11 @@ RectTransform:
   - {fileID: 7836724419558100591}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 540, y: -1500}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -630}
   m_SizeDelta: {x: 180, y: 180}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!225 &9217076889075388198
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -1847,7 +1823,7 @@ CanvasGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4789136786148755866}
   m_Enabled: 1
-  m_Alpha: 1
+  m_Alpha: 0.97
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
@@ -1884,9 +1860,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 666, y: -1093.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 126, y: -133.5}
   m_SizeDelta: {x: 93, y: 93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6859694343534462873
@@ -2068,11 +2044,11 @@ RectTransform:
   - {fileID: 6854729546376891076}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 774, y: -1702.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 234, y: -831}
   m_SizeDelta: {x: 420, y: 177}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &1827080534759547285
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2154,19 +2130,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6265456823775367099}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5321933757650209107}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionPanel, Assembly-CSharp
-        m_MethodName: OnBonus
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &752888991386061358
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -2175,7 +2139,7 @@ CanvasGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5479151713763481059}
   m_Enabled: 1
-  m_Alpha: 1
+  m_Alpha: 0.97
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
@@ -2212,9 +2176,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 976.5, y: -1093.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 436.5, y: -133.5}
   m_SizeDelta: {x: 93, y: 93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &620417355333999877
@@ -2301,11 +2265,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 189, y: -925.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -351, y: 87}
   m_SizeDelta: {x: 105, y: 105}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &2689851321047870425
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2387,19 +2351,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3297219616162030323}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5321933757650209107}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionPanel, Assembly-CSharp
-        m_MethodName: OnSave
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &5741974226454407710
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -2446,11 +2398,11 @@ RectTransform:
   - {fileID: 28998026299020757}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 307.5, y: -918}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 42}
   m_SizeDelta: {x: 465, y: 87}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &1267533375813565390
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2607,11 +2559,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1259415419176776796}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 39, y: -0}
-  m_SizeDelta: {x: 201, y: 69}
-  m_Pivot: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 19.5, y: 0}
+  m_SizeDelta: {x: -39, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2753363477790820097
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3298,19 +3250,7 @@ MonoBehaviour:
   rewardGlow: {fileID: 7271070584742008646}
   shareRequested:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5321933757650209107}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionPanel, Assembly-CSharp
-        m_MethodName: OnShare
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   feedbackRect:
     serializedVersion: 2
     x: 307.5
@@ -3377,11 +3317,11 @@ RectTransform:
   - {fileID: 8246049415524540672}
   m_Father: {fileID: 241886761894258035}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 891, y: -925.5}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 351, y: 87}
   m_SizeDelta: {x: 105, y: 105}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &7469917040380335043
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3463,19 +3403,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5066547793453800077}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4294939402683422424}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterCompletionView, Assembly-CSharp
-        m_MethodName: RequestShare
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!225 &6058435123594220696
 CanvasGroup:
   m_ObjectHideFlags: 0

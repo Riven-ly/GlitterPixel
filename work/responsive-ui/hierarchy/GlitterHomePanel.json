@@ -1,0 +1,1437 @@
+{
+  "status": "success",
+  "result": {
+    "total": 31,
+    "truncated": false,
+    "nodes": [
+      {
+        "gameObject": "GlitterHomePanel",
+        "gameObjectPath": "",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 10,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Backdrop",
+        "gameObjectPath": "Backdrop",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "GameLogo",
+        "gameObjectPath": "GameLogo",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": -180.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -180.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 588.0,
+          "y": 264.0
+        }
+      },
+      {
+        "gameObject": "ProgressPreview",
+        "gameObjectPath": "ProgressPreview",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 4,
+        "localPosition": {
+          "x": 0.0,
+          "y": 52.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 52.5
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 885.0,
+          "y": 885.0
+        }
+      },
+      {
+        "gameObject": "PreviewBackground",
+        "gameObjectPath": "ProgressPreview/PreviewBackground",
+        "parentPath": "ProgressPreview",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "ArtworkSlot",
+        "gameObjectPath": "ProgressPreview/ArtworkSlot",
+        "parentPath": "ProgressPreview",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 761.1,
+          "y": 761.1
+        }
+      },
+      {
+        "gameObject": "Artwork",
+        "gameObjectPath": "ProgressPreview/ArtworkSlot/Artwork",
+        "parentPath": "ProgressPreview/ArtworkSlot",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 761.1,
+          "y": 761.1
+        }
+      },
+      {
+        "gameObject": "PreviewFrame",
+        "gameObjectPath": "ProgressPreview/PreviewFrame",
+        "parentPath": "ProgressPreview",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "HitArea",
+        "gameObjectPath": "ProgressPreview/HitArea",
+        "parentPath": "ProgressPreview",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": -69.0,
+          "y": -69.0
+        }
+      },
+      {
+        "gameObject": "ProgressTrack",
+        "gameObjectPath": "ProgressTrack",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0.0,
+          "y": -432.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -432.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 648.0,
+          "y": 54.0
+        }
+      },
+      {
+        "gameObject": "Background",
+        "gameObjectPath": "ProgressTrack/Background",
+        "parentPath": "ProgressTrack",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "ProgressFill",
+        "gameObjectPath": "ProgressTrack/ProgressFill",
+        "parentPath": "ProgressTrack",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 1,
+        "localPosition": {
+          "x": -324.0,
+          "y": 27.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "ProgressTexture",
+        "gameObjectPath": "ProgressTrack/ProgressFill/ProgressTexture",
+        "parentPath": "ProgressTrack/ProgressFill",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 648.0,
+          "y": 54.0
+        }
+      },
+      {
+        "gameObject": "ProgressText",
+        "gameObjectPath": "ProgressText",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": -504.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -504.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 78.0
+        }
+      },
+      {
+        "gameObject": "GalleryEntry",
+        "gameObjectPath": "GalleryEntry",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 4,
+        "localPosition": {
+          "x": -12.0,
+          "y": -489.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": -12.0,
+          "y": -489.0
+        },
+        "anchorMin": {
+          "x": 1.0,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 1.0,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 162.0,
+          "y": 198.0
+        }
+      },
+      {
+        "gameObject": "Icon",
+        "gameObjectPath": "GalleryEntry/Icon",
+        "parentPath": "GalleryEntry",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": -162.0,
+          "y": 99.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 150.0,
+          "y": 150.0
+        }
+      },
+      {
+        "gameObject": "CaptionBackground",
+        "gameObjectPath": "GalleryEntry/CaptionBackground",
+        "parentPath": "GalleryEntry",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": -162.0,
+          "y": -45.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -144.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 153.0,
+          "y": 48.0
+        }
+      },
+      {
+        "gameObject": "Caption",
+        "gameObjectPath": "GalleryEntry/Caption",
+        "parentPath": "GalleryEntry",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": -162.0,
+          "y": -43.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -142.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 153.0,
+          "y": 48.0
+        }
+      },
+      {
+        "gameObject": "HitArea",
+        "gameObjectPath": "GalleryEntry/HitArea",
+        "parentPath": "GalleryEntry",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": -162.0,
+          "y": 99.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 153.0,
+          "y": 192.0
+        }
+      },
+      {
+        "gameObject": "CurrentLevelButtonVisual",
+        "gameObjectPath": "CurrentLevelButtonVisual",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 6,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 168.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 168.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 177.0
+        }
+      },
+      {
+        "gameObject": "CurrentLevelButton",
+        "gameObjectPath": "CurrentLevelButton",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 7,
+        "childCount": 3,
+        "localPosition": {
+          "x": 0.0,
+          "y": 189.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 189.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.0
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 156.0
+        }
+      },
+      {
+        "gameObject": "Caption",
+        "gameObjectPath": "CurrentLevelButton/Caption",
+        "parentPath": "CurrentLevelButton",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": -285.0,
+          "y": 156.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 156.0
+        }
+      },
+      {
+        "gameObject": "LevelCaption",
+        "gameObjectPath": "CurrentLevelButton/LevelCaption",
+        "parentPath": "CurrentLevelButton",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": -285.0,
+          "y": 153.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -3.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 99.0
+        }
+      },
+      {
+        "gameObject": "DifficultyCaption",
+        "gameObjectPath": "CurrentLevelButton/DifficultyCaption",
+        "parentPath": "CurrentLevelButton",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": -285.0,
+          "y": 85.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": -70.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 570.0,
+          "y": 69.0
+        }
+      },
+      {
+        "gameObject": "SettingsButton",
+        "gameObjectPath": "SettingsButton",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 8,
+        "childCount": 1,
+        "localPosition": {
+          "x": -27.0,
+          "y": -21.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": -27.0,
+          "y": -21.0
+        },
+        "anchorMin": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 120.0,
+          "y": 120.0
+        }
+      },
+      {
+        "gameObject": "Icon",
+        "gameObjectPath": "SettingsButton/Icon",
+        "parentPath": "SettingsButton",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": -60.0,
+          "y": -60.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 60.0,
+          "y": 66.0
+        }
+      },
+      {
+        "gameObject": "CoinBalanceDisplay",
+        "gameObjectPath": "CoinBalanceDisplay",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 9,
+        "childCount": 3,
+        "localPosition": {
+          "x": -168.0,
+          "y": -45.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": -168.0,
+          "y": -45.0
+        },
+        "anchorMin": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 240.0,
+          "y": 69.0
+        }
+      },
+      {
+        "gameObject": "Background",
+        "gameObjectPath": "CoinBalanceDisplay/Background",
+        "parentPath": "CoinBalanceDisplay",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": -100.5,
+          "y": -34.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 19.5,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": -39.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Coin",
+        "gameObjectPath": "CoinBalanceDisplay/Coin",
+        "parentPath": "CoinBalanceDisplay",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": -198.0,
+          "y": -34.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 42.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 81.0,
+          "y": 81.0
+        }
+      },
+      {
+        "gameObject": "AmountClip",
+        "gameObjectPath": "CoinBalanceDisplay/AmountClip",
+        "parentPath": "CoinBalanceDisplay",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 1,
+        "localPosition": {
+          "x": -88.5,
+          "y": -30.75,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 31.5,
+          "y": 3.75
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": -102.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Amount",
+        "gameObjectPath": "CoinBalanceDisplay/AmountClip/Amount",
+        "parentPath": "CoinBalanceDisplay/AmountClip",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      }
+    ],
+    "success": true,
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterHomePanel.prefab"
+  }
+}

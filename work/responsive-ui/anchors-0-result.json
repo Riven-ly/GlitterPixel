@@ -1,0 +1,170 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "retryStrategy": null,
+    "suggestedFixes": null,
+    "totalItems": 3,
+    "successCount": 1,
+    "failCount": 0,
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Root/CloseButton",
+            "gameObject": "CloseButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 1,
+            "localPosition": {
+              "x": 447,
+              "y": 537,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 447,
+              "y": 537
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 96,
+              "y": 96
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Root/DownloadButton",
+            "gameObject": "DownloadButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 3,
+            "childCount": 0,
+            "localPosition": {
+              "x": -379.5,
+              "y": -382.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": -379.5,
+              "y": -382.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Root/ShareButton",
+            "gameObject": "ShareButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 4,
+            "childCount": 2,
+            "localPosition": {
+              "x": 379.5,
+              "y": -382.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 379.5,
+              "y": -382.5
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            }
+          }
+        ]
+      }
+    ],
+    "completed": true,
+    "assetCount": 1,
+    "countsUnit": "assets"
+  },
+  "workflowEndMs": 12
+}

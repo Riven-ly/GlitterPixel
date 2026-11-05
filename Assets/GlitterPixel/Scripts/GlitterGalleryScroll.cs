@@ -36,7 +36,7 @@ namespace GlitterPixel
         public void SetRange(float total,float page)
         {Total=total;Page=page;bar.gameObject.SetActive(total>page);SetOffset(Offset);RefreshBar();}
         public void SetOffset(float offset)
-        {float value=Mathf.Clamp(offset,0,MaxOffset);bool changed=value!=Offset;Offset=value;content.anchoredPosition=new Vector2(0,Offset);RefreshBar();if(changed)OffsetChanged?.Invoke(Offset);}
+        {float value=Mathf.Clamp(offset,0,MaxOffset);bool changed=value!=Offset;Offset=value;GlitterUILayout.SetPivotPosition(content,new Vector2(content.rect.width*content.pivot.x,-Offset+content.rect.height*(1-content.pivot.y)));RefreshBar();if(changed)OffsetChanged?.Invoke(Offset);}
         public void Wheel(float amount)=>SetOffset(Offset-Page/8*amount);
         public void OnScroll(PointerEventData data){if(Ready&&!InputBlocked)Wheel(data.scrollDelta.y);}
         Vector2 Local(Vector2 screen){GlitterUICoordinates.ScreenPointToLocalPointInRectangle(View,screen,out var value);return value;}
@@ -75,7 +75,7 @@ namespace GlitterPixel
             if(!Inside(screen))return;
             if(bar.gameObject.activeSelf&&GlitterUICoordinates.RectangleContainsScreenPoint(bar,screen))
             {
-                ResetMotion();clickCanceled=true;barPressed=true;pointerId=id;float y=-Local(screen).y;
+                ResetMotion();clickCanceled=true;barPressed=true;pointerId=id;float y=View.rect.yMax-Local(screen).y;
                 if(y<ThumbOffset)SetOffset(Offset-Page);
                 else if(y>ThumbOffset+ThumbSize)SetOffset(Offset+Page);
                 else{barDragging=true;barStart=y;barRatio=Total>0?Offset/Total:0;}
@@ -85,7 +85,7 @@ namespace GlitterPixel
         }
         void Motion(Vector2 screen)
         {
-            if(barDragging){float y=-Local(screen).y;SetOffset((barRatio+(y-barStart)/Area)*Total);}
+            if(barDragging){float y=View.rect.yMax-Local(screen).y;SetOffset((barRatio+(y-barStart)/Area)*Total);}
             else MovePointer(screen);
         }
         void Release(){if(barPressed){barDragging=barPressed=false;pointerId=-2;}else EndPointer();}
@@ -122,8 +122,8 @@ namespace GlitterPixel
         }
         void RefreshBar()
         {
-            if(Page<=0)return;bar.anchoredPosition=new Vector2(View.rect.width-12,0);bar.sizeDelta=new Vector2(12,Page);
-            thumb.anchoredPosition=new Vector2(0,-ThumbOffset);thumb.sizeDelta=new Vector2(12,ThumbSize);
+            if(Page<=0)return;GlitterUILayout.SetRect(bar,new Rect(View.rect.width-12,0,12,Page));
+            GlitterUILayout.SetRect(thumb,new Rect(0,ThumbOffset,12,ThumbSize));
             bool hover=!Input.touchSupported&&GlitterUICoordinates.RectangleContainsScreenPoint(thumb,Input.mousePosition);
             thumbGraphic.color=barDragging?new Color(.75f,.75f,.75f,.75f):hover?new Color(1,1,1,.75f):new Color(1,1,1,.4f);
         }

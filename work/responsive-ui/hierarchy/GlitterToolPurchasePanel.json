@@ -1,0 +1,1023 @@
+{
+  "status": "success",
+  "result": {
+    "total": 22,
+    "truncated": false,
+    "nodes": [
+      {
+        "gameObject": "GlitterToolPurchasePanel",
+        "gameObjectPath": "",
+        "parentPath": null,
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Shade",
+        "gameObjectPath": "Shade",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Root",
+        "gameObjectPath": "Root",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 2,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "CoinBalance",
+        "gameObjectPath": "Root/CoinBalance",
+        "parentPath": "Root",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 3,
+        "localPosition": {
+          "x": -258.0,
+          "y": -45.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": -258.0,
+          "y": -45.0
+        },
+        "anchorMin": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 240.0,
+          "y": 69.0
+        }
+      },
+      {
+        "gameObject": "Background",
+        "gameObjectPath": "Root/CoinBalance/Background",
+        "parentPath": "Root/CoinBalance",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 39.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 39.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 201.0,
+          "y": 69.0
+        }
+      },
+      {
+        "gameObject": "Coin",
+        "gameObjectPath": "Root/CoinBalance/Coin",
+        "parentPath": "Root/CoinBalance",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 1.5,
+          "y": 6.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 1.5,
+          "y": 6.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 81.0,
+          "y": 81.0
+        }
+      },
+      {
+        "gameObject": "Amount",
+        "gameObjectPath": "Root/CoinBalance/Amount",
+        "parentPath": "Root/CoinBalance",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 82.5,
+          "y": 3.75,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 82.5,
+          "y": 3.75
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 138.0,
+          "y": 69.0
+        }
+      },
+      {
+        "gameObject": "PurchaseCard",
+        "gameObjectPath": "Root/PurchaseCard",
+        "parentPath": "Root",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 8,
+        "localPosition": {
+          "x": 72.0,
+          "y": -535.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 72.0,
+          "y": -535.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 936.0,
+          "y": 795.0
+        }
+      },
+      {
+        "gameObject": "Title",
+        "gameObjectPath": "Root/PurchaseCard/Title",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 99.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 99.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 738.0,
+          "y": 135.0
+        }
+      },
+      {
+        "gameObject": "Close",
+        "gameObjectPath": "Root/PurchaseCard/Close",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 810.0,
+          "y": -18.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 810.0,
+          "y": -18.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 111.0,
+          "y": 111.0
+        }
+      },
+      {
+        "gameObject": "Preview",
+        "gameObjectPath": "Root/PurchaseCard/Preview",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 243.0,
+          "y": -183.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 243.0,
+          "y": -183.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 450.0,
+          "y": 273.0
+        }
+      },
+      {
+        "gameObject": "Tool",
+        "gameObjectPath": "Root/PurchaseCard/Tool",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 375.0,
+          "y": -226.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 375.0,
+          "y": -226.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 186.0,
+          "y": 186.0
+        }
+      },
+      {
+        "gameObject": "Quantity",
+        "gameObjectPath": "Root/PurchaseCard/Quantity",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": 513.0,
+          "y": -349.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 513.0,
+          "y": -349.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 123.0,
+          "y": 94.5
+        }
+      },
+      {
+        "gameObject": "Description",
+        "gameObjectPath": "Root/PurchaseCard/Description",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 0,
+        "localPosition": {
+          "x": 52.5,
+          "y": -459.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 52.5,
+          "y": -459.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 831.0,
+          "y": 114.0
+        }
+      },
+      {
+        "gameObject": "Buy",
+        "gameObjectPath": "Root/PurchaseCard/Buy",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 6,
+        "childCount": 1,
+        "localPosition": {
+          "x": 27.0,
+          "y": -591.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 27.0,
+          "y": -591.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 420.0,
+          "y": 177.0
+        }
+      },
+      {
+        "gameObject": "Content",
+        "gameObjectPath": "Root/PurchaseCard/Buy/Content",
+        "parentPath": "Root/PurchaseCard/Buy",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 15.0,
+          "y": -4.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 15.0,
+          "y": -4.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 372.0,
+          "y": 156.0
+        }
+      },
+      {
+        "gameObject": "Coin",
+        "gameObjectPath": "Root/PurchaseCard/Buy/Content/Coin",
+        "parentPath": "Root/PurchaseCard/Buy/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 69.0,
+          "y": -36.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 69.0,
+          "y": -36.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 81.0,
+          "y": 84.0
+        }
+      },
+      {
+        "gameObject": "Price",
+        "gameObjectPath": "Root/PurchaseCard/Buy/Content/Price",
+        "parentPath": "Root/PurchaseCard/Buy/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 165.0,
+          "y": 1.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 165.0,
+          "y": 1.5
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 138.0,
+          "y": 156.0
+        }
+      },
+      {
+        "gameObject": "FreeReward",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward",
+        "parentPath": "Root/PurchaseCard",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 7,
+        "childCount": 1,
+        "localPosition": {
+          "x": 489.0,
+          "y": -591.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 489.0,
+          "y": -591.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 420.0,
+          "y": 177.0
+        }
+      },
+      {
+        "gameObject": "Content",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward/Content",
+        "parentPath": "Root/PurchaseCard/FreeReward",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": 27.0,
+          "y": -9.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 27.0,
+          "y": -9.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 372.0,
+          "y": 156.0
+        }
+      },
+      {
+        "gameObject": "Icon",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward/Content/Icon",
+        "parentPath": "Root/PurchaseCard/FreeReward/Content",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 78.75,
+          "y": -38.25,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 78.75,
+          "y": -38.25
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 79.5
+        }
+      },
+      {
+        "gameObject": "Caption",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward/Content/Caption",
+        "parentPath": "Root/PurchaseCard/FreeReward/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 78.75,
+          "y": 6.75,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 78.75,
+          "y": 6.75
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 214.5,
+          "y": 156.0
+        }
+      }
+    ],
+    "success": true,
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab"
+  }
+}

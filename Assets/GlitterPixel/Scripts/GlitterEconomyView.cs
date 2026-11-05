@@ -28,7 +28,7 @@ namespace GlitterPixel
             if(Root.rect.size==previousSize&&Screen.safeArea==previousSafe)return;
             LayoutPurchase(canAfford);
         }
-        static void Rect(RectTransform r,float x,float y,float width,float height){r.anchoredPosition=new Vector2(x,-y);r.sizeDelta=new Vector2(width,height);}
+        static void Rect(RectTransform r,float x,float y,float width,float height)=>GlitterUILayout.SetRect(r,new UnityEngine.Rect(x,y,width,height));
         float Width(Text text,string value,int size)
         {var settings=text.GetGenerationSettings(new Vector2(15000,15000));settings.fontSize=size;settings.scaleFactor=1;return measure.GetPreferredWidth(value,settings);}
         void Caption(Text text,Image icon,RectTransform row,string value,float iconWidth,float separation,float top)
@@ -44,7 +44,7 @@ namespace GlitterPixel
             canAfford=affordable;previousSize=Root.rect.size;previousSafe=Screen.safeArea;
             purchaseTitle.fontSize=90;Rect(purchaseTitle.rectTransform,99,0,738,Mathf.Max(123,purchaseTitle.fontSize*1.5f));
             float description=GlitterLocalCardLayout.DescriptionHeight(purchaseDescription,99),extra=description-99;
-            Rect(purchaseDescription.rectTransform,52.5f,459,831,description);purchaseCard.sizeDelta=new Vector2(936,780+extra);
+            Rect(purchaseDescription.rectTransform,52.5f,459,831,description);GlitterUILayout.SetSize(purchaseCard,new Vector2(936,780+extra));
             Rect(buyButton,27,576+extra,420,177);Rect(freeButton,489,576+extra,420,177);
             float quantityWidth=Width(purchaseQuantity,purchaseQuantity.text,63);
             purchaseQuantity.fontSize=Mathf.Min(63,Mathf.Max(18,Mathf.FloorToInt(63*111/Mathf.Max(quantityWidth,1))));
@@ -72,10 +72,10 @@ namespace GlitterPixel
         public static void CenterCard(RectTransform root,RectTransform card)
         {
             float pixels=GlitterUICoordinates.PixelsPerUnit(root);var safe=Screen.safeArea;
-            float width=safe.width/pixels,height=safe.height/pixels;
-            float unit=Mathf.Min(1,Mathf.Min(width/960,height/Mathf.Max(915,card.sizeDelta.y+108)));
+            float width=safe.width/pixels,height=safe.height/pixels;var size=card.rect.size;
+            float unit=Mathf.Min(1,Mathf.Min(width/960,height/Mathf.Max(915,size.y+108)));
             card.localScale=Vector3.one*unit;var center=GlitterPanelGeometry.Point(root,safe.center);
-            card.anchoredPosition=new Vector2(center.x-card.sizeDelta.x*unit*.5f,-center.y+card.sizeDelta.y*unit*.5f+27*unit);
+            GlitterUILayout.SetPivotPosition(card,center+new Vector2((card.pivot.x-.5f)*size.x,(.5f-card.pivot.y)*size.y-27)*unit);
         }
     }
 }

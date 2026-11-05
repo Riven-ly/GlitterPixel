@@ -1,0 +1,1438 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &180039519929205348
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4753893681297572068}
+  - component: {fileID: 5922345554159351655}
+  - component: {fileID: 6409147502629881384}
+  m_Layer: 5
+  m_Name: Arrival09
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4753893681297572068
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180039519929205348}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &5922345554159351655
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180039519929205348}
+  m_CullTransparentMesh: 1
+--- !u!114 &6409147502629881384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180039519929205348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &996163196592131954
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8812124341743364653}
+  - component: {fileID: 7476251819761283710}
+  - component: {fileID: 9077310556205524619}
+  m_Layer: 5
+  m_Name: Arrival01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8812124341743364653
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996163196592131954}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &7476251819761283710
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996163196592131954}
+  m_CullTransparentMesh: 1
+--- !u!114 &9077310556205524619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996163196592131954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &1329423985227886304
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2199711114580566079}
+  - component: {fileID: 2590913993127210876}
+  - component: {fileID: 165667517686400404}
+  m_Layer: 5
+  m_Name: Arrival02
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2199711114580566079
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1329423985227886304}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &2590913993127210876
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1329423985227886304}
+  m_CullTransparentMesh: 1
+--- !u!114 &165667517686400404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1329423985227886304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &1425231890559708879
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 602306580877332107}
+  - component: {fileID: 5763256308426458357}
+  - component: {fileID: 275249588896924269}
+  - component: {fileID: 2437313538881240930}
+  m_Layer: 5
+  m_Name: GlitterGoldFlightPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &602306580877332107
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425231890559708879}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5436190709896608528}
+  - {fileID: 8812124341743364653}
+  - {fileID: 2199711114580566079}
+  - {fileID: 8333060563377338859}
+  - {fileID: 2352398345392414149}
+  - {fileID: 8287538552280916627}
+  - {fileID: 2025696885885012239}
+  - {fileID: 7539619334347039098}
+  - {fileID: 2302302474617277136}
+  - {fileID: 4753893681297572068}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &5763256308426458357
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425231890559708879}
+  m_CullTransparentMesh: 1
+--- !u!114 &275249588896924269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425231890559708879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26df863179ef1064a825a4db67f45894, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coinSheet: {fileID: 2800000, guid: 37245c598bbdaeb4daf750986cdf470b, type: 3}
+  arrivals:
+  - {fileID: 4552930524067056702}
+  - {fileID: 9077310556205524619}
+  - {fileID: 165667517686400404}
+  - {fileID: 529055222396802699}
+  - {fileID: 6919903808037797096}
+  - {fileID: 1191134006990237992}
+  - {fileID: 7177906238058030140}
+  - {fileID: 1904466686760551322}
+  - {fileID: 1491647543350553477}
+  - {fileID: 6409147502629881384}
+  coinSize: 96
+--- !u!114 &2437313538881240930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425231890559708879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 761361600c26ae3429d20a75c20812cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  uIPanelLayer: 5
+  isOpen: 0
+  panelAnim: {fileID: 0}
+  BlocksGameplayInput: 0
+  view: {fileID: 275249588896924269}
+--- !u!1 &2245643475802997897
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7539619334347039098}
+  - component: {fileID: 5408407092059626876}
+  - component: {fileID: 1904466686760551322}
+  m_Layer: 5
+  m_Name: Arrival07
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7539619334347039098
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2245643475802997897}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &5408407092059626876
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2245643475802997897}
+  m_CullTransparentMesh: 1
+--- !u!114 &1904466686760551322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2245643475802997897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &4498689524962259850
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2025696885885012239}
+  - component: {fileID: 260165037358628963}
+  - component: {fileID: 7177906238058030140}
+  m_Layer: 5
+  m_Name: Arrival06
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2025696885885012239
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4498689524962259850}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &260165037358628963
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4498689524962259850}
+  m_CullTransparentMesh: 1
+--- !u!114 &7177906238058030140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4498689524962259850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &4715527860629393397
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2302302474617277136}
+  - component: {fileID: 5438902301225617454}
+  - component: {fileID: 1491647543350553477}
+  m_Layer: 5
+  m_Name: Arrival08
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2302302474617277136
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4715527860629393397}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &5438902301225617454
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4715527860629393397}
+  m_CullTransparentMesh: 1
+--- !u!114 &1491647543350553477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4715527860629393397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &4846360755500709941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8333060563377338859}
+  - component: {fileID: 6753282002104116065}
+  - component: {fileID: 529055222396802699}
+  m_Layer: 5
+  m_Name: Arrival03
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8333060563377338859
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4846360755500709941}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &6753282002104116065
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4846360755500709941}
+  m_CullTransparentMesh: 1
+--- !u!114 &529055222396802699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4846360755500709941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &7742043909344086670
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2352398345392414149}
+  - component: {fileID: 205965289480273081}
+  - component: {fileID: 6919903808037797096}
+  m_Layer: 5
+  m_Name: Arrival04
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2352398345392414149
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7742043909344086670}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &205965289480273081
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7742043909344086670}
+  m_CullTransparentMesh: 1
+--- !u!114 &6919903808037797096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7742043909344086670}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &8289920552988841908
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5436190709896608528}
+  - component: {fileID: 3222854061284516645}
+  - component: {fileID: 4552930524067056702}
+  m_Layer: 5
+  m_Name: Arrival00
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &5436190709896608528
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8289920552988841908}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &3222854061284516645
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8289920552988841908}
+  m_CullTransparentMesh: 1
+--- !u!114 &4552930524067056702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8289920552988841908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1
+--- !u!1 &8795843488111823619
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8287538552280916627}
+  - component: {fileID: 2090984160573170995}
+  - component: {fileID: 1191134006990237992}
+  m_Layer: 5
+  m_Name: Arrival05
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8287538552280916627
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8795843488111823619}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 602306580877332107}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!222 &2090984160573170995
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8795843488111823619}
+  m_CullTransparentMesh: 1
+--- !u!114 &1191134006990237992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8795843488111823619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69314fb540030f349ad86f0f0dcd67fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 0
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  coordinateSpace: {fileID: 602306580877332107}
+  particleTexture: {fileID: 2800000, guid: 50c7763a6de95604cbdf0bf532539abd, type: 3}
+  preset:
+    name: .
+    texture: effect/textures/lh_lizi
+    source: effect/tscn/effect_jinbi_lizi.tscn
+    amount: 10
+    columns: 1
+    rows: 1
+    lifetime: 0.9
+    lifetimeRandomness: 0.66
+    explosiveness: 1
+    preprocess: 0.3
+    spread: 180
+    randomness: 1
+    direction: {x: 1, y: 0}
+    gravity: {x: 0, y: 75}
+    position: {x: 0, y: 0}
+    transformScale: {x: 1, y: 1}
+    speedMin: 47.954998
+    speedMax: 129.9
+    scaleMin: 0.3
+    scaleMax: 0.90000004
+    angleMin: 0
+    angleMax: 0
+    angularMin: 0
+    angularMax: 0
+    dampingMin: 14.103001
+    dampingMax: 40.065
+    radialMin: 0
+    radialMax: 0
+    animSpeedMin: 0
+    animSpeedMax: 0
+    animOffsetMin: 0
+    animOffsetMax: 0
+    emissionRadius: 1.5
+    emissionExtent: {x: 1.5, y: 1.5}
+    emissionShape: 0
+    blendMode: 0
+    oneShot: 1
+    animLoop: 0
+    alignY: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    scaleCurve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 7.294654
+    - time: 0.23940149
+      value: 0.86607146
+      inSlope: 1.0617334
+      outSlope: 1.0617334
+    - time: 0.70573556
+      value: 1
+      inSlope: -0.67736465
+      outSlope: -0.67736465
+    - time: 1
+      value: 0
+      inSlope: -4.654461
+      outSlope: 0
+    dampingCurve: []
+    speedCurve: []
+    ramp: []
+    localCoords: 1
+    fractionalDelta: 1
+    fixedFps: 30
+    drawOrder: 1
+    speedScale: 1

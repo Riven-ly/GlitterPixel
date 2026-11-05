@@ -75,7 +75,7 @@ namespace GlitterPixel
             if(!gameObject.activeInHierarchy)return false;var rect=(RectTransform)transform;GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rect,point,out Vector2 local);float u=Unit;return new Rect(rect.rect.xMin+3*u,rect.rect.yMax-141*u,Mathf.Max(rect.rect.width-6*u,1),126*u).Contains(local);
         }
         static void RectAt(RectTransform rect,Vector2 position,Vector2 size)
-        {rect.sizeDelta=size;rect.anchoredPosition=new Vector2(position.x,-position.y);}
+        {GlitterUILayout.SetRect(rect,new Rect(position,size));}
         public void Render()
         {
             // Rect changes can settle ribbon flights and request another render synchronously.

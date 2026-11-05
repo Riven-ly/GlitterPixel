@@ -49,10 +49,10 @@ namespace GlitterPixel
         public void Layout()
         {
             float u=Root.rect.height/69,w=Mathf.Max(1,Root.rect.width-102*u),wave=Mathf.Sin(Pulse*Mathf.PI);
-            background.anchoredPosition=new Vector2(39*u,0);background.sizeDelta=new Vector2(Root.rect.width-39*u,Root.rect.height);
-            icon.pivot=new Vector2(.5f,.5f);icon.anchoredPosition=new Vector2(42,-34.5f)*u;icon.sizeDelta=Vector2.one*81*u;icon.localScale=Vector3.one*(1+.13f*wave);
-            amountClip.anchoredPosition=new Vector2(82.5f,3.75f)*u;amountClip.sizeDelta=new Vector2(w,Root.rect.height);
-            amount.rectTransform.pivot=new Vector2(.5f,.5f);amount.rectTransform.sizeDelta=amountClip.sizeDelta;amount.rectTransform.anchoredPosition=new Vector2(w*.5f,-Root.rect.height*.5f);amount.fontSize=Mathf.Max(1,Mathf.RoundToInt(48*u));amount.transform.localScale=Vector3.one*(1+.055f*wave);
+            GlitterUILayout.SetRect(background,new Rect(39*u,0,Root.rect.width-39*u,Root.rect.height));
+            icon.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(icon,Vector2.one*81*u);GlitterUILayout.SetPivotPosition(icon,new Vector2(42,34.5f)*u);icon.localScale=Vector3.one*(1+.13f*wave);
+            GlitterUILayout.SetRect(amountClip,new Rect(82.5f*u,-3.75f*u,w,Root.rect.height));
+            amount.rectTransform.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(amount.rectTransform,amountClip.rect.size);GlitterUILayout.SetPivotPosition(amount.rectTransform,new Vector2(w*.5f,Root.rect.height*.5f));amount.fontSize=Mathf.Max(1,Mathf.RoundToInt(48*u));amount.transform.localScale=Vector3.one*(1+.055f*wave);
         }
     }
 }

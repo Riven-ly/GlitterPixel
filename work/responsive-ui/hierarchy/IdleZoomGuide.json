@@ -1,0 +1,609 @@
+{
+  "status": "success",
+  "result": {
+    "total": 13,
+    "truncated": false,
+    "nodes": [
+      {
+        "gameObject": "IdleZoomGuide",
+        "gameObjectPath": "",
+        "parentPath": null,
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Design1080x1920",
+        "gameObjectPath": "Design1080x1920",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 5,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 1080.0,
+          "y": 1920.0
+        }
+      },
+      {
+        "gameObject": "FocusMask",
+        "gameObjectPath": "Design1080x1920/FocusMask",
+        "parentPath": "Design1080x1920",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 1080.0,
+          "y": 1920.0
+        }
+      },
+      {
+        "gameObject": "GuidePanel",
+        "gameObjectPath": "Design1080x1920/GuidePanel",
+        "parentPath": "Design1080x1920",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 2,
+        "localPosition": {
+          "x": 90.0,
+          "y": -820.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 90.0,
+          "y": -820.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 900.0,
+          "y": 200.0
+        }
+      },
+      {
+        "gameObject": "GuideText",
+        "gameObjectPath": "Design1080x1920/GuidePanel/GuideText",
+        "parentPath": "Design1080x1920/GuidePanel",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 30.0,
+          "y": -27.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 30.0,
+          "y": -27.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 840.0,
+          "y": 146.0
+        }
+      },
+      {
+        "gameObject": "ZoomActions",
+        "gameObjectPath": "Design1080x1920/GuidePanel/ZoomActions",
+        "parentPath": "Design1080x1920/GuidePanel",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 4,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 900.0,
+          "y": 228.0
+        }
+      },
+      {
+        "gameObject": "ZoomInIcon",
+        "gameObjectPath": "Design1080x1920/GuidePanel/ZoomActions/ZoomInIcon",
+        "parentPath": "Design1080x1920/GuidePanel/ZoomActions",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 36.0,
+          "y": -27.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 36.0,
+          "y": -27.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 84.0,
+          "y": 84.0
+        }
+      },
+      {
+        "gameObject": "ZoomInMessage",
+        "gameObjectPath": "Design1080x1920/GuidePanel/ZoomActions/ZoomInMessage",
+        "parentPath": "Design1080x1920/GuidePanel/ZoomActions",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 118.0,
+          "y": -26.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 118.0,
+          "y": -26.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 752.0,
+          "y": 84.0
+        }
+      },
+      {
+        "gameObject": "FullPictureIcon",
+        "gameObjectPath": "Design1080x1920/GuidePanel/ZoomActions/FullPictureIcon",
+        "parentPath": "Design1080x1920/GuidePanel/ZoomActions",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 36.0,
+          "y": -111.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 36.0,
+          "y": -111.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 84.0,
+          "y": 84.0
+        }
+      },
+      {
+        "gameObject": "FullPictureMessage",
+        "gameObjectPath": "Design1080x1920/GuidePanel/ZoomActions/FullPictureMessage",
+        "parentPath": "Design1080x1920/GuidePanel/ZoomActions",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 118.0,
+          "y": -110.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 118.0,
+          "y": -110.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 752.0,
+          "y": 84.0
+        }
+      },
+      {
+        "gameObject": "TapContactPulse",
+        "gameObjectPath": "Design1080x1920/TapContactPulse",
+        "parentPath": "Design1080x1920",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 540.0,
+          "y": -960.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 540.0,
+          "y": -960.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "HandRight",
+        "gameObjectPath": "Design1080x1920/HandRight",
+        "parentPath": "Design1080x1920",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 550.0,
+          "y": -729.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 0.85,
+          "y": 0.85,
+          "z": 0.85
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 550.0,
+          "y": -729.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.255813956,
+          "y": 0.8958333
+        },
+        "sizeDelta": {
+          "x": 172.0,
+          "y": 192.0
+        }
+      },
+      {
+        "gameObject": "HandLeft",
+        "gameObjectPath": "Design1080x1920/HandLeft",
+        "parentPath": "Design1080x1920",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": 530.0,
+          "y": -729.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 0.85,
+          "y": 0.85,
+          "z": 0.85
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 530.0,
+          "y": -729.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.744186044,
+          "y": 0.8958333
+        },
+        "sizeDelta": {
+          "x": 172.0,
+          "y": 192.0
+        }
+      }
+    ],
+    "success": true,
+    "prefabPath": "Assets/GlitterPixel/UI/Owned/IdleZoomGuide.prefab"
+  }
+}

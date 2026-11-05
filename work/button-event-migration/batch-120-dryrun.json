@@ -1,0 +1,245 @@
+{
+  "status": "dryRun",
+  "wire": "v2",
+  "valid": true,
+  "skill": {
+    "name": "prefab_set_serialized_property_batch",
+    "category": "Prefab",
+    "operation": [
+      "Modify"
+    ],
+    "mode": "full",
+    "riskLevel": "medium",
+    "longRunning": false,
+    "flags": [
+      "tracksWorkflow",
+      "mutatesAssets"
+    ]
+  },
+  "parameters": [
+    {
+      "name": "items",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null,
+      "description": "JSON array of {prefabPath, componentType, propertyPath, gameObjectPath? (omitted = root), componentIndex? (default 0), value?, assetPath?, referenceGameObjectPath?, referenceComponentType?, referenceComponentIndex? (default 0), clearReference? (default false)}, each as in prefab_set_serialized_property: value for a plain field, exactly one of assetPath, referenceGameObjectPath or clearReference:true for an object reference."
+    }
+  ],
+  "validation": {
+    "missingParams": null,
+    "unknownParams": null,
+    "typeErrors": null,
+    "semanticErrors": null,
+    "missingPackages": null,
+    "warnings": null
+  },
+  "impact": {
+    "readOnly": false,
+    "tracksWorkflow": true,
+    "operation": [
+      "Modify"
+    ],
+    "mutatesScene": false,
+    "mutatesAssets": true,
+    "mayTriggerReload": false,
+    "mayEnterPlayMode": false,
+    "riskLevel": "medium"
+  },
+  "authorization": {
+    "allowed": true,
+    "blockedBy": null,
+    "currentMode": "bypass",
+    "allowlisted": false,
+    "hint": "Bypass mode — every skill runs without approval."
+  },
+  "steps": [
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Continue"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer/Use"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn/Use"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/Close"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Gem/Use"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/Buy"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/Close"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": "Root/PurchaseCard/FreeReward"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+      "gameObjectPath": "Root/UnlockCard/Close"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+      "gameObjectPath": ""
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Shade"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+      "gameObjectPath": "Shade"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+      "gameObjectPath": ""
+    }
+  ],
+  "changes": {
+    "create": [],
+    "modify": [
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Continue"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer/Use"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn/Use"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/Close"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Gem/Use"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/Buy"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/Close"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": "Root/PurchaseCard/FreeReward"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "gameObjectPath": "Root/UnlockCard/Close"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "gameObjectPath": ""
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Shade"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "gameObjectPath": "Shade"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "gameObjectPath": ""
+      }
+    ],
+    "delete": []
+  },
+  "note": "No execution performed"
+}

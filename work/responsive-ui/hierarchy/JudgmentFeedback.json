@@ -1,0 +1,3921 @@
+{
+  "status": "success",
+  "result": {
+    "total": 85,
+    "truncated": false,
+    "nodes": [
+      {
+        "gameObject": "JudgmentFeedback",
+        "gameObjectPath": "",
+        "parentPath": null,
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      {
+        "gameObject": "Reference1080x1920",
+        "gameObjectPath": "Reference1080x1920",
+        "parentPath": "",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1080.0,
+          "y": 1920.0
+        }
+      },
+      {
+        "gameObject": "Effect800x230",
+        "gameObjectPath": "Reference1080x1920/Effect800x230",
+        "parentPath": "Reference1080x1920",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 1,
+        "localPosition": {
+          "x": 0.0,
+          "y": 680.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 680.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "Content",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content",
+        "parentPath": "Reference1080x1920/Effect800x230",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 6,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 0.9,
+          "y": 0.9,
+          "z": 0.9
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "BackgroundAlpha",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAlpha",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 2,
+        "localPosition": {
+          "x": -400.0,
+          "y": 115.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "Particle00",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAlpha/Particle00",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAlpha",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle01",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAlpha/Particle01",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAlpha",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "BackgroundAdditive",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 30,
+        "localPosition": {
+          "x": -400.0,
+          "y": 115.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "Particle00",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle00",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle01",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle01",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle02",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle02",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle03",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle03",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle04",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle04",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle05",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle05",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle06",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle06",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 6,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle07",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle07",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 7,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle08",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle08",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 8,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle09",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle09",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 9,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle10",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle10",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 10,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle11",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle11",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 11,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle12",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle12",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 12,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle13",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle13",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 13,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle14",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle14",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 14,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle15",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle15",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 15,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle16",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle16",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 16,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle17",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle17",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 17,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle18",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle18",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 18,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle19",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle19",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 19,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle20",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle20",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 20,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle21",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle21",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 21,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle22",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle22",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 22,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle23",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle23",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 23,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle24",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle24",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 24,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle25",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle25",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 25,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle26",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle26",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 26,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle27",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle27",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 27,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle28",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle28",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 28,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle29",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive/Particle29",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/BackgroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 29,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Core",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/Core",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 400.0,
+          "y": -115.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 455.0,
+          "y": 201.0
+        }
+      },
+      {
+        "gameObject": "TextGroup",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 11,
+        "localPosition": {
+          "x": -400.0,
+          "y": 115.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph00",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph00",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph01",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph01",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph02",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph02",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph03",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph03",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph04",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph04",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph05",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph05",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph06",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph06",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 6,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph07",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph07",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 7,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph08",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph08",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 8,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph09",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph09",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 9,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Glyph10",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/TextGroup/Glyph10",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/TextGroup",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 10,
+        "childCount": 0,
+        "localPosition": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "ForegroundAlpha",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAlpha",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 1,
+        "localPosition": {
+          "x": -400.0,
+          "y": 115.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "Particle00",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAlpha/Particle00",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAlpha",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "ForegroundAdditive",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "parentPath": "Reference1080x1920/Effect800x230/Content",
+        "activeSelf": true,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 31,
+        "localPosition": {
+          "x": -400.0,
+          "y": 115.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "sizeDelta": {
+          "x": 800.0,
+          "y": 230.0
+        }
+      },
+      {
+        "gameObject": "Particle00",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle00",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 0,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle01",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle01",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 1,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle02",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle02",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 2,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle03",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle03",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 3,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle04",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle04",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 4,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle05",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle05",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 5,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle06",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle06",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 6,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle07",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle07",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 7,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle08",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle08",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 8,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle09",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle09",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 9,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle10",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle10",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 10,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle11",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle11",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 11,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle12",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle12",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 12,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle13",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle13",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 13,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle14",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle14",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 14,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle15",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle15",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 15,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle16",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle16",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 16,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle17",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle17",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 17,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle18",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle18",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 18,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle19",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle19",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 19,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle20",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle20",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 20,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle21",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle21",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 21,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle22",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle22",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 22,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle23",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle23",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 23,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle24",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle24",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 24,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle25",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle25",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 25,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle26",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle26",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 26,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle27",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle27",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 27,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle28",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle28",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 28,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle29",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle29",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 29,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      },
+      {
+        "gameObject": "Particle30",
+        "gameObjectPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive/Particle30",
+        "parentPath": "Reference1080x1920/Effect800x230/Content/ForegroundAdditive",
+        "activeSelf": false,
+        "layer": 5,
+        "tag": "Untagged",
+        "siblingIndex": 30,
+        "childCount": 0,
+        "localPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localEulerAngles": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "localScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "prefabAssetType": "Regular",
+        "anchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "anchorMin": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "anchorMax": {
+          "x": 0.0,
+          "y": 1.0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "sizeDelta": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      }
+    ],
+    "success": true,
+    "prefabPath": "Assets/GlitterPixel/UI/Owned/JudgmentFeedback.prefab"
+  }
+}

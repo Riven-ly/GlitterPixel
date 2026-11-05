@@ -1,0 +1,465 @@
+{
+  "status": "dryRun",
+  "wire": "v2",
+  "valid": true,
+  "skill": {
+    "name": "prefab_set_serialized_property_batch",
+    "category": "Prefab",
+    "operation": [
+      "Modify"
+    ],
+    "mode": "full",
+    "riskLevel": "medium",
+    "longRunning": false,
+    "flags": [
+      "tracksWorkflow",
+      "mutatesAssets"
+    ]
+  },
+  "parameters": [
+    {
+      "name": "items",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null,
+      "description": "JSON array of {prefabPath, componentType, propertyPath, gameObjectPath? (omitted = root), componentIndex? (default 0), value?, assetPath?, referenceGameObjectPath?, referenceComponentType?, referenceComponentIndex? (default 0), clearReference? (default false)}, each as in prefab_set_serialized_property: value for a plain field, exactly one of assetPath, referenceGameObjectPath or clearReference:true for an object reference."
+    }
+  ],
+  "validation": {
+    "missingParams": null,
+    "unknownParams": null,
+    "typeErrors": null,
+    "semanticErrors": null,
+    "missingPackages": null,
+    "warnings": null
+  },
+  "impact": {
+    "readOnly": false,
+    "tracksWorkflow": true,
+    "operation": [
+      "Modify"
+    ],
+    "mutatesScene": false,
+    "mutatesAssets": true,
+    "mayTriggerReload": false,
+    "mayEnterPlayMode": false,
+    "riskLevel": "medium"
+  },
+  "authorization": {
+    "allowed": true,
+    "blockedBy": null,
+    "currentMode": "bypass",
+    "allowlisted": false,
+    "hint": "Bypass mode — every skill runs without approval."
+  },
+  "steps": [
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_060"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_091"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_059"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_030"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_046"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_039"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_001"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_011"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_086"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_041"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_025"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_021"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_073"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_054"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_049"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_088"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_031"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_026"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_076"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_015"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_071"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_016"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_002"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_089"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_004"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_010"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_034"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_095"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_053"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_098"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+      "gameObjectPath": "Scroll/Content/Level_018"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "Tool_bomb"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "Zoom"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "Tool_hint"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "Settings"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "Tool_wand"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "CycleSkin"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+      "gameObjectPath": "ChooseSkin"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Exit"
+    },
+    {
+      "action": "prefab_set_serialized_property",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+      "gameObjectPath": "Root/Panel/Close"
+    }
+  ],
+  "changes": {
+    "create": [],
+    "modify": [
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_060"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_091"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_059"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_030"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_046"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_039"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_001"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_011"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_086"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_041"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_025"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_021"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_073"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_054"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_049"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_088"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_031"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_026"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_076"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_015"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_071"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_016"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_002"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_089"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_004"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_010"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_034"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_095"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_053"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_098"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "gameObjectPath": "Scroll/Content/Level_018"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "Tool_bomb"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "Zoom"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "Tool_hint"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "Settings"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "Tool_wand"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "CycleSkin"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+        "gameObjectPath": "ChooseSkin"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Exit"
+      },
+      {
+        "action": "prefab_set_serialized_property",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "gameObjectPath": "Root/Panel/Close"
+      }
+    ],
+    "delete": []
+  },
+  "note": "No execution performed"
+}

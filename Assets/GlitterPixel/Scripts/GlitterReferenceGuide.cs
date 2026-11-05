@@ -76,28 +76,29 @@ namespace GlitterPixel
             }
         }
         public Vector2 ToDesign(Vector2 screen)
-        {GlitterUICoordinates.ScreenPointToLocalPointInRectangle(design,screen,out var local);return new Vector2(local.x,-local.y);}
-        public Vector2 ToScreen(Vector2 point)=>GlitterUICoordinates.WorldToScreenPoint(design,design.TransformPoint(new Vector3(point.x,-point.y)));
+        {GlitterUICoordinates.ScreenPointToLocalPointInRectangle(design,screen,out var local);return new Vector2(local.x-design.rect.xMin,design.rect.yMax-local.y);}
+        public Vector2 ToScreen(Vector2 point)=>GlitterUICoordinates.WorldToScreenPoint(design,design.TransformPoint(new Vector3(design.rect.xMin+point.x,design.rect.yMax-point.y)));
         public void SetGeometry(Vector2 targetScreen,Vector2 centerScreen)
         {
             Layout();target=ToDesign(targetScreen);var center=ToDesign(centerScreen);var half=panel.sizeDelta*.5f;
             Vector2 low=ToDesign(new Vector2(0,Screen.height))+half+Vector2.one*20;
             Vector2 high=ToDesign(new Vector2(Screen.width,0))-half-Vector2.one*20;high=Vector2.Max(low,high);
             center=new Vector2(Mathf.Clamp(center.x,low.x,high.x),Mathf.Clamp(center.y,low.y,high.y));
-            panel.anchoredPosition=new Vector2(center.x-half.x,-center.y+half.y);DrawHands();
+            GlitterUILayout.SetRect(panel,new Rect(center-half,panel.rect.size));DrawHands();
         }
         public void HighlightScreen(Rect screenRect)
         {
             // Unity Rect uses bottom-left screen coordinates; the native shader uses top-left design coordinates.
             Vector2 topLeft=ToDesign(new Vector2(screenRect.xMin,screenRect.yMax)),bottomRight=ToDesign(new Vector2(screenRect.xMax,screenRect.yMin));
             Vector2 viewTop=ToDesign(new Vector2(0,Screen.height)),viewBottom=ToDesign(new Vector2(Screen.width,0));
-            focus.rectTransform.anchoredPosition=new Vector2(viewTop.x,-viewTop.y);focus.rectTransform.sizeDelta=viewBottom-viewTop;
+            GlitterUILayout.SetRect(focus.rectTransform,new Rect(viewTop,viewBottom-viewTop));
             focus.gameObject.SetActive(true);focus.SetHole(new Rect(topLeft-viewTop,bottomRight-topLeft));
         }
         void Layout()
         {
             var view=((RectTransform)transform).rect.size;Factor=Mathf.Min(view.x/1080,view.y/1920);
-            design.localScale=Vector3.one*Factor;design.anchoredPosition=new Vector2((view.x-1080*Factor)*.5f,-(view.y-1920*Factor)*.5f);
+            design.localScale=Vector3.one*Factor;
+            GlitterUILayout.SetPivotPosition(design,view*.5f+Vector2.Scale(new Vector2(1080,1920),new Vector2(design.pivot.x-.5f,.5f-design.pivot.y))*Factor);
         }
         void SetLabelRect(Vector2 padding)
         {label.rectTransform.anchoredPosition=new Vector2(padding.x,-padding.y);label.rectTransform.sizeDelta=panel.sizeDelta-padding*2;}
@@ -185,7 +186,7 @@ namespace GlitterPixel
             if(mirrored)anchor.x=size.x-anchor.x;
             Vector2 low=ToDesign(new Vector2(0,Screen.height))+Vector2.one*2,high=ToDesign(new Vector2(Screen.width,0))-Vector2.one*2;
             scale=Mathf.Min(scale,(tip.x-low.x)/anchor.x,(high.x-tip.x)/(size.x-anchor.x),(tip.y-low.y)/anchor.y,(high.y-tip.y)/(size.y-anchor.y));scale=Mathf.Max(.05f,scale);
-            rt.sizeDelta=size;rt.pivot=new Vector2(anchor.x/size.x,1-anchor.y/size.y);rt.anchoredPosition=new Vector2(tip.x,-tip.y);rt.localScale=Vector3.one*scale;
+            rt.sizeDelta=size;rt.pivot=new Vector2(anchor.x/size.x,1-anchor.y/size.y);GlitterUILayout.SetPivotPosition(rt,tip);rt.localScale=Vector3.one*scale;
             hand.uvRect=new Rect(mirrored?1:0,0,mirrored?-1:1,1);
         }
     }

@@ -17,7 +17,7 @@ namespace GlitterPixel
         float elapsed,alphaFrom,scaleFrom;
         bool fromHome;
         readonly bool[] initialized=new bool[4],values=new bool[4];
-        readonly float[] knobAge=new float[4],knobFrom=new float[4],knobTarget=new float[4];
+        readonly float[] knobAge=new float[4],knobFrom=new float[4],knobTarget=new float[4],knobX=new float[4];
         public int SettingsState=>state;
         public float SettingsElapsed=>elapsed;
         RectTransform Root=>(RectTransform)transform;
@@ -34,12 +34,17 @@ namespace GlitterPixel
             state=3;elapsed=0;alphaFrom=settingsOpacity.alpha;scaleFrom=settingsCard.localScale.x;
         }
         public void ResetMotion(){state=0;releaseFrame=-1;settingsOpacity.alpha=1;settingsCard.localScale=Vector3.one;}
+        void PlaceKnob(int index,float x)
+        {
+            knobX[index]=x;var rect=settingKnobs[index].rectTransform;
+            GlitterUILayout.SetRect(rect,new Rect(x,4.5f,rect.rect.width,rect.rect.height));
+        }
         public bool Tick(float delta)
         {
             for(int i=0;i<Math.Min(4,settingKnobs.Length);i++)if(knobAge[i]<.12f)
             {
                 knobAge[i]+=delta;float t=Mathf.Clamp01(knobAge[i]/.12f);
-                settingKnobs[i].rectTransform.anchoredPosition=new Vector2(Mathf.Lerp(knobFrom[i],knobTarget[i],1-(1-t)*(1-t)),-4.5f);
+                PlaceKnob(i,Mathf.Lerp(knobFrom[i],knobTarget[i],1-(1-t)*(1-t)));
             }
             if(releaseFrame>=0&&Time.frameCount>=releaseFrame){releaseFrame=-1;return true;}
             if(state!=1&&state!=3)return false;elapsed+=delta;
@@ -62,17 +67,17 @@ namespace GlitterPixel
         {
             if(i<0||i>=4||i>=settingTracks.Length||i>=settingKnobs.Length)throw new ArgumentOutOfRangeException(nameof(i));
             settingTracks[i].sprite=value?toggleOn:toggleOff;float target=value?85.5f:4.5f;
-            knobFrom[i]=settingKnobs[i].rectTransform.anchoredPosition.x;knobTarget[i]=target;
+            knobFrom[i]=initialized[i]?knobX[i]:target;knobTarget[i]=target;
             knobAge[i]=initialized[i]&&values[i]!=value&&animate?0:.12f;
-            if(knobAge[i]>=.12f)settingKnobs[i].rectTransform.anchoredPosition=new Vector2(target,-4.5f);
+            if(knobAge[i]>=.12f)PlaceKnob(i,target);
             initialized[i]=true;values[i]=value;
         }
         public void LayoutSettings(bool home)
         {
             fromHome=home;
             var size=Root.rect.size;settingsCard.pivot=new Vector2(.5f,.5f);
-            settingsCard.anchoredPosition=new Vector2(size.x*.5f,-909-(size.y-1920)*.5f);
-            settingsCard.sizeDelta=new Vector2(993,home?853.5f:1044);homeAction.SetActive(!home);continueAction.SetActive(!home);
+            GlitterUILayout.SetPivotPosition(settingsCard,new Vector2(size.x*.5f,909+(size.y-1920)*.5f));
+            GlitterUILayout.SetSize(settingsCard,new Vector2(993,home?853.5f:1044));homeAction.SetActive(!home);continueAction.SetActive(!home);
         }
     }
 }

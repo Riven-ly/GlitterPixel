@@ -222,6 +222,8 @@ namespace GlitterPixel.Editor
             {
                 if(!component){errors.Add("Reference: missing script in "+path);continue;}
                 report.components++;
+                if(component is Button button&&button.onClick.GetPersistentEventCount()!=0)
+                    errors.Add("Event: button actions must be bound in code; Inspector On Click must be empty: "+path+"/"+button.name);
                 var serialized=new SerializedObject(component);var property=serialized.GetIterator();
                 while(property.NextVisible(true))
                 {
@@ -460,8 +462,9 @@ namespace GlitterPixel.Editor
                     if(flow.CurrentPage!="Gameplay")return;var game=UIManager.Instance.GetUI<GlitterGameplayPanel>();if(!game||!game.isOpen||flow.Session.State==null)return;
                     CheckNativeRuntimePanel(game);
                     if(!CapturePage("gameplay",game,report)){SaveReport(report);return;}
+                    CheckPaletteHitRegions(game);
                     report.homeRequests=homeRequests;Require(homeRequests==1,"The Home main button emitted more than one play request.");
-                    report.homeClickExactlyOnce=report.gameplay=true;flow.OpenSettings();stage=3;
+                    report.homeClickExactlyOnce=report.gameplay=true;game.settingsEntry.GetComponent<Button>().onClick.Invoke();stage=3;
                 }
                 else if(stage==3)
                 {
@@ -471,11 +474,12 @@ namespace GlitterPixel.Editor
                     foreach(var knob in view.settingKnobs){var position=knob.rectTransform.anchoredPosition;Require((Mathf.Abs(position.x-85.5f)<.01f||Mathf.Abs(position.x-4.5f)<.01f)&&Mathf.Abs(position.y+4.5f)<.01f,"Settings toggle travel still uses legacy pixel dimensions.");}
                     if(!CapturePage("settings",panel,report)){SaveReport(report);return;}
                     report.settingsTopHit=CheckModalRaycast(panel,"Settings");report.settingsControlsVisible=true;
-                    report.settings=true;panel.OnClose();stage=4;
+                    CheckSettingsButtonEvents(panel,view);
+                    report.settings=true;panel.transform.Find("Root/Panel/Close").GetComponent<Button>().onClick.Invoke();stage=4;
                 }
                 else if(stage==4)
                 {
-                    if(flow.BlocksGameplayInput)return;flow.OpenSkins();stage=5;
+                    if(flow.BlocksGameplayInput)return;UIManager.Instance.GetUI<GlitterGameplayPanel>().skinButton.GetComponent<Button>().onClick.Invoke();stage=5;
                 }
                 else if(stage==5)
                 {
@@ -484,7 +488,7 @@ namespace GlitterPixel.Editor
                     Require(view&&(view.skinCard.rect.size-new Vector2(945,966)).sqrMagnitude<.01f,"SkinPicker did not lay out in native pixels.");
                     if(!CapturePage("skins",panel,report)){SaveReport(report);return;}
                     report.skinsTopHit=CheckModalRaycast(panel,"SkinPicker");report.skinsControlsVisible=true;
-                    report.skins=true;panel.OnClose();stage=6;
+                    report.skins=true;panel.transform.Find("Root/SkinList/Close").GetComponent<Button>().onClick.Invoke();stage=6;
                 }
                 else if(stage==6)
                 {
@@ -507,13 +511,13 @@ namespace GlitterPixel.Editor
                     if(panel.view.OpenAge<.3)return;CheckNativeRuntimePanel(panel);
                     Require((panel.view.panel.rect.size-new Vector2(915,999)).sqrMagnitude<.01f,"ArtworkDetail still uses legacy card dimensions.");
                     if(!CapturePage("detail",panel,report)){SaveReport(report);return;}
-                    report.nativePageGeometry=true;panel.Close();report.detail=true;stage=9;
+                    report.nativePageGeometry=true;panel.closeButton.onClick.Invoke();report.detail=true;stage=9;
                 }
                 else if(stage==9)
                 {
                     var detail=UIManager.Instance.GetUI<GlitterArtworkDetailPanel>();if(detail&&detail.isOpen||flow.BlocksGameplayInput)return;
                     var gallery=UIManager.Instance.GetUI<GlitterGalleryPanelController>();Require(gallery&&gallery.isOpen&&gallery.view.Ready,"Closing detail lost the gallery page.");
-                    gallery.ReturnHome();stage=10;
+                    gallery.backButton.onClick.Invoke();stage=10;
                 }
                 else if(stage==10)
                 {
@@ -541,6 +545,55 @@ namespace GlitterPixel.Editor
         }
         static void OnHomeRequested()=>homeRequests++;
         static void OnLiveCommit(GlitterFillCommitted committed)=>liveCommits++;
+        static void CheckPaletteHitRegions(GlitterGameplayPanel gameplay)
+        {
+            var palette=gameplay.paletteMotion;var view=(RectTransform)palette.transform;
+            var contains=typeof(GlitterPaletteScroll).GetMethod("Contains",BindingFlags.Instance|BindingFlags.NonPublic);
+            var hit=typeof(GlitterPaletteScroll).GetMethod("Hit",BindingFlags.Instance|BindingFlags.NonPublic);
+            Require(contains!=null&&hit!=null,"Palette hit testing is unavailable.");
+            float middle=GlitterUICoordinates.WorldToScreenPoint(view,view.TransformPoint(view.rect.center)).x;
+            bool left=false,right=false;int checkedItems=0;
+            for(int group=0;group<palette.items.Length;group++)
+            {
+                var item=palette.items[group];if(!item.gameObject.activeInHierarchy||item.Hidden||item.Removing)continue;
+                var icon=item.iconRoot;var number=item.number.rectTransform;
+                var iconPoint=GlitterUICoordinates.WorldToScreenPoint(icon,icon.TransformPoint(icon.rect.center+new Vector2(0,icon.rect.height*.35f)));
+                var numberPoint=GlitterUICoordinates.WorldToScreenPoint(number,number.TransformPoint(number.rect.center));
+                if(!GlitterUICoordinates.RectangleContainsScreenPoint(view,iconPoint)||!GlitterUICoordinates.RectangleContainsScreenPoint(view,numberPoint))continue;
+                foreach(var point in new[]{iconPoint,numberPoint})
+                {
+                    Require((bool)contains.Invoke(palette,new object[]{point}),"A visible palette icon/number is excluded by its viewport hit test: "+group);
+                    Require((int)hit.Invoke(palette,new object[]{point})==group,"A visible palette icon/number selects the wrong color: "+group);
+                }
+                left|=iconPoint.x<middle;right|=iconPoint.x>middle;checkedItems++;
+            }
+            Require(checkedItems>=2&&left&&right,"Palette hit validation must cover icons and numbers on both sides of the viewport.");
+        }
+        static void CheckSettingsButtonEvents(GlitterSettingsPanel panel,GlitterPreferencesView view)
+        {
+            int changes=0,sounds=0;
+            void Changed(GlitterSettingId setting,bool value)=>changes++;
+            void Sound(string resource,float volume)
+            {
+                Require(changes==sounds+1,"Settings played its click before committing the preference, or played it more than once.");
+                Require(resource=="assets/audio/sfx/ui_tap"&&Mathf.Abs(volume-.7f)<.0001f,"Settings requested an inconsistent button click sound.");
+                sounds++;
+            }
+            bool Value(int index)=>index==0?flow.Session.Sound:index==1?flow.Session.Vibration:index==2?flow.Session.Highlight:flow.Session.AutoSwitch;
+            panel.Changed+=Changed;
+            panel.SoundRequested+=Sound;
+            try
+            {
+                for(int i=0;i<4;i++)
+                {
+                    var button=view.settingTracks[i].GetComponent<Button>();bool original=Value(i);int before=changes;
+                    Require(button,"A Settings toggle is missing its local button: "+i);
+                    button.onClick.Invoke();Require(changes==before+1&&sounds==changes&&Value(i)!=original,"A Settings button did not toggle and request its click exactly once: "+i);
+                    button.onClick.Invoke();Require(changes==before+2&&sounds==changes&&Value(i)==original,"A Settings button did not restore and request its click exactly once: "+i);
+                }
+            }
+            finally{panel.Changed-=Changed;panel.SoundRequested-=Sound;}
+        }
         static void CheckNativeRuntimeInfrastructure(RuntimeReport report)
         {
             Canvas.ForceUpdateCanvases();var canvas=flow.Canvas.rootCanvas;var size=((RectTransform)canvas.transform).rect.size;
@@ -686,7 +739,7 @@ namespace GlitterPixel.Editor
             var session=flow.Session;session.Save();var setup=ReadSetup();byte[] before=File.ReadAllBytes(setup.profile);
             long token=session.SessionId;int count=session.State.Count,visible=session.State.Visible;
             var data=new GlitterHomeSnapshot{Index=session.LevelIndex,Coins=session.Coins,Hard=session.CurrentLevel.IsHard,Skin=session.Skin,PreviewState=session.State};
-            panel.Refresh(data);panel.Refresh(data);panel.RightAwayHide();panel.Open(data);
+            panel.Refresh(data);panel.Refresh(data);panel.Hide();panel.Open(data);
             Require(session.SessionId==token&&session.State.Count==count&&session.State.Visible==visible&&File.ReadAllBytes(setup.profile).SequenceEqual(before),"Refreshing or reopening the Home presentation wrote business state.");
         }
         static void BeginGold(RuntimeReport report)
@@ -721,15 +774,12 @@ namespace GlitterPixel.Editor
                     Require(local&&(local.transform==panel.transform||local.transform.IsChildOf(panel.transform)),"A panel's authored local view is missing or external: "+panel.name);
                 }
                 foreach(var button in panel.GetComponentsInChildren<Button>(true))
-                    for(int i=0;i<button.onClick.GetPersistentEventCount();i++)
-                    {
-                        if(button.onClick.GetPersistentListenerState(i)==UnityEngine.Events.UnityEventCallState.Off||string.IsNullOrEmpty(button.onClick.GetPersistentMethodName(i)))continue;
-                        var target=button.onClick.GetPersistentTarget(i);var node=target is Component component?component.transform:(target as GameObject)?.transform;
-                        Require(node&&(node==panel.transform||node.IsChildOf(panel.transform))&&!EditorUtility.IsPersistent(target),"A runtime button targets a scene manager, another page or an asset: "+button.name);
-                        report.persistentListeners++;
-                    }
+                {
+                    int listeners=button.onClick.GetPersistentEventCount();report.persistentListeners+=listeners;
+                    Require(listeners==0,"A runtime button still has Inspector On Click bindings: "+panel.name+"/"+button.name);
+                }
             }
-            Require(panels.Length>=6&&report.persistentListeners>0,"The routed page instances have no verifiable local references or persistent handlers.");
+            Require(panels.Length>=6&&report.persistentListeners==0,"The routed page instances must have local references and no persistent button handlers.");
             report.localPanels=panels.Length;report.localReferences=report.persistentTargetsLocal=true;
         }
 
@@ -856,7 +906,7 @@ namespace GlitterPixel.Editor
                 Require(Mathf.Abs(view.VisibleElapsed-(age+.1f))<.00001f,"Application resume did not continue the same offer without Show.");
                 report.floatingViewSuspension=true;
             }
-            finally{if(clone){clone.SetActive(false);Object.Destroy(clone);}}
+            finally{if(clone){clone.GetComponent<GlitterFloatingHintPanel>().Hide();Object.Destroy(clone);}}
         }
         static void Finish(bool passed,string error)
         {

@@ -1118,19 +1118,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6800960713556620543}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7110519774144122505}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &228665849846530918
 GameObject:
   m_ObjectHideFlags: 0
@@ -1272,19 +1260,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 186312511337685715}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4133737987541769778}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &241839806798513954
 GameObject:
   m_ObjectHideFlags: 0
@@ -1505,19 +1481,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5637902925801509577}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9151729180963795105}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &268994823256583674
 GameObject:
   m_ObjectHideFlags: 0
@@ -1659,19 +1623,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4476029941365556852}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7927658334710664199}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &315153908097983249
 GameObject:
   m_ObjectHideFlags: 0
@@ -2090,19 +2042,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 800561599311403177}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 830036320111450371}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &419461870185474533
 GameObject:
   m_ObjectHideFlags: 0
@@ -2362,11 +2302,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 8578536458594544729}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 558, y: 91.5}
-  m_Pivot: {x: 0, y: 1}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &9013427588603845307
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2783,19 +2723,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4326965190274577806}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5431340774502461274}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &534349762682394360
 GameObject:
   m_ObjectHideFlags: 0
@@ -3156,19 +3084,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7821552294384829987}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4957858723495690700}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &624282324655760564
 GameObject:
   m_ObjectHideFlags: 0
@@ -3559,19 +3475,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1605672794463105847}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5290257076643318169}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &691529806936625073
 GameObject:
   m_ObjectHideFlags: 0
@@ -4465,19 +4369,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7544561090087747980}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3285096532683948011}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &795547079142996105
 GameObject:
   m_ObjectHideFlags: 0
@@ -4824,19 +4716,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 98812585507543391}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8553395039531903882}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &855179735749743790
 GameObject:
   m_ObjectHideFlags: 0
@@ -5579,19 +5459,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8998504999655045442}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2745825515804220106}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1036417377621345495
 GameObject:
   m_ObjectHideFlags: 0
@@ -5938,19 +5806,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4390640623701796270}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1434793518553201996}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1092507394191881545
 GameObject:
   m_ObjectHideFlags: 0
@@ -6092,19 +5948,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7593224676146657771}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5809252912482568921}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1109036277794712308
 GameObject:
   m_ObjectHideFlags: 0
@@ -6468,19 +6312,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5355566755790380004}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3126307913817118238}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1137294414067820243
 GameObject:
   m_ObjectHideFlags: 0
@@ -7097,19 +6929,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5469048196754578633}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7804138055159411324}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1294858977972593198
 GameObject:
   m_ObjectHideFlags: 0
@@ -7631,19 +7451,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6637758013205775050}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3329616442352160305}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1431636985391293338
 GameObject:
   m_ObjectHideFlags: 0
@@ -8694,19 +8502,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 882475568371011667}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8544208570759134242}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1641302475304485318
 GameObject:
   m_ObjectHideFlags: 0
@@ -9423,19 +9219,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6932578842683048482}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7732126146922074302}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &1858523603641714042
 GameObject:
   m_ObjectHideFlags: 0
@@ -10350,19 +10134,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2094006802816644911}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9155265525177434691}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2031328781134595834
 GameObject:
   m_ObjectHideFlags: 0
@@ -10504,19 +10276,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2189329994000949203}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3503956315770516620}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2058042522471482702
 GameObject:
   m_ObjectHideFlags: 0
@@ -10623,9 +10383,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4429509321350101648}
-  - {fileID: 8578536458594544729}
-  - {fileID: 1978605950349504285}
-  - {fileID: 8099012809888734635}
+  - {fileID: 8773878265254208965}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -10645,6 +10403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e457445a6f9704e4facb521f21f0e89e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  root: {fileID: 8773878265254208965}
   titleBase: {fileID: 8578536458594544729}
   backButton: {fileID: 1978605950349504285}
   viewport: {fileID: 8099012809888734635}
@@ -10912,19 +10671,45 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4563801583318042432}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6145367155495583187}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+--- !u!1 &2113714732444623592
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8773878265254208965}
+  m_Layer: 5
+  m_Name: Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8773878265254208965
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2113714732444623592}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8578536458594544729}
+  - {fileID: 1978605950349504285}
+  - {fileID: 8099012809888734635}
+  m_Father: {fileID: 5345197233465944174}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2131781030677191751
 GameObject:
   m_ObjectHideFlags: 0
@@ -11890,19 +11675,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8163993880230368604}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2763266865945690200}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2267062721147644104
 GameObject:
   m_ObjectHideFlags: 0
@@ -12044,19 +11817,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4061934201051723243}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2539902725863784405}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2286575744928824079
 GameObject:
   m_ObjectHideFlags: 0
@@ -12475,19 +12236,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4644292046060713760}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7675455500591668175}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2315246978011402868
 GameObject:
   m_ObjectHideFlags: 0
@@ -13083,19 +12832,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 553401155058018370}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6105680832513539561}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2493064260974458939
 GameObject:
   m_ObjectHideFlags: 0
@@ -13593,19 +13330,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6972810271346970977}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7869573844364910019}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2594650431587661193
 GameObject:
   m_ObjectHideFlags: 0
@@ -13822,19 +13547,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5350010385597470865}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 512591232009130151}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2613536589810470459
 GameObject:
   m_ObjectHideFlags: 0
@@ -14328,19 +14041,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 501389602944691276}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3328895053753963095}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2724805429253642310
 GameObject:
   m_ObjectHideFlags: 0
@@ -14557,19 +14258,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7743777500947207982}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4406180181423705908}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2807976993076690926
 GameObject:
   m_ObjectHideFlags: 0
@@ -14858,19 +14547,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3759885017820247152}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6875390149607429819}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &2867682209637417664
 GameObject:
   m_ObjectHideFlags: 0
@@ -15751,19 +15428,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 992346081684155192}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1915746574869156418}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3013743374340565314
 GameObject:
   m_ObjectHideFlags: 0
@@ -15956,19 +15621,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8413557433130585316}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8666055874091919950}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3022851096537588948
 GameObject:
   m_ObjectHideFlags: 0
@@ -16366,19 +16019,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6831570661322918142}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5313164576674233079}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3146455884678545328
 GameObject:
   m_ObjectHideFlags: 0
@@ -16694,19 +16335,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1509115990993686585}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8053342033612085641}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3258935467251476518
 GameObject:
   m_ObjectHideFlags: 0
@@ -17383,13 +17012,13 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3379450145149685154}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6030563224351459165}
-  m_Father: {fileID: 5345197233465944174}
+  m_Father: {fileID: 8773878265254208965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
@@ -17477,19 +17106,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8585430176091171903}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6670198722108688499}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryView, Assembly-CSharp
-        m_MethodName: ReturnHome
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3392842004456276131
 GameObject:
   m_ObjectHideFlags: 0
@@ -17706,19 +17323,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2897808574045839140}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8865250184016529047}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3428910496884883471
 GameObject:
   m_ObjectHideFlags: 0
@@ -18812,19 +18417,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1556501989149694052}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3070273649832325007}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3601595291088649837
 GameObject:
   m_ObjectHideFlags: 0
@@ -19243,19 +18836,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8391705047256527905}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6253632281861503682}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3725361874887138799
 GameObject:
   m_ObjectHideFlags: 0
@@ -19824,19 +19405,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 935315475280223234}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 765527474829511319}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3805156940115113972
 GameObject:
   m_ObjectHideFlags: 0
@@ -20208,19 +19777,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3582746433152060921}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6168350794184820101}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3854721223692496767
 GameObject:
   m_ObjectHideFlags: 0
@@ -20656,19 +20213,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 174652241886136134}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4784329322429030843}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3922342801934397620
 GameObject:
   m_ObjectHideFlags: 0
@@ -21011,19 +20556,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8761755433443980666}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1064217319734838312}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &3987686802913895124
 GameObject:
   m_ObjectHideFlags: 0
@@ -21826,19 +21359,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8938512308990579865}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1032040762934214649}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4128892811446497270
 GameObject:
   m_ObjectHideFlags: 0
@@ -22964,19 +22485,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5951139252935402102}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9044042755267094594}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4370714017427503844
 GameObject:
   m_ObjectHideFlags: 0
@@ -23348,19 +22857,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 83814848841545563}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7356234801040702579}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4420813903039023556
 GameObject:
   m_ObjectHideFlags: 0
@@ -23810,19 +23307,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7601864055250507411}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 459120240622031402}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4503417579945092983
 GameObject:
   m_ObjectHideFlags: 0
@@ -24565,19 +24050,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2597552602515203230}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2342975552187757902}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4611753604732471418
 GameObject:
   m_ObjectHideFlags: 0
@@ -24852,19 +24325,19 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4678494307587232814}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5843509750629424805}
-  m_Father: {fileID: 5345197233465944174}
+  m_Father: {fileID: 8773878265254208965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 261, y: -40.5}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -40.5}
   m_SizeDelta: {x: 558, y: 91.5}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &7587121580108741123
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -25260,19 +24733,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4779093873942953892}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5518064047567485450}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4742069903851946991
 GameObject:
   m_ObjectHideFlags: 0
@@ -25694,19 +25155,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8387406091330318355}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3637290607474206076}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4827228880467628363
 GameObject:
   m_ObjectHideFlags: 0
@@ -25923,19 +25372,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2107656873085819664}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 284627534632114309}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4879731818727345393
 GameObject:
   m_ObjectHideFlags: 0
@@ -26156,19 +25593,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 844967011676791216}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1413515988963921399}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4890723668152251766
 GameObject:
   m_ObjectHideFlags: 0
@@ -26310,19 +25735,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1195691446581513191}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6309303844946222377}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &4896791429190003121
 GameObject:
   m_ObjectHideFlags: 0
@@ -26716,19 +26129,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8415708688678059063}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5217517388493055253}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5035256110482086021
 GameObject:
   m_ObjectHideFlags: 0
@@ -27368,19 +26769,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8420195275935885398}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 882748882390923135}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5172349326766790795
 GameObject:
   m_ObjectHideFlags: 0
@@ -27949,19 +27338,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8772484439555974768}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6535491887264534502}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5333652799372661378
 GameObject:
   m_ObjectHideFlags: 0
@@ -28531,19 +27908,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7542290395527597650}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5735887769413660752}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5423783117971287922
 GameObject:
   m_ObjectHideFlags: 0
@@ -28685,19 +28050,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4713215225117934978}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3998782564475299308}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5427399495478802483
 GameObject:
   m_ObjectHideFlags: 0
@@ -29543,19 +28896,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7499099711917177649}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7570114906941240674}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5615763401695896346
 GameObject:
   m_ObjectHideFlags: 0
@@ -29589,11 +28930,11 @@ RectTransform:
   - {fileID: 3556605706763743631}
   m_Father: {fileID: 8099012809888734635}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 1068, y: -0}
-  m_SizeDelta: {x: 12, y: 1693.5}
-  m_Pivot: {x: 0, y: 1}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 12, y: 0}
+  m_Pivot: {x: 1, y: 1}
 --- !u!222 &587995121810450846
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -29821,19 +29162,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5367485755878453200}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8062662895683522740}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5683206030367376515
 GameObject:
   m_ObjectHideFlags: 0
@@ -29975,19 +29304,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3857177015369906620}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7847467305377943340}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5705565175148772071
 GameObject:
   m_ObjectHideFlags: 0
@@ -30204,19 +29521,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6655781328250006308}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 332760577776424635}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5731202304064273924
 GameObject:
   m_ObjectHideFlags: 0
@@ -30638,19 +29943,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5565585716847628829}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2725936583621189429}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5775846902474659130
 GameObject:
   m_ObjectHideFlags: 0
@@ -31179,19 +30472,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6906230580301648468}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7909595589461460806}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5801196396645351152
 GameObject:
   m_ObjectHideFlags: 0
@@ -31839,19 +31120,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5285664818442411494}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8731981484577962192}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &5956277099449773772
 GameObject:
   m_ObjectHideFlags: 0
@@ -32744,19 +32013,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4979466306882165773}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7575645569580814710}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6056573268129076613
 GameObject:
   m_ObjectHideFlags: 0
@@ -32970,19 +32227,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 96249429911282898}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2420664412905713591}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6069136614166481149
 GameObject:
   m_ObjectHideFlags: 0
@@ -33271,19 +32516,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4982764852937087342}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4138250859522022394}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6094120501707070842
 GameObject:
   m_ObjectHideFlags: 0
@@ -34627,19 +33860,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4219966708048296598}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4327236937992472174}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6370869713286700851
 GameObject:
   m_ObjectHideFlags: 0
@@ -35618,19 +34839,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 677580424208577024}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5343927340431948846}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6475841327712818484
 GameObject:
   m_ObjectHideFlags: 0
@@ -35880,20 +35089,20 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6488438612645508178}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4060417602485817498}
   - {fileID: 4119449779831558571}
-  m_Father: {fileID: 5345197233465944174}
+  m_Father: {fileID: 8773878265254208965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -226.5}
-  m_SizeDelta: {x: 1080, y: 1693.5}
-  m_Pivot: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -113.25}
+  m_SizeDelta: {x: 0, y: -226.5}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8847564983101402390
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -36331,19 +35540,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5614437497241539643}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6982814839283338354}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6536621795386293460
 GameObject:
   m_ObjectHideFlags: 0
@@ -36485,19 +35682,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1761328261236771157}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8644793870462705102}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6556480504213396683
 GameObject:
   m_ObjectHideFlags: 0
@@ -36920,19 +36105,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3832212918520527544}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4517828891211835991}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6614609759638662696
 GameObject:
   m_ObjectHideFlags: 0
@@ -37501,19 +36674,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6952137387416128474}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3050576634032632234}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6765407137921929144
 GameObject:
   m_ObjectHideFlags: 0
@@ -37781,19 +36942,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2319864116866605785}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5381024326899544176}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &6785372915637937558
 GameObject:
   m_ObjectHideFlags: 0
@@ -38179,10 +37328,10 @@ RectTransform:
   m_Father: {fileID: 4119449779831558571}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 12, y: 117}
-  m_Pivot: {x: 0, y: 1}
+  m_SizeDelta: {x: 0, y: 117}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &6495315022372680882
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -39395,19 +38544,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8236482208867093864}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4731810983798516676}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7166400845497513826
 GameObject:
   m_ObjectHideFlags: 0
@@ -39549,19 +38686,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4413591850417237978}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8430769192080472332}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7168011406566082721
 GameObject:
   m_ObjectHideFlags: 0
@@ -40397,19 +39522,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5428446076332984202}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8765786183001530553}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7286485551344167845
 GameObject:
   m_ObjectHideFlags: 0
@@ -40781,19 +39894,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4067363287338002109}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1625809986670469932}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7288872591984582958
 GameObject:
   m_ObjectHideFlags: 0
@@ -40935,19 +40036,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 883022845930791894}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 576867713370237214}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7312753925004691540
 GameObject:
   m_ObjectHideFlags: 0
@@ -42490,19 +41579,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 715347967689610028}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8148460715287327962}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7602547751529438737
 GameObject:
   m_ObjectHideFlags: 0
@@ -42845,19 +41922,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 614961762455118888}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1587793593352102174}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7685938717250987016
 GameObject:
   m_ObjectHideFlags: 0
@@ -43474,19 +42539,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6442529406011383207}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1009012516926786698}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7841914076562586591
 GameObject:
   m_ObjectHideFlags: 0
@@ -44166,19 +43219,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7849610659292725810}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2369419147059200169}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &7917515078418751929
 GameObject:
   m_ObjectHideFlags: 0
@@ -45191,19 +44232,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8653458749133845725}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5603913023362511873}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8083550537525926517
 GameObject:
   m_ObjectHideFlags: 0
@@ -45922,19 +44951,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6274741867388289084}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2163005899093569725}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8219642787955190830
 GameObject:
   m_ObjectHideFlags: 0
@@ -46076,19 +45093,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1402755186688717379}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3708997007248069053}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8256424570892310426
 GameObject:
   m_ObjectHideFlags: 0
@@ -46309,19 +45314,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2198327169011124522}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9186188085520594756}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8277567432131260792
 GameObject:
   m_ObjectHideFlags: 0
@@ -46463,19 +45456,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5923462922248105921}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2622377254428145341}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8291487419394109024
 GameObject:
   m_ObjectHideFlags: 0
@@ -46617,19 +45598,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 31506720273514742}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2955468433917361551}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8296935900886161588
 GameObject:
   m_ObjectHideFlags: 0
@@ -46921,19 +45890,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1307721047965538567}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7033610115632970079}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8389298907833480391
 GameObject:
   m_ObjectHideFlags: 0
@@ -47451,19 +46408,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1690988817196001300}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6701541872242209775}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8437440555698429999
 GameObject:
   m_ObjectHideFlags: 0
@@ -47680,19 +46625,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 6651734662790953154}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4293127016282738845}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8462954932648439270
 GameObject:
   m_ObjectHideFlags: 0
@@ -48035,19 +46968,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7364470569113364652}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5526485625789261603}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8572666367189190468
 GameObject:
   m_ObjectHideFlags: 0
@@ -48615,10 +47536,10 @@ RectTransform:
   m_Father: {fileID: 8099012809888734635}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1080, y: 26973}
-  m_Pivot: {x: 0, y: 1}
+  m_SizeDelta: {x: 0, y: 26973}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!1 &8754617740855157176
 GameObject:
   m_ObjectHideFlags: 0
@@ -49191,19 +48112,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2514734618637271253}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3201764451827902743}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8834637009233664444
 GameObject:
   m_ObjectHideFlags: 0
@@ -49471,19 +48380,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1755590330063140874}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3220780654660605669}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8886526567457961403
 GameObject:
   m_ObjectHideFlags: 0
@@ -50276,19 +49173,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2589557383956661667}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7467012800082519945}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8963076733088559005
 GameObject:
   m_ObjectHideFlags: 0
@@ -50505,19 +49390,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2511430521319148072}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7831794839730717305}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &9004255305737523848
 GameObject:
   m_ObjectHideFlags: 0
@@ -50710,19 +49583,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5258048460048535948}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4427520646237934704}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &9017428407819421892
 GameObject:
   m_ObjectHideFlags: 0
@@ -51018,19 +49879,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2900095305538929505}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 910306456832130266}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &9048418862532941126
 GameObject:
   m_ObjectHideFlags: 0
@@ -51172,19 +50021,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 9210308191629352023}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3118743485952881383}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &9069315000453050807
 GameObject:
   m_ObjectHideFlags: 0
@@ -51651,19 +50488,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3154147942923437505}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8924550035813117705}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterGalleryCard, Assembly-CSharp
-        m_MethodName: Activate
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &9159064237749663770
 GameObject:
   m_ObjectHideFlags: 0

@@ -311,11 +311,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 3418971960825241424}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 810, y: -18}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -15, y: -18}
   m_SizeDelta: {x: 111, y: 111}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 1, y: 1}
 --- !u!222 &8072392141275019298
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -397,19 +397,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8353936736940311661}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6792988123322587460}
-        m_TargetAssemblyTypeName: GlitterPixel.GlitterToolUnlockedPanel, Assembly-CSharp
-        m_MethodName: OnAcknowledge
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!1 &8220055428746662148
 GameObject:
   m_ObjectHideFlags: 0
@@ -518,11 +506,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 3418971960825241424}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 99, y: -0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 738, y: 144}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &1658515772634707161
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -636,6 +624,7 @@ MonoBehaviour:
   panelAnim: {fileID: 2918835625942416123}
   BlocksGameplayInput: 1
   view: {fileID: 7230709502967008307}
+  closeButton: {fileID: 5046011077303313309}
 --- !u!114 &7230709502967008307
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -706,11 +695,11 @@ RectTransform:
   - {fileID: 71201998311869224}
   m_Father: {fileID: 3320132282188044067}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 72, y: -543}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 27}
   m_SizeDelta: {x: 936, y: 780}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &341778977956232158
 CanvasRenderer:
   m_ObjectHideFlags: 0

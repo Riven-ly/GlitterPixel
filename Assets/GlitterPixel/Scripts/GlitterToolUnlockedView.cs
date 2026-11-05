@@ -24,10 +24,10 @@ namespace GlitterPixel
             unlockTitle.fontSize=Mathf.Min(63,Mathf.Max(2,Mathf.FloorToInt(63*660/Mathf.Max(width,1))));
             Place(unlockTitle.rectTransform,99,0,738,144);
             float description=GlitterLocalCardLayout.DescriptionHeight(unlockDescription,126);
-            Place(unlockDescription.rectTransform,52.5f,570,831,description);unlockCard.sizeDelta=new Vector2(936,780+description-126);
+            Place(unlockDescription.rectTransform,52.5f,570,831,description);GlitterUILayout.SetSize(unlockCard,new Vector2(936,780+description-126));
             GlitterLocalCardLayout.CenterCard((RectTransform)transform,unlockCard);
         }
         static void Place(RectTransform rect,float x,float y,float width,float height)
-        {rect.anchoredPosition=new Vector2(x,-y);rect.sizeDelta=new Vector2(width,height);}
+        {GlitterUILayout.SetRect(rect,new Rect(x,y,width,height));}
     }
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/CloseButton",
+    "anchorMinX": 0.5,
+    "anchorMinY": 0.5,
+    "anchorMaxX": 0.5,
+    "anchorMaxY": 0.5,
+    "pivotX": 0.5,
+    "pivotY": 0.5,
+    "anchoredPosX": 447,
+    "anchoredPosY": 537,
+    "sizeDeltaX": 96,
+    "sizeDeltaY": 96
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/DownloadButton",
+    "anchorMinX": 0.5,
+    "anchorMinY": 0.5,
+    "anchorMaxX": 0.5,
+    "anchorMaxY": 0.5,
+    "pivotX": 0.5,
+    "pivotY": 0.5,
+    "anchoredPosX": -379.5,
+    "anchoredPosY": -382.5,
+    "sizeDeltaX": 105,
+    "sizeDeltaY": 105
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/ShareButton",
+    "anchorMinX": 0.5,
+    "anchorMinY": 0.5,
+    "anchorMaxX": 0.5,
+    "anchorMaxY": 0.5,
+    "pivotX": 0.5,
+    "pivotY": 0.5,
+    "anchoredPosX": 379.5,
+    "anchoredPosY": -382.5,
+    "sizeDeltaX": 105,
+    "sizeDeltaY": 105
+  }
+]

@@ -15,7 +15,13 @@ namespace GlitterPixel
         string collectionId;
         bool collecting,continuing,interactionBlocked;
         Vector2 lastFrom,lastTo;
-        void Awake(){view.InitialReplayRequested+=ReplayNow;view.SoundRequested+=OnSound;}
+        void Awake()
+        {
+            view.InitialReplayRequested+=ReplayNow;view.SoundRequested+=OnSound;
+            view.next.onClick.AddListener(OnContinue);view.replay.onClick.AddListener(OnReplay);
+            view.bonus.onClick.AddListener(OnBonus);view.save.onClick.AddListener(OnSave);
+            view.share.onClick.AddListener(view.RequestShare);view.shareRequested.AddListener(OnShare);
+        }
         public override void Refresh(object data=null)
         {
             if(!(data is GlitterCompletionPanelData snapshot))throw new ArgumentException("Completion requires a completion snapshot.");
@@ -70,6 +76,15 @@ namespace GlitterPixel
         protected override void OnDisable()
         {if(view)view.Hide();if(replay)replay.Release();collecting=continuing=false;collectionId=null;Closed?.Invoke();base.OnDisable();}
         protected override void OnDestroy()
-        {if(view){view.InitialReplayRequested-=ReplayNow;view.SoundRequested-=OnSound;}base.OnDestroy();}
+        {
+            if(view)
+            {
+                view.InitialReplayRequested-=ReplayNow;view.SoundRequested-=OnSound;
+                view.next.onClick.RemoveListener(OnContinue);view.replay.onClick.RemoveListener(OnReplay);
+                view.bonus.onClick.RemoveListener(OnBonus);view.save.onClick.RemoveListener(OnSave);
+                view.share.onClick.RemoveListener(view.RequestShare);view.shareRequested.RemoveListener(OnShare);
+            }
+            base.OnDestroy();
+        }
     }
 }

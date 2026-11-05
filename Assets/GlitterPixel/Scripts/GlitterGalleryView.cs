@@ -9,6 +9,8 @@ namespace GlitterPixel
     [DefaultExecutionOrder(-70)]
     public sealed partial class GlitterGalleryView : MonoBehaviour
     {
+        public Transform root;
+
         public RectTransform titleBase,backButton,viewport,content,comingSoon;
         public GlitterGalleryCard[] cards;
         public GlitterGalleryScroll scroll;
@@ -32,6 +34,12 @@ namespace GlitterPixel
         bool localConnected;
         int count;
 
+        private void Awake()
+        {
+            RectTransform rect = root.GetComponent<RectTransform>();
+            float topBlockHeight = Screen.height - Screen.safeArea.yMax;
+            rect.offsetMax = new Vector2(0, -topBlockHeight);
+        }
         void ConnectLocal()
         {
             if(localConnected)return;
@@ -70,7 +78,7 @@ namespace GlitterPixel
         }
         float SafeTop()=>GlitterArtworkCoordinates.Point((RectTransform)transform,new Vector2(Screen.safeArea.xMin,Screen.safeArea.yMax)).y;
         static void Place(RectTransform rect,float x,float y,float w,float h)
-        {rect.anchoredPosition=new Vector2(x,-y);rect.sizeDelta=new Vector2(w,h);}
+        {GlitterUILayout.SetRect(rect,new Rect(x,y,w,h));}
         public static void CalculateLayout(float width,int count,out int columns,out float edge,out float left,out float height)
         {
             columns=Mathf.Max(2,Mathf.FloorToInt((width-45+21)/441));
@@ -81,18 +89,19 @@ namespace GlitterPixel
         public void Layout()
         {
             var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920),safe=SafeTop();
-            Place(titleBase,(size.x-558*u)*.5f,safe+40.5f*u,558*u,91.5f*u);Place(backButton,(size.x-1080*u)*.5f+39*u,safe+37.5f*u,96*u,96*u);
+            float backAnchorX=Mathf.LerpUnclamped(backButton.anchorMin.x,backButton.anchorMax.x,backButton.pivot.x);
+            Place(titleBase,(size.x-558*u)*.5f,safe+40.5f*u,558*u,91.5f*u);Place(backButton,(size.x-1080*u)*backAnchorX+39*u,safe+37.5f*u,96*u,96*u);
             float y=safe+226.5f*u;Place(viewport,0,y,size.x,Mathf.Max(1,size.y-y));
             LayoutCards(size.x);scroll.SetRange(ContentHeight,viewport.rect.height);lastSize=size;lastSafeTop=safe;
         }
         public void LayoutCards(float width)
         {
             CalculateLayout(width,count+1,out int columns,out float edge,out float left,out float height);Columns=columns;Edge=edge;
-            content.sizeDelta=new Vector2(width-(height>viewport.rect.height?12:0),height);
+            GlitterUILayout.SetSize(content,new Vector2(width-(height>viewport.rect.height?12:0),height));
             for(int index=0;index<=count;index++)
             {
                 var rect=index<count?(RectTransform)cards[index].transform:comingSoon;
-                rect.localScale=Vector3.one*(edge/507);rect.anchoredPosition=new Vector2(left+(index%columns)*(edge+21),-30-(index/columns)*(edge+21));
+                rect.localScale=Vector3.one*(edge/507);GlitterUILayout.SetPivotPosition(rect,new Vector2(left+(index%columns)*(edge+21),30+(index/columns)*(edge+21)));
             }
             PreviewsChanged?.Invoke();SchedulePreviews();
         }

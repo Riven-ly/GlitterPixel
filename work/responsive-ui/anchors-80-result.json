@@ -1,0 +1,433 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "retryStrategy": null,
+    "suggestedFixes": null,
+    "totalItems": 8,
+    "successCount": 4,
+    "failCount": 0,
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Hint",
+            "gameObject": "Hint",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 1,
+            "childCount": 0,
+            "localPosition": {
+              "x": 84,
+              "y": -84,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 122.5,
+              "y": 122.5
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Timer",
+            "gameObject": "Timer",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 0,
+            "localPosition": {
+              "x": 84,
+              "y": -84,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 147,
+              "y": 147
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "RewardBadge",
+            "gameObject": "RewardBadge",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 3,
+            "childCount": 1,
+            "localPosition": {
+              "x": 156,
+              "y": -12,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": -12,
+              "y": -12
+            },
+            "anchorMin": {
+              "x": 1,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 1,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 42,
+              "y": 45
+            }
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/GlitterPixel/UI/Owned/Effects.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/GlitterPixel/UI/Owned/Effects.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "ToolCanvasMask",
+            "gameObject": "ToolCanvasMask",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 246,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 246
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": -492
+            }
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/GlitterPixel/UI/Owned/TutorialGuide.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/GlitterPixel/UI/Owned/TutorialGuide.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Design1080x1920",
+            "gameObject": "Design1080x1920",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 5,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 1080,
+              "y": 1920
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/GlitterPixel/UI/Owned/TutorialGuide.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Design1080x1920/GuidePanel",
+            "gameObject": "GuidePanel",
+            "parentPath": "Design1080x1920",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 1,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 40,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 40
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 900,
+              "y": 200
+            }
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/GlitterPixel/UI/Owned/IdleZoomGuide.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/GlitterPixel/UI/Owned/IdleZoomGuide.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Design1080x1920",
+            "gameObject": "Design1080x1920",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 5,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 1080,
+              "y": 1920
+            }
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/GlitterPixel/UI/Owned/IdleZoomGuide.prefab",
+            "skill": "prefab_set_transform",
+            "gameObjectPath": "Design1080x1920/GuidePanel",
+            "gameObject": "GuidePanel",
+            "parentPath": "Design1080x1920",
+            "activeSelf": false,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 1,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 40,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 40
+            },
+            "anchorMin": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "anchorMax": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 900,
+              "y": 200
+            }
+          }
+        ]
+      }
+    ],
+    "completed": true,
+    "assetCount": 4,
+    "countsUnit": "assets"
+  },
+  "workflowEndMs": 5
+}

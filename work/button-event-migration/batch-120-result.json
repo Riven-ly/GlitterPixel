@@ -1,0 +1,1001 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "retryStrategy": null,
+    "suggestedFixes": null,
+    "totalItems": 18,
+    "successCount": 5,
+    "failCount": 0,
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/Panel/Continue",
+            "gameObject": "Continue",
+            "parentPath": "Root/Panel",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 19,
+            "childCount": 1,
+            "localPosition": {
+              "x": 7.5,
+              "y": -309,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 504,
+              "y": -831
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 447,
+              "y": 177
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterSettingsPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterSettingsPanel",
+            "componentIndex": 0,
+            "propertyPath": "closeButton",
+            "valueSet": "Root/Panel/Close:UnityEngine.UI.Button[0]"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterSettingsPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterSettingsPanel",
+            "componentIndex": 0,
+            "propertyPath": "shade",
+            "valueSet": "Shade:GlitterPixel.GlitterDialogShade[0]"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Shade",
+            "gameObject": "Shade",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 0,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterDialogShade",
+            "componentIndex": 0,
+            "propertyPath": "pressed.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer/Use",
+            "gameObject": "Use",
+            "parentPath": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 1,
+            "localPosition": {
+              "x": 546,
+              "y": -39,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 546,
+              "y": -39
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 294,
+              "y": 130.5
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn/Use",
+            "gameObject": "Use",
+            "parentPath": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 1,
+            "localPosition": {
+              "x": 546,
+              "y": -39,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 546,
+              "y": -39
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 294,
+              "y": 130.5
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/SkinList/Close",
+            "gameObject": "Close",
+            "parentPath": "Root/SkinList",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 0,
+            "localPosition": {
+              "x": 382.5,
+              "y": 492,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 855,
+              "y": 9
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 111,
+              "y": 111
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Gem/Use",
+            "gameObject": "Use",
+            "parentPath": "Root/SkinList/SkinScroll/Viewport/Rows/Gem",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 1,
+            "localPosition": {
+              "x": 546,
+              "y": -39,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 546,
+              "y": -39
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 294,
+              "y": 130.5
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterSkinPickerPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterSkinPickerPanel",
+            "componentIndex": 0,
+            "propertyPath": "closeButton",
+            "valueSet": "Root/SkinList/Close:UnityEngine.UI.Button[0]"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterSkinPickerPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterSkinPickerPanel",
+            "componentIndex": 0,
+            "propertyPath": "shade",
+            "valueSet": "Shade:GlitterPixel.GlitterDialogShade[0]"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Shade",
+            "gameObject": "Shade",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 0,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterDialogShade",
+            "componentIndex": 0,
+            "propertyPath": "pressed.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/PurchaseCard/Buy",
+            "gameObject": "Buy",
+            "parentPath": "Root/PurchaseCard",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 6,
+            "childCount": 1,
+            "localPosition": {
+              "x": 27,
+              "y": -591,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 27,
+              "y": -591
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 420,
+              "y": 177
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/PurchaseCard/Close",
+            "gameObject": "Close",
+            "parentPath": "Root/PurchaseCard",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 1,
+            "childCount": 0,
+            "localPosition": {
+              "x": 810,
+              "y": -18,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 810,
+              "y": -18
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 111,
+              "y": 111
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/PurchaseCard/FreeReward",
+            "gameObject": "FreeReward",
+            "parentPath": "Root/PurchaseCard",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 7,
+            "childCount": 1,
+            "localPosition": {
+              "x": 489,
+              "y": -591,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 489,
+              "y": -591
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 420,
+              "y": 177
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterToolPurchasePanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterToolPurchasePanel",
+            "componentIndex": 0,
+            "propertyPath": "closeButton",
+            "valueSet": "Root/PurchaseCard/Close:UnityEngine.UI.Button[0]"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/UnlockCard/Close",
+            "gameObject": "Close",
+            "parentPath": "Root/UnlockCard",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 4,
+            "childCount": 0,
+            "localPosition": {
+              "x": 810,
+              "y": -18,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 810,
+              "y": -18
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 111,
+              "y": 111
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterToolUnlockedPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 2,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterToolUnlockedPanel",
+            "componentIndex": 0,
+            "propertyPath": "closeButton",
+            "valueSet": "Root/UnlockCard/Close:UnityEngine.UI.Button[0]"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterCompletionPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 19,
+            "localPosition": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorMax": {
+              "x": 1,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 0,
+              "y": 0
+            },
+            "componentType": "GlitterPixel.GlitterCompletionView",
+            "componentIndex": 0,
+            "propertyPath": "shareRequested.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      }
+    ],
+    "completed": true,
+    "assetCount": 5,
+    "countsUnit": "assets"
+  },
+  "workflowEndMs": 3
+}

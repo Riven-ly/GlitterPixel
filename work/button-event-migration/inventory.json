@@ -1,0 +1,2639 @@
+[
+  {
+    "asset": "Assets/GlitterPixel/Prefabs/PaletteItem.prefab",
+    "path": "",
+    "componentId": "3832255822731319150",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/DownloadButton",
+    "componentId": "8444463325844607531",
+    "calls": [
+      {
+        "target": "5859477550626642575",
+        "type": "GlitterPixel.GlitterGalleryDetailView, Assembly-CSharp",
+        "method": "SaveArtwork",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/ShareButton",
+    "componentId": "8348223753490101632",
+    "calls": [
+      {
+        "target": "5859477550626642575",
+        "type": "GlitterPixel.GlitterGalleryDetailView, Assembly-CSharp",
+        "method": "ShareArtwork",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Shade",
+    "componentId": "2355695650896381100",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/CloseButton",
+    "componentId": "1796207567439251279",
+    "calls": [
+      {
+        "target": "5859477550626642575",
+        "type": "GlitterPixel.GlitterGalleryDetailView, Assembly-CSharp",
+        "method": "Close",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "path": "Root/ArtworkPanel/ArtworkClip/RetryButton",
+    "componentId": "2089113209393201413",
+    "calls": [
+      {
+        "target": "5859477550626642575",
+        "type": "GlitterPixel.GlitterGalleryDetailView, Assembly-CSharp",
+        "method": "Retry",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "path": "ContinueButton",
+    "componentId": "7668860676996565832",
+    "calls": [
+      {
+        "target": "5321933757650209107",
+        "type": "GlitterPixel.GlitterCompletionPanel, Assembly-CSharp",
+        "method": "OnContinue",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "path": "ReplayButton",
+    "componentId": "7004397785812755362",
+    "calls": [
+      {
+        "target": "5321933757650209107",
+        "type": "GlitterPixel.GlitterCompletionPanel, Assembly-CSharp",
+        "method": "OnReplay",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "path": "CoinAdButton",
+    "componentId": "5906345733513268868",
+    "calls": [
+      {
+        "target": "5321933757650209107",
+        "type": "GlitterPixel.GlitterCompletionPanel, Assembly-CSharp",
+        "method": "OnBonus",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "path": "SaveButton",
+    "componentId": "8698316723537772181",
+    "calls": [
+      {
+        "target": "5321933757650209107",
+        "type": "GlitterPixel.GlitterCompletionPanel, Assembly-CSharp",
+        "method": "OnSave",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "path": "ShareButton",
+    "componentId": "7965633573058724958",
+    "calls": [
+      {
+        "target": "4294939402683422424",
+        "type": "GlitterPixel.GlitterCompletionView, Assembly-CSharp",
+        "method": "RequestShare",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+    "path": "",
+    "componentId": "1254482911402428739",
+    "calls": [
+      {
+        "target": "2930639941977449011",
+        "type": "GlitterPixel.GlitterFloatingHintPanel, Assembly-CSharp",
+        "method": "OnClaimButton",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_068",
+    "componentId": "4710261288373215961",
+    "calls": [
+      {
+        "target": "7110519774144122505",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_087",
+    "componentId": "8761068237870861859",
+    "calls": [
+      {
+        "target": "4133737987541769778",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_085",
+    "componentId": "4961554618909461537",
+    "calls": [
+      {
+        "target": "9151729180963795105",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_023",
+    "componentId": "5564323203123873871",
+    "calls": [
+      {
+        "target": "7927658334710664199",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_006",
+    "componentId": "1318265547781986116",
+    "calls": [
+      {
+        "target": "830036320111450371",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_090",
+    "componentId": "3276616887674747512",
+    "calls": [
+      {
+        "target": "5431340774502461274",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_058",
+    "componentId": "8348873386442554834",
+    "calls": [
+      {
+        "target": "4957858723495690700",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_077",
+    "componentId": "1935741654244682106",
+    "calls": [
+      {
+        "target": "5290257076643318169",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_047",
+    "componentId": "3700829391363312090",
+    "calls": [
+      {
+        "target": "3285096532683948011",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_042",
+    "componentId": "9192994125811617311",
+    "calls": [
+      {
+        "target": "8553395039531903882",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_100",
+    "componentId": "5591523506782736374",
+    "calls": [
+      {
+        "target": "2745825515804220106",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_020",
+    "componentId": "8169027698890547389",
+    "calls": [
+      {
+        "target": "1434793518553201996",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_027",
+    "componentId": "8316409985277372174",
+    "calls": [
+      {
+        "target": "5809252912482568921",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_003",
+    "componentId": "5054818052848425296",
+    "calls": [
+      {
+        "target": "3126307913817118238",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_055",
+    "componentId": "1490090561410924712",
+    "calls": [
+      {
+        "target": "7804138055159411324",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_024",
+    "componentId": "7187192036766066023",
+    "calls": [
+      {
+        "target": "3329616442352160305",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_080",
+    "componentId": "3877143247352406465",
+    "calls": [
+      {
+        "target": "8544208570759134242",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_050",
+    "componentId": "5275660888028473828",
+    "calls": [
+      {
+        "target": "7732126146922074302",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_035",
+    "componentId": "3326362938824391976",
+    "calls": [
+      {
+        "target": "9155265525177434691",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_061",
+    "componentId": "8527330070708559775",
+    "calls": [
+      {
+        "target": "3503956315770516620",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_057",
+    "componentId": "2416384518864031424",
+    "calls": [
+      {
+        "target": "6145367155495583187",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_043",
+    "componentId": "4575497385714359245",
+    "calls": [
+      {
+        "target": "2763266865945690200",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_056",
+    "componentId": "3944515477980812793",
+    "calls": [
+      {
+        "target": "2539902725863784405",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_005",
+    "componentId": "2890947913158542781",
+    "calls": [
+      {
+        "target": "7675455500591668175",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_097",
+    "componentId": "129015425239858800",
+    "calls": [
+      {
+        "target": "6105680832513539561",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_017",
+    "componentId": "5920560952783608063",
+    "calls": [
+      {
+        "target": "7869573844364910019",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_063",
+    "componentId": "7074294019317331106",
+    "calls": [
+      {
+        "target": "512591232009130151",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_082",
+    "componentId": "3558302470402285705",
+    "calls": [
+      {
+        "target": "3328895053753963095",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_038",
+    "componentId": "2444404730448041376",
+    "calls": [
+      {
+        "target": "4406180181423705908",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_094",
+    "componentId": "6258258505561039556",
+    "calls": [
+      {
+        "target": "6875390149607429819",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_062",
+    "componentId": "3492186650331419168",
+    "calls": [
+      {
+        "target": "1915746574869156418",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_007",
+    "componentId": "5483113693245035412",
+    "calls": [
+      {
+        "target": "8666055874091919950",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_064",
+    "componentId": "4714319843894765023",
+    "calls": [
+      {
+        "target": "5313164576674233079",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_044",
+    "componentId": "3822596128593406369",
+    "calls": [
+      {
+        "target": "8053342033612085641",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "BackButton",
+    "componentId": "2364238958828240010",
+    "calls": [
+      {
+        "target": "6670198722108688499",
+        "type": "GlitterPixel.GlitterGalleryView, Assembly-CSharp",
+        "method": "ReturnHome",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_012",
+    "componentId": "2505052491458393949",
+    "calls": [
+      {
+        "target": "8865250184016529047",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_099",
+    "componentId": "3691327105931870378",
+    "calls": [
+      {
+        "target": "3070273649832325007",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_008",
+    "componentId": "1180865359135289018",
+    "calls": [
+      {
+        "target": "6253632281861503682",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_078",
+    "componentId": "1849959116090568000",
+    "calls": [
+      {
+        "target": "765527474829511319",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_083",
+    "componentId": "4566520892813449702",
+    "calls": [
+      {
+        "target": "6168350794184820101",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_072",
+    "componentId": "179892426420452522",
+    "calls": [
+      {
+        "target": "4784329322429030843",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_032",
+    "componentId": "6206433536615190039",
+    "calls": [
+      {
+        "target": "1064217319734838312",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_048",
+    "componentId": "511830306099755341",
+    "calls": [
+      {
+        "target": "1032040762934214649",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_040",
+    "componentId": "7841326495808355964",
+    "calls": [
+      {
+        "target": "9044042755267094594",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_014",
+    "componentId": "312023827633191604",
+    "calls": [
+      {
+        "target": "7356234801040702579",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_028",
+    "componentId": "7428065564024580704",
+    "calls": [
+      {
+        "target": "459120240622031402",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_074",
+    "componentId": "5056431370807692325",
+    "calls": [
+      {
+        "target": "2342975552187757902",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_051",
+    "componentId": "4707633926671080420",
+    "calls": [
+      {
+        "target": "5518064047567485450",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_081",
+    "componentId": "7237544881354472038",
+    "calls": [
+      {
+        "target": "3637290607474206076",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_009",
+    "componentId": "3071974080030512073",
+    "calls": [
+      {
+        "target": "284627534632114309",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_029",
+    "componentId": "2113214176708364700",
+    "calls": [
+      {
+        "target": "1413515988963921399",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_069",
+    "componentId": "4232206915353916185",
+    "calls": [
+      {
+        "target": "6309303844946222377",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_070",
+    "componentId": "4401385805666220382",
+    "calls": [
+      {
+        "target": "5217517388493055253",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_075",
+    "componentId": "8321688442849451811",
+    "calls": [
+      {
+        "target": "882748882390923135",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_096",
+    "componentId": "3869941723245163558",
+    "calls": [
+      {
+        "target": "6535491887264534502",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_065",
+    "componentId": "4922676351245657099",
+    "calls": [
+      {
+        "target": "5735887769413660752",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_045",
+    "componentId": "5321583237803468058",
+    "calls": [
+      {
+        "target": "3998782564475299308",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_022",
+    "componentId": "1145374109205378238",
+    "calls": [
+      {
+        "target": "7570114906941240674",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_019",
+    "componentId": "7603518260026049895",
+    "calls": [
+      {
+        "target": "8062662895683522740",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_066",
+    "componentId": "2739467477989289077",
+    "calls": [
+      {
+        "target": "7847467305377943340",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_079",
+    "componentId": "33697095755286695",
+    "calls": [
+      {
+        "target": "332760577776424635",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_036",
+    "componentId": "6210115698801387070",
+    "calls": [
+      {
+        "target": "2725936583621189429",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_013",
+    "componentId": "1817913986288568783",
+    "calls": [
+      {
+        "target": "7909595589461460806",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_092",
+    "componentId": "6243784718281588754",
+    "calls": [
+      {
+        "target": "8731981484577962192",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_067",
+    "componentId": "2974754193117801665",
+    "calls": [
+      {
+        "target": "7575645569580814710",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_037",
+    "componentId": "4586257366494995588",
+    "calls": [
+      {
+        "target": "2420664412905713591",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_093",
+    "componentId": "6118548388924466831",
+    "calls": [
+      {
+        "target": "4138250859522022394",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_084",
+    "componentId": "5316911179599226643",
+    "calls": [
+      {
+        "target": "4327236937992472174",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_033",
+    "componentId": "7844848065639560308",
+    "calls": [
+      {
+        "target": "5343927340431948846",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_052",
+    "componentId": "336223761403060317",
+    "calls": [
+      {
+        "target": "6982814839283338354",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_060",
+    "componentId": "1498093317524041800",
+    "calls": [
+      {
+        "target": "8644793870462705102",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_091",
+    "componentId": "9196850628972626999",
+    "calls": [
+      {
+        "target": "4517828891211835991",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_059",
+    "componentId": "3486145801570971272",
+    "calls": [
+      {
+        "target": "3050576634032632234",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_030",
+    "componentId": "3519883446941048774",
+    "calls": [
+      {
+        "target": "5381024326899544176",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_046",
+    "componentId": "5488005158479373538",
+    "calls": [
+      {
+        "target": "4731810983798516676",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_039",
+    "componentId": "6947100156602923450",
+    "calls": [
+      {
+        "target": "8430769192080472332",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_001",
+    "componentId": "4428275777272684136",
+    "calls": [
+      {
+        "target": "8765786183001530553",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_011",
+    "componentId": "4568665140590675575",
+    "calls": [
+      {
+        "target": "1625809986670469932",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_086",
+    "componentId": "1149817534265358777",
+    "calls": [
+      {
+        "target": "576867713370237214",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_041",
+    "componentId": "7598357499427758742",
+    "calls": [
+      {
+        "target": "8148460715287327962",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_025",
+    "componentId": "5597595168199166348",
+    "calls": [
+      {
+        "target": "1587793593352102174",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_021",
+    "componentId": "2826362940170779091",
+    "calls": [
+      {
+        "target": "1009012516926786698",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_073",
+    "componentId": "6771497824871312348",
+    "calls": [
+      {
+        "target": "2369419147059200169",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_054",
+    "componentId": "681856438217493851",
+    "calls": [
+      {
+        "target": "5603913023362511873",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_049",
+    "componentId": "8689752702195981860",
+    "calls": [
+      {
+        "target": "2163005899093569725",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_088",
+    "componentId": "2496180159351480048",
+    "calls": [
+      {
+        "target": "3708997007248069053",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_031",
+    "componentId": "296049854527284727",
+    "calls": [
+      {
+        "target": "9186188085520594756",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_026",
+    "componentId": "8681746568719153975",
+    "calls": [
+      {
+        "target": "2622377254428145341",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_076",
+    "componentId": "787141501078728139",
+    "calls": [
+      {
+        "target": "2955468433917361551",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_015",
+    "componentId": "351474967978409854",
+    "calls": [
+      {
+        "target": "7033610115632970079",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_071",
+    "componentId": "1931514321072140517",
+    "calls": [
+      {
+        "target": "6701541872242209775",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_016",
+    "componentId": "7784176948218837658",
+    "calls": [
+      {
+        "target": "4293127016282738845",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_002",
+    "componentId": "6182381879685837088",
+    "calls": [
+      {
+        "target": "5526485625789261603",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_089",
+    "componentId": "4108638474955350770",
+    "calls": [
+      {
+        "target": "3201764451827902743",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_004",
+    "componentId": "998810298368814408",
+    "calls": [
+      {
+        "target": "3220780654660605669",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_010",
+    "componentId": "5518561310193840662",
+    "calls": [
+      {
+        "target": "7467012800082519945",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_034",
+    "componentId": "133734204944590714",
+    "calls": [
+      {
+        "target": "7831794839730717305",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_095",
+    "componentId": "641957326876335014",
+    "calls": [
+      {
+        "target": "4427520646237934704",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_053",
+    "componentId": "993734159866182835",
+    "calls": [
+      {
+        "target": "910306456832130266",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_098",
+    "componentId": "151413145700232597",
+    "calls": [
+      {
+        "target": "3118743485952881383",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "path": "Scroll/Content/Level_018",
+    "componentId": "5587036280331339591",
+    "calls": [
+      {
+        "target": "8924550035813117705",
+        "type": "GlitterPixel.GlitterGalleryCard, Assembly-CSharp",
+        "method": "Activate",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_04",
+    "componentId": "8445569176907485558",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_50",
+    "componentId": "2939015068974845252",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_07",
+    "componentId": "1726774935608717928",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_64",
+    "componentId": "8763010801177209415",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_34",
+    "componentId": "5639557675401981526",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_05",
+    "componentId": "5133099678269600382",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_17",
+    "componentId": "5512893736403430665",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_54",
+    "componentId": "6521235426070723021",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_32",
+    "componentId": "2758118784693540424",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_51",
+    "componentId": "1653465425981980902",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_10",
+    "componentId": "3824389643959612403",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_11",
+    "componentId": "3057064668749951104",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_63",
+    "componentId": "3840461307790726402",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_12",
+    "componentId": "6960721866229631818",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_29",
+    "componentId": "4066715337534865471",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_33",
+    "componentId": "4864683089332950424",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Tool_bomb",
+    "componentId": "2242648868965457456",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "Bomb",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Zoom",
+    "componentId": "761505491797670726",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "ToggleZoom",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_22",
+    "componentId": "1881789883091813171",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_24",
+    "componentId": "7450125857510333376",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_21",
+    "componentId": "5202450735476500017",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_42",
+    "componentId": "7128479715200180840",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_56",
+    "componentId": "8485385459753015744",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_06",
+    "componentId": "4721906396545614495",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_48",
+    "componentId": "3215303717136930283",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_09",
+    "componentId": "1121192816679344946",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_13",
+    "componentId": "6714358149734970669",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Tool_hint",
+    "componentId": "4937599707710041836",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "Hint",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Settings",
+    "componentId": "1483628473748414511",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "OpenSettings",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_46",
+    "componentId": "8136888388417538973",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_01",
+    "componentId": "1278134482206789117",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_16",
+    "componentId": "566418782563756530",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_03",
+    "componentId": "2144978124718723989",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_31",
+    "componentId": "1769285147974492556",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_19",
+    "componentId": "7939379045880476386",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_44",
+    "componentId": "5932639694748681244",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_08",
+    "componentId": "9199602002556390968",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Tool_wand",
+    "componentId": "3326532581188142399",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "Magic",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_30",
+    "componentId": "3649772208610866793",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_52",
+    "componentId": "8857168793830602936",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_41",
+    "componentId": "2661565143946701435",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_39",
+    "componentId": "7875743850674452281",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_37",
+    "componentId": "3981006462510351009",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_35",
+    "componentId": "5337395395117162266",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_40",
+    "componentId": "1784270052093575549",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_49",
+    "componentId": "255337478866244691",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_23",
+    "componentId": "2703186947148117783",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_62",
+    "componentId": "3736555029033888166",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "CycleSkin",
+    "componentId": "1252868696291300035",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "CycleSkin",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_20",
+    "componentId": "6779680888912496154",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_45",
+    "componentId": "6737695300896764549",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_58",
+    "componentId": "4393890682062437737",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_27",
+    "componentId": "3207575138766372827",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_60",
+    "componentId": "3543827737515611183",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_61",
+    "componentId": "5874548027189492685",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_38",
+    "componentId": "4659961905681234667",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_28",
+    "componentId": "2021704238277848764",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_57",
+    "componentId": "4361794282965286237",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_14",
+    "componentId": "1063422953973964488",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_55",
+    "componentId": "3211409675709136957",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_59",
+    "componentId": "3074366205521374866",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_25",
+    "componentId": "4920049214308511421",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_26",
+    "componentId": "1414022996851580780",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_02",
+    "componentId": "8704095190193502984",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_15",
+    "componentId": "5348793905369378902",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_18",
+    "componentId": "2356055881977615410",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_36",
+    "componentId": "6690375162329997322",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_43",
+    "componentId": "9097857426123080102",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "ChooseSkin",
+    "componentId": "758112898352771373",
+    "calls": [
+      {
+        "target": "557830766835526930",
+        "type": "GlitterPixel.GlitterGameplayPanel, Assembly-CSharp",
+        "method": "OpenSkins",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_53",
+    "componentId": "7715038045582092495",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "path": "Palette/Clip/Content/Color_47",
+    "componentId": "88145689733839157",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterHomePanel.prefab",
+    "path": "ProgressPreview/HitArea",
+    "componentId": "1593803075181059208",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterHomePanel.prefab",
+    "path": "SettingsButton",
+    "componentId": "6669049519138225002",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterHomePanel.prefab",
+    "path": "CurrentLevelButton",
+    "componentId": "743092416701324521",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterHomePanel.prefab",
+    "path": "GalleryEntry/HitArea",
+    "componentId": "7961175681625842616",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Toggle1",
+    "componentId": "1280727031971770625",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Exit",
+    "componentId": "7830364100954546493",
+    "calls": [
+      {
+        "target": "205368538502065051",
+        "type": "GlitterPixel.GlitterSettingsPanel, Assembly-CSharp",
+        "method": "OnHome",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Close",
+    "componentId": "3556266500370253437",
+    "calls": [
+      {
+        "target": "205368538502065051",
+        "type": "GlitterPixel.GlitterSettingsPanel, Assembly-CSharp",
+        "method": "OnClose",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Toggle0",
+    "componentId": "6694558526300529661",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Continue",
+    "componentId": "5581858928222295286",
+    "calls": [
+      {
+        "target": "205368538502065051",
+        "type": "GlitterPixel.GlitterSettingsPanel, Assembly-CSharp",
+        "method": "OnClose",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Toggle3",
+    "componentId": "3076864932977651850",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "path": "Root/Panel/Toggle2",
+    "componentId": "501493149582339289",
+    "calls": []
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "path": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer/Use",
+    "componentId": "5701722167329180498",
+    "calls": [
+      {
+        "target": "1080525142172106847",
+        "type": "GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp",
+        "method": "OnUseShimmer",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "path": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn/Use",
+    "componentId": "1153696552163951763",
+    "calls": [
+      {
+        "target": "1080525142172106847",
+        "type": "GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp",
+        "method": "OnUseYarn",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "path": "Root/SkinList/Close",
+    "componentId": "1356470791091764637",
+    "calls": [
+      {
+        "target": "1080525142172106847",
+        "type": "GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp",
+        "method": "OnClose",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "path": "Root/SkinList/SkinScroll/Viewport/Rows/Gem/Use",
+    "componentId": "7126751552544048994",
+    "calls": [
+      {
+        "target": "1080525142172106847",
+        "type": "GlitterPixel.GlitterSkinPickerPanel, Assembly-CSharp",
+        "method": "OnUseGem",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "path": "Root/PurchaseCard/Buy",
+    "componentId": "2064824124335129347",
+    "calls": [
+      {
+        "target": "8229214654154993926",
+        "type": "GlitterPixel.GlitterToolPurchasePanel, Assembly-CSharp",
+        "method": "OnBuy",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "path": "Root/PurchaseCard/Close",
+    "componentId": "1219530012502168689",
+    "calls": [
+      {
+        "target": "8229214654154993926",
+        "type": "GlitterPixel.GlitterToolPurchasePanel, Assembly-CSharp",
+        "method": "OnClose",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "path": "Root/PurchaseCard/FreeReward",
+    "componentId": "6416372701695311324",
+    "calls": [
+      {
+        "target": "8229214654154993926",
+        "type": "GlitterPixel.GlitterToolPurchasePanel, Assembly-CSharp",
+        "method": "OnFree",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  },
+  {
+    "asset": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+    "path": "Root/UnlockCard/Close",
+    "componentId": "5046011077303313309",
+    "calls": [
+      {
+        "target": "6792988123322587460",
+        "type": "GlitterPixel.GlitterToolUnlockedPanel, Assembly-CSharp",
+        "method": "OnAcknowledge",
+        "mode": 0,
+        "int": 0,
+        "string": "",
+        "bool": "0",
+        "state": 2
+      }
+    ]
+  }
+]

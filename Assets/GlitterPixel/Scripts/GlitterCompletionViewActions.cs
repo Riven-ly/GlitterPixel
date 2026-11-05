@@ -38,7 +38,7 @@ namespace GlitterPixel
         }
         void LayoutActions()
         {
-            var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);Rect box=feedbackRect;box.width=Mathf.Max(box.width,(feedbackTextWidth+48)/u);Place(actionFeedback,box,.3f,FeedbackOffset);actionFeedbackText.rectTransform.sizeDelta=new Vector2(actionFeedback.rect.width-48,actionFeedback.rect.height);actionFeedbackText.rectTransform.anchoredPosition=new Vector2(24,0);
+            var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920);Rect box=feedbackRect;box.width=Mathf.Max(box.width,(feedbackTextWidth+48)/u);Place(actionFeedback,box,FeedbackOffset);GlitterUILayout.SetRect(actionFeedbackText.rectTransform,new Rect(24,0,actionFeedback.rect.width-48,actionFeedback.rect.height));
         }
     }
 }

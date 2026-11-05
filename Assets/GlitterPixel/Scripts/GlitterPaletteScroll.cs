@@ -91,8 +91,9 @@ namespace GlitterPixel
         }
         bool Contains(Vector2 screen)
         {
-            GlitterUICoordinates.ScreenPointToLocalPointInRectangle(View,screen,out var local);
-            return local.x>=0&&local.x<View.rect.width&&local.y<=9&&local.y>=-View.rect.height;
+            if(!GlitterUICoordinates.ScreenPointToLocalPointInRectangle(View,screen,out var local))return false;
+            var bounds=View.rect;
+            return local.x>=bounds.xMin&&local.x<bounds.xMax&&local.y<=bounds.yMax+9&&local.y>=bounds.yMin;
         }
         int Hit(Vector2 screen)
         {

@@ -11,6 +11,7 @@ namespace GlitterPixel
     public sealed partial class GlitterGameplayPanel : GlitterUIPanel
     {
         [Header("Prefab-local gameplay references")]
+        public Transform root;
         public GlitterBoardView board;
         public GlitterBoardInput boardInput;
         public GlitterShimmerFill shimmerFill;
@@ -44,6 +45,7 @@ namespace GlitterPixel
         public event Action<string,float> SoundRequested;
         IGlitterGameplaySession session;
         IGlitterAudioFeedback audioFeedback;
+        Button settingsClick,zoomClick,skinClick,cycleClick,hintClick,bombClick,magicClick;
         IGlitterTutorialProgress Tutorials=>session.Tutorials;
         public GlitterState State=>session?.State;
         public GlitterConfig Config=>session?.Config;
@@ -88,6 +90,30 @@ namespace GlitterPixel
                 {scaleFrame=Time.frameCount;scaleWidth=Screen.width;scaleHeight=Screen.height;scaleSize=rect.rect.size;cachedScale=GlitterUICoordinates.PixelsPerUnit(rect);}
                 return cachedScale;
             }
+        }
+
+        void Awake()
+        {
+            settingsClick=settingsEntry.GetComponent<Button>();zoomClick=zoomButton.GetComponent<Button>();
+            skinClick=skinButton.GetComponent<Button>();cycleClick=cycleButton.GetComponent<Button>();
+            hintClick=toolButtons[0];bombClick=toolButtons[1];magicClick=toolButtons[2];
+            settingsClick.onClick.AddListener(OpenSettings);zoomClick.onClick.AddListener(ToggleZoom);
+            skinClick.onClick.AddListener(OpenSkins);cycleClick.onClick.AddListener(CycleSkin);
+            hintClick.onClick.AddListener(Hint);bombClick.onClick.AddListener(Bomb);magicClick.onClick.AddListener(Magic);
+
+            RectTransform rect = root.GetComponent<RectTransform>();
+            float topBlockHeight = Screen.height - Screen.safeArea.yMax;
+            rect.offsetMax = new Vector2(0, -topBlockHeight);
+        }
+        void DisconnectButtons()
+        {
+            if(settingsClick)settingsClick.onClick.RemoveListener(OpenSettings);
+            if(zoomClick)zoomClick.onClick.RemoveListener(ToggleZoom);
+            if(skinClick)skinClick.onClick.RemoveListener(OpenSkins);
+            if(cycleClick)cycleClick.onClick.RemoveListener(CycleSkin);
+            if(hintClick)hintClick.onClick.RemoveListener(Hint);
+            if(bombClick)bombClick.onClick.RemoveListener(Bomb);
+            if(magicClick)magicClick.onClick.RemoveListener(Magic);
         }
 
         public override void Refresh(object data)
@@ -245,7 +271,7 @@ namespace GlitterPixel
                 finally{base.OnDisable();}
             }
         }
-        protected override void OnDestroy(){DisconnectSession();if(guideCapture!=null)guideCapture.Filter=null;base.OnDestroy();}
+        protected override void OnDestroy(){DisconnectButtons();DisconnectSession();if(guideCapture!=null)guideCapture.Filter=null;base.OnDestroy();}
         void OnApplicationPause(bool paused)
         {
             if(paused!=applicationPaused){if(paused)judgmentPausedAt=Time.realtimeSinceStartup;else judgmentPausedSeconds+=Time.realtimeSinceStartup-judgmentPausedAt;}

@@ -64,7 +64,7 @@ namespace GlitterPixel
         {
             var parent=card.parent as RectTransform;if(!parent)parent=card;
             var point=GlitterPanelGeometry.Point(parent,screenAnchor);
-            card.anchoredPosition=new Vector2(point.x+27+offset,-point.y-27);
+            GlitterUILayout.SetPivotPosition(card,new Vector2(point.x+27+offset,point.y+27));
             card.localScale=Vector3.one;icon.localScale=Vector3.one*scale;ring.progress=progress;ring.SetVerticesDirty();
         }
         void StartExit()

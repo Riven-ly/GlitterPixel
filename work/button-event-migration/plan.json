@@ -1,0 +1,967 @@
+[
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/DownloadButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/ShareButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/CloseButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+    "gameObjectPath": "Root/ArtworkPanel/ArtworkClip/RetryButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "gameObjectPath": "ContinueButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "gameObjectPath": "ReplayButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "gameObjectPath": "CoinAdButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "gameObjectPath": "SaveButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "gameObjectPath": "ShareButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+    "gameObjectPath": "",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_068",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_087",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_085",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_023",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_006",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_090",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_058",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_077",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_047",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_042",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_100",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_020",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_027",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_003",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_055",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_024",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_080",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_050",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_035",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_061",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_057",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_043",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_056",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_005",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_097",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_017",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_063",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_082",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_038",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_094",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_062",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_007",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_064",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_044",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "BackButton",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_012",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_099",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_008",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_078",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_083",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_072",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_032",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_048",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_040",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_014",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_028",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_074",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_051",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_081",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_009",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_029",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_069",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_070",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_075",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_096",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_065",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_045",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_022",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_019",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_066",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_079",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_036",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_013",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_092",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_067",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_037",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_093",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_084",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_033",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_052",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_060",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_091",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_059",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_030",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_046",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_039",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_001",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_011",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_086",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_041",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_025",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_021",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_073",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_054",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_049",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_088",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_031",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_026",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_076",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_015",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_071",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_016",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_002",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_089",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_004",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_010",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_034",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_095",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_053",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_098",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+    "gameObjectPath": "Scroll/Content/Level_018",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "Tool_bomb",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "Zoom",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "Tool_hint",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "Settings",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "Tool_wand",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "CycleSkin",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterGameplayPanel.prefab",
+    "gameObjectPath": "ChooseSkin",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "gameObjectPath": "Root/Panel/Exit",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "gameObjectPath": "Root/Panel/Close",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "gameObjectPath": "Root/Panel/Continue",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Shimmer/Use",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Yarn/Use",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "gameObjectPath": "Root/SkinList/Close",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "gameObjectPath": "Root/SkinList/SkinScroll/Viewport/Rows/Gem/Use",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "gameObjectPath": "Root/PurchaseCard/Buy",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "gameObjectPath": "Root/PurchaseCard/Close",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "gameObjectPath": "Root/PurchaseCard/FreeReward",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+    "gameObjectPath": "Root/UnlockCard/Close",
+    "componentType": "UnityEngine.UI.Button",
+    "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "componentType": "GlitterPixel.GlitterSettingsPanel",
+    "propertyPath": "closeButton",
+    "referenceGameObjectPath": "Root/Panel/Close",
+    "referenceComponentType": "UnityEngine.UI.Button"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "componentType": "GlitterPixel.GlitterSettingsPanel",
+    "propertyPath": "shade",
+    "referenceGameObjectPath": "Shade",
+    "referenceComponentType": "GlitterPixel.GlitterDialogShade"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "componentType": "GlitterPixel.GlitterSkinPickerPanel",
+    "propertyPath": "closeButton",
+    "referenceGameObjectPath": "Root/SkinList/Close",
+    "referenceComponentType": "UnityEngine.UI.Button"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "componentType": "GlitterPixel.GlitterSkinPickerPanel",
+    "propertyPath": "shade",
+    "referenceGameObjectPath": "Shade",
+    "referenceComponentType": "GlitterPixel.GlitterDialogShade"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolPurchasePanel.prefab",
+    "componentType": "GlitterPixel.GlitterToolPurchasePanel",
+    "propertyPath": "closeButton",
+    "referenceGameObjectPath": "Root/PurchaseCard/Close",
+    "referenceComponentType": "UnityEngine.UI.Button"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterToolUnlockedPanel.prefab",
+    "componentType": "GlitterPixel.GlitterToolUnlockedPanel",
+    "propertyPath": "closeButton",
+    "referenceGameObjectPath": "Root/UnlockCard/Close",
+    "referenceComponentType": "UnityEngine.UI.Button"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSettingsPanel.prefab",
+    "gameObjectPath": "Shade",
+    "componentType": "GlitterPixel.GlitterDialogShade",
+    "propertyPath": "pressed.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterSkinPickerPanel.prefab",
+    "gameObjectPath": "Shade",
+    "componentType": "GlitterPixel.GlitterDialogShade",
+    "propertyPath": "pressed.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  },
+  {
+    "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+    "componentType": "GlitterPixel.GlitterCompletionView",
+    "propertyPath": "shareRequested.m_PersistentCalls.m_Calls.Array.size",
+    "value": "0"
+  }
+]

@@ -72,19 +72,19 @@ namespace GlitterPixel
             else if (panel is GlitterGameplayPanel gameplay)
             {
                 gameplay.SettingsRequested += OpenSettings; gameplay.SkinRequested += OpenSkins;
-                gameplay.SkinCycleRequested += CycleSkin; gameplay.HomeRequested += ShowHome;
+                gameplay.SkinCycleRequested += CycleSkin; gameplay.HomeRequested += ReturnHome;
                 gameplay.PurchaseRequested += OpenPurchase; gameplay.CompletionReady += ShowCompletion;
                 gameplay.FireworksRequested += ShowFireworks; gameplay.FireworksCancellationRequested += CancelFireworks;
                 gameplay.CompletionStarted += HideFloating; gameplay.ToastRequested += Toast; gameplay.SoundRequested += PlaySound;
             }
             else if (panel is GlitterGalleryPanelController gallery)
             {
-                gallery.BackRequested += ShowHome; gallery.DetailRequested += OpenDetail;
+                gallery.BackRequested += ReturnHome; gallery.DetailRequested += OpenDetail;
                 gallery.VisibleItemsRequested += artwork.SelectPreviews; gallery.Hidden += artwork.LeaveGallery;
             }
             else if (panel is GlitterArtworkDetailPanel detail)
             {
-                detail.BackRequested += CloseDetail; detail.RetryRequested += artwork.RetryDetail;
+                detail.BackRequested += CloseDetail; detail.RetryRequested += RetryDetail;
                 detail.SaveRequested += SaveDetail; detail.ShareRequested += ShareDetail; detail.Hidden += artwork.CloseDetail;
             }
             else if (panel is GlitterCompletionPanel completion)
@@ -92,15 +92,17 @@ namespace GlitterPixel
             else if (panel is GlitterGoldFlightPanel gold)
             { gold.Arrived += OnCoinArrived; gold.Finished += OnCoinsFinished; gold.SoundRequested += PlaySound; }
             else if (panel is GlitterSettingsPanel settings)
-            { settings.Changed += ChangeSetting; settings.HomeRequested += ShowHome; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
+            { settings.Changed += ChangeSetting; settings.HomeRequested += ReturnHome; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
             else if (panel is GlitterSkinPickerPanel skins)
             { skins.Selected += SelectSkin; skins.GemVariantSelected += SelectGemVariant; skins.SoundRequested += PlaySound; }
             else if (panel is GlitterToolPurchasePanel purchase)
             { purchase.BuyRequested += BuyTool; purchase.FreeRequested += FreeTool; purchase.SoundRequested += PlaySound; }
+            else if (panel is GlitterToolUnlockedPanel unlocked)
+            { unlocked.SoundRequested += PlaySound; }
             else if (panel is GlitterToolReceiptPanel receipt)
             { receipt.Arrived += OnReceiptArrived; receipt.Finished += OnReceiptFinished; receipt.SoundRequested += PlaySound; }
             else if (panel is GlitterFloatingHintPanel floating)
-            { floating.ClaimRequested += ClaimFloating; floating.Expired += Session.ExpireFloating; }
+            { floating.ClaimRequested += ClaimFloating; floating.Expired += Session.ExpireFloating; floating.SoundRequested += PlaySound; }
         }
         void Update()
         {
@@ -131,7 +133,7 @@ namespace GlitterPixel
             foreach (var instance in new List<GlitterUIPanel>(pages))
             {
                 if (!instance || (name == "Completion" && instance is GlitterCompletionFireworksPanel)) continue;
-                instance.RightAwayHide();
+                if (instance.gameObject.activeSelf || instance.isOpen) instance.Hide();
             }
             Session.SetInputBlocked(false);
             Session.SetGameplayActive(name == "Gameplay");
@@ -143,6 +145,7 @@ namespace GlitterPixel
             Session.LoadLevel(Session.ResolveHomeIndex(), false);
             UIManager.Instance.OpenUI<GlitterHomePanel>(HomeSnapshot());
         }
+        void ReturnHome() { PlaySound("assets/audio/sfx/ui_tap", .7f); ShowHome(); }
         GlitterHomeSnapshot HomeSnapshot(bool busy = false) => new GlitterHomeSnapshot
         { Index = Session.LevelIndex, Coins = Session.Player.coins, Hard = Session.CurrentLevel.IsHard, Busy = busy, Skin = Session.Player.skin, PreviewState = Session.State };
         void PlayHome()
@@ -173,8 +176,9 @@ namespace GlitterPixel
         }
         void OpenDetail(int index) { PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<GlitterArtworkDetailPanel>(artwork.OpenDetail(index)); }
         void CloseDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); artwork.CloseDetail(); UIManager.Instance.HideUI<GlitterArtworkDetailPanel>(); }
-        void SaveDetail() => ExportDetail(true);
-        void ShareDetail() => ExportDetail(false);
+        void RetryDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); artwork.RetryDetail(); }
+        void SaveDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); ExportDetail(true); }
+        void ShareDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); ExportDetail(false); }
         async void ExportDetail(bool saving)
         {
             try { await artwork.ExportDetailAsync(saving); }
@@ -218,7 +222,8 @@ namespace GlitterPixel
         }
         void RestartLevel()
         {
-            var settings = FindPanel<GlitterSettingsPanel>(); if (settings) settings.RightAwayHide();
+            PlaySound("assets/audio/sfx/ui_tap", .7f);
+            var settings = FindPanel<GlitterSettingsPanel>(); if (settings) settings.Hide();
             Session.Restart();
         }
         void CycleSkin()
@@ -258,7 +263,7 @@ namespace GlitterPixel
             var gameplay = FindPanel<GlitterGameplayPanel>();
             gameplay.ToolReceiptPresented(receipt.Tool, true, receipt.PreviousCount);
             var purchase = FindPanel<GlitterToolPurchasePanel>();
-            if (purchase && purchase.isOpen) { if (receipt.Purchased) purchase.SetReceiving(true); else purchase.RightAwayHide(); }
+            if (purchase && purchase.isOpen) { if (receipt.Purchased) purchase.SetReceiving(true); else purchase.Hide(); }
             var target = gameplay.GetToolTarget(receipt.Tool);
             UIManager.Instance.OpenUI<GlitterToolReceiptPanel>(new GlitterReceiptPanelData { GrantId = receipt.Id, ToolId = receipt.Tool, Amount = receipt.Amount, Icon = GlitterAssets.Sprite("assets/ui/gameplay/tools/" + (receipt.Tool == "magic" ? "wand" : receipt.Tool)), TargetScreen = target.Center, TargetSizePixels = target.Size });
         }
@@ -268,8 +273,8 @@ namespace GlitterPixel
         {
             if (grant == null || grant.Id != id) return;
             var finished = grant; grant = null;
-            var receipt = FindPanel<GlitterToolReceiptPanel>(); if (receipt) receipt.RightAwayHide();
-            var purchase = FindPanel<GlitterToolPurchasePanel>(); if (purchase) purchase.RightAwayHide();
+            var receipt = FindPanel<GlitterToolReceiptPanel>(); if (receipt) receipt.Hide();
+            var purchase = FindPanel<GlitterToolPurchasePanel>(); if (purchase) purchase.Hide();
             FindPanel<GlitterGameplayPanel>().ReceiptFinished(finished.Tool, CurrentPage == "Gameplay");
         }
         void CancelReceipt()
@@ -277,7 +282,7 @@ namespace GlitterPixel
             if (grant == null) return;
             var gameplay = FindPanel<GlitterGameplayPanel>(); if (gameplay) gameplay.ReceiptFinished(grant.Tool, false);
             grant = null;
-            var receipt = FindPanel<GlitterToolReceiptPanel>(); if (receipt) receipt.RightAwayHide();
+            var receipt = FindPanel<GlitterToolReceiptPanel>(); if (receipt) receipt.Hide();
         }
         static Vector2 FloatingAnchor(Rect viewport) => new Vector2(viewport.xMin, viewport.yMax);
         void OnFloatingOffer(GlitterFloatingOffer offer)
@@ -286,7 +291,7 @@ namespace GlitterPixel
             UIManager.Instance.OpenUI<GlitterFloatingHintPanel>(new GlitterFloatingPanelData { OfferId = offer.Id, Amount = offer.Amount, Duration = offer.Duration, ScreenAnchor = FloatingAnchor(gameplay.ViewportScreenBounds) });
         }
         void ClaimFloating(string id, float age) { var reward = Session.ClaimFloating(id, age); if (reward != null) BeginReceipt(reward); }
-        void HideFloating() { var panel = FindPanel<GlitterFloatingHintPanel>(); if (panel) panel.RightAwayHide(); }
+        void HideFloating() { var panel = FindPanel<GlitterFloatingHintPanel>(); if (panel) panel.Hide(); }
 
         void ShowCompletion(GlitterCompletionData data)
         {
@@ -297,7 +302,7 @@ namespace GlitterPixel
             UIManager.Instance.OpenUI<GlitterCompletionPanel>(new GlitterCompletionPanelData { Summary = data.Summary, Receipt = data.Receipt, Board = data.Board, Order = data.Order, Skin = data.Skin, GemVariant = data.GemVariant, OfferBonus = data.OfferBonus, Wallet = data.Wallet, RevealCueRemainingSeconds = remainingCue });
         }
         void ShowFireworks(Vector2 center) => UIManager.Instance.OpenUI<GlitterCompletionFireworksPanel>(center);
-        void CancelFireworks() { if (!UIManager.Instance) return; var effect = FindPanel<GlitterCompletionFireworksPanel>(); if (effect) effect.RightAwayHide(); }
+        void CancelFireworks() { if (!UIManager.Instance) return; var effect = FindPanel<GlitterCompletionFireworksPanel>(); if (effect) effect.Hide(); }
         void OnCompletionRequest(GlitterCompletionIntent intent)
         {
             if (continuing || CurrentPage != "Completion") return;

@@ -139,14 +139,14 @@ namespace GlitterPixel
                 else if(age<.92f)offset=Vector2.Lerp(new Vector2(39,-48),Vector2.zero,GlitterRules.Ease((age-.72f)/.2f));
                 else offset=new Vector2(9,-27)*Mathf.Clamp01((age-.92f)/.28f);
                 rt.pivot=new Vector2(.6f,1-.377778f);rt.sizeDelta=Vector2.one*175.5f;
-                rt.anchoredPosition=new Vector2(center.x+offset.x,-center.y-offset.y);
+                GlitterUILayout.SetPivotPosition(rt,center+offset);
                 rt.localRotation=Quaternion.Euler(0,0,-Mathf.Rad2Deg*(age<.72f?Mathf.Sin(age/.72f*Mathf.PI*4)*.12f:Mathf.Lerp(0,-.42f,Mathf.Clamp01((age-.72f)/.2f))));
                 toolEffectIcon.color=new Color(1,1,1,age<.92f?1:1-Mathf.Clamp01((age-.92f)/.28f));
             }
             else
             {
                 float t=Mathf.Clamp01(age/.28f);rt.pivot=new Vector2(.477778f,1-.566667f);
-                rt.sizeDelta=Vector2.one*135*Mathf.Lerp(1.6f,.75f,t*t);rt.anchoredPosition=new Vector2(center.x,-center.y+114*(1-t*t));
+                rt.sizeDelta=Vector2.one*135*Mathf.Lerp(1.6f,.75f,t*t);GlitterUILayout.SetPivotPosition(rt,center-new Vector2(0,114*(1-t*t)));
                 rt.localRotation=Quaternion.Euler(0,0,Mathf.Lerp(.16f,0,t)*Mathf.Rad2Deg);toolEffectIcon.color=new Color(1,1,1,1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(.82f,1,t)));
                 toolEffectIcon.gameObject.SetActive(age<.28f);
             }

@@ -1,0 +1,2161 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "retryStrategy": null,
+    "suggestedFixes": null,
+    "totalItems": 40,
+    "successCount": 4,
+    "failCount": 0,
+    "results": [
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/DownloadButton",
+            "gameObject": "DownloadButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 3,
+            "childCount": 0,
+            "localPosition": {
+              "x": 108,
+              "y": -1290,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 108,
+              "y": -1290
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/ShareButton",
+            "gameObject": "ShareButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 4,
+            "childCount": 2,
+            "localPosition": {
+              "x": 867,
+              "y": -1290,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 867,
+              "y": -1290
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/CloseButton",
+            "gameObject": "CloseButton",
+            "parentPath": "Root",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 1,
+            "localPosition": {
+              "x": 939,
+              "y": -375,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 939,
+              "y": -375
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 96,
+              "y": 96
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Root/ArtworkPanel/ArtworkClip/RetryButton",
+            "gameObject": "RetryButton",
+            "parentPath": "Root/ArtworkPanel/ArtworkClip",
+            "activeSelf": false,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 3,
+            "childCount": 1,
+            "localPosition": {
+              "x": 265.5,
+              "y": -352.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 265.5,
+              "y": -352.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 276,
+              "y": 102
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "ContinueButton",
+            "gameObject": "ContinueButton",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 15,
+            "childCount": 1,
+            "localPosition": {
+              "x": 540,
+              "y": -1708.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 540,
+              "y": -1708.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 570,
+              "y": 177
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "ReplayButton",
+            "gameObject": "ReplayButton",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 5,
+            "childCount": 0,
+            "localPosition": {
+              "x": 891,
+              "y": -223.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 891,
+              "y": -223.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "CoinAdButton",
+            "gameObject": "CoinAdButton",
+            "parentPath": "",
+            "activeSelf": false,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 16,
+            "childCount": 1,
+            "localPosition": {
+              "x": 774,
+              "y": -1702.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 774,
+              "y": -1702.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 420,
+              "y": 177
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "SaveButton",
+            "gameObject": "SaveButton",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 4,
+            "childCount": 0,
+            "localPosition": {
+              "x": 189,
+              "y": -925.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 189,
+              "y": -925.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterCompletionPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "ShareButton",
+            "gameObject": "ShareButton",
+            "parentPath": "",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 6,
+            "childCount": 1,
+            "localPosition": {
+              "x": 891,
+              "y": -925.5,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 891,
+              "y": -925.5
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "sizeDelta": {
+              "x": 105,
+              "y": 105
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterFloatingHintPanel.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "",
+            "gameObject": "GlitterFloatingHintPanel",
+            "parentPath": null,
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 0,
+            "childCount": 4,
+            "localPosition": {
+              "x": 27,
+              "y": -216,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 27,
+              "y": -216
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 168,
+              "y": 168
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      },
+      {
+        "success": true,
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+        "results": [
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_068",
+            "gameObject": "Level_068",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 67,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -17454,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -17454
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_087",
+            "gameObject": "Level_087",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 86,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -22734,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -22734
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_085",
+            "gameObject": "Level_085",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 84,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -22206,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -22206
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_023",
+            "gameObject": "Level_023",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 22,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -5838,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -5838
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_006",
+            "gameObject": "Level_006",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 5,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -1086,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -1086
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_090",
+            "gameObject": "Level_090",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 89,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -23262,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -23262
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_058",
+            "gameObject": "Level_058",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 57,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -14814,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -14814
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_077",
+            "gameObject": "Level_077",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 76,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -20094,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -20094
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_047",
+            "gameObject": "Level_047",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 46,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -12174,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -12174
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_042",
+            "gameObject": "Level_042",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 41,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -10590,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -10590
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_100",
+            "gameObject": "Level_100",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 99,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -25902,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -25902
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_020",
+            "gameObject": "Level_020",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 19,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -4782,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -4782
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_027",
+            "gameObject": "Level_027",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 26,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -6894,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -6894
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_003",
+            "gameObject": "Level_003",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 2,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -558,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -558
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_055",
+            "gameObject": "Level_055",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 54,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -14286,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -14286
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_024",
+            "gameObject": "Level_024",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 23,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -5838,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -5838
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_080",
+            "gameObject": "Level_080",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 79,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -20622,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -20622
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_050",
+            "gameObject": "Level_050",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 49,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -12702,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -12702
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_035",
+            "gameObject": "Level_035",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 34,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -9006,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -9006
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_061",
+            "gameObject": "Level_061",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 60,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -15870,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -15870
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_057",
+            "gameObject": "Level_057",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 56,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -14814,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -14814
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_043",
+            "gameObject": "Level_043",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 42,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -11118,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -11118
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_056",
+            "gameObject": "Level_056",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 55,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -14286,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -14286
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_005",
+            "gameObject": "Level_005",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 4,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -1086,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -1086
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_097",
+            "gameObject": "Level_097",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 96,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -25374,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -25374
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_017",
+            "gameObject": "Level_017",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 16,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -4254,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -4254
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_063",
+            "gameObject": "Level_063",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 62,
+            "childCount": 4,
+            "localPosition": {
+              "x": 22.5,
+              "y": -16398,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 22.5,
+              "y": -16398
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_082",
+            "gameObject": "Level_082",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 81,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -21150,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -21150
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_038",
+            "gameObject": "Level_038",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 37,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -9534,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -9534
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          },
+          {
+            "success": true,
+            "prefabPath": "Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab",
+            "skill": "prefab_set_serialized_property",
+            "gameObjectPath": "Scroll/Content/Level_094",
+            "gameObject": "Level_094",
+            "parentPath": "Scroll/Content",
+            "activeSelf": true,
+            "layer": 5,
+            "tag": "Untagged",
+            "siblingIndex": 93,
+            "childCount": 4,
+            "localPosition": {
+              "x": 550.5,
+              "y": -24318,
+              "z": 0
+            },
+            "localEulerAngles": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "localScale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "prefabAssetType": "Regular",
+            "anchoredPosition": {
+              "x": 550.5,
+              "y": -24318
+            },
+            "anchorMin": {
+              "x": 0,
+              "y": 1
+            },
+            "anchorMax": {
+              "x": 0,
+              "y": 1
+            },
+            "pivot": {
+              "x": 0,
+              "y": 1
+            },
+            "sizeDelta": {
+              "x": 507,
+              "y": 507
+            },
+            "componentType": "UnityEngine.UI.Button",
+            "componentIndex": 0,
+            "propertyPath": "m_OnClick.m_PersistentCalls.m_Calls.Array.size",
+            "valueSet": "0"
+          }
+        ]
+      }
+    ],
+    "completed": true,
+    "assetCount": 4,
+    "countsUnit": "assets"
+  },
+  "workflowEndMs": 15
+}

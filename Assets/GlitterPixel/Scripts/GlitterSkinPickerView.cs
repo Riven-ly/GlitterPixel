@@ -19,8 +19,8 @@ namespace GlitterPixel
             previousSize=root.rect.size;previousSafe=safe;
             float width=safe.width/pixels,height=safe.height/pixels,unit=Mathf.Min(1,Mathf.Min(width/1020,height/(966+78)));
             var center=GlitterPanelGeometry.Point(root,safe.center);
-            skinCard.pivot=new Vector2(.5f,.5f);skinCard.sizeDelta=new Vector2(945,966);
-            skinCard.localScale=Vector3.one*unit;skinCard.anchoredPosition=new Vector2(center.x,-center.y+3*unit);
+            skinCard.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(skinCard,new Vector2(945,966));
+            skinCard.localScale=Vector3.one*unit;GlitterUILayout.SetPivotPosition(skinCard,center+new Vector2(0,-3*unit));
         }
         public void SyncSkins(string selected,string reason)
         {

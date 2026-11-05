@@ -24,6 +24,8 @@ namespace GlitterPixel
         public Text caption;
         public GlitterGalleryEntry Entry {get;private set;}
         public event System.Action<int> Activated;
+        void Awake(){if(button)button.onClick.AddListener(Activate);}
+        void OnDestroy(){if(button)button.onClick.RemoveListener(Activate);}
         public void Show(GlitterGalleryEntry entry,Material grayMaterial)
         {
             Entry=entry;index=entry.Index;button.interactable=entry.Completed;caption.text="Level "+(index+1);

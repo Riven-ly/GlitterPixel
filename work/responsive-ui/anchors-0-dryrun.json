@@ -1,0 +1,95 @@
+{
+  "status": "dryRun",
+  "wire": "v2",
+  "valid": true,
+  "skill": {
+    "name": "prefab_set_transform_batch",
+    "category": "Prefab",
+    "operation": [
+      "Modify"
+    ],
+    "mode": "full",
+    "riskLevel": "medium",
+    "longRunning": false,
+    "flags": [
+      "tracksWorkflow",
+      "mutatesAssets"
+    ]
+  },
+  "parameters": [
+    {
+      "name": "items",
+      "type": "string",
+      "required": true,
+      "provided": true,
+      "defaultValue": null,
+      "description": "JSON array of {prefabPath, gameObjectPath? (omitted = root), posX/Y/Z?, rotX/Y/Z?, scaleX/Y/Z?, anchoredPosX/Y?, anchorMinX/Y?, anchorMaxX/Y?, pivotX/Y?, sizeDeltaX/Y?}, each as in prefab_set_transform: local axes, omitted axes keep their value, and the anchoredPos/anchorMin/anchorMax/pivot/sizeDelta fields need a RectTransform node."
+    }
+  ],
+  "validation": {
+    "missingParams": null,
+    "unknownParams": null,
+    "typeErrors": null,
+    "semanticErrors": null,
+    "missingPackages": null,
+    "warnings": null
+  },
+  "impact": {
+    "readOnly": false,
+    "tracksWorkflow": true,
+    "operation": [
+      "Modify"
+    ],
+    "mutatesScene": false,
+    "mutatesAssets": true,
+    "mayTriggerReload": false,
+    "mayEnterPlayMode": false,
+    "riskLevel": "medium"
+  },
+  "authorization": {
+    "allowed": true,
+    "blockedBy": null,
+    "currentMode": "bypass",
+    "allowlisted": false,
+    "hint": "Bypass mode — every skill runs without approval."
+  },
+  "steps": [
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/CloseButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/DownloadButton"
+    },
+    {
+      "action": "prefab_set_transform",
+      "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+      "gameObjectPath": "Root/ShareButton"
+    }
+  ],
+  "changes": {
+    "create": [],
+    "modify": [
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/CloseButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/DownloadButton"
+      },
+      {
+        "action": "prefab_set_transform",
+        "prefabPath": "Assets/Resources/UI/Panel/GlitterArtworkDetailPanel.prefab",
+        "gameObjectPath": "Root/ShareButton"
+      }
+    ],
+    "delete": []
+  },
+  "note": "No execution performed"
+}
