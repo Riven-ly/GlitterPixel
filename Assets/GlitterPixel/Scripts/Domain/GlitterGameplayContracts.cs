@@ -39,6 +39,13 @@ namespace GlitterPixel
         public int Group, CompletedBlocks, JudgmentTier;
     }
 
+    public sealed class GlitterColorRewardGranted
+    {
+        public long SessionId;
+        public string LevelId;
+        public int Group, Amount, WalletBefore, WalletAfter;
+    }
+
     public sealed class GlitterCompletionData
     {
         public long SessionId;
@@ -78,6 +85,7 @@ namespace GlitterPixel
         event Action<GlitterFillCommitted> FillCommitted;
         event Action<GlitterFillArrived> FillArrived;
         event Action<GlitterColorCompleted> ColorCompleted;
+        event Action<GlitterColorRewardGranted> ColorRewardGranted;
         event Action<int> SelectionChanged;
         event Action InventoryChanged;
         event Action<int> WalletChanged;

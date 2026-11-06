@@ -133,6 +133,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelPreparation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryUpgrade.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProfileStorage.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterColorMoneyFlightPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionFireworks.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionViewActions.cs" />
     <Compile Include="Assets\Scripts\Language\IndonesianLanguageConfig.cs" />

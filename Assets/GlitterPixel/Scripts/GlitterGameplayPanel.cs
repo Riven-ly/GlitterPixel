@@ -23,6 +23,7 @@ namespace GlitterPixel
         public GlitterPaletteScroll paletteMotion;
         public RectTransform paletteContent;
         public GlitterPaletteItem[] paletteItems;
+        public Func<bool> ColorRewardFlightRunning;
         public Button[] toolButtons;
         public Image[] toolIcons,toolLocks,toolBadges;
         public Text[] toolCounts,toolLockLabels;

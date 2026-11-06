@@ -10,13 +10,19 @@ namespace GlitterPixel
         public RectTransform flightLayer;
         public Image[] flyIcons = Array.Empty<Image>();
         public Sprite moneySprite;
-        [Range(4, 32)] public int iconCount = 12;
+        [Range(1, 32)] public int iconCount = 12;
         [Min(1f)] public float iconSize = 70f;
         [Min(.01f)] public float emissionInterval = .035f;
         [Min(.1f)] public float fountainDuration = .46f;
         [Min(1f)] public float fountainSpeed = 560f;
         [Min(0f)] public float fountainGravity = 980f;
         [Min(.1f)] public float flightDuration = .64f;
+        [Header("Color reward scatter")]
+        public bool scatterBeforeFlight;
+        [Min(.01f)] public float scatterDuration = .20f;
+        [Min(0f)] public float scatterStayDuration = .12f;
+        [Min(.1f)] public float scatterFlightDuration = .50f;
+        public Vector2 scatterDistance = new Vector2(70f, 135f);
         public bool Running { get; private set; }
         public int ActiveFlights { get; private set; }
         public int TotalArrived { get; private set; }
@@ -29,14 +35,15 @@ namespace GlitterPixel
             public Color Color;
             public Quaternion BaseRotation;
             public Vector2 Start;
-            public Vector3 Velocity, PullStart, PullControl, EndControlOffset;
+            public Vector3 Velocity, PullStart, PullControl, EndControlOffset, ScatterControl;
             public int Amount;
             public float Elapsed, EmitDelay, FountainDuration, Gravity, Duration, Scale, Rotation, Spin;
-            public bool Active;
+            public bool Active, Scatter;
+            public float ScatterDuration, PullSide;
         }
         Flight[] flights;
         Vector2 screenTo, sourceLocal;
-        float unit = 1, nextSoundTime;
+        float unit = 1, nextSoundTime, scatterAngle;
         int generation;
 
         void Awake() => Initialize();
@@ -66,10 +73,12 @@ namespace GlitterPixel
             if (amount <= 0) { Finished?.Invoke(); return; }
             if (!flightLayer) throw new InvalidOperationException("MoneyFlight requires a local flight layer.");
             int usable = 0; foreach (var flight in flights) if (flight.Image) usable++;
-            int count = Math.Min(Math.Min(Mathf.Clamp(iconCount, 4, 32), usable), amount);
+            int requested = scatterBeforeFlight ? 3 : Mathf.Clamp(iconCount, 4, 32);
+            int count = Math.Min(Math.Min(requested, usable), amount);
             if (count == 0) throw new InvalidOperationException("MoneyFlight requires authored money images.");
             screenTo = toScreen; sourceLocal = Local(fromScreen);
             unit = Mathf.Max(.0001f, Mathf.Min(flightLayer.rect.width / 1080f, flightLayer.rect.height / 1920f));
+            if (scatterBeforeFlight) scatterAngle = UnityEngine.Random.Range(0f, 360f);
             int part = amount / count, remainder = amount % count, index = 0;
             foreach (var flight in flights)
             {
@@ -96,6 +105,26 @@ namespace GlitterPixel
             flight.PullStart = (Vector3)flight.Start + flight.Velocity * time + Vector3.forward * (flight.Gravity * time * time * .5f);
             Vector3 exitVelocity = flight.Velocity + Vector3.forward * flight.Gravity * time;
             flight.PullControl = flight.PullStart + exitVelocity * (flight.Duration / 3f);
+            flight.Scatter = scatterBeforeFlight;
+            if (flight.Scatter)
+            {
+                float stagger = Mathf.Max(.01f, emissionInterval);
+                flight.EmitDelay = index * stagger; flight.Gravity = 0; flight.Spin = 0;
+                flight.ScatterDuration = Mathf.Max(.01f, scatterDuration);
+                flight.FountainDuration = flight.ScatterDuration + Mathf.Max(0, scatterStayDuration) + index * stagger;
+                flight.Duration = Mathf.Max(.1f, scatterFlightDuration);
+                flight.Scale = .96f + index * .045f;
+                flight.PullSide = (index - 1) * UnityEngine.Random.Range(.8f, 1.15f);
+                float scatter = (scatterAngle + index * 120f + UnityEngine.Random.Range(-15f, 15f)) * Mathf.Deg2Rad;
+                float distance = UnityEngine.Random.Range(Mathf.Max(0, Mathf.Min(scatterDistance.x, scatterDistance.y)), Mathf.Max(0, Mathf.Max(scatterDistance.x, scatterDistance.y))) * unit;
+                flight.PullStart = (Vector3)flight.Start + new Vector3(Mathf.Cos(scatter), Mathf.Sin(scatter), 0) * distance;
+                var bounds = flightLayer.rect;
+                float inset = iconSize * unit * .6f;
+                flight.PullStart.x = Mathf.Clamp(flight.PullStart.x, bounds.xMin + inset, bounds.xMax - inset);
+                flight.PullStart.y = Mathf.Clamp(flight.PullStart.y, bounds.yMin + inset, bounds.yMax - inset);
+                flight.ScatterControl = Vector3.Lerp(flight.Start, flight.PullStart, .5f) + Vector3.up * (32f * unit);
+                flight.Rotation = UnityEngine.Random.Range(-14f, 14f);
+            }
             SetEndControl(flight);
             var rect = flight.Image.rectTransform;
             rect.anchoredPosition3D = flight.Start; rect.sizeDelta = Vector2.one * (iconSize * unit);
@@ -105,6 +134,16 @@ namespace GlitterPixel
         void SetEndControl(Flight flight)
         {
             Vector3 toTarget = (Vector3)Target() - flight.PullStart;
+            if (flight.Scatter)
+            {
+                Vector3 direction = toTarget.normalized;
+                Vector3 normal = new Vector3(-direction.y, direction.x, 0);
+                flight.PullControl = flight.PullStart + toTarget * .15f + Vector3.up * (40f * unit)
+                    + normal * (flight.PullSide * 65f * unit);
+                flight.EndControlOffset = -direction * Mathf.Min(140f * unit, toTarget.magnitude * .22f)
+                    + normal * (flight.PullSide * 20f * unit);
+                return;
+            }
             float arrivalSpeed = Mathf.Min(1200f * unit, toTarget.magnitude * 1.4f);
             flight.EndControlOffset = -toTarget.normalized * (arrivalSpeed * flight.Duration / 3f);
         }
@@ -121,7 +160,9 @@ namespace GlitterPixel
             foreach (var flight in flights)
             {
                 if (!flight.Active) continue;
-                flight.Start += (Vector2)delta; flight.PullStart += delta; flight.PullControl += delta; SetEndControl(flight);
+                flight.Start += (Vector2)delta; flight.PullStart += delta; flight.PullControl += delta;
+                if (flight.Scatter) flight.ScatterControl += delta;
+                SetEndControl(flight);
             }
         }
         bool Animate(Flight flight, Vector2 end)
@@ -130,6 +171,7 @@ namespace GlitterPixel
             if (age < 0) return false;
             if (!flight.Image.gameObject.activeSelf) flight.Image.gameObject.SetActive(true);
             var rect = flight.Image.rectTransform; Color color = flight.Color;
+            if (flight.Scatter) return AnimateScatter(flight, age, end);
             if (age < flight.FountainDuration)
             {
                 Vector3 position = (Vector3)flight.Start + flight.Velocity * age + Vector3.forward * (flight.Gravity * age * age * .5f);
@@ -148,6 +190,39 @@ namespace GlitterPixel
             float rotation = flight.Rotation + flight.Spin * flight.FountainDuration;
             rect.localRotation = flight.BaseRotation * Quaternion.Euler(0, 0, rotation * inverse);
             color.a *= 1 - Mathf.InverseLerp(.86f, 1, progress); flight.Image.color = color;
+            return progress >= 1;
+        }
+        bool AnimateScatter(Flight flight, float age, Vector2 end)
+        {
+            var rect = flight.Image.rectTransform;
+            Color color = flight.Color;
+            if (age < flight.FountainDuration)
+            {
+                float scatter = Mathf.Clamp01(age / flight.ScatterDuration);
+                float ease = 1 - Mathf.Pow(1 - scatter, 3), inverse = 1 - ease;
+                rect.anchoredPosition3D = inverse * inverse * (Vector3)flight.Start
+                    + 2 * inverse * ease * flight.ScatterControl + ease * ease * flight.PullStart;
+                float popTime = Mathf.Clamp01(age / .15f) - 1;
+                float pop = 1 + 2.70158f * popTime * popTime * popTime + 1.70158f * popTime * popTime;
+                rect.localScale = Vector3.one * Mathf.LerpUnclamped(.45f, flight.Scale, pop);
+                float tilt = Mathf.Sin(scatter * Mathf.PI);
+                rect.localRotation = flight.BaseRotation * Quaternion.Euler(tilt * 6f, tilt * 12f, flight.Rotation * ease);
+                color.a *= Mathf.SmoothStep(0, 1, Mathf.Clamp01(age / .045f));
+                flight.Image.color = color;
+                return false;
+            }
+            float progress = Mathf.Clamp01((age - flight.FountainDuration) / flight.Duration);
+            float travel = Mathf.Lerp(progress, progress * progress, .45f), remaining = 1 - travel;
+            Vector3 target = end;
+            rect.anchoredPosition3D = remaining * remaining * remaining * flight.PullStart
+                + 3 * remaining * remaining * travel * flight.PullControl
+                + 3 * remaining * travel * travel * (target + flight.EndControlOffset)
+                + travel * travel * travel * target;
+            rect.localScale = Vector3.one * Mathf.Lerp(flight.Scale, .20f, progress * progress);
+            float bank = Mathf.Sin(travel * Mathf.PI) * flight.PullSide * 8f;
+            rect.localRotation = flight.BaseRotation * Quaternion.Euler(0, bank, flight.Rotation * remaining + bank);
+            color.a *= 1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.94f, 1, progress));
+            flight.Image.color = color;
             return progress >= 1;
         }
         float DepthScale(float z) => 1 + Mathf.Clamp(-z / unit * .0035f, 0, .65f);

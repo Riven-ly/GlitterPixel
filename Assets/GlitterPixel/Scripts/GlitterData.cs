@@ -241,6 +241,7 @@ namespace GlitterPixel
         [NonSerialized] internal string inheritedArtwork;
         public bool completed, coinsGranted, bonusGranted, coinsCollected,attempted,lastAttemptReplayed;
         public int hintUses, maxCombo, onePassColors;
+        public List<int> rewardedColorGroups = new List<int>();
         public GlitterCompletionReceipt completionCoins;
         public GlitterCompletionReceipt CompletionReceipt=>completionCoins!=null&&completionCoins.version==1?completionCoins:null;
         public GlitterOnePassSnapshot onePass=new GlitterOnePassSnapshot();

@@ -10,6 +10,14 @@ namespace GlitterPixel
         readonly Dictionary<int,long> operationByCell=new Dictionary<int,long>();
         readonly Dictionary<long,Vector2> requestSources=new Dictionary<long,Vector2>();
         readonly Dictionary<int,bool> arrivalEffects=new Dictionary<int,bool>();
+        readonly Dictionary<int,Vector2> colorRewardSources=new Dictionary<int,Vector2>();
+        public bool TryTakeColorRewardSource(int group,out Vector2 source)
+        {
+            source=Vector2.zero;
+            if(silentPresentation||!isActiveAndEnabled)return false;
+            if(!colorRewardSources.TryGetValue(group,out source))source=PaletteSource(group);
+            colorRewardSources.Remove(group);return true;
+        }
         bool Pending(int cell)=>operationByCell.ContainsKey(cell)&&!State.Arrived[cell];
         void Fill(List<int> targets,int seed,string tool,Vector2 source)
         {
@@ -47,6 +55,10 @@ namespace GlitterPixel
         {
             if(message.SessionId!=session.SessionId)return;
             var cells=message.Cells.ToList();
+            if(!silentPresentation)
+                foreach(int group in cells.Select(cell=>(int)State.Board.Groups[cell]).Distinct())
+                    if(!State.Hidden[group]&&State.VisibleCount[group]>=State.Board.Pixels[group].Count)
+                        colorRewardSources[group]=PaletteSource(group);
             foreach(int cell in cells){operationByCell.Remove(cell);if(!silentPresentation)board.OnArrival(cell,arrivalEffects.TryGetValue(cell,out var effect)?effect:session.Skin!="shimmer");arrivalEffects.Remove(cell);}
             if(silentPresentation)return;
             board.NotifyArrivals(cells);float now=Time.unscaledTime;
@@ -57,6 +69,7 @@ namespace GlitterPixel
         void OnColorCompleted(GlitterColorCompleted message)
         {
             int group=message.Group;
+            colorRewardSources.Remove(group);
             if(silentPresentation)return;
             paletteItems[group].BeginRemoval();
             UpdatePaletteState();
@@ -72,7 +85,7 @@ namespace GlitterPixel
         void OnBoardFilled()
         {if(silentPresentation||Completing||!isActiveAndEnabled)return;Completing=true;StartCoroutine(CompleteLevel(generation));}
         void ClearVisualFlights()
-        {Flights.Clear();Threads.Clear();bombWaves.Clear();if(shimmerFill!=null)shimmerFill.Clear();if(effects!=null)effects.ClearToolImpacts();audioFeedback?.StopLoop();audioFeedback?.StopTool();audioFeedback?.StopCompletion();yarnLoop=false;nextFlightSequence=0;nextGemLane=0;}
+        {Flights.Clear();Threads.Clear();bombWaves.Clear();colorRewardSources.Clear();if(shimmerFill!=null)shimmerFill.Clear();if(effects!=null)effects.ClearToolImpacts();audioFeedback?.StopLoop();audioFeedback?.StopTool();audioFeedback?.StopCompletion();yarnLoop=false;nextFlightSequence=0;nextGemLane=0;}
         string visualVariant="";
         void UpdateVisualFrames()
         {

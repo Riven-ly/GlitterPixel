@@ -28,6 +28,7 @@ namespace GlitterPixel
         }
         readonly HashSet<GlitterUIPanel> pages = new HashSet<GlitterUIPanel>();
         readonly HashSet<int> wired = new HashSet<int>();
+        readonly HashSet<string> colorRewardFlights = new HashSet<string>();
         GlitterGameSession subscribedSession;
         GlitterArtworkRepository artwork;
         GlitterToolGrant grant;
@@ -50,6 +51,7 @@ namespace GlitterPixel
             subscribedSession.PreferencesChanged += OnPreferencesChanged; subscribedSession.WalletChanged += OnWalletChanged;
             subscribedSession.FloatingOffered += OnFloatingOffer; subscribedSession.FloatingHidden += HideFloating;
             subscribedSession.LevelLoaded += SynchronizeGameplayState;
+            subscribedSession.ColorRewardGranted += OnColorRewardGranted;
             GlitterUIPanel.Opening += OnPanelOpening;
             GlitterUIPanel.BlockingOverlaysChanged += SynchronizeGameplayState;
             IsInitialized = true; OnPreferencesChanged();
@@ -83,6 +85,7 @@ namespace GlitterPixel
                 gameplay.CompletionStarted += OnCompletionStarted; gameplay.ToastRequested += Toast; gameplay.SoundRequested += PlaySound;
                 gameplay.ToolTutorialVisibilityChanged += SynchronizeGameplayState;
                 gameplay.PresentationLayoutChanged += OnGameplayLayoutChanged;
+                gameplay.ColorRewardFlightRunning = HasColorRewardFlights;
             }
             else if (panel is GlitterGalleryPanelController gallery)
             {
@@ -105,6 +108,8 @@ namespace GlitterPixel
             { playerInfo.CoinAnchorChanged += OnCoinAnchorChanged; }
             else if (panel is GlitterMoneyFlightPanel gold)
             { gold.Arrived += OnCoinArrived; gold.Finished += OnCoinsFinished; gold.Cancelled += OnCoinsCancelled; gold.SoundRequested += PlaySound; }
+            else if (panel is GlitterColorMoneyFlightPanel colorMoney)
+            { colorMoney.Arrived += OnColorMoneyArrived; colorMoney.Finished += OnColorMoneyFinished; colorMoney.Cancelled += OnColorMoneyFinished; colorMoney.SoundRequested += PlaySound; }
             else if (panel is GlitterSettingsPanel settings)
             { settings.Changed += ChangeSetting; settings.HomeRequested += ReturnHome; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
             else if (panel is GlitterSkinPickerPanel skins)
@@ -157,12 +162,13 @@ namespace GlitterPixel
         {
             routeVersion++; CurrentPage = name; homePreparing = continuing = false;
             CancelExport();
+            if (name != "Completion") CancelColorRewards();
             CancelCollection(); CancelReceipt();
             foreach (var instance in new List<GlitterUIPanel>(pages))
             {
                 // Previous completion kept its fireworks overlay alive here.
                 // if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterCompletionFireworksPanel)) continue;
-                if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterGameplayPanel)) continue;
+                if (!instance || instance is PlayerInfoUI || (name == "Completion" && (instance is GlitterGameplayPanel || instance is GlitterColorMoneyFlightPanel))) continue;
                 if (instance.gameObject.activeSelf || instance.isOpen) instance.Hide();
             }
             Session.SetGameplayActive(name == "Gameplay");
@@ -281,6 +287,45 @@ namespace GlitterPixel
         {
             var playerInfo = FindPanel<PlayerInfoUI>(); if (playerInfo) playerInfo.WalletChanged(coins);
             var purchase = FindPanel<GlitterToolPurchasePanel>(); if (purchase && purchase.isOpen) purchase.UpdateWallet(coins);
+        }
+        bool HasColorRewardFlights() => colorRewardFlights.Count > 0;
+        void OnColorRewardGranted(GlitterColorRewardGranted reward)
+        {
+            if (!IsInitialized || Session == null || reward.SessionId != Session.SessionId || CurrentPage != "Gameplay") return;
+            var gameplay = FindPanel<GlitterGameplayPanel>();
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            if (!gameplay || !playerInfo || !gameplay.TryTakeColorRewardSource(reward.Group, out var source)) return;
+            string id = "color:" + reward.LevelId + ":" + reward.SessionId + ":" + reward.Group;
+            if (!colorRewardFlights.Add(id)) return;
+            playerInfo.BeginColorReward(id, reward.Amount, reward.WalletAfter);
+            UIManager.Instance.OpenUI<GlitterColorMoneyFlightPanel>(new GlitterColorMoneyFlightData
+            {
+                ReceiptId = id, Amount = reward.Amount,
+                ScreenFrom = source, ScreenTo = playerInfo.CoinScreenCenter
+            });
+        }
+        void OnColorMoneyArrived(string id, int amount)
+        {
+            if (Session == null || !colorRewardFlights.Contains(id)) return;
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            if (playerInfo) playerInfo.ReceiveColorReward(id, amount, Session.Coins);
+            Audio.VibrateCoin();
+        }
+        void OnColorMoneyFinished(string id)
+        {
+            if (!colorRewardFlights.Remove(id)) return;
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            if (playerInfo && Session != null) playerInfo.FinishColorReward(id, Session.Coins);
+        }
+        void CancelColorRewards()
+        {
+            var ids = new List<string>(colorRewardFlights);
+            colorRewardFlights.Clear();
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            if (playerInfo && Session != null)
+                foreach (string id in ids) playerInfo.FinishColorReward(id, Session.Coins);
+            var effect = FindPanel<GlitterColorMoneyFlightPanel>();
+            if (effect) effect.CancelAll();
         }
 
         void OpenPurchase(string tool)
@@ -477,6 +522,10 @@ namespace GlitterPixel
         }
         void OnCoinAnchorChanged()
         {
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            var colorMoney = FindPanel<GlitterColorMoneyFlightPanel>();
+            if (colorRewardFlights.Count > 0 && playerInfo && colorMoney)
+                colorMoney.UpdateDestination(playerInfo.CoinScreenCenter);
             if (collectionId == null) return;
             var success = FindPanel<LevelSuccessPanel>();
             if (success) OnGoldSourceChanged(collectionId, success.MoneySourceScreenCenter);
@@ -546,17 +595,21 @@ namespace GlitterPixel
                 {
                     gameplay.ToolTutorialVisibilityChanged -= SynchronizeGameplayState;
                     gameplay.PresentationLayoutChanged -= OnGameplayLayoutChanged;
+                    gameplay.ColorRewardFlightRunning = null;
                 }
                 else if (panel is LevelSuccessPanel success && success)
                 { success.SoundRequested -= PlaySound; success.Closed -= OnLevelSuccessClosed; }
                 else if (panel is EvaluationGamePanel evaluation && evaluation)
                 { evaluation.SoundRequested -= PlaySound; }
+                else if (panel is GlitterColorMoneyFlightPanel colorMoney && colorMoney)
+                { colorMoney.Arrived -= OnColorMoneyArrived; colorMoney.Finished -= OnColorMoneyFinished; colorMoney.Cancelled -= OnColorMoneyFinished; colorMoney.SoundRequested -= PlaySound; }
+            CancelColorRewards();
             CancelCollection();
             CancelExport();
             StopAllCoroutines(); grant = null; collectionId = null;
             // Use the publisher we subscribed to; GameManager may already have cleared Session.
             var publisher = subscribedSession; subscribedSession = null;
-            if (publisher != null) { publisher.PreferencesChanged -= OnPreferencesChanged; publisher.WalletChanged -= OnWalletChanged; publisher.FloatingOffered -= OnFloatingOffer; publisher.FloatingHidden -= HideFloating; publisher.LevelLoaded -= SynchronizeGameplayState; }
+            if (publisher != null) { publisher.PreferencesChanged -= OnPreferencesChanged; publisher.WalletChanged -= OnWalletChanged; publisher.FloatingOffered -= OnFloatingOffer; publisher.FloatingHidden -= HideFloating; publisher.LevelLoaded -= SynchronizeGameplayState; publisher.ColorRewardGranted -= OnColorRewardGranted; }
             if (artwork != null)
             {
                 artwork.GalleryPreviewReady -= OnPreviewReady; artwork.GalleryPreviewEvicted -= OnPreviewEvicted;

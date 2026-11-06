@@ -18,6 +18,7 @@ namespace GlitterPixel
     public sealed partial class GlitterGameSession : IGlitterGameplaySession, IGlitterTutorialProgress, IDisposable
     {
         public const int CompletionCurrencyUnitScale = 100;
+        public const int ColorCompletionReward = 10;
         sealed class Authorization { public long Session; public string Tool; public int Cell; }
         sealed class FillOperation { public long Session; public readonly HashSet<int> Pending = new HashSet<int>(); }
         readonly Dictionary<long, Authorization> tools = new Dictionary<long, Authorization>();
@@ -72,6 +73,7 @@ namespace GlitterPixel
         public event Action<GlitterFillCommitted> FillCommitted;
         public event Action<GlitterFillArrived> FillArrived;
         public event Action<GlitterColorCompleted> ColorCompleted;
+        public event Action<GlitterColorRewardGranted> ColorRewardGranted;
         public event Action<int> SelectionChanged;
         public event Action InventoryChanged, PreferencesChanged, LevelLoaded, BoardFilled;
         public event Action<int> WalletChanged;
@@ -120,6 +122,7 @@ namespace GlitterPixel
             var level = Levels[LevelIndex]; record = Player.Level(level);
             var raw = preparation.Load(level);
             State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
+            RememberLoadedColorRewards();
             record.order = State.Order.ToArray(); record.RestoreLegacyReceipt(level, Config);
             WasSavedAttempt = !record.completed && !record.lastAttemptReplayed && (record.attempted || record.elapsed > 0 || record.hintUses > 0);
             if (gameplay) { record.attempted = true; record.lastAttemptReplayed = false; }
@@ -131,6 +134,19 @@ namespace GlitterPixel
             Selected = onePass.ActiveGroup >= 0 ? onePass.ActiveGroup : State.NextGroup(-1);
             saves.Begin(); if (gameplay) StoreOnePass();
             LevelLoaded?.Invoke();
+        }
+
+        void RememberLoadedColorRewards()
+        {
+            if (record.rewardedColorGroups == null) record.rewardedColorGroups = new List<int>();
+            bool changed = false;
+            for (int group = 0; group < State.Board.Pixels.Length; group++)
+            {
+                if ((!record.completed && !State.IsComplete(group)) || record.rewardedColorGroups.Contains(group)) continue;
+                record.rewardedColorGroups.Add(group); changed = true;
+            }
+            // Loaded completions are not new rewards, including a replay of an already completed level.
+            if (changed) Player.Save();
         }
 
         public void Tick(float seconds)
@@ -236,10 +252,26 @@ namespace GlitterPixel
             {
                 if (State.Hidden[group] || !State.IsComplete(group) || State.VisibleCount[group] < State.Board.Pixels[group].Count) continue;
                 State.Hidden[group] = true;
+                GrantColorReward(group);
                 ColorCompleted?.Invoke(new GlitterColorCompleted { Group = group, CompletedBlocks = judgment.TakeCompletedCount(group), JudgmentTier = judgment.TakeCompletedTier(group) });
                 if (!AutoSwitch && Selected == group) { Selected = -1; SelectionChanged?.Invoke(-1); }
             }
             if (!boardFilled && State.Complete && State.Visible >= State.Board.Total) { boardFilled = true; BoardFilled?.Invoke(); }
+        }
+
+        void GrantColorReward(int group)
+        {
+            if (record.rewardedColorGroups.Contains(group)) return;
+            int before = Player.coins;
+            record.rewardedColorGroups.Add(group); Player.coins += ColorCompletionReward;
+            Player.Save();
+            // Let presentation hold the prior HUD balance before the normal wallet notification.
+            ColorRewardGranted?.Invoke(new GlitterColorRewardGranted
+            {
+                SessionId = SessionId, LevelId = CurrentLevel.level_id, Group = group,
+                Amount = ColorCompletionReward, WalletBefore = before, WalletAfter = Player.coins
+            });
+            WalletChanged?.Invoke(Player.coins);
         }
 
         public void SettlePending()
@@ -250,6 +282,17 @@ namespace GlitterPixel
         }
 
 #if UNITY_EDITOR
+        public bool DebugCompleteColor()
+        {
+            if (!IsGameplayActive || State == null || finalized) return false;
+            int group = Selected >= 0 && !State.IsComplete(Selected) ? Selected : State.NextGroup(-1);
+            if (group < 0) return false;
+            var targets = State.Board.Pixels[group].Where(State.CanFill).ToList();
+            if (targets.Count == 0) return false;
+            // Use immediate arrivals while retaining normal color rewards and completion events.
+            return CommitFill(targets, targets[0], "magic", 0);
+        }
+
         public bool DebugCompleteLevel()
         {
             if (!IsGameplayActive || State == null || finalized) return false;

@@ -53,6 +53,12 @@ namespace GlitterPixel
         IEnumerator CompleteLevel(int token)
         {
             CompletionStarted?.Invoke();CloseHardIntro();CancelTool();SetLocalActive(guidePanel,false);hintGeneration++;CancelHint();board.CancelMove();
+            while(ColorRewardFlightRunning!=null&&ColorRewardFlightRunning())
+            {
+                if(token!=generation||session==null||!isActiveAndEnabled)yield break;
+                yield return null;
+            }
+            if(token!=generation||session==null||!isActiveAndEnabled)yield break;
             var completion=session.FinalizeCompletion();
             // Leave the current fill/arrival callback before the route hides Gameplay.
             yield return null;
