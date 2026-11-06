@@ -15,7 +15,8 @@ namespace GlitterPixel
         public GlitterBoardView board;
         public GlitterBoardInput boardInput;
         public GlitterShimmerFill shimmerFill;
-        public GameObject settingsEntry,zoomButton,skinButton,cycleButton,guidePanel;
+        public GameObject settingsEntry,zoomButton,skinButton,cycleButton;
+        [NonSerialized] public GameObject guidePanel;
         public RectTransform galleryEntry;
         public Button galleryButton;
         public Text progressLabel;
@@ -31,11 +32,11 @@ namespace GlitterPixel
         public Text[] toolCounts,toolLockLabels;
         public Image toolEffectIcon;
         public GlitterEffectsGraphic effects;
-        public GlitterJudgmentFeedback judgmentFeedback;
+        [NonSerialized] public GlitterJudgmentFeedback judgmentFeedback;
         public ShaderVariantCollection gameplayShaders;
         public GlitterFlightGraphic[] flightGraphics;
         public GlitterGuideInput guideInput;
-        public GlitterGuideCaptureFilter guideCapture;
+        [NonSerialized] public GlitterGuideCaptureFilter guideCapture;
         public GlitterZoomIcon zoomIcon;
         [SerializeField] bool styleSelectionEnabled;
 
@@ -135,6 +136,7 @@ namespace GlitterPixel
             var page=data as GlitterGameplayPageData;
             var incoming=page?.Session;
             if(incoming==null)throw new ArgumentException("Gameplay requires a business session.",nameof(data));
+            ConnectGuidePanels();
             levelStartGuidesHeld=page.DeferStartGuides&&!page.Resume;levelStartGuidesPending=false;
             if(session!=null)
             {
@@ -268,7 +270,7 @@ namespace GlitterPixel
         }
         public void PlaySound(string file,float volume=1){if(session!=null&&session.Sound){if(SoundRequested!=null)SoundRequested.Invoke(file,volume);else audioFeedback?.Play(file,volume);}}
         public void Click()=>PlaySound("assets/audio/sfx/ui_tap",.7f);
-        static void SetLocalActive(GameObject view,bool visible){if(view!=null)view.SetActive(visible);}
+        static void SetLocalActive(GameObject view,bool visible)=>GlitterGameplayGuidePanel.SetVisible(view,visible);
         void PlayShine(){audioFeedback?.StopCompletion();if(session.Sound)audioFeedback?.PlayCompletion("assets/audio/sfx/completion_sweep",.7f);}
         public void ClearDoubleTap()=>doubleTime=-1;
         public void OnManualZoom(){if(!Tutorials.Read(GlitterTutorialFlag.ZoomTutorialDone)){Tutorials.Mark(GlitterTutorialFlag.ZoomTutorialDone);session.Save();}LastInteraction=Time.unscaledTime;ClearDoubleTap();NavigationZoomStarted();ResetIdleHint();}
@@ -333,11 +335,11 @@ namespace GlitterPixel
             finally
             {
                 silentPresentation=false;DisconnectSession();session=null;levelStartGuidesHeld=levelStartGuidesPending=false;receiptPending=receiptPresentation=false;receiptTool="";
-                try{StopAllCoroutines();if(connected){ClearVisualFlights();ClearProgressFlights();CloseHardIntro();if(judgmentFeedback!=null)judgmentFeedback.Stop();}}
+                try{StopAllCoroutines();if(connected){ClearVisualFlights();ClearProgressFlights();}HideGuidePanels();}
                 finally{base.OnDisable();}
             }
         }
-        protected override void OnDestroy(){DisconnectButtons();DisconnectSession();if(guideCapture!=null)guideCapture.Filter=null;base.OnDestroy();}
+        protected override void OnDestroy(){DisconnectButtons();DisconnectSession();HideGuidePanels();base.OnDestroy();}
         void OnApplicationPause(bool paused)
         {
             if(paused!=applicationPaused){if(paused)judgmentPausedAt=Time.realtimeSinceStartup;else judgmentPausedSeconds+=Time.realtimeSinceStartup-judgmentPausedAt;}

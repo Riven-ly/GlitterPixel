@@ -5,10 +5,10 @@ namespace GlitterPixel
 {
     public sealed partial class GlitterGameplayPanel
     {
-        public GameObject hardIntroPage;
-        public RectTransform hardIntroCard;
-        public CanvasGroup hardIntroOpacity;
-        public Text hardIntroMessage;
+        [System.NonSerialized] public GameObject hardIntroPage;
+        [System.NonSerialized] public RectTransform hardIntroCard;
+        [System.NonSerialized] public CanvasGroup hardIntroOpacity;
+        [System.NonSerialized] public Text hardIntroMessage;
         float hardIntroElapsed,hardIntroLastClock;
         static readonly string[] HardIntroMessages={
             "Believe  in  your  abilities\nand  keep  moving  forward!",

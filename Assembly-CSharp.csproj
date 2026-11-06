@@ -70,6 +70,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterOnePassColors.cs" />
     <Compile Include="Assets\Withdrawal\Scripts\TxElementTypeSelectPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelClock.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterJudgmentFeedbackPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterHomePreviewPress.cs" />
     <Compile Include="Assets\Scripts\Panel\EvaluationGamePanel.cs" />
     <Compile Include="Assets\Withdrawal\Scripts\TxElementBtn.cs" />
@@ -102,6 +103,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterMoneyFormat.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterEconomyView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterShimmerSurface.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.GuidePanels.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterFloatingHintPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionModel.cs" />
     <Compile Include="Assets\RoyalSmash\RecoveredData\Core\Core\Gameplay\UI\WellDoneTextAnimator.cs" />
@@ -125,6 +127,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterSpotlight.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGuideMask.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterArtworkContracts.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterHardLevelIntroductionPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterReferenceGuide.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionActionPanel.cs" />
     <Compile Include="Assets\Scripts\Language\LanguageManager.cs" />
@@ -166,6 +169,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPaletteEdgeGraphic.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPlatformArtwork.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterArtworkCache.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterTutorialGuidePanel.cs" />
     <Compile Include="Assets\Scripts\Manager\UIBase.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelHistory.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterBoardVisualFrame.cs" />
@@ -196,6 +200,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Fill.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterBoardView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressStore.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterIdleZoomGuidePanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressRibbons.cs" />
     <Compile Include="Assets\Withdrawal\Scripts\WithdrawalLocalization.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterMoneyFlightPanel.cs" />
@@ -205,6 +210,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryCard.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressSaveQueue.cs" />
     <Compile Include="Assets\Withdrawal\Scripts\TxElementFinalStepPanel.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterGameplayGuidePanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterRaysGraphic.cs" />
     <Compile Include="Assets\RoyalSmash\Scripts\RecoveredShineEffect.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Progress.cs" />

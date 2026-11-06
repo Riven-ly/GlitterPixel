@@ -29,10 +29,10 @@ namespace GlitterPixel
         static readonly Vector2[] ExitScale={new Vector2(7f/6,1),new Vector2(37f/30,1.1f),new Vector2(4f/3,0)};
         public float Play(int tier)
         {
-            Tier=tier;Elapsed=0;Playing=true;BuildContent();GlitterUIVisibility.SetActive(gameObject,true);particles.Play(tier);ApplyPose();lastClock=Time.realtimeSinceStartup;
+            Tier=tier;Elapsed=0;Playing=true;BuildContent();GlitterGameplayGuidePanel.SetVisible(gameObject,true);particles.Play(tier);ApplyPose();lastClock=Time.realtimeSinceStartup;
             return tier>=6?4f/3:1;
         }
-        public void Stop(){Playing=false;particles.Stop();GlitterUIVisibility.SetActive(gameObject,false);}
+        public void Stop(){Playing=false;particles.Stop();GlitterGameplayGuidePanel.SetVisible(gameObject,false);}
         public void Pause(bool paused){if(!paused)lastClock=Time.realtimeSinceStartup;}
         public void Tick()
         {

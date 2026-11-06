@@ -5,7 +5,7 @@ namespace GlitterPixel
 {
     public sealed partial class GlitterGameplayPanel
     {
-        public GlitterReferenceGuide idleZoomGuide;
+        [System.NonSerialized] public GlitterReferenceGuide idleZoomGuide;
         readonly HashSet<int> idleTouches=new HashSet<int>(),idleButtons=new HashSet<int>();
         bool idleEnabled,idleVisible;
         float idleSeconds,idleDelay,idleScaleLimit;

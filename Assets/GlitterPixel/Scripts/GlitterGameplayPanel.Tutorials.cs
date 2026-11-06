@@ -6,7 +6,7 @@ namespace GlitterPixel
 {
     public sealed partial class GlitterGameplayPanel
     {
-        public GlitterReferenceGuide referenceGuide;
+        [System.NonSerialized] public GlitterReferenceGuide referenceGuide;
         public CanvasGroup zoomButtonOpacity;
         bool firstNextPending;
         bool FirstTutorialShowing=>tutorialPhase>0||firstNextPending;

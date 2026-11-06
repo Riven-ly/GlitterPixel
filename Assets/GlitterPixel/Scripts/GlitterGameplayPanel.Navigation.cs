@@ -10,7 +10,7 @@ namespace GlitterPixel
             public int group,count,zoom,x,y,width,height;
             public bool Same(NavigationView other)=>group==other.group&&count==other.count&&zoom==other.zoom&&x==other.x&&y==other.y&&width==other.width&&height==other.height;
         }
-        public UnityEngine.UI.Image forcedGuideBlocker;
+        [System.NonSerialized] public UnityEngine.UI.Image forcedGuideBlocker;
         GlitterBoardInput navigationInput;
         NavigationKind navigationKind;
         NavigationView navigationView,navigationSearchedView;

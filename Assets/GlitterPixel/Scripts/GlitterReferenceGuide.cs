@@ -30,14 +30,14 @@ namespace GlitterPixel
 
         public void Present(Gesture gesture,string message,Vector2 targetScreen,Vector2 centerScreen)
         {
-            GlitterUIVisibility.SetActive(gameObject,true);design.gameObject.SetActive(true);Layout();Mode=gesture;Elapsed=0;HandsVisible=true;ColorSelection=false;AnimateHands=true;
+            GlitterGameplayGuidePanel.SetVisible(gameObject,true);design.gameObject.SetActive(true);Layout();Mode=gesture;Elapsed=0;HandsVisible=true;ColorSelection=false;AnimateHands=true;
             artSize=new Vector2(172,192);artAnchor=new Vector2(44,20);handOffset=Vector2.zero;
             focus.gameObject.SetActive(false);actionRows.gameObject.SetActive(false);panel.gameObject.SetActive(true);panel.sizeDelta=new Vector2(900,200);
             label.gameObject.SetActive(true);SetLabelRect(new Vector2(30,27));FitText(message,30,gesture==Gesture.Pinch?60:44);
             SetGeometry(targetScreen,centerScreen);DrawHands();
         }
-        public void Hide(){GlitterUIVisibility.SetActive(gameObject,false);}
-        public void SetVisualVisible(bool visible){if(visible&&!design.gameObject.activeSelf)Elapsed=0;if(visible)GlitterUIVisibility.SetActive(gameObject,true);design.gameObject.SetActive(visible);}
+        public void Hide(){GlitterGameplayGuidePanel.SetVisible(gameObject,false);}
+        public void SetVisualVisible(bool visible){if(visible&&!design.gameObject.activeSelf)Elapsed=0;if(visible)GlitterGameplayGuidePanel.SetVisible(gameObject,true);design.gameObject.SetActive(visible);}
         public void SetHandsVisible(bool visible){HandsVisible=visible;DrawHands();}
         public void ResumeDemo(float elapsed){Elapsed=elapsed;SetHandsVisible(true);}
         public void SetHandArt(float scale){artSize=new Vector2(172,192)*scale;artAnchor=new Vector2(44,20)*scale;DrawHands();}

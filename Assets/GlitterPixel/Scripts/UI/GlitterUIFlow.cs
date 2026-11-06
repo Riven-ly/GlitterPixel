@@ -65,10 +65,21 @@ namespace GlitterPixel
             IsInitialized = true; OnPreferencesChanged();
             withdrawal = gameObject.AddComponent<WithdrawalRuntime>();
             withdrawal.Initialize(Session, ShowWithdrawal, PlayFromWithdrawal, PlaySound, Session.GrantWithdrawalBonus);
+            RegisterGuidePanel<GlitterTutorialGuidePanel>();
+            RegisterGuidePanel<GlitterIdleZoomGuidePanel>();
+            RegisterGuidePanel<GlitterHardLevelIntroductionPanel>();
+            RegisterGuidePanel<GlitterJudgmentFeedbackPanel>();
             UIManager.Instance.OpenUI<PlayerInfoUI>(Session.Coins);
             withdrawal.Manager.AttachToPlayerInfo(FindPanel<PlayerInfoUI>());
             SynchronizeGameplayState();
             ShowGameplay(Session.Tutorials.Read(GlitterTutorialFlag.TutorialDone) ? Session.ResolveHomeIndex() : 0);
+        }
+
+        static void RegisterGuidePanel<T>() where T : GlitterGameplayGuidePanel
+        {
+            var prefab = Resources.Load<GameObject>("UI/Panel/" + typeof(T).Name);
+            if (!prefab) throw new InvalidOperationException("Missing gameplay guide prefab: " + typeof(T).Name);
+            UIManager.Instance.AddSpecialUI(prefab);
         }
 
         void OnPanelOpening(GlitterUIPanel panel)
