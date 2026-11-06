@@ -1,0 +1,199 @@
+{
+  "sourceRoot": "D:\\AA_RoyalSmash\\Git_RoyalSmash2",
+  "targetRoot": "D:\\AA_GlitterPixel\\Git_GlitterPixel",
+  "copiedCount": 13,
+  "entries": [
+    {
+      "status": "copied",
+      "guid": "ab3c4900a05755946ac566e1414039a9",
+      "source": "Assets\\Resources\\UI\\Panel\\SettingPanel.prefab",
+      "destination": "Assets\\Resources\\UI\\Panel\\SettingPanel.prefab"
+    },
+    {
+      "status": "reused",
+      "guid": "0c49c6844a5021742a60f713fe963a25",
+      "source": "Assets\\Animation\\UIPanel\\GeneralOpenPanelAnim.anim",
+      "destination": "Assets\\RoyalSmash\\RatingImported\\Animation\\UIPanel\\GeneralOpenPanelAnim.anim"
+    },
+    {
+      "status": "reused",
+      "guid": "0de0a37d556605b47b1f33b17664a97e",
+      "source": "Assets\\Texture\\Btn\\btn_blue.png",
+      "destination": "Assets\\Texture\\Btn\\btn_blue.png"
+    },
+    {
+      "status": "reused",
+      "guid": "3245ec927659c4140ac4f8d17403cc18",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Layout\\ContentSizeFitter.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Layout\\ContentSizeFitter.cs"
+    },
+    {
+      "status": "reused",
+      "guid": "4a7baf58615759543945367494a37476",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\CashRewards\\anniu.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\CashRewards\\anniu.png"
+    },
+    {
+      "status": "reused",
+      "guid": "4e29b1a8efbd4b44bb3f3716e73f07ff",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Button.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Button.cs"
+    },
+    {
+      "status": "reused",
+      "guid": "5760ddaa9fdb9e3488126891fc76e783",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\BoosterPopups\\x.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\BoosterPopups\\x.png"
+    },
+    {
+      "status": "excluded-legacy-state-or-script",
+      "guid": "58c7cf9cd0f758644ab088dfff70c27a",
+      "source": "Assets\\Recovered\\MonoBehaviour\\Bool_VibrationsEnabled.asset",
+      "destination": null
+    },
+    {
+      "status": "reused",
+      "guid": "5f7201a12d95ffc409449d95f23cf332",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Text.cs"
+    },
+    {
+      "status": "reused",
+      "guid": "71535982f9fa9b746a2710ee49e02c55",
+      "source": "Assets\\Texture\\setting\\1.png",
+      "destination": "Assets\\Texture\\setting\\1.png"
+    },
+    {
+      "status": "reused",
+      "guid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "source": "Assets\\Animation\\UIPanel\\GeneralHidePanelAnim.anim",
+      "destination": "Assets\\RoyalSmash\\RatingImported\\Animation\\UIPanel\\GeneralHidePanelAnim.anim"
+    },
+    {
+      "status": "excluded-legacy-state-or-script",
+      "guid": "bc3866ab58ebfd548a48ffb8b30ee52f",
+      "source": "Assets\\scripts\\Manager\\PlayerLevelBadge.cs",
+      "destination": null
+    },
+    {
+      "status": "excluded-legacy-state-or-script",
+      "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+      "source": "Assets\\scripts\\language\\MultilingualSprite.cs",
+      "destination": null
+    },
+    {
+      "status": "reused",
+      "guid": "c3a9fa1717522124fb158857729f72b0",
+      "source": "Assets\\Font\\Rowdies-Regular.ttf",
+      "destination": "Assets\\Font\\Rowdies-Regular.ttf"
+    },
+    {
+      "status": "reused",
+      "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+      "source": "Assets\\scripts\\language\\MultilingualText.cs",
+      "destination": "Assets\\Scripts\\Language\\MultilingualText.cs"
+    },
+    {
+      "status": "reused",
+      "guid": "cfabb0440166ab443bba8876756fdfa9",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\VertexModifiers\\Shadow.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\VertexModifiers\\Shadow.cs"
+    },
+    {
+      "status": "excluded-legacy-state-or-script",
+      "guid": "d89165c35c54b634db481a853e12f0c0",
+      "source": "Assets\\Recovered\\MonoBehaviour\\Bool_SoundsEnabled.asset",
+      "destination": null
+    },
+    {
+      "status": "excluded-legacy-state-or-script",
+      "guid": "e03b94ba1d6298548bfeb75da06ca02a",
+      "source": "Assets\\Recovered\\MonoBehaviour\\Bool_MusicEnabled.asset",
+      "destination": null
+    },
+    {
+      "status": "reused",
+      "guid": "e19747de3f5aca642ab2be37e372fb86",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\VertexModifiers\\Outline.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\VertexModifiers\\Outline.cs"
+    },
+    {
+      "status": "reused",
+      "guid": "fe87c0e1cc204ed48ad3b37840f39efc",
+      "source": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs",
+      "destination": "Library/PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs"
+    },
+    {
+      "status": "script-meta-only",
+      "guid": "329c5d3f4b12dde49aa15d94fc052e83",
+      "source": "Assets\\scripts\\Panel\\SettingPanel.cs",
+      "destination": "Assets\\Scripts\\Panel\\SettingPanel.cs"
+    },
+    {
+      "status": "copied",
+      "guid": "37a500b835fb8f344941c3c2ab3b0b23",
+      "source": "Assets\\Texture\\setting\\title.png",
+      "destination": "Assets\\Texture\\setting\\title.png"
+    },
+    {
+      "status": "copied",
+      "guid": "3a5ebd154ff4c1c46a59b77b660fa9a9",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\vibration-hui.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\vibration-hui.png"
+    },
+    {
+      "status": "copied",
+      "guid": "48f1971c07f375e498d7abcd45f159b2",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\vibration.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\vibration.png"
+    },
+    {
+      "status": "copied",
+      "guid": "6ebe7dc9c88d8ab4eb7c2837ea3465ac",
+      "source": "Assets\\Texture\\setting\\title_di.png",
+      "destination": "Assets\\Texture\\setting\\title_di.png"
+    },
+    {
+      "status": "copied",
+      "guid": "862e39af18ee37540ba87ac2a13a1c23",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\music.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\music.png"
+    },
+    {
+      "status": "copied",
+      "guid": "8b9b2062660174b4991ee59c49d92c2f",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\sound-hui.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\sound-hui.png"
+    },
+    {
+      "status": "copied",
+      "guid": "9ff2930c33a6e6a49ac7d57632bd0259",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\dengji.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\dengji.png"
+    },
+    {
+      "status": "copied",
+      "guid": "a062b987211df174b8a7c563a5819917",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\tanchuang-2.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\tanchuang-2.png"
+    },
+    {
+      "status": "copied",
+      "guid": "ac181dee7578ff848a3abdf5815e374b",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\music-hui.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\music-hui.png"
+    },
+    {
+      "status": "copied",
+      "guid": "ad31341b3fcbfd14fb38cf4490699675",
+      "source": "Assets\\Texture\\setting\\di.png",
+      "destination": "Assets\\Texture\\setting\\di.png"
+    },
+    {
+      "status": "copied",
+      "guid": "efbeab83f43da794ba946b9dddd5310d",
+      "source": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\sound.png",
+      "destination": "Assets\\RoyalSmash\\Art\\ArtboardUI\\Settings\\sound.png"
+    }
+  ]
+}

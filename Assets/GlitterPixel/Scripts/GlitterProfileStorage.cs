@@ -27,6 +27,8 @@ namespace GlitterPixel
             var json=JObject.Parse(File.ReadAllText(path));if(!json.HasValues)throw new InvalidDataException("The player profile is empty.");
             var player=Fresh(config);bool missingSkin=json.Property("skin")==null;int originalVersion=ReadVersion(json);
             if(missingSkin)player.skin="gem";JsonUtility.FromJsonOverwrite(json.ToString(Formatting.None),player);player.LoadedSchemaVersion=originalVersion;
+            // Before music had its own switch, sound was the player's only audio preference.
+            if(json.Property("music")==null)player.music=player.sound;
             if(missingSkin){player.skin="gem";player.navigationSuppressedOnUpgrade=true;}
             else if(player.skin!="gem"&&player.skin!="yarn"&&player.skin!="shimmer")player.skin="gem";
             if(player.gemVariant!="single"&&player.gemVariant!="multiline")player.gemVariant="single";

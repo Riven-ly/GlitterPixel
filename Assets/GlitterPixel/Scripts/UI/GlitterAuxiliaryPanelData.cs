@@ -4,7 +4,7 @@ using UnityEngine;
 namespace GlitterPixel
 {
     public enum GlitterCompletionIntent { Replay, Save, Share, Bonus, Continue }
-    public enum GlitterSettingId { Sound, Vibration, Highlight, AutoSwitch }
+    public enum GlitterSettingId { Sound, Vibration, Highlight, AutoSwitch, Music }
 
     public sealed class GlitterCompletionPanelData
     {
@@ -27,8 +27,8 @@ namespace GlitterPixel
 
     public sealed class GlitterSettingsPanelData
     {
-        public bool FromHome, Sound, Vibration, Highlight, AutoSwitch;
-        public bool Value(GlitterSettingId setting) => setting == GlitterSettingId.Sound ? Sound :
+        public bool FromHome, Sound, Vibration, Highlight, AutoSwitch, Music;
+        public bool Value(GlitterSettingId setting) => setting == GlitterSettingId.Music ? Music : setting == GlitterSettingId.Sound ? Sound :
             setting == GlitterSettingId.Vibration ? Vibration : setting == GlitterSettingId.Highlight ? Highlight : AutoSwitch;
     }
 

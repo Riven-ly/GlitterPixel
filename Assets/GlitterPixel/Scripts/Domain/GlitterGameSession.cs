@@ -55,6 +55,7 @@ namespace GlitterPixel
         public int Coins => Player.coins;
         public string Skin => skin ?? Player.skin;
         public string GemVariant => variant ?? Player.gemVariant;
+        public bool Music => Player.music;
         public bool Sound => Player.sound;
         public bool Vibration => Player.vibration;
         public bool Highlight => Player.highlight;
@@ -374,6 +375,7 @@ namespace GlitterPixel
         {
             switch (setting)
             {
+                case "music": Player.music = value; break;
                 case "sound": Player.sound = value; break;
                 case "vibration": Player.vibration = value; break;
                 case "highlight": Player.highlight = value; break;

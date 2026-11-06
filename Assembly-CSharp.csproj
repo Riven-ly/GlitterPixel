@@ -187,6 +187,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterHomeView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterZoomIcon.cs" />
     <Compile Include="Assets\Scripts\Ad\AdManager.cs" />
+    <Compile Include="Assets\Scripts\Panel\SettingPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterGalleryPanelController.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.GuideInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolPurchasePanel.cs" />

@@ -259,7 +259,7 @@ namespace GlitterPixel
         public int version=1,currentLevel,coins=200,hints=3,bombs=2,magic=2;
         public long floatingAvailableUnixMs;
         public string skin="gem",gemVariant="single";
-        public bool sound=true,vibration=true,highlight=true,autoSwitch=true,tutorialDone,zoomTutorialDone,navigationDone;
+        public bool music=true,sound=true,vibration=true,highlight=true,autoSwitch=true,tutorialDone,zoomTutorialDone,navigationDone;
         public int navigationVersion;
         public bool navigationSuppressedOnUpgrade,autoColorExplained,doubleTapPending,doubleTapHandled,doubleTapLearned;
         public bool zoomHintShown,pinchZoomed,zoomButtonsShown,zoomButtonUsed;

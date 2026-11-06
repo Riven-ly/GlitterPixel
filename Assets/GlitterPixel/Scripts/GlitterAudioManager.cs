@@ -6,15 +6,50 @@ namespace GlitterPixel
     public sealed class GlitterAudioManager : MonoBehaviour, IGlitterAudioFeedback
     {
         public AudioSource sound, loop, tool, completion;
-        bool soundEnabled = true, vibrationEnabled = true;
+        public AudioSource music;
+        const string MusicResource = "assets/audio/music/Bgm";
+        bool musicEnabled = true, soundEnabled = true, vibrationEnabled = true, preferencesApplied;
         float lastCoinVibration = -1;
         public string CompletionResource { get; private set; }
         public bool CompletionPlaying => completion && completion.isPlaying;
         public float CompletionRevealRemaining => CompletionPlaying && CompletionResource == "assets/audio/sfx/completion_reveal" && completion.clip ? Mathf.Max(0, Mathf.Min(2.33f, completion.clip.length) - completion.time) : 0;
-        public void SetPreferences(bool audible, bool vibration)
+        void Awake() => EnsureMusicSource();
+        void OnEnable() { if (preferencesApplied) ApplyMusicPreference(); }
+        void OnDisable() => Stop(music);
+
+        public void SetPreferences(bool audible, bool vibration) => SetPreferences(musicEnabled, audible, vibration);
+        public void SetPreferences(bool backgroundMusic, bool audible, bool vibration)
         {
-            soundEnabled = audible; vibrationEnabled = vibration;
-            if (!audible) { StopLoop(); StopTool(); StopCompletion(); }
+            musicEnabled = backgroundMusic; soundEnabled = audible; vibrationEnabled = vibration; preferencesApplied = true;
+            SetSoundPreference(sound, audible); SetSoundPreference(loop, audible);
+            SetSoundPreference(tool, audible); SetSoundPreference(completion, audible);
+            RoyalSmash.Reconstruction.RecoveredSuccessPresentation.SetAllSoundMuted(!audible);
+            ApplyMusicPreference();
+        }
+        void EnsureMusicSource()
+        {
+            if (!music)
+            {
+                var musicObject = new GameObject("BackgroundMusic");
+                musicObject.transform.SetParent(transform, false);
+                music = musicObject.AddComponent<AudioSource>();
+            }
+            music.playOnAwake = false; music.loop = true; music.spatialBlend = 0f;
+            music.volume = 1f;
+            if (!music.clip) music.clip = GlitterAssets.Audio(MusicResource);
+        }
+        void ApplyMusicPreference()
+        {
+            EnsureMusicSource();
+            music.mute = !musicEnabled;
+            if (!musicEnabled || !isActiveAndEnabled) { Stop(music); return; }
+            if (music.clip && !music.isPlaying) music.Play();
+        }
+        static void SetSoundPreference(AudioSource source, bool enabled)
+        {
+            if (!source) return;
+            source.mute = !enabled;
+            if (!enabled) source.Stop();
         }
         public void Play(string resource, float gain = 1)
         { if (soundEnabled && sound) { var clip = GlitterAssets.Audio(resource); if (clip) sound.PlayOneShot(clip, gain); } }

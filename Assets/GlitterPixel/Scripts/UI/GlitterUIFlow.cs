@@ -122,8 +122,8 @@ namespace GlitterPixel
             { gold.Arrived += OnCoinArrived; gold.Finished += OnCoinsFinished; gold.Cancelled += OnCoinsCancelled; gold.SoundRequested += PlaySound; }
             else if (panel is GlitterColorMoneyFlightPanel colorMoney)
             { colorMoney.Arrived += OnColorMoneyArrived; colorMoney.Finished += OnColorMoneyFinished; colorMoney.Cancelled += OnColorMoneyFinished; colorMoney.SoundRequested += PlaySound; }
-            else if (panel is GlitterSettingsPanel settings)
-            { settings.Changed += ChangeSetting; settings.HomeRequested += ReturnHome; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
+            else if (panel is SettingPanel settings)
+            { settings.Changed += ChangeSetting; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
             else if (panel is GlitterSkinPickerPanel skins)
             { skins.Selected += SelectSkin; skins.GemVariantSelected += SelectGemVariant; skins.SoundRequested += PlaySound; }
             else if (panel is GlitterToolPurchasePanel purchase)
@@ -347,13 +347,13 @@ namespace GlitterPixel
         {
             if (!IsInitialized || BlocksGameplayInput || CurrentPage == "Completion") return;
             if (CurrentPage == "Gameplay" && !FindPanel<GlitterGameplayPanel>().CanOpenSettings) return;
-            PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<GlitterSettingsPanel>(SettingsSnapshot());
+            PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<SettingPanel>(SettingsSnapshot());
         }
         GlitterSettingsPanelData SettingsSnapshot() => new GlitterSettingsPanelData
-        { FromHome = CurrentPage != "Gameplay", Sound = Session.Sound, Vibration = Session.Vibration, Highlight = Session.Highlight, AutoSwitch = Session.AutoSwitch };
+        { FromHome = CurrentPage != "Gameplay", Music = Session.Music, Sound = Session.Sound, Vibration = Session.Vibration, Highlight = Session.Highlight, AutoSwitch = Session.AutoSwitch };
         void ChangeSetting(GlitterSettingId setting, bool value)
         {
-            string key = setting == GlitterSettingId.Sound ? "sound" : setting == GlitterSettingId.Vibration ? "vibration" : setting == GlitterSettingId.Highlight ? "highlight" : "autoSwitch";
+            string key = setting == GlitterSettingId.Music ? "music" : setting == GlitterSettingId.Sound ? "sound" : setting == GlitterSettingId.Vibration ? "vibration" : setting == GlitterSettingId.Highlight ? "highlight" : "autoSwitch";
             Session.SetPreference(key, value);
         }
         public void OpenSkins()
@@ -377,8 +377,7 @@ namespace GlitterPixel
         }
         void RestartLevel()
         {
-            PlaySound("assets/audio/sfx/ui_tap", .7f);
-            var settings = FindPanel<GlitterSettingsPanel>(); if (settings) settings.Hide();
+            var settings = FindPanel<SettingPanel>(); if (settings) settings.Hide();
             Session.Restart();
         }
         void CycleSkin()
@@ -388,8 +387,8 @@ namespace GlitterPixel
         }
         void OnPreferencesChanged()
         {
-            Audio.SetPreferences(Session.Sound, Session.Vibration);
-            var settings = FindPanel<GlitterSettingsPanel>(); if (settings && settings.isOpen) settings.ApplySnapshot(SettingsSnapshot());
+            Audio.SetPreferences(Session.Music, Session.Sound, Session.Vibration);
+            var settings = FindPanel<SettingPanel>(); if (settings && settings.isOpen) settings.ApplySnapshot(SettingsSnapshot());
         }
         void OnWalletChanged(int coins)
         {
@@ -700,7 +699,7 @@ namespace GlitterPixel
             if (FindPanel<EvaluationGamePanel>()?.isOpen == true) { FindPanel<EvaluationGamePanel>().Close(); return; }
             if (grant != null) { if (grant.Purchased) { CancelReceipt(); UIManager.Instance.HideUI<GlitterToolPurchasePanel>(); } return; }
             if (FindPanel<GlitterArtworkDetailPanel>()?.isOpen == true) { CloseDetail(); return; }
-            if (FindPanel<GlitterSettingsPanel>()?.isOpen == true) { UIManager.Instance.HideUI<GlitterSettingsPanel>(); return; }
+            if (FindPanel<SettingPanel>()?.isOpen == true) { UIManager.Instance.HideUI<SettingPanel>(); return; }
             if (FindPanel<GlitterSkinPickerPanel>()?.isOpen == true) { UIManager.Instance.HideUI<GlitterSkinPickerPanel>(); return; }
             if (FindPanel<GlitterToolPurchasePanel>()?.isOpen == true) { UIManager.Instance.HideUI<GlitterToolPurchasePanel>(); return; }
             if (CurrentPage == "Gallery") ReturnFromGallery();
@@ -726,6 +725,8 @@ namespace GlitterPixel
                 { success.SoundRequested -= PlaySound; success.Closed -= OnLevelSuccessClosed; }
                 else if (panel is EvaluationGamePanel evaluation && evaluation)
                 { evaluation.SoundRequested -= PlaySound; }
+                else if (panel is SettingPanel settings && settings)
+                { settings.Changed -= ChangeSetting; settings.RestartRequested -= RestartLevel; settings.SoundRequested -= PlaySound; }
                 else if (panel is GlitterColorMoneyFlightPanel colorMoney && colorMoney)
                 { colorMoney.Arrived -= OnColorMoneyArrived; colorMoney.Finished -= OnColorMoneyFinished; colorMoney.Cancelled -= OnColorMoneyFinished; colorMoney.SoundRequested -= PlaySound; }
                 else if (panel is PlayerInfoUI playerInfo && playerInfo)
