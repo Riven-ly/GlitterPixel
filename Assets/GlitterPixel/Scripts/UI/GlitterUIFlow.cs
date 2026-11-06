@@ -248,6 +248,7 @@ namespace GlitterPixel
             }
             // Gallery only suspends the session; resume its selection, attempt and progress in place.
             if (showLevelStart || Session.State == null || Session.LevelIndex != index) Session.LoadLevel(index, true);
+            if (token != routeVersion || CurrentPage != "Gameplay") return;
             withdrawalIntroSession = Session.SessionId;
             UIManager.Instance.OpenUI<GlitterGameplayPanel>(new GlitterGameplayPageData { Session = Session, Audio = Audio, Resume = !showLevelStart, DeferStartGuides = deferGuides });
             if (token != routeVersion || CurrentPage != "Gameplay") return;
@@ -516,20 +517,20 @@ namespace GlitterPixel
             if (data == null || data.SessionId != Session.SessionId) return;
             Audio.StopCompletion();
             ChangePage("Completion");
+            if (!Session.BeginCompletionReward(data)) return;
             FindPanel<PlayerInfoUI>().PrepareCompletion(data.Receipt, data.Wallet);
             var receipt = data.Receipt;
-            bool pending = receipt != null && !receipt.settled;
-            int amount = pending ? Math.Max(0, receipt.@base) : 0;
-            bool offerBonus = pending && data.OfferBonus && receipt.ad_multiplier > 1;
+            int amount = receipt.@base;
+            bool offerBonus = data.OfferBonus && receipt.ad_multiplier > 1;
             int token = routeVersion;
             UIManager.Instance.OpenUI<LevelSuccessPanel>(new LevelSuccessPanelData
             {
                 LevelNumber = data.LevelIndex + 1,
                 NormalRewardAmount = amount,
                 FullRewardAmount = offerBonus ? amount * Math.Max(1, receipt.ad_multiplier) : amount,
-                UseRewardedAd = pending && Session.CompletionUsesRewardedAd,
-                ShowNormalClaim = pending && Session.CompletionUsesRewardedAd,
-                Pending = pending,
+                UseRewardedAd = Session.CompletionUsesRewardedAd,
+                ShowNormalClaim = Session.CompletionUsesRewardedAd,
+                Pending = true,
                 OnClaim = claim => OnLevelSuccessClaim(claim, data, token)
             });
 
@@ -544,16 +545,14 @@ namespace GlitterPixel
         void OnLevelSuccessClaim(LevelSuccessClaim claim, GlitterCompletionData data, int token)
         {
             if (!IsInitialized || Session == null || continuing || collectionId != null || collectionMaskHeld || CurrentPage != "Completion" || token != routeVersion || data.SessionId != Session.SessionId) return;
-            int amount = 0;
-            bool settling = data.Receipt != null && !data.Receipt.settled;
-            if (settling && !Session.CollectCompletion(claim.FullReward, out amount)) return;
-            if (settling && withdrawal)
+            if (!Session.CollectCompletion(claim.FullReward, out int amount)) return;
+            if (withdrawal)
             {
                 int before = Session.Coins;
                 withdrawal.Manager.RecordClaimedLevel(data.LevelIndex + 1, Session.CurrentLevel.level_id);
                 amount += Math.Max(0, Session.Coins - before);
             }
-            if (settling && !claim.FullReward && AdManager.Instance)
+            if (!claim.FullReward && AdManager.Instance)
                 AdManager.Instance.OnClickInterstitialAd("LevelSuccessPanel_ClaimNormal");
             var success = FindPanel<LevelSuccessPanel>();
             var playerInfo = FindPanel<PlayerInfoUI>();

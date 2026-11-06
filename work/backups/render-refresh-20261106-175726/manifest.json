@@ -1,0 +1,15 @@
+{
+  "description": "Code before board texture coalescing and idle flight mesh optimization",
+  "createdCST": "20261106-175726",
+  "projectRoot": "D:\\AA_GlitterPixel\\Git_GlitterPixel",
+  "files": [
+    {
+      "path": "Assets/GlitterPixel/Scripts/GlitterBoardView.cs",
+      "sha256": "425864F29EFFB25621A5A3AB6777F53894C89E36EC040AE8C9F1FAB1F5460150"
+    },
+    {
+      "path": "Assets/GlitterPixel/Scripts/GlitterFlightGraphic.cs",
+      "sha256": "D5CBC3D637961128A4ABFE435AE50EFB350E8CDD3A97118DA1AEFCE4CCEC8BB2"
+    }
+  ]
+}

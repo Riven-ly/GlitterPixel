@@ -16,17 +16,16 @@ namespace GlitterPixel
             target.maxCombo=source.maxCombo;target.onePassColors=source.onePassColors;target.onePass=JsonUtility.FromJson<GlitterOnePassSnapshot>(JsonUtility.ToJson(source.onePass??new GlitterOnePassSnapshot()));
             target.floatingAttempt=source.floatingAttempt;target.floatingSeen=source.floatingSeen;
             target.rewardedColorGroups=source.rewardedColorGroups==null?new List<int>():new List<int>(source.rewardedColorGroups);
-            target.completed=source.completed;target.coinsGranted=source.coinsGranted;target.bonusGranted=source.bonusGranted;target.coinsCollected=source.coinsCollected;target.completionCoins=source.completionCoins;
+            target.completed=source.completed;
             target.completionSkin=source.completionSkin;target.completionVariant=source.completionVariant;target.completionStyleInferred=source.completionStyleInferred;
         }
         internal void ShareLevelCompletion(GlitterLevelSave target)
         {
-            var others=levels.Where(record=>record.id==target.id&&record!=target).ToArray();target.completed|=others.Any(record=>record.completed);target.coinsGranted|=others.Any(record=>record.coinsGranted);target.bonusGranted|=others.Any(record=>record.bonusGranted);target.coinsCollected|=others.Any(record=>record.coinsCollected);
+            var others=levels.Where(record=>record.id==target.id&&record!=target).ToArray();target.completed|=others.Any(record=>record.completed);
             var rewarded=new HashSet<int>(target.rewardedColorGroups??new List<int>());
             foreach(var other in others)rewarded.UnionWith(other.rewardedColorGroups??new List<int>());
             target.rewardedColorGroups=rewarded.OrderBy(group=>group).ToList();
             foreach(var other in others)other.rewardedColorGroups=target.rewardedColorGroups;
-            if(target.CompletionReceipt==null){var receipt=others.LastOrDefault(record=>record.CompletionReceipt!=null);if(receipt!=null)target.completionCoins=receipt.completionCoins;}
             if(string.IsNullOrEmpty(target.completionSkin)){var style=others.LastOrDefault(record=>!string.IsNullOrEmpty(record.completionSkin));if(style!=null){target.completionSkin=style.completionSkin;target.completionVariant=style.completionVariant;target.completionStyleInferred=style.completionStyleInferred;}}
         }
         internal void ResetUnfinishedStatistics(string id)

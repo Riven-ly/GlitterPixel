@@ -239,20 +239,13 @@ namespace GlitterPixel
         public int progressVersion;
         public bool progressIdentityInferred;
         [NonSerialized] internal string inheritedArtwork;
-        public bool completed, coinsGranted, bonusGranted, coinsCollected,attempted,lastAttemptReplayed;
+        public bool completed,attempted,lastAttemptReplayed;
         public int hintUses, maxCombo, onePassColors;
         public List<int> rewardedColorGroups = new List<int>();
-        public GlitterCompletionReceipt completionCoins;
-        public GlitterCompletionReceipt CompletionReceipt=>completionCoins!=null&&completionCoins.version==1?completionCoins:null;
         public GlitterOnePassSnapshot onePass=new GlitterOnePassSnapshot();
         public int replayCount,floatingAttempt;
         public string floatingSeen="";
         public float elapsed;
-        public void RestoreLegacyReceipt(GlitterLevel level,GlitterConfig config)
-        {
-            if(CompletionReceipt!=null||!coinsGranted)return;
-            completionCoins=new GlitterCompletionReceipt{version=1,level_id=id,@base=level.IsHard?config.HardLevelCoinReward:config.NormalLevelCoinReward,ad_multiplier=Math.Max(1,config.CompletionAdMultiplier),bonus_claimed=bonusGranted,settled=coinsCollected||bonusGranted,inferredLegacy=true};
-        }
     }
     [Serializable] public partial class GlitterPlayer
     {
@@ -273,11 +266,10 @@ namespace GlitterPixel
             var entry=levels.Find(s=>s.id==level.level_id && s.artwork==level.artwork_id);
             if(entry==null){entry=new GlitterLevelSave{id=level.level_id,artwork=level.artwork_id,statisticsVersion=1};InheritLevelHistory(entry,levels.LastOrDefault(record=>record.id==level.level_id));levels.Add(entry);}ShareLevelCompletion(entry);return entry;
         }
-        public bool RecordCompletion(GlitterLevelSave record,int index,int levelCount,int reward,int multiplier=3)
+        public void RecordCompletion(GlitterLevelSave record,int index,int levelCount)
         {
-            bool prior=levels.Any(saved=>saved.id==record.id&&(saved.completed||saved.coinsGranted||saved.CompletionReceipt!=null));bool first=!prior&&!record.completed&&!record.coinsGranted&&record.CompletionReceipt==null&&reward>0;record.completed=true;
-            if(first){record.coinsGranted=true;record.completionCoins=new GlitterCompletionReceipt{version=1,level_id=record.id,@base=reward,ad_multiplier=Math.Max(1,multiplier)};coins+=reward;}
-            currentLevel=Math.Max(currentLevel,Math.Min(index+1,levelCount-1));return first;
+            record.completed=true;
+            currentLevel=Math.Max(currentLevel,Math.Min(index+1,levelCount-1));
         }
         public static string SavePath
         {

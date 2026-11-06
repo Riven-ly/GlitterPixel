@@ -34,6 +34,8 @@ namespace GlitterPixel
         public bool ShouldResetZoom => ButtonZoomActive||Zoom>=Mathf.Min(Mathf.Max(1.05f,Mathf.Min(2.5f,MaxZoom)),MaxZoom)-.0001f&&Zoom>1.0001f;
         Texture2D colors, data, progress, stars;
         Color32[] colorBytes, dataBytes, progressBytes;
+        bool dataDirty, dataRefreshQueued;
+        Canvas.WillRenderCanvases dataRefreshCallback;
         readonly Dictionary<int, float> cellEffects = new Dictionary<int, float>();
         readonly Dictionary<int, float> groupEffects = new Dictionary<int, float>();
         int[] completionCells=Array.Empty<int>();
@@ -113,10 +115,33 @@ namespace GlitterPixel
             var tex=GlitterAssets.Texture(path);
             if(tex==null)Debug.LogError("Missing original texture: "+path);else DisplayMaterial.SetTexture(key,tex);
         }
-        public void MarkDirty() => RefreshData();
+        public void MarkDirty()
+        {
+            if(State==null||colors==null)return;
+            dataDirty=true;QueueDataRefresh();
+        }
+        void QueueDataRefresh()
+        {
+            if(!dataDirty||dataRefreshQueued||!isActiveAndEnabled)return;
+            if(dataRefreshCallback==null)dataRefreshCallback=FlushDataRefresh;
+            Canvas.preWillRenderCanvases+=dataRefreshCallback;dataRefreshQueued=true;
+        }
+        void CancelDataRefresh()
+        {
+            if(!dataRefreshQueued)return;
+            Canvas.preWillRenderCanvases-=dataRefreshCallback;dataRefreshQueued=false;
+        }
+        void FlushDataRefresh()
+        {
+            CancelDataRefresh();
+            if(dataDirty)RefreshData();
+        }
+        void OnEnable()=>QueueDataRefresh();
+        void OnDisable()=>CancelDataRefresh();
         int TextureIndex(int i) => (State.Board.Height-1-i/State.Board.Width)*State.Board.Width+i%State.Board.Width;
         public void RefreshData()
         {
+            CancelDataRefresh();dataDirty=false;
             if(State==null || colors==null)return;
             int w=State.Board.Width,h=State.Board.Height;
             for(int i=0;i<State.Board.Groups.Length;i++)
@@ -134,7 +159,7 @@ namespace GlitterPixel
         {
             if(effect&&Skin!="shimmer")cellEffects[index]=Time.unscaledTime;
         }
-        public void NotifyArrivals(IList<int> cells){RefreshData();if(Skin=="shimmer")surface.AddCells(cells,true);}
+        public void NotifyArrivals(IList<int> cells){MarkDirty();if(Skin=="shimmer")surface.AddCells(cells,true);}
         public float GroupComplete(int group)
         {
             GroupFeedbackVersion++;
@@ -345,6 +370,7 @@ namespace GlitterPixel
         {if(ratio<=0)return;zoomGoal=Mathf.Clamp(zoomGoal*ratio,.9f,MaxZoom);wheelZoom=true;elastic=pinching=Rebounding=false;}
         void Release()
         {
+            CancelDataRefresh();dataDirty=false;
             surface?.Cancel();
             foreach(var tex in new[]{colors,data,progress,stars})if(tex!=null)Destroy(tex);
             colors=data=progress=stars=null;cellEffects.Clear();groupEffects.Clear();surface=null;shimmerGroups.Clear();

@@ -1,0 +1,11 @@
+拼豆渲染刷新优化：改前代码备份
+备份时间（北京时间）：2026-11-06 17:57:26
+包含：GlitterBoardView.cs、GlitterFlightGraphic.cs 的原始完整文件及 SHA-256。
+恢复前先退出 Play 模式；建议先保存当前版本。
+在项目根目录执行：
+& 'D:\AA_GlitterPixel\Git_GlitterPixel\work\backups\render-refresh-20261106-175726\Restore.ps1'
+此命令仅覆盖这两个脚本，随后回到 Unity 等待重新编译。
+也可将本目录 Assets 下的两个 .cs 按原路径手动复制回项目。
+这次优化范围：合并重复的画布颜色/状态纹理提交；空闲飞行层不再重建网格。
+GlitterBoardView：MarkDirty/NotifyArrivals 的重复请求合并到一次性 Canvas 渲染前回调；首次加载和换皮仍同步刷新，禁用/销毁时取消订阅。
+GlitterFlightGraphic：在 Present 中按动画内容刷新；变空时清一次，随后空闲时停止请求重建；原飞行绘制算法和时长保留。

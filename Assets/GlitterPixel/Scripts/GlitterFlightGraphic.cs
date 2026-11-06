@@ -9,10 +9,26 @@ namespace GlitterPixel
         GlitterBoardVisualFrame frame;
         System.Collections.Generic.IReadOnlyList<GlitterFlight> flights;
         System.Collections.Generic.IReadOnlyList<GlitterThread> strands;
-        public void Present(GlitterBoardVisualFrame value,System.Collections.Generic.IReadOnlyList<GlitterFlight> f,System.Collections.Generic.IReadOnlyList<GlitterThread> t){frame=value;flights=f;strands=t;}
+        public void Present(GlitterBoardVisualFrame value,System.Collections.Generic.IReadOnlyList<GlitterFlight> f,System.Collections.Generic.IReadOnlyList<GlitterThread> t)
+        {
+            frame=value;flights=f;strands=t;
+            string skin=frame.Valid?frame.Skin:"";
+            bool modeChanged=materialSkin!=skin||materialHighlights!=highlights||materialThreads!=threads;
+            if(modeChanged)
+            {
+                materialSkin=skin;materialHighlights=highlights;materialThreads=threads;
+                material=skin=="gem"&&!highlights&&!threads?gemCompositeMaterial:null;SetMaterialDirty();
+            }
+            bool drawable=frame.Valid&&(threads
+                ?skin=="yarn"&&strands.Count>0
+                :skin=="gem"&&!highlights&&(flights.Count>0||frame.GemVariant=="multiline"&&strands.Count>0));
+            if(drawable||hadDrawableData||modeChanged)SetVerticesDirty();
+            hadDrawableData=drawable;
+        }
         public bool highlights,threads;
         public Material gemCompositeMaterial;
         string materialSkin="";
+        bool materialHighlights,materialThreads,hadDrawableData;
         public override Texture mainTexture
         {
             get
@@ -21,13 +37,6 @@ namespace GlitterPixel
                 if(frame.Skin=="shimmer")return GlitterAssets.Texture("assets/skins/shimmer/palette/shimmer_color_"+(highlights?"detail":"base"));
                 return GlitterAssets.Texture("assets/ui/gameplay/"+(highlights?"img_baoshi":"img_baoshi_di"));
             }
-        }
-        void LateUpdate()
-        {
-            // Graphics may update before their owning gameplay panel has supplied a value frame.
-            if(!frame.Valid)return;
-            SetVerticesDirty();string skin=frame.Skin;
-            if(materialSkin!=skin){materialSkin=skin;material=skin=="gem"&&!highlights&&!threads?gemCompositeMaterial:null;SetMaterialDirty();}
         }
         Vector2 Local(Vector2 screen){GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rectTransform,screen,out var p);return p;}
         void Quad(VertexHelper vh,Vector2 center,float size,Color tint)

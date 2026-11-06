@@ -124,7 +124,7 @@ namespace GlitterPixel
             var raw = preparation.Load(level);
             State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
             RememberLoadedColorRewards();
-            record.order = State.Order.ToArray(); record.RestoreLegacyReceipt(level, Config);
+            record.order = State.Order.ToArray();
             WasSavedAttempt = !record.completed && !record.lastAttemptReplayed && (record.attempted || record.elapsed > 0 || record.hintUses > 0);
             if (gameplay) { record.attempted = true; record.lastAttemptReplayed = false; }
             IsGameplayActive = gameplay; InputBlocked = false; boardFilled = false; finalized = false; completion = null;
@@ -310,8 +310,7 @@ namespace GlitterPixel
 
         void RecordCompletedLevel(GlitterLevelSave saved, int index)
         {
-            int amount = saved.CompletionReceipt?.@base ?? UnityEngine.Random.Range(200, 301);
-            Player.RecordCompletion(saved, index, Levels.Length, amount, index < 2 ? 3 : 10);
+            Player.RecordCompletion(saved, index, Levels.Length);
         }
 
         public GlitterCompletionData FinalizeCompletion()
@@ -328,24 +327,41 @@ namespace GlitterPixel
             var summary = new GlitterCompletionSummary(record.elapsed, CurrentLevel.fill_steps, Config.AverageFillStepSeconds, onePass.MaxCombo, onePass.Grade, Skin, UnityEngine.Random.Range);
             RecordCompletedLevel(record, LevelIndex);
             Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
-            completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Receipt = record.CompletionReceipt, Wallet = Player.coins, OfferBonus = record.CompletionReceipt != null && record.CompletionReceipt.ad_multiplier > 1 };
+            completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Wallet = Player.coins };
             if (LevelIndex + 1 < Levels.Length) preparation.Request(Levels[LevelIndex + 1]);
             return completion;
+        }
+
+        public bool BeginCompletionReward(GlitterCompletionData data)
+        {
+            if (disposed || !finalized || data == null || !ReferenceEquals(data, completion) ||
+                data.SessionId != SessionId || State == null || !State.Complete || State.Visible < State.Board.Total) return false;
+            var receipt = new GlitterCompletionReceipt
+            {
+                version = 1, level_id = CurrentLevel.level_id,
+                @base = UnityEngine.Random.Range(200, 301), ad_multiplier = LevelIndex < 2 ? 3 : 10
+            };
+            Player.coins = checked(Player.coins + receipt.@base);
+            data.Receipt = receipt;
+            data.OfferBonus = true;
+            data.Wallet = Player.coins;
+            Player.Save(); WalletChanged?.Invoke(Player.coins);
+            return true;
         }
 
         public bool CollectCompletion(bool bonus, out int amount)
         {
             amount = 0;
-            var receipt = record?.CompletionReceipt;
+            var receipt = completion?.Receipt;
             if (!finalized || receipt == null || receipt.settled) return false;
             if (!bonus && !CompletionUsesRewardedAd) return false;
             if (bonus)
             {
                 if (!receipt.ClaimBonus(ref Player.coins)) return false;
-                record.bonusGranted = true; amount = receipt.@base * receipt.ad_multiplier;
+                amount = receipt.@base * receipt.ad_multiplier;
             }
             else { receipt.settled = true; amount = receipt.@base; }
-            record.coinsCollected = true; Player.Save(); WalletChanged?.Invoke(Player.coins); return true;
+            Player.Save(); WalletChanged?.Invoke(Player.coins); return true;
         }
 
         public void GrantWithdrawalBonus(int cents)
