@@ -61,21 +61,32 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_Variables\Foundation\Variables\BoolVariable.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_Audio\Foundation\Audio\SfxAsset.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterUICoordinates.cs" />
+    <Compile Include="Assets\RoyalSmash\Scripts\RecoveredSuccessPresentation.cs" />
+    <Compile Include="Assets\Scripts\Language\MultilingualText.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterOnePassColors.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelClock.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterHomePreviewPress.cs" />
+    <Compile Include="Assets\Scripts\Panel\EvaluationGamePanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.ToolGuideInput.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_Variables\Foundation\Variables\IntVariable.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterFlightGraphic.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionView.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_TextAnimations\Foundation\TextAnimations\TextAnimationPreset.cs" />
+    <Compile Include="Assets\Scripts\Panel\GameWinPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryPng.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterHomePreview.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Core\ShineEffectController.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Core\Core\Gameplay\UI\WellDoneFeedback.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterTutorialTarget.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterShimmerFill.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterSkinPickerView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterFloatingRewards.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterUIPanel.cs" />
+    <Compile Include="Assets\RoyalSmash\Scripts\RecoveredWellDoneTitle.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCameraMath.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionReplay.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterToolEffectsGraphic.cs" />
@@ -83,18 +94,24 @@
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterGameSession.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolUnlockedPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterJudgmentFeedback.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\GlitterMoneyFormat.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterEconomyView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterShimmerSurface.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterFloatingHintPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionModel.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Core\Core\Gameplay\UI\WellDoneTextAnimator.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Tutorials.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterCompletionPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterImpactGroup.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_TextAnimations\Foundation\TextAnimations\TextAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterUIFlow.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterCompletionFireworksPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolReceiptPanel.cs" />
+    <Compile Include="Assets\Scripts\Ad\RewardAdButton.cs" />
+    <Compile Include="Assets\RoyalSmash\Scripts\RecoveredTextAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterDialogShade.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryDetailView.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_JobTween\Foundation\JobTween\CustomEaseAsset.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterTutorialProgress.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterGameManager.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.StyleGuide.cs" />
@@ -103,12 +120,14 @@
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterArtworkContracts.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterReferenceGuide.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionActionPanel.cs" />
+    <Compile Include="Assets\Scripts\Language\LanguageManager.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryActions.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterArtworkRepository.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterParticleGraphic.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryDetailEffect.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelStatistics.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLaunchEntries.cs" />
+    <Compile Include="Assets\Scripts\Panel\LevelSuccessPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterStageProgress.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterFloatingHint.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterLevelPreparation.cs" />
@@ -116,13 +135,15 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProfileStorage.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionFireworks.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionViewActions.cs" />
+    <Compile Include="Assets\Scripts\Language\IndonesianLanguageConfig.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Core\Core\Gameplay\UI\SuccessPopup.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterJudgmentStreak.cs" />
-    <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryScroll.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Debug.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterData.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterSimulatorBaseInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPaletteScroll.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterTouchInput.cs" />
+    <Compile Include="Assets\Scripts\Language\EnglishLanguageConfig.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterCompletionCoinBalance.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPaletteItem.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\Domain\GlitterGameplayContracts.cs" />
@@ -144,6 +165,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Navigation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterToolUnlockedView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGuideInput.cs" />
+    <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_JobTween\Foundation\JobTween\Animations\LocalScaleAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryPreviewLoader.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterTextOutline.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterGoldFlightPanel.cs" />
@@ -151,6 +173,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterArtworkRenderer.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterHomeView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterZoomIcon.cs" />
+    <Compile Include="Assets\Scripts\Ad\AdManager.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterGalleryPanelController.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.GuideInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolPurchasePanel.cs" />
@@ -160,20 +183,25 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterBoardView.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressStore.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressRibbons.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterMoneyFlightPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterZoomPress.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.HardIntro.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterSkinPickerPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryCard.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressSaveQueue.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterRaysGraphic.cs" />
+    <Compile Include="Assets\RoyalSmash\Scripts\RecoveredShineEffect.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Progress.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.CompletionSequence.cs" />
+    <Compile Include="Assets\Scripts\Language\PortugueseLanguageConfig.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterRing.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayFlights.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterBoardInput.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterSettingsPanel.cs" />
+    <Compile Include="Assets\RoyalSmash\Scripts\RecoveredPopupAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.Tools.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterFloatingGraphic.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\GlitterMoneyFlight.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterEffectsGraphic.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterPlayerStorage.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterProgressSlots.cs" />
@@ -189,22 +217,46 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryDetailGeometry.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\GlitterPixel\Shaders\ShimmerPalette.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
     <None Include="Assets\GlitterPixel\Shaders\ShimmerBoard.shader" />
+    <None Include="Assets\Recovered\Shader\TextMeshPro_Distance Field With Shine.shader" />
     <None Include="Assets\GlitterPixel\Shaders\ParticlesAdditive.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
+    <None Include="Assets\Recovered\Shader\Cypher_2D_UI.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
     <None Include="Assets\GlitterPixel\Shaders\ShimmerLiquid.shader" />
     <None Include="Assets\GlitterPixel\Shaders\CompletionIcon.shader" />
     <None Include="Assets\GlitterPixel\Shaders\TutorialSpotlight.shader" />
     <None Include="Assets\GlitterPixel\Shaders\YarnHomePreview.shader" />
     <None Include="Assets\GlitterPixel\Shaders\GemBoard.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
+    <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\GlitterPixel\Shaders\GemComposite.shader" />
     <None Include="Assets\GlitterPixel\ThirdPartyNotices\Godot.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\GlitterPixel\Shaders\ShimmerHomePreview.shader" />
     <None Include="Assets\GlitterPixel\Shaders\GemHomePreview.shader" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\GlitterPixel\ThirdParty\Godot-StyleBoxFlat-NOTICE.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\ParticleEffectForUGUI-3.3.13\Shaders\UIAdditive.shader" />
     <None Include="Assets\GlitterPixel\Shaders\GalleryGray.shader" />
     <None Include="Assets\GlitterPixel\Shaders\YarnBoard.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\GlitterPixel\ThirdParty\Godot-SortArray-LICENSE.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -1264,6 +1316,10 @@
     <ProjectReference Include="Assembly-CSharp-firstpass.csproj">
       <Project>{10BFD38F-33EA-F33F-838C-FF2F23E5CD86}</Project>
       <Name>Assembly-CSharp-firstpass</Name>
+    </ProjectReference>
+    <ProjectReference Include="Coffee.UIParticle.csproj">
+      <Project>{7A3C1D6E-400E-DE11-B154-C6AC001E8F9F}</Project>
+      <Name>Coffee.UIParticle</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

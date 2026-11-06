@@ -17,6 +17,7 @@ namespace GlitterPixel
     /// <summary>Owns game rules and persisted state. Presentation never writes the profile or commits cells.</summary>
     public sealed partial class GlitterGameSession : IGlitterGameplaySession, IGlitterTutorialProgress, IDisposable
     {
+        public const int CompletionCurrencyUnitScale = 100;
         sealed class Authorization { public long Session; public string Tool; public int Cell; }
         sealed class FillOperation { public long Session; public readonly HashSet<int> Pending = new HashSet<int>(); }
         readonly Dictionary<long, Authorization> tools = new Dictionary<long, Authorization>();
@@ -47,6 +48,7 @@ namespace GlitterPixel
         public GlitterState State { get; private set; }
         public GlitterLevel CurrentLevel => State == null ? null : Levels[LevelIndex];
         public int LevelIndex { get; private set; }
+        public bool CompletionUsesRewardedAd => LevelIndex >= 2;
         public int UnlockedLevel => Player.currentLevel + 1;
         public int Selected { get; private set; } = -1;
         public int Coins => Player.coins;
@@ -100,7 +102,7 @@ namespace GlitterPixel
                 var level = Levels[index]; var saved = Player.Level(level);
                 var board = preparation.Load(level);
                 if (!new GlitterState(board, ProgressStore.Load(level, board, saved).Order).Complete) break;
-                Player.RecordCompletion(saved, index, Levels.Length, level.IsHard ? Config.HardLevelCoinReward : Config.NormalLevelCoinReward, Config.CompletionAdMultiplier);
+                RecordCompletedLevel(saved, index);
                 Player.Save();
                 int next = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
                 if (next <= index) break;
@@ -262,6 +264,12 @@ namespace GlitterPixel
         }
 #endif
 
+        void RecordCompletedLevel(GlitterLevelSave saved, int index)
+        {
+            int amount = saved.CompletionReceipt?.@base ?? UnityEngine.Random.Range(200, 301);
+            Player.RecordCompletion(saved, index, Levels.Length, amount, index < 2 ? 3 : 10);
+        }
+
         public GlitterCompletionData FinalizeCompletion()
         {
             if (State == null || !State.Complete || State.Visible < State.Board.Total) return null;
@@ -274,9 +282,9 @@ namespace GlitterPixel
             var frozen = ArtworkCache.ResolveStyle(CurrentLevel, record);
             CurrentArtworkJob = ArtworkCache.Ensure(CurrentLevel, State.Board, frozen.Skin);
             var summary = new GlitterCompletionSummary(record.elapsed, CurrentLevel.fill_steps, Config.AverageFillStepSeconds, onePass.MaxCombo, onePass.Grade, Skin, UnityEngine.Random.Range);
-            Player.RecordCompletion(record, LevelIndex, Levels.Length, CurrentLevel.IsHard ? Config.HardLevelCoinReward : Config.NormalLevelCoinReward, Config.CompletionAdMultiplier);
+            RecordCompletedLevel(record, LevelIndex);
             Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
-            completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Receipt = record.CompletionReceipt, Wallet = Player.coins, OfferBonus = record.CompletionReceipt != null && record.CompletionReceipt.ad_multiplier > 1 && LevelIndex + 1 >= Config.CompletionAdUnlockLevel };
+            completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Receipt = record.CompletionReceipt, Wallet = Player.coins, OfferBonus = record.CompletionReceipt != null && record.CompletionReceipt.ad_multiplier > 1 };
             if (LevelIndex + 1 < Levels.Length) preparation.Request(Levels[LevelIndex + 1]);
             return completion;
         }
@@ -286,9 +294,10 @@ namespace GlitterPixel
             amount = 0;
             var receipt = record?.CompletionReceipt;
             if (!finalized || receipt == null || receipt.settled) return false;
+            if (!bonus && !CompletionUsesRewardedAd) return false;
             if (bonus)
             {
-                if (LevelIndex + 1 < Config.CompletionAdUnlockLevel || !receipt.ClaimBonus(ref Player.coins)) return false;
+                if (!receipt.ClaimBonus(ref Player.coins)) return false;
                 record.bonusGranted = true; amount = receipt.@base * receipt.ad_multiplier;
             }
             else { receipt.settled = true; amount = receipt.@base; }

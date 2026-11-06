@@ -1130,6 +1130,10 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="Coffee.UIParticle.csproj">
+      <Project>{7A3C1D6E-400E-DE11-B154-C6AC001E8F9F}</Project>
+      <Name>Coffee.UIParticle</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="GenerateTargetFrameworkMonikerAttribute" />

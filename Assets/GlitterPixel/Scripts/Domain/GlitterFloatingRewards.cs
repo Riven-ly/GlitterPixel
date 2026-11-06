@@ -14,22 +14,45 @@ namespace GlitterPixel
         GlitterFloatingOffer floatingOffer;
         bool floatingActive, floatingSuppressed;
         long floatingSession = -1;
+#if UNITY_EDITOR
+        string debugFloatingId;
+#endif
         public event Action<GlitterFloatingOffer> FloatingOffered;
         public event Action FloatingHidden;
         static long UnixMilliseconds => DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
         public void SetFloatingSuppressed(bool suppressed) => floatingSuppressed = suppressed;
 
+#if UNITY_EDITOR
+        public bool CanDebugOfferFloating => !disposed && IsGameplayActive && State != null && !State.Complete && record != null && !InputBlocked && !floatingSuppressed;
+        public bool DebugOfferFloating()
+        {
+            if (!CanDebugOfferFloating) return false;
+            InitializeFloatingSession();
+            floatingOffer = new GlitterFloatingOffer { Id = Guid.NewGuid().ToString("N"), Amount = Math.Max(1, Config.RDTipBoosteramountB), Duration = Math.Max(1, Config.RDTipBoostertimeB) };
+            debugFloatingId = floatingOffer.Id;
+            floatingActive = true; FloatingOffered?.Invoke(floatingOffer);
+            return true;
+        }
+#endif
+        void InitializeFloatingSession()
+        {
+            if (floatingSession == SessionId) return;
+            floatingSession = SessionId; floatingSeen.Clear(); floatingOffer = null; floatingActive = false;
+#if UNITY_EDITOR
+            debugFloatingId = null;
+#endif
+            if (record.floatingAttempt == record.replayCount)
+                foreach (string value in (record.floatingSeen ?? "").Split(','))
+                    if (float.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out float point)) floatingSeen.Add(point);
+        }
         void TickFloating(float delta)
         {
             if (State == null || record == null) return;
-            if (floatingSession != SessionId)
-            {
-                floatingSession = SessionId; floatingSeen.Clear(); floatingOffer = null; floatingActive = false;
-                if (record.floatingAttempt == record.replayCount)
-                    foreach (string value in (record.floatingSeen ?? "").Split(','))
-                        if (float.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out float point)) floatingSeen.Add(point);
-            }
+            InitializeFloatingSession();
             bool eligible = IsGameplayActive && !State.Complete && Player.currentLevel + 1 >= Config.unlockRDBoosterB && Math.Max(Player.currentLevel + 1, LevelIndex + 1) >= Config.HintUnlockLevel;
+#if UNITY_EDITOR
+            if (floatingOffer != null && floatingOffer.Id == debugFloatingId) eligible = IsGameplayActive && !State.Complete;
+#endif
             bool available = eligible && !Paused && !InputBlocked && !floatingSuppressed;
             if (floatingOffer != null)
             {

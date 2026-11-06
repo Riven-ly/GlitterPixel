@@ -1,0 +1,359 @@
+{
+  "sourceRoot": "D:/AA_Mahjong/Git_Mahjong",
+  "targetRoot": "D:/AA_GlitterPixel/Git_GlitterPixel",
+  "entry": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+  "scope": "Read-only recursive serialized GUID audit. Caidai subtree delegated; no ItemBase/ItemData migration; no Editor or tests.",
+  "assets": [
+    {
+      "guid": "fbf72a317a8041d48a211c66952aa8a8",
+      "source": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "target": null,
+      "action": "copy_asset_and_meta",
+      "byteIdentical": null
+    },
+    {
+      "guid": "0c49c6844a5021742a60f713fe963a25",
+      "source": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "action": "reuse_identical_clip_at_existing_path_remap_guid",
+      "byteIdentical": true
+    },
+    {
+      "guid": "1eb5e5ad491d0e5408d0899cfe4ff472",
+      "source": "Assets/Texture/gamewin/hengfu.png",
+      "target": null,
+      "action": "copy_asset_and_meta",
+      "byteIdentical": null
+    },
+    {
+      "guid": "30649d3a9faa99c48a7b1166b86bf2a0",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/HorizontalLayoutGroup.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/HorizontalLayoutGroup.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "3245ec927659c4140ac4f8d17403cc18",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/ContentSizeFitter.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/ContentSizeFitter.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "4e29b1a8efbd4b44bb3f3716e73f07ff",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Button.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Button.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "5bd8d0c11e799bc4e8ad2d9655a55a40",
+      "source": "Assets/Effect/Caidai/LeftCaidai.prefab",
+      "target": null,
+      "action": "delegated_caidai_excluded",
+      "byteIdentical": null
+    },
+    {
+      "guid": "5f7201a12d95ffc409449d95f23cf332",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Text.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Text.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "source": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "action": "reuse_identical_clip_at_existing_path_remap_guid",
+      "byteIdentical": true
+    },
+    {
+      "guid": "8e8f304955380a942bf4b4d27b2e6d7e",
+      "source": "Assets/Font/neuron-extrabold.otf",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Font/neuron-extrabold.otf",
+      "action": "reuse_existing_guid_do_not_overwrite",
+      "byteIdentical": true
+    },
+    {
+      "guid": "bbb438ad1b283874e983c94a04deb431",
+      "source": "Assets/Texture/gamewin/title.png",
+      "target": null,
+      "action": "copy_asset_and_meta",
+      "byteIdentical": null
+    },
+    {
+      "guid": "c16fdd27fdd4839419e234c5955810c6",
+      "source": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "action": "reuse_existing_guid_do_not_overwrite",
+      "byteIdentical": false
+    },
+    {
+      "guid": "cf8d3b07d9a3ffd4aac533292bc859e5",
+      "source": "Assets/scripts/Panel/GameWinPanel.cs",
+      "target": null,
+      "action": "adapt_controller_do_not_copy_mahjong_logic",
+      "byteIdentical": null
+    },
+    {
+      "guid": "d3351f8eb3082254aa008c3da94a1ce3",
+      "source": "Assets/scripts/Ad/RewardAdButton.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Scripts/Ad/RewardAdButton.cs",
+      "action": "reuse_existing_guid_do_not_overwrite",
+      "byteIdentical": false
+    },
+    {
+      "guid": "fe87c0e1cc204ed48ad3b37840f39efc",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Image.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Image.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "9c48854ea1d9b574eb7e237b97927b6d",
+      "source": "Assets/Texture/Btn/btn(1).png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/Btn/btn(1).png",
+      "action": "reuse_existing_guid_do_not_overwrite",
+      "byteIdentical": true
+    },
+    {
+      "guid": "c1510a3286f7b7949927efadfbc43fd9",
+      "source": "Assets/Texture/Btn/ad.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/Btn/ad.png",
+      "action": "reuse_existing_guid_do_not_overwrite",
+      "byteIdentical": true
+    },
+    {
+      "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+      "source": "Assets/scripts/language/MultilingualText.cs",
+      "target": null,
+      "action": "removed_by_nested_override_do_not_copy",
+      "byteIdentical": null
+    },
+    {
+      "guid": "cfabb0440166ab443bba8876756fdfa9",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Shadow.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Shadow.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    },
+    {
+      "guid": "e19747de3f5aca642ab2be37e372fb86",
+      "source": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Outline.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Outline.cs",
+      "action": "reuse_unity_package",
+      "byteIdentical": true
+    }
+  ],
+  "edges": [
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "0000000000000000f000000000000000",
+      "dependency": "Unity built-in",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "0c49c6844a5021742a60f713fe963a25",
+      "dependency": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "1eb5e5ad491d0e5408d0899cfe4ff472",
+      "dependency": "Assets/Texture/gamewin/hengfu.png",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "30649d3a9faa99c48a7b1166b86bf2a0",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/HorizontalLayoutGroup.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "3245ec927659c4140ac4f8d17403cc18",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/ContentSizeFitter.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "4e29b1a8efbd4b44bb3f3716e73f07ff",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Button.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "5bd8d0c11e799bc4e8ad2d9655a55a40",
+      "dependency": "Assets/Effect/Caidai/LeftCaidai.prefab",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "5f7201a12d95ffc409449d95f23cf332",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Text.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "dependency": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "8e8f304955380a942bf4b4d27b2e6d7e",
+      "dependency": "Assets/Font/neuron-extrabold.otf",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "bbb438ad1b283874e983c94a04deb431",
+      "dependency": "Assets/Texture/gamewin/title.png",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "c16fdd27fdd4839419e234c5955810c6",
+      "dependency": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "cf8d3b07d9a3ffd4aac533292bc859e5",
+      "dependency": "Assets/scripts/Panel/GameWinPanel.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "d3351f8eb3082254aa008c3da94a1ce3",
+      "dependency": "Assets/scripts/Ad/RewardAdButton.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+      "guid": "fe87c0e1cc204ed48ad3b37840f39efc",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Image.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "30649d3a9faa99c48a7b1166b86bf2a0",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Layout/HorizontalLayoutGroup.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "4e29b1a8efbd4b44bb3f3716e73f07ff",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Button.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "5f7201a12d95ffc409449d95f23cf332",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Text.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "8e8f304955380a942bf4b4d27b2e6d7e",
+      "dependency": "Assets/Font/neuron-extrabold.otf",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "9c48854ea1d9b574eb7e237b97927b6d",
+      "dependency": "Assets/Texture/Btn/btn(1).png",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "c1510a3286f7b7949927efadfbc43fd9",
+      "dependency": "Assets/Texture/Btn/ad.png",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+      "dependency": "Assets/scripts/language/MultilingualText.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "cfabb0440166ab443bba8876756fdfa9",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Shadow.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "d3351f8eb3082254aa008c3da94a1ce3",
+      "dependency": "Assets/scripts/Ad/RewardAdButton.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "e19747de3f5aca642ab2be37e372fb86",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/VertexModifiers/Outline.cs",
+      "resolved": true
+    },
+    {
+      "owner": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+      "guid": "fe87c0e1cc204ed48ad3b37840f39efc",
+      "dependency": "Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Image.cs",
+      "resolved": true
+    }
+  ],
+  "essentialCopyFiles": [
+    "Assets/Resources/UI/Panel/GameWinPanel.prefab",
+    "Assets/Resources/UI/Panel/GameWinPanel.prefab.meta",
+    "Assets/Texture/gamewin/hengfu.png",
+    "Assets/Texture/gamewin/hengfu.png.meta",
+    "Assets/Texture/gamewin/title.png",
+    "Assets/Texture/gamewin/title.png.meta"
+  ],
+  "animationReuse": [
+    {
+      "existingTargetGuid": "68a10fb1474c54c488730c01f578842c",
+      "sourceGuid": "0c49c6844a5021742a60f713fe963a25",
+      "clipName": "GeneralOpenPanelAnim",
+      "byteIdentical": true,
+      "path": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+    },
+    {
+      "existingTargetGuid": "2928b1920c8661a4ca10ebf7cd70d97e",
+      "sourceGuid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "clipName": "GeneralHidePanelAnim",
+      "byteIdentical": true,
+      "path": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim"
+    }
+  ],
+  "sharedRewardPrefab": {
+    "removedScriptGuid": "ca172b1b9ee7cb843a193c935893b1b0",
+    "activeOverrideTargetsAndBindingsPreserved": true,
+    "target": "Assets/Prefab/adbtn/RewardAdButton.prefab",
+    "staleRemovedComponentOverride": "Import may normalize the already-removed MultilingualText override; no active field or visual object is lost.",
+    "reuseWithoutOverwrite": true,
+    "removedComponentScript": "Assets/scripts/language/MultilingualText.cs",
+    "guid": "c16fdd27fdd4839419e234c5955810c6",
+    "onlyDifference": "Target omits MultilingualText component fileID 7092674174787791893. Source GameWinPanel already removes this same component in its nested override.",
+    "survivingFileIds": {
+      "adIconRect": "2531272090999166784",
+      "rootGameObject": "3447253125792211313",
+      "rootRect": "4601296438321470224",
+      "textRect": "1032586010292846920",
+      "rewardAdButton": "7869230244961723800",
+      "canvasGroup": "7796180679600422350",
+      "button": "2216439800223848107",
+      "text": "5873731270801712449"
+    },
+    "removedScriptDependency": "LanguageManager.Instance.GetText(key)"
+  },
+  "notes": [
+    "5bd8d0c11e799bc4e8ad2d9655a55a40 is Assets/Effect/Caidai/LeftCaidai.prefab; delegated subtree deliberately excluded.",
+    "3245ec927659c4140ac4f8d17403cc18 is Unity UGUI ContentSizeFitter, not a project text script; keep it. HorizontalLayoutGroup, Text, Image, Button, Outline and Shadow are existing UGUI package scripts.",
+    "Both legacy AnimationClips animate child path Root and contain no AnimationEvents or external GUID dependencies. Source Animation plays the open clip automatically. Keep the Root name and assign existing target clips instead of overwriting their meta GUIDs.",
+    "Source GameWinPanel.cs is incompatible Mahjong business logic: ItemData/ItemBase/GameManager/playerInfo/LanguageManager/AudioManager/OtherSdkManager/PhaseTaskService/RewardTip/GameScenePanel/LevelTaskTip/TxGameHooks, and RewardAdButton.Init(onReward,pageId,true) does not match the retained Royal two-argument API. Adapt a target controller rather than copying this implementation.",
+    "Source itemRoot is initially empty. Per user request use one static RewardIcon plus RewardAmount Text; use the target coin sprite and do not migrate ItemBase, ItemData, dynamic item creation, SDK or Spine.",
+    "GameWinPanel and the reused nested RewardAdButton have no Inspector Button.onClick persistent calls. Continue explicit AddListener/RemoveListener in the target controller."
+  ]
+}

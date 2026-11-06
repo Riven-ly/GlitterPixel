@@ -1,0 +1,87 @@
+{
+  "packageOrBuiltinGuids": [
+    "5f7201a12d95ffc409449d95f23cf332",
+    "e19747de3f5aca642ab2be37e372fb86",
+    "fe87c0e1cc204ed48ad3b37840f39efc",
+    "4e29b1a8efbd4b44bb3f3716e73f07ff",
+    "cfabb0440166ab443bba8876756fdfa9"
+  ],
+  "copied": [
+    {
+      "guid": "c7f43bcb69c1ea74a94c1b4c43946bd8",
+      "source": "Assets/Resources/UI/Panel/EvaluationGamePanel.prefab",
+      "target": "Assets/Resources/UI/Panel/EvaluationGamePanel.prefab"
+    },
+    {
+      "guid": "590905a1e679a224e86bd7d3bcf89c2b",
+      "source": "Assets/Texture/EvaluationGame/xingxing-hui.png",
+      "target": "Assets/Texture/EvaluationGame/xingxing-hui.png"
+    },
+    {
+      "guid": "0c9f412cb864dae4d8c41e81ca5f3937",
+      "source": "Assets/Texture/EvaluationGame/xingxing.png",
+      "target": "Assets/Texture/EvaluationGame/xingxing.png"
+    },
+    {
+      "guid": "a13b7faffd4d4e0499bb7f2c5d1d5f3f",
+      "source": "Assets/scripts/Panel/EvaluationGamePanel.cs",
+      "target": "Assets/Scripts/Panel/EvaluationGamePanel.cs"
+    },
+    {
+      "guid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "source": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "target": "Assets/RoyalSmash/RatingImported/Animation/UIPanel/GeneralHidePanelAnim.anim"
+    },
+    {
+      "guid": "0c49c6844a5021742a60f713fe963a25",
+      "source": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "target": "Assets/RoyalSmash/RatingImported/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+    },
+    {
+      "guid": "7889e917931bf104f8938d03ad3aefe8",
+      "source": "Assets/Texture/EvaluationGame/tanchuang.png",
+      "target": "Assets/Texture/EvaluationGame/tanchuang.png"
+    },
+    {
+      "guid": "71535982f9fa9b746a2710ee49e02c55",
+      "source": "Assets/Texture/setting/1.png",
+      "target": "Assets/Texture/setting/1.png"
+    },
+    {
+      "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+      "source": "Assets/scripts/language/MultilingualText.cs",
+      "target": "Assets/Scripts/Language/MultilingualText.cs"
+    },
+    {
+      "guid": "f103d1c81395c864ebf972b3336b3521",
+      "source": "Assets/Texture/EvaluationGame/kuang.png",
+      "target": "Assets/Texture/EvaluationGame/kuang.png"
+    },
+    {
+      "guid": "5760ddaa9fdb9e3488126891fc76e783",
+      "source": "Assets/RoyalSmash/Art/ArtboardUI/BoosterPopups/x.png",
+      "target": "Assets/RoyalSmash/Art/ArtboardUI/BoosterPopups/x.png"
+    },
+    {
+      "guid": "0de0a37d556605b47b1f33b17664a97e",
+      "source": "Assets/Texture/Btn/btn_blue.png",
+      "target": "Assets/Texture/Btn/btn_blue.png"
+    },
+    {
+      "guid": "3ec69e7a7df538e498a6ad31f141b7a9",
+      "source": "Assets/Texture/Btn/btn.png",
+      "target": "Assets/Texture/Btn/btn.png"
+    },
+    {
+      "guid": "3fb34b67b7c7b5646aaa40dc126c1b1a",
+      "source": "Assets/Texture/EvaluationGame/di.png",
+      "target": "Assets/Texture/EvaluationGame/di.png"
+    },
+    {
+      "guid": "62e61d2c1d7d5db48ab613efbd34a8de",
+      "source": "Assets/Texture/EvaluationGame/xiaolian.png",
+      "target": "Assets/Texture/EvaluationGame/xiaolian.png"
+    }
+  ],
+  "reused": []
+}

@@ -1,0 +1,1216 @@
+{
+  "copies": [
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Panel/LevelSuccessPanel.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Panel/LevelSuccessPanel.prefab",
+      "relative": "Assets/Resources/UI/Panel/LevelSuccessPanel.prefab"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Panel/LevelSuccessPanel.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Panel/LevelSuccessPanel.prefab.meta",
+      "relative": "Assets/Resources/UI/Panel/LevelSuccessPanel.prefab.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Magic1_0.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Magic1_0.asset",
+      "relative": "Assets/Recovered/Sprite/Magic1_0.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Magic1_0.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Magic1_0.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Magic1_0.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Additive_UI.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Additive_UI.mat",
+      "relative": "Assets/Recovered/Material/M_Cypher_Additive_UI.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Additive_UI.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Additive_UI.mat.meta",
+      "relative": "Assets/Recovered/Material/M_Cypher_Additive_UI.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Font/Rowdies-Regular.ttf",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Font/Rowdies-Regular.ttf",
+      "relative": "Assets/Font/Rowdies-Regular.ttf"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Font/Rowdies-Regular.ttf.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Font/Rowdies-Regular.ttf.meta",
+      "relative": "Assets/Font/Rowdies-Regular.ttf.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/qizhi.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/gamewin/qizhi.png",
+      "relative": "Assets/Texture/gamewin/qizhi.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/qizhi.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/gamewin/qizhi.png.meta",
+      "relative": "Assets/Texture/gamewin/qizhi.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/FW_TSA_Default.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/FW_TSA_Default.asset",
+      "relative": "Assets/Recovered/Sprite/FW_TSA_Default.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/FW_TSA_Default.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/FW_TSA_Default.asset.meta",
+      "relative": "Assets/Recovered/Sprite/FW_TSA_Default.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/particle.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/particle.asset",
+      "relative": "Assets/Recovered/Sprite/particle.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/particle.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/particle.asset.meta",
+      "relative": "Assets/Recovered/Sprite/particle.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat",
+      "relative": "Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat.meta",
+      "relative": "Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Glow_001_1.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Glow_001_1.asset",
+      "relative": "Assets/Recovered/Sprite/Glow_001_1.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Glow_001_1.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Glow_001_1.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Glow_001_1.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Star_soft.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Star_soft.asset",
+      "relative": "Assets/Recovered/Sprite/Star_soft.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Star_soft.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Star_soft.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Star_soft.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/soft_cricle_07.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/soft_cricle_07.asset",
+      "relative": "Assets/Recovered/Sprite/soft_cricle_07.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/soft_cricle_07.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/soft_cricle_07.asset.meta",
+      "relative": "Assets/Recovered/Sprite/soft_cricle_07.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset",
+      "relative": "Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/lstreak.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/lstreak.asset",
+      "relative": "Assets/Recovered/Sprite/lstreak.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/lstreak.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/lstreak.asset.meta",
+      "relative": "Assets/Recovered/Sprite/lstreak.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Circle.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Circle.asset",
+      "relative": "Assets/Recovered/Sprite/Circle.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Circle.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Circle.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Circle.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Default_UI.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Default_UI.mat",
+      "relative": "Assets/Recovered/Material/M_Cypher_Default_UI.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/M_Cypher_Default_UI.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/M_Cypher_Default_UI.mat.meta",
+      "relative": "Assets/Recovered/Material/M_Cypher_Default_UI.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/magic_orb.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/magic_orb.asset",
+      "relative": "Assets/Recovered/Sprite/magic_orb.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/magic_orb.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/magic_orb.asset.meta",
+      "relative": "Assets/Recovered/Sprite/magic_orb.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/cloud_2x2_soft_3.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/cloud_2x2_soft_3.asset",
+      "relative": "Assets/Recovered/Sprite/cloud_2x2_soft_3.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/cloud_2x2_soft_3.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/cloud_2x2_soft_3.asset.meta",
+      "relative": "Assets/Recovered/Sprite/cloud_2x2_soft_3.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/scripts/AB/ad.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/scripts/AB/ad.png",
+      "relative": "Assets/scripts/AB/ad.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/scripts/AB/ad.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/scripts/AB/ad.png.meta",
+      "relative": "Assets/scripts/AB/ad.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/star_0.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/star_0.asset",
+      "relative": "Assets/Recovered/Sprite/star_0.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/star_0.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/star_0.asset.meta",
+      "relative": "Assets/Recovered/Sprite/star_0.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/Well_Done_.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/Well_Done_.anim",
+      "relative": "Assets/Recovered/AnimationClip/Well_Done_.anim"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/Well_Done_.anim.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/Well_Done_.anim.meta",
+      "relative": "Assets/Recovered/AnimationClip/Well_Done_.anim.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/welldone_firework.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/welldone_firework.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/welldone_firework.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/welldone_firework.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/welldone_firework.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/welldone_firework.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_Coin.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_Coin.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_Coin.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_Coin.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_Coin.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_Coin.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs.meta",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs.meta",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimatorController/WelldoneReward_AC.controller",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimatorController/WelldoneReward_AC.controller",
+      "relative": "Assets/Recovered/AnimatorController/WelldoneReward_AC.controller"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimatorController/WelldoneReward_AC.controller.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimatorController/WelldoneReward_AC.controller.meta",
+      "relative": "Assets/Recovered/AnimatorController/WelldoneReward_AC.controller.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Glow_001.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Glow_001.asset",
+      "relative": "Assets/Recovered/Sprite/Glow_001.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/Glow_001.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/Glow_001.asset.meta",
+      "relative": "Assets/Recovered/Sprite/Glow_001.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Font/Rowdies-Regular SDF.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Font/Rowdies-Regular SDF.asset",
+      "relative": "Assets/Font/Rowdies-Regular SDF.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Font/Rowdies-Regular SDF.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Font/Rowdies-Regular SDF.asset.meta",
+      "relative": "Assets/Font/Rowdies-Regular SDF.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/trail_basic.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/trail_basic.asset",
+      "relative": "Assets/Recovered/Sprite/trail_basic.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/trail_basic.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/trail_basic.asset.meta",
+      "relative": "Assets/Recovered/Sprite/trail_basic.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/confetti_AB_UI.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/confetti_AB_UI.mat",
+      "relative": "Assets/Recovered/Material/confetti_AB_UI.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/confetti_AB_UI.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/confetti_AB_UI.mat.meta",
+      "relative": "Assets/Recovered/Material/confetti_AB_UI.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Mesh/ConfettiTwisted.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Mesh/ConfettiTwisted.asset",
+      "relative": "Assets/Recovered/Mesh/ConfettiTwisted.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Mesh/ConfettiTwisted.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Mesh/ConfettiTwisted.asset.meta",
+      "relative": "Assets/Recovered/Mesh/ConfettiTwisted.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset.meta",
+      "relative": "Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs.meta",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs.meta",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/lihe.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/gamewin/lihe.png",
+      "relative": "Assets/Texture/gamewin/lihe.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/lihe.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Texture/gamewin/lihe.png.meta",
+      "relative": "Assets/Texture/gamewin/lihe.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png",
+      "relative": "Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png.meta",
+      "relative": "Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat.meta",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat.meta",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat",
+      "relative": "Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat.meta",
+      "relative": "Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs.meta",
+      "relative": "Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/glow2.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/glow2.asset",
+      "relative": "Assets/Recovered/Sprite/glow2.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/glow2.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/glow2.asset.meta",
+      "relative": "Assets/Recovered/Sprite/glow2.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/BG_Red.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/BG_Red.asset",
+      "relative": "Assets/Recovered/Sprite/BG_Red.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/BG_Red.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/BG_Red.asset.meta",
+      "relative": "Assets/Recovered/Sprite/BG_Red.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/star.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/star.asset",
+      "relative": "Assets/Recovered/Sprite/star.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/star.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/star.asset.meta",
+      "relative": "Assets/Recovered/Sprite/star.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/hengfu.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/ImportedUI/hengfu.png",
+      "relative": "Assets/RoyalSmash/ImportedUI/hengfu.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Texture/gamewin/hengfu.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/ImportedUI/hengfu.png.meta",
+      "relative": "Assets/RoyalSmash/ImportedUI/hengfu.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat.meta",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat.meta",
+      "relative": "Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/T_Glow_Red.asset",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/T_Glow_Red.asset",
+      "relative": "Assets/Recovered/Sprite/T_Glow_Red.asset"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite/T_Glow_Red.asset.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite/T_Glow_Red.asset.meta",
+      "relative": "Assets/Recovered/Sprite/T_Glow_Red.asset.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Magic1_0.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Magic1_0.png",
+      "relative": "Assets/Recovered/Texture2D/Magic1_0.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Magic1_0.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Magic1_0.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Magic1_0.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Shader/Cypher_2D_UI.shader",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Shader/Cypher_2D_UI.shader",
+      "relative": "Assets/Recovered/Shader/Cypher_2D_UI.shader"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Shader/Cypher_2D_UI.shader.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Shader/Cypher_2D_UI.shader.meta",
+      "relative": "Assets/Recovered/Shader/Cypher_2D_UI.shader.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/FW_TSA_Default.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/FW_TSA_Default.png",
+      "relative": "Assets/Recovered/Texture2D/FW_TSA_Default.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/FW_TSA_Default.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/FW_TSA_Default.png.meta",
+      "relative": "Assets/Recovered/Texture2D/FW_TSA_Default.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/particle.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/particle.png",
+      "relative": "Assets/Recovered/Texture2D/particle.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/particle.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/particle.png.meta",
+      "relative": "Assets/Recovered/Texture2D/particle.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Glow_001_1.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Glow_001_1.png",
+      "relative": "Assets/Recovered/Texture2D/Glow_001_1.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Glow_001_1.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Glow_001_1.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Glow_001_1.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Star_soft.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Star_soft.png",
+      "relative": "Assets/Recovered/Texture2D/Star_soft.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Star_soft.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Star_soft.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Star_soft.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/soft_cricle_07.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/soft_cricle_07.png",
+      "relative": "Assets/Recovered/Texture2D/soft_cricle_07.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/soft_cricle_07.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/soft_cricle_07.png.meta",
+      "relative": "Assets/Recovered/Texture2D/soft_cricle_07.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png",
+      "relative": "Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/lstreak.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/lstreak.png",
+      "relative": "Assets/Recovered/Texture2D/lstreak.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/lstreak.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/lstreak.png.meta",
+      "relative": "Assets/Recovered/Texture2D/lstreak.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Circle.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Circle.png",
+      "relative": "Assets/Recovered/Texture2D/Circle.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Circle.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Circle.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Circle.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/magic_orb.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/magic_orb.png",
+      "relative": "Assets/Recovered/Texture2D/magic_orb.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/magic_orb.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/magic_orb.png.meta",
+      "relative": "Assets/Recovered/Texture2D/magic_orb.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/cloud_2x2_soft.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/cloud_2x2_soft.png",
+      "relative": "Assets/Recovered/Texture2D/cloud_2x2_soft.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/cloud_2x2_soft.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/cloud_2x2_soft.png.meta",
+      "relative": "Assets/Recovered/Texture2D/cloud_2x2_soft.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/star_0.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/star_0.png",
+      "relative": "Assets/Recovered/Texture2D/star_0.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/star_0.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/star_0.png.meta",
+      "relative": "Assets/Recovered/Texture2D/star_0.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AudioClip/welldone_firework.ogg",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AudioClip/welldone_firework.ogg",
+      "relative": "Assets/Recovered/AudioClip/welldone_firework.ogg"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AudioClip/welldone_firework.ogg.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AudioClip/welldone_firework.ogg.meta",
+      "relative": "Assets/Recovered/AudioClip/welldone_firework.ogg.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/WellDone_Reward.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/WellDone_Reward.anim",
+      "relative": "Assets/Recovered/AnimationClip/WellDone_Reward.anim"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/WellDone_Reward.anim.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/WellDone_Reward.anim.meta",
+      "relative": "Assets/Recovered/AnimationClip/WellDone_Reward.anim.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim",
+      "relative": "Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim.meta",
+      "relative": "Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Glow_001.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Glow_001.png",
+      "relative": "Assets/Recovered/Texture2D/Glow_001.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/Glow_001.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/Glow_001.png.meta",
+      "relative": "Assets/Recovered/Texture2D/Glow_001.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+      "relative": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta",
+      "relative": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/trail_basic.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/trail_basic.png",
+      "relative": "Assets/Recovered/Texture2D/trail_basic.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/trail_basic.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/trail_basic.png.meta",
+      "relative": "Assets/Recovered/Texture2D/trail_basic.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/confetti.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/confetti.png",
+      "relative": "Assets/Recovered/Texture2D/confetti.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/confetti.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/confetti.png.meta",
+      "relative": "Assets/Recovered/Texture2D/confetti.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader",
+      "relative": "Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader.meta",
+      "relative": "Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png",
+      "relative": "Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png.meta",
+      "relative": "Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/glow2.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/glow2.png",
+      "relative": "Assets/Recovered/Texture2D/glow2.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/glow2.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/glow2.png.meta",
+      "relative": "Assets/Recovered/Texture2D/glow2.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png",
+      "relative": "Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png.meta",
+      "relative": "Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/star.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/star.png",
+      "relative": "Assets/Recovered/Texture2D/star.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/star.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/star.png.meta",
+      "relative": "Assets/Recovered/Texture2D/star.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/T_Glow_Red.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/T_Glow_Red.png",
+      "relative": "Assets/Recovered/Texture2D/T_Glow_Red.png"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D/T_Glow_Red.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D/T_Glow_Red.png.meta",
+      "relative": "Assets/Recovered/Texture2D/T_Glow_Red.png.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+      "relative": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta",
+      "relative": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMPro.cginc",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMPro.cginc",
+      "relative": "Assets/TextMesh Pro/Shaders/TMPro.cginc"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta",
+      "relative": "Assets/TextMesh Pro/Shaders/TMPro.cginc.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/scripts/Panel/LevelSuccessPanel.cs.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Scripts/Panel/LevelSuccessPanel.cs.meta",
+      "relative": "Assets/Scripts/Panel/LevelSuccessPanel.cs.meta",
+      "replaceGenerated": true
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Sprite.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Sprite.meta",
+      "relative": "Assets/Recovered/Sprite.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered.meta",
+      "relative": "Assets/Recovered.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Material.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Material.meta",
+      "relative": "Assets/Recovered/Material.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/scripts/AB.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/scripts/AB.meta",
+      "relative": "Assets/scripts/AB.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimationClip.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimationClip.meta",
+      "relative": "Assets/Recovered/AnimationClip.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core/Core.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core/Core.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core/Core.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Core.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Core.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Core.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash.meta",
+      "relative": "Assets/RoyalSmash.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/MonoBehaviour.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/MonoBehaviour.meta",
+      "relative": "Assets/Recovered/MonoBehaviour.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Scripts.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Scripts.meta",
+      "relative": "Assets/RoyalSmash/Scripts.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AnimatorController.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AnimatorController.meta",
+      "relative": "Assets/Recovered/AnimatorController.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Mesh.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Mesh.meta",
+      "relative": "Assets/Recovered/Mesh.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_JobTween.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_JobTween.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_JobTween.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Art/ArtboardUI/CashRewards.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Art/ArtboardUI/CashRewards.meta",
+      "relative": "Assets/RoyalSmash/Art/ArtboardUI/CashRewards.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Art/ArtboardUI.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Art/ArtboardUI.meta",
+      "relative": "Assets/RoyalSmash/Art/ArtboardUI.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/Art.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/Art.meta",
+      "relative": "Assets/RoyalSmash/Art.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Resources/UI/Materials.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Resources/UI/Materials.meta",
+      "relative": "Assets/Resources/UI/Materials.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Texture2D.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Texture2D.meta",
+      "relative": "Assets/Recovered/Texture2D.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/Shader.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/Shader.meta",
+      "relative": "Assets/Recovered/Shader.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Audio.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Audio.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Audio.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AudioClip.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AudioClip.meta",
+      "relative": "Assets/Recovered/AudioClip.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/RoyalSmash/RecoveredData/Foundation_Variables.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/RoyalSmash/RecoveredData/Foundation_Variables.meta",
+      "relative": "Assets/RoyalSmash/RecoveredData/Foundation_Variables.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro/Shaders.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro/Shaders.meta",
+      "relative": "Assets/TextMesh Pro/Shaders.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/TextMesh Pro.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/TextMesh Pro.meta",
+      "relative": "Assets/TextMesh Pro.meta"
+    },
+    {
+      "source": "D:/AA_RoyalSmash/Git_RoyalSmash2/Assets/Recovered/AtlasPixels.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Recovered/AtlasPixels.meta",
+      "relative": "Assets/Recovered/AtlasPixels.meta"
+    }
+  ],
+  "reuse": [],
+  "mismatch": [],
+  "assets": [
+    "Assets/Resources/UI/Panel/LevelSuccessPanel.prefab",
+    "Assets/Recovered/Sprite/Magic1_0.asset",
+    "Assets/Recovered/Material/M_Cypher_Additive_UI.mat",
+    "Assets/Font/Rowdies-Regular.ttf",
+    "Assets/Texture/gamewin/qizhi.png",
+    "Assets/Recovered/Sprite/FW_TSA_Default.asset",
+    "Assets/Recovered/Sprite/particle.asset",
+    "Assets/Recovered/Material/M_Cypher_Additive_HDR10_UI.mat",
+    "Assets/Recovered/Sprite/Glow_001_1.asset",
+    "Assets/Recovered/Sprite/Star_soft.asset",
+    "Assets/Recovered/Sprite/soft_cricle_07.asset",
+    "Assets/Recovered/Sprite/Well Done- Main_Open_bu okey.asset",
+    "Assets/Recovered/Sprite/lstreak.asset",
+    "Assets/Recovered/Sprite/Circle.asset",
+    "Assets/Recovered/Material/M_Cypher_Default_UI.mat",
+    "Assets/Recovered/Sprite/magic_orb.asset",
+    "Assets/Recovered/Sprite/cloud_2x2_soft_3.asset",
+    "Assets/scripts/AB/ad.png",
+    "Assets/Recovered/Sprite/star_0.asset",
+    "Assets/Recovered/AnimationClip/Well_Done_.anim",
+    "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneFeedback.cs",
+    "Assets/Recovered/MonoBehaviour/welldone_firework.asset",
+    "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/SuccessPopup.cs",
+    "Assets/Recovered/MonoBehaviour/Int_Coin.asset",
+    "Assets/Recovered/MonoBehaviour/Int_WinStreakCount.asset",
+    "Assets/Recovered/MonoBehaviour/Int_CurrentLevel.asset",
+    "Assets/RoyalSmash/Scripts/RecoveredSuccessPresentation.cs",
+    "Assets/Recovered/MonoBehaviour/Bool_SoundsEnabled.asset",
+    "Assets/RoyalSmash/Scripts/RecoveredPopupAnimation.cs",
+    "Assets/Recovered/AnimatorController/WelldoneReward_AC.controller",
+    "Assets/Recovered/Sprite/Glow_001.asset",
+    "Assets/Font/Rowdies-Regular SDF.asset",
+    "Assets/Recovered/Sprite/trail_basic.asset",
+    "Assets/Recovered/Material/confetti_AB_UI.mat",
+    "Assets/Recovered/Mesh/ConfettiTwisted.asset",
+    "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/Animations/LocalScaleAnimation.cs",
+    "Assets/Recovered/MonoBehaviour/WellDoneTitleIn.asset",
+    "Assets/Recovered/MonoBehaviour/WellDoneTitleOut.asset",
+    "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimation.cs",
+    "Assets/Recovered/MonoBehaviour/TextAnim_WellDoneStatic.asset",
+    "Assets/Recovered/MonoBehaviour/TextAnim_WellDone_Loop.asset",
+    "Assets/Recovered/MonoBehaviour/TextAnim_WellDone.asset",
+    "Assets/RoyalSmash/RecoveredData/Core/Core/Gameplay/UI/WellDoneTextAnimator.cs",
+    "Assets/RoyalSmash/Scripts/RecoveredWellDoneTitle.cs",
+    "Assets/RoyalSmash/Scripts/RecoveredTextAnimation.cs",
+    "Assets/Texture/gamewin/lihe.png",
+    "Assets/RoyalSmash/Art/ArtboardUI/CashRewards/anniu.png",
+    "Assets/Resources/UI/Materials/LevelSuccessTitleBorder.mat",
+    "Assets/Resources/UI/Materials/LevelSuccessTitleFace.mat",
+    "Assets/RoyalSmash/RecoveredData/Core/ShineEffectController.cs",
+    "Assets/Recovered/Material/RemissisRg-Bold SDF Material - Well Done Main.mat",
+    "Assets/RoyalSmash/Scripts/RecoveredShineEffect.cs",
+    "Assets/Recovered/Sprite/glow2.asset",
+    "Assets/Recovered/Sprite/BG_Red.asset",
+    "Assets/Recovered/Sprite/star.asset",
+    "Assets/Texture/gamewin/hengfu.png",
+    "Assets/Resources/UI/Materials/LevelSuccessTitleShadow.mat",
+    "Assets/Resources/UI/Materials/LevelSuccessTitleOuter.mat",
+    "Assets/Recovered/Sprite/T_Glow_Red.asset",
+    "Assets/Recovered/Texture2D/Magic1_0.png",
+    "Assets/Recovered/Shader/Cypher_2D_UI.shader",
+    "Assets/Recovered/Texture2D/FW_TSA_Default.png",
+    "Assets/Recovered/Texture2D/particle.png",
+    "Assets/Recovered/Texture2D/Glow_001_1.png",
+    "Assets/Recovered/Texture2D/Star_soft.png",
+    "Assets/Recovered/Texture2D/soft_cricle_07.png",
+    "Assets/Recovered/Texture2D/Well Done- Main_Open_bu okey.png",
+    "Assets/Recovered/Texture2D/lstreak.png",
+    "Assets/Recovered/Texture2D/Circle.png",
+    "Assets/Recovered/Texture2D/magic_orb.png",
+    "Assets/Recovered/Texture2D/cloud_2x2_soft.png",
+    "Assets/Recovered/Texture2D/star_0.png",
+    "Assets/RoyalSmash/RecoveredData/Foundation_Audio/Foundation/Audio/SfxAsset.cs",
+    "Assets/Recovered/AudioClip/welldone_firework.ogg",
+    "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/IntVariable.cs",
+    "Assets/RoyalSmash/RecoveredData/Foundation_Variables/Foundation/Variables/BoolVariable.cs",
+    "Assets/Recovered/AnimationClip/WellDone_Reward.anim",
+    "Assets/Recovered/AnimationClip/WellDone_Reward_Loop.anim",
+    "Assets/Recovered/Texture2D/Glow_001.png",
+    "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+    "Assets/Recovered/Texture2D/trail_basic.png",
+    "Assets/Recovered/Texture2D/confetti.png",
+    "Assets/RoyalSmash/RecoveredData/Foundation_JobTween/Foundation/JobTween/CustomEaseAsset.cs",
+    "Assets/RoyalSmash/RecoveredData/Foundation_TextAnimations/Foundation/TextAnimations/TextAnimationPreset.cs",
+    "Assets/Recovered/Shader/TextMeshPro_Distance Field With Shine.shader",
+    "Assets/Recovered/Texture2D/RemissisRg-Bold SDF Atlas.png",
+    "Assets/Recovered/Texture2D/glow2.png",
+    "Assets/Recovered/AtlasPixels/BG_Red_cc18d4bd.png",
+    "Assets/Recovered/Texture2D/star.png",
+    "Assets/Recovered/Texture2D/T_Glow_Red.png",
+    "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+    "Assets/TextMesh Pro/Shaders/TMPro.cginc"
+  ]
+}

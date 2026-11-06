@@ -16,6 +16,10 @@ namespace GlitterPixel
         {
             view.ClaimRequested+=OnClaim;view.Expired+=OnExpired;view.ExitFinished+=OnExit;
             claimButton=GetComponent<Button>();claimButton.onClick.AddListener(OnClaimButton);
+
+            RectTransform rect = GetComponent<RectTransform>();
+            float topBlockHeight = Screen.height - Screen.safeArea.yMax;
+            rect.offsetMax = new Vector2(0, -topBlockHeight);
         }
         public override void Refresh(object data=null)
         {

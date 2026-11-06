@@ -63,12 +63,16 @@
     <Compile Include="Assets\Editor\GlitterCompletionCoinAndroidPermission.cs" />
     <Compile Include="Assets\Editor\GlitterProgressSlotsComparison.cs" />
     <Compile Include="Assets\Editor\tool\CustomToolEditor.cs" />
+    <Compile Include="Assets\Editor\GlitterGalleryRepositoryValidation.cs" />
     <Compile Include="Assets\Editor\GlitterSimulatorInputPlugin.cs" />
     <Compile Include="Assets\Editor\GlitterUnifiedLevelValidation.cs" />
     <Compile Include="Assets\Editor\GlitterSaveCodecBaseline.cs" />
+    <Compile Include="Assets\Editor\GlitterGalleryScrollRectUpgrade.cs" />
     <Compile Include="Assets\Editor\GlitterRegressionChecks.cs" />
     <Compile Include="Assets\Editor\GlitterPlayerInfoValidation.cs" />
+    <Compile Include="Assets\Editor\GlitterGalleryVirtualizationValidation.cs" />
     <Compile Include="Assets\Editor\GlitterDebugCompleteValidation.cs" />
+    <Compile Include="Assets\Editor\GlitterEvaluationValidation.cs" />
     <Compile Include="Assets\Editor\GlitterProjectMaintenance.cs" />
     <Compile Include="Assets\Editor\GlitterDataVerification.cs" />
     <Compile Include="Assets\Editor\GlitterDevelopmentConsole.cs" />
@@ -1244,6 +1248,10 @@
     <ProjectReference Include="Assembly-CSharp.csproj">
       <Project>{C651BBAC-E22F-1B8A-1C72-5EB4A5CF2488}</Project>
       <Name>Assembly-CSharp</Name>
+    </ProjectReference>
+    <ProjectReference Include="Coffee.UIParticle.csproj">
+      <Project>{7A3C1D6E-400E-DE11-B154-C6AC001E8F9F}</Project>
+      <Name>Coffee.UIParticle</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

@@ -1,0 +1,17 @@
+{
+    "allPassed": true,
+    "levels": 138,
+    "error": "",
+    "checks": [
+        "Snapshot includes every shipped level.",
+        "Jumping to the last level does not complete unplayed entries.",
+        "Only the explicitly completed record is colored.",
+        "The recorded completed artwork can open.",
+        "An unplayed artwork cannot open as completed.",
+        "Created isolated progress fixture 1.",
+        "Created isolated progress fixture 2.",
+        "A persisted progress completion flag is recognized.",
+        "A full order without the completion flag stays unfinished.",
+        "Unrelated entries remain unfinished."
+    ]
+}

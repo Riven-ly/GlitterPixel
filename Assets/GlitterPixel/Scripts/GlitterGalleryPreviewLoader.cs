@@ -15,16 +15,16 @@ namespace GlitterPixel
             public int Index;public GlitterLevel Level;public string Source,Key;public bool Completed,Visible;
             internal GlitterArtworkCache.GalleryFiles files;
         }
-        sealed class Value {public int Index;public string Id,Status;public Texture2D Texture;public int Bytes;public long Last;public bool Source;}
+        sealed class Value {public string Key,Id,Status;public Texture2D Texture;public int Bytes;public long Last;public bool Source;}
         sealed class Work {public Item item;public Task<GlitterGalleryPreviewImage> worker;public ResourceRequest source;public string status="unfinished";}
         readonly GlitterArtworkCache artwork;
         readonly Dictionary<string,Value> cache=new Dictionary<string,Value>();
         readonly Dictionary<string,Item> wanted=new Dictionary<string,Item>();
         readonly Dictionary<string,int> revision=new Dictionary<string,int>();
-        readonly Dictionary<int,Texture2D> delivered=new Dictionary<int,Texture2D>();
+        readonly Dictionary<int,Value> delivered=new Dictionary<int,Value>();
         readonly Queue<Item> queue=new Queue<Item>();
         readonly List<Value> retired=new List<Value>();
-        int session;
+        int session,selectionVersion;
         bool attached;
         Work active;
         long clock;
@@ -41,11 +41,12 @@ namespace GlitterPixel
         public event Action<int> SelectionInvalidated;
         public bool Busy=>active!=null||queue.Count>0;
         public bool Loading=>active!=null;
-        public Item[] Selected=>wanted.Values.ToArray();
+        public Item[] Selected=>wanted.Values.Select(Snapshot).ToArray();
         public int Budget=>Math.Max(BaseBudget,wanted.Values.Where(item=>item.Visible).Sum(item=>item.Completed?512*512*4*4/3:256*256*4));
         public GlitterGalleryPreviewLoader(GlitterArtworkCache artworkCache)=>artwork=artworkCache;
         public int Attach(){session++;attached=true;wanted.Clear();queue.Clear();delivered.Clear();return session;}
         public void Detach(int token){if(!attached||token!=session)return;attached=false;session++;wanted.Clear();queue.Clear();delivered.Clear();}
+        static Item Snapshot(Item item)=>new Item{Index=item.Index,Level=item.Level,Source=item.Source,Key=item.Key,Completed=item.Completed,Visible=item.Visible,files=item.files};
         static string Identity(string path)
         {
             if(string.IsNullOrEmpty(path)||!File.Exists(path))return "0:-1";
@@ -60,12 +61,20 @@ namespace GlitterPixel
         }
         public void Select(int token,IEnumerable<Item> items)
         {
-            if(!attached||token!=session)return;wanted.Clear();queue.Clear();
-            foreach(var item in items){item.Key=Key(item);wanted[item.Key]=item;}
-            foreach(var item in wanted.Values)
+            if(!attached||token!=session)return;int selection=++selectionVersion;wanted.Clear();queue.Clear();
+            foreach(var request in items){var item=Snapshot(request);item.Key=Key(item);wanted[item.Key]=item;}
+            foreach(var pair in delivered.ToArray())
+            {
+                if(!delivered.TryGetValue(pair.Key,out var current)||!ReferenceEquals(current,pair.Value))continue;
+                if(wanted.TryGetValue(pair.Value.Key,out var item)&&item.Index==pair.Key)continue;
+                delivered.Remove(pair.Key);PreviewEvicted?.Invoke(session,pair.Key);
+                if(selection!=selectionVersion||!attached||token!=session)return;
+            }
+            foreach(var item in wanted.Values.ToArray())
             {
                 if(cache.TryGetValue(item.Key,out var value)){value.Last=++clock;Deliver(item,value);}
                 else if(active==null||active.item.Key!=item.Key)queue.Enqueue(item);
+                if(selection!=selectionVersion||!attached||token!=session)return;
             }
             Trim(0);
         }
@@ -81,11 +90,15 @@ namespace GlitterPixel
             return true;
         }
         void Deliver(Item item,Value value)
-        {if(attached&&wanted.ContainsKey(item.Key)){delivered[item.Index]=value.Texture;PreviewReady?.Invoke(session,item.Index,value.Texture,value.Status);}}
+        {if(attached&&wanted.TryGetValue(item.Key,out var selected)&&selected.Index==item.Index){delivered[item.Index]=value;PreviewReady?.Invoke(session,item.Index,value.Texture,value.Status);}}
         void EvictDelivery(Value value)
         {
-            if(!attached||!delivered.TryGetValue(value.Index,out var texture)||texture!=value.Texture)return;
-            delivered.Remove(value.Index);PreviewEvicted?.Invoke(session,value.Index);
+            if(!attached)return;
+            foreach(var pair in delivered.Where(pair=>ReferenceEquals(pair.Value,value)).ToArray())
+            {
+                if(!delivered.TryGetValue(pair.Key,out var current)||!ReferenceEquals(current,value))continue;
+                delivered.Remove(pair.Key);PreviewEvicted?.Invoke(session,pair.Key);
+            }
         }
         static GlitterGalleryPreviewImage Read(Item item)
         {
@@ -104,13 +117,16 @@ namespace GlitterPixel
         void Publish(GlitterGalleryPreviewImage image,Texture2D source=null)
         {
             var work=active;active=null;var item=work.item;
-            if(!wanted.ContainsKey(item.Key)||Key(item)!=item.Key)
+            if(!attached||!wanted.TryGetValue(item.Key,out var selected)||Key(selected)!=item.Key)
             {DiscardCount++;if(source!=null)retired.Add(new Value{Texture=source,Source=true});if(attached)SelectionInvalidated?.Invoke(session);return;}
             if(image==null&&source==null)return;int bytes=image!=null?image.UnityData.Length:source.width*source.height*4;
             if(!Trim(bytes)){if(source!=null)retired.Add(new Value{Texture=source,Source=true});return;}
+            // Eviction callbacks can synchronously select another set of recycled cards.
+            if(!attached||!wanted.TryGetValue(item.Key,out selected)||Key(selected)!=item.Key)
+            {DiscardCount++;if(source!=null)retired.Add(new Value{Texture=source,Source=true});return;}
             Texture2D texture=source;
             if(image!=null)texture=image.CreateTexture("Gallery "+item.Level.level_id);
-            UploadCount++;var value=new Value{Index=item.Index,Id=item.Level.level_id,Texture=texture,Bytes=bytes,Last=++clock,Status=work.status,Source=source!=null};cache[item.Key]=value;UsedBytes+=bytes;Deliver(item,value);
+            UploadCount++;var value=new Value{Key=item.Key,Id=selected.Level.level_id,Texture=texture,Bytes=bytes,Last=++clock,Status=work.status,Source=source!=null};cache[item.Key]=value;UsedBytes+=bytes;Deliver(selected,value);
         }
         public void Tick()
         {
@@ -126,21 +142,27 @@ namespace GlitterPixel
                 }
                 if(!active.source.isDone)return;Publish(null,active.source.asset as Texture2D);return;
             }
-            if(queue.Count==0)return;var item=queue.Dequeue();active=new Work{item=item};
-            if(!item.Completed)StartSource();else active.worker=Task.Run(()=>Read(item));
+            while(queue.Count>0)
+            {
+                var queued=queue.Dequeue();if(!wanted.TryGetValue(queued.Key,out var item))continue;
+                // A synchronous callback may have queued an item that Publish has since cached.
+                if(cache.TryGetValue(item.Key,out var value)){value.Last=++clock;Deliver(item,value);return;}
+                active=new Work{item=item};
+                if(!item.Completed)StartSource();else active.worker=Task.Run(()=>Read(item));return;
+            }
         }
         public void Invalidate(string levelId)
         {
             revision.TryGetValue(levelId,out int old);revision[levelId]=old+1;
             foreach(var key in cache.Where(pair=>pair.Value.Id==levelId).Select(pair=>pair.Key).ToArray())
-            {var value=cache[key];cache.Remove(key);UsedBytes-=value.Bytes;EvictDelivery(value);retired.Add(value);}
+            {if(!cache.TryGetValue(key,out var value))continue;cache.Remove(key);UsedBytes-=value.Bytes;EvictDelivery(value);retired.Add(value);}
         }
         public void ReleaseWhenUnused(Texture2D texture)=>retired.Add(new Value{Texture=texture});
         void ReleaseRetired()
         {
             for(int i=retired.Count-1;i>=0;i--)
             {
-                var value=retired[i];if(cache.Values.Any(other=>other.Texture==value.Texture)||delivered.Values.Any(texture=>texture==value.Texture))continue;
+                var value=retired[i];if(cache.Values.Any(other=>other.Texture==value.Texture)||delivered.Values.Any(other=>other.Texture==value.Texture))continue;
                 if(value.Texture!=null){if(value.Source)Resources.UnloadAsset(value.Texture);else if(Application.isPlaying)UnityEngine.Object.Destroy(value.Texture);else UnityEngine.Object.DestroyImmediate(value.Texture);}retired.RemoveAt(i);
             }
         }

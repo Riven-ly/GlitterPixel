@@ -30,7 +30,7 @@ namespace GlitterPixel.Editor
         };
         static readonly HashSet<string> RequiredViewTypes=new HashSet<string>
         {
-            "GlitterHomeView","GlitterHomePreview","GlitterGalleryView","GlitterGalleryCard","GlitterGalleryScroll",
+            "GlitterHomeView","GlitterHomePreview","GlitterGalleryView","GlitterGalleryCard",
             "GlitterGalleryDetailView","GlitterCompletionView","GlitterCompletionReplay","GlitterCompletionCoinBalance",
             "GlitterCompletionCoinFlight","GlitterPreferencesView","GlitterSkinPickerView","GlitterEconomyView",
             "GlitterToolReceiptView","GlitterToolUnlockedView","GlitterFloatingHint","GlitterBoardView",
@@ -270,6 +270,19 @@ namespace GlitterPixel.Editor
             }
             var purchase=root.GetComponentInChildren<GlitterEconomyView>(true);
             if(purchase)Native(purchase.purchaseTitle&&purchase.purchaseTitle.fontSize==90&&purchase.purchaseDescription&&purchase.purchaseDescription.fontSize==60&&purchase.purchasePrice&&purchase.purchasePrice.fontSize==75,"Purchase fonts were not saved at their native sizes.");
+            var gallery=root.GetComponentInChildren<GlitterGalleryView>(true);
+            if(gallery)
+            {
+                var templates=root.GetComponentsInChildren<GlitterGalleryCard>(true);
+                Native(gallery.cards!=null&&gallery.cards.Length==1&&gallery.cards[0]&&templates.Length==1&&templates[0]==gallery.cards[0]&&gallery.cards[0].transform.IsChildOf(gallery.content),"Gallery must author exactly one local card template; runtime cards are a viewport pool.");
+                var scroll=gallery.scroll;var scrollbar=scroll?scroll.verticalScrollbar:null;
+                Native(scroll&&scroll.GetType()==typeof(ScrollRect)&&scroll.viewport==gallery.viewport&&scroll.content==gallery.content&&scroll.vertical&&!scroll.horizontal,"Gallery must reference the native vertical ScrollRect and its local viewport/content.");
+                Native(scrollbar&&scrollbar.GetType()==typeof(Scrollbar)&&scrollbar.handleRect&&scrollbar.targetGraphic&&scrollbar.handleRect.IsChildOf(scrollbar.transform)&&scrollbar.transform.IsChildOf(root.transform),"Gallery must author a local native Scrollbar with its handle and target graphic.");
+                Native(scrollbar&&scrollbar.GetComponentsInChildren<GlitterGalleryPanel>(true).Length==0&&scrollbar.targetGraphic is Image&&scrollbar.handleRect&&scrollbar.handleRect.GetComponent<Image>()==scrollbar.targetGraphic&&scrollbar.GetComponent<Image>(),"Gallery Scrollbar track and handle must use native Images without custom Gallery graphics.");
+                Native(!root.GetComponentsInChildren<Component>(true).Any(component=>component&&component.GetType().Name=="GlitterGalleryScroll"),"Gallery retains the old custom scroll component.");
+                Native(!scroll||scroll.onValueChanged.GetPersistentEventCount()==0,"Gallery ScrollRect actions must be connected in code.");
+                Native(!scrollbar||scrollbar.onValueChanged.GetPersistentEventCount()==0,"Gallery Scrollbar actions must be connected in code.");
+            }
         }
         internal static bool UnitScale(Transform node)=>node&&(node.localScale-Vector3.one).sqrMagnitude<.00000001f;
         internal static bool Near(Rect actual,Rect expected)=>Mathf.Abs(actual.x-expected.x)<.01f&&Mathf.Abs(actual.y-expected.y)<.01f&&Mathf.Abs(actual.width-expected.width)<.01f&&Mathf.Abs(actual.height-expected.height)<.01f;
@@ -501,8 +514,10 @@ namespace GlitterPixel.Editor
                     GlitterGalleryView.CalculateLayout(1080,10,out int columns,out float edge,out float left,out _);
                     Require(columns==2&&Mathf.Abs(edge-507)<.01f&&Mathf.Abs(left-22.5f)<.01f,"The Gallery grid still uses legacy design units.");
                     if(!CapturePage("gallery",panel,report)){SaveReport(report);return;}
-                    Require(panel.view.cards[0].Entry.Completed,"The isolated history fixture is not eligible for detail.");
-                    report.gallery=true;panel.view.cards[0].button.onClick.Invoke();stage=8;
+                    Require(panel.view.PoolCount==GlitterGalleryView.CardPoolSize,"Gallery must keep exactly twenty reusable cards.");
+                    var first=panel.view.cards.FirstOrDefault(card=>card&&card.gameObject.activeInHierarchy&&card.Entry!=null&&card.Entry.Index==0);
+                    Require(first&&first.Entry.Completed,"The isolated history fixture has no bound completed card for entry zero.");
+                    report.gallery=true;first.button.onClick.Invoke();stage=8;
                 }
                 else if(stage==8)
                 {

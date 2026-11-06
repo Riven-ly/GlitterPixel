@@ -52,7 +52,15 @@ namespace GlitterPixel
         void PlayCompletionAudio(string path){audioFeedback?.StopCompletion();if(session.Sound)audioFeedback?.PlayCompletion(path,.7f);}
         IEnumerator CompleteLevel(int token)
         {
-            CompletionStarted?.Invoke();CloseHardIntro();CancelTool();SetLocalActive(guidePanel,false);hintGeneration++;CancelHint();board.CancelMove();SetCompletionPhase("wait-group-feedback");
+            CompletionStarted?.Invoke();CloseHardIntro();CancelTool();SetLocalActive(guidePanel,false);hintGeneration++;CancelHint();board.CancelMove();
+            var completion=session.FinalizeCompletion();
+            // Leave the current fill/arrival callback before the route hides Gameplay.
+            yield return null;
+            if(token!=generation||session==null||!isActiveAndEnabled)yield break;
+            SetCompletionPhase("overlay");CompletionReady?.Invoke(completion);
+
+            /* Previous completion presentation retained for reference.
+            SetCompletionPhase("wait-group-feedback");
             while(feedbacks>0||board.HasGroupFeedback){if(token!=generation)yield break;yield return null;}
             var completion=session.FinalizeCompletion();SetCompletionPhase("hold");yield return new WaitForSecondsRealtime(.08f);if(token!=generation)yield break;
             SetCompletionPhase("reset");yield return ResetCompletedBoard(token);if(token!=generation)yield break;
@@ -60,6 +68,7 @@ namespace GlitterPixel
             while(board.CompletionSweepElapsed<duration){if(token!=generation)yield break;yield return null;}board.EndSweep();SetLocalActive(completionTransitionBackground,true);PlayCompletionAudio("assets/audio/sfx/completion_reveal");
             SetCompletionPhase("shrink");yield return ShrinkCompletedBoard(token);if(token!=generation)yield break;
             FireworksRequested?.Invoke(CompletionScreenPoint(CompletionSlot.center));SetCompletionPhase("fireworks");yield return new WaitForSecondsRealtime(.65f);if(token!=generation)yield break;SetCompletionPhase("overlay");board.OnCompletionHandoff();CompletionReady?.Invoke(completion);
+            */
         }
     }
 }

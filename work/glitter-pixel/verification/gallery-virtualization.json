@@ -1,0 +1,156 @@
+{
+    "allPassed": false,
+    "prefabUntouched": true,
+    "userScenesUntouched": true,
+    "prefabInputSettingsPreserved": true,
+    "nativeScroll": true,
+    "nativeWheel": true,
+    "nativeDrag": true,
+    "recycledClick": true,
+    "stalePreviewRejected": true,
+    "overlapPreviewRetained": true,
+    "reopened": false,
+    "empty": false,
+    "single": false,
+    "markedOnly": false,
+    "actualCatalogCount": 138,
+    "maxPool": 20,
+    "scope": "Synchronous Edit-mode preview-scene fixtures; viewport dimensions are explicit test inputs, independent of user safe-area logic. No profile/session or real artwork changes.",
+    "samples": [
+        {
+            "name": "real catalog",
+            "entries": 138,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 22,
+            "width": 1080.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 35311.5
+        },
+        {
+            "name": "synthetic 1000",
+            "entries": 1000,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 24,
+            "width": 1080.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 262879.5
+        },
+        {
+            "name": "synthetic 10000",
+            "entries": 10000,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 24,
+            "width": 1080.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 2638879.5
+        },
+        {
+            "name": "real catalog",
+            "entries": 138,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 30,
+            "width": 1080.0,
+            "height": 2400.0,
+            "viewportHeight": 2173.5,
+            "maxOffset": 34831.5
+        },
+        {
+            "name": "synthetic 1000",
+            "entries": 1000,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 28,
+            "width": 1080.0,
+            "height": 2400.0,
+            "viewportHeight": 2173.5,
+            "maxOffset": 262399.5
+        },
+        {
+            "name": "synthetic 10000",
+            "entries": 10000,
+            "pool": 20,
+            "columns": 2,
+            "visibleChecks": 28,
+            "width": 1080.0,
+            "height": 2400.0,
+            "viewportHeight": 2173.5,
+            "maxOffset": 2638399.5
+        },
+        {
+            "name": "real catalog",
+            "entries": 138,
+            "pool": 20,
+            "columns": 3,
+            "visibleChecks": 36,
+            "width": 1440.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 20535.5
+        },
+        {
+            "name": "synthetic 1000",
+            "entries": 1000,
+            "pool": 20,
+            "columns": 3,
+            "visibleChecks": 34,
+            "width": 1440.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 155999.5
+        },
+        {
+            "name": "synthetic 10000",
+            "entries": 10000,
+            "pool": 20,
+            "columns": 3,
+            "visibleChecks": 34,
+            "width": 1440.0,
+            "height": 1920.0,
+            "viewportHeight": 1693.5,
+            "maxOffset": 1571999.5
+        },
+        {
+            "name": "real catalog",
+            "entries": 138,
+            "pool": 20,
+            "columns": 4,
+            "visibleChecks": 26,
+            "width": 1920.0,
+            "height": 1080.0,
+            "viewportHeight": 952.59375,
+            "maxOffset": 15682.40625
+        },
+        {
+            "name": "synthetic 1000",
+            "entries": 1000,
+            "pool": 20,
+            "columns": 4,
+            "visibleChecks": 24,
+            "width": 1920.0,
+            "height": 1080.0,
+            "viewportHeight": 952.59375,
+            "maxOffset": 118066.40625
+        },
+        {
+            "name": "synthetic 10000",
+            "entries": 10000,
+            "pool": 20,
+            "columns": 4,
+            "visibleChecks": 24,
+            "width": 1920.0,
+            "height": 1080.0,
+            "viewportHeight": 952.59375,
+            "maxOffset": 1184566.375
+        }
+    ],
+    "errors": [
+        "System.InvalidOperationException: Gallery did not hide.\r\n  at GlitterPixel.Editor.GlitterGalleryVirtualizationValidation.CheckReuse (GlitterPixel.Editor.GlitterGalleryVirtualizationValidation+Fixture fixture, GlitterPixel.GlitterGalleryEntry[] entries, GlitterPixel.Editor.GlitterGalleryVirtualizationValidation+Report report) [0x0021b] in D:\\AA_GlitterPixel\\Git_GlitterPixel\\Assets\\Editor\\GlitterGalleryVirtualizationValidation.cs:236 \r\n  at GlitterPixel.Editor.GlitterGalleryVirtualizationValidation.Run () [0x00669] in D:\\AA_GlitterPixel\\Git_GlitterPixel\\Assets\\Editor\\GlitterGalleryVirtualizationValidation.cs:116 "
+    ]
+}

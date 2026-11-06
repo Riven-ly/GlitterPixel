@@ -35,6 +35,7 @@ namespace GlitterPixel
         public bool Held {get;private set;}
         public int Balance {get;private set;}
         public float Pulse {get;private set;}
+        readonly TextGenerator measure=new TextGenerator();
         RectTransform Root=>(RectTransform)transform;
         public Vector2 CoinScreenCenter=>GlitterUICoordinates.WorldToScreenPoint(Root,Root.TransformPoint(new Vector2(Root.rect.xMin,Root.rect.yMax)+new Vector2(42,-34.5f)*(Root.rect.height/69)));
         public Vector2 CoinCenter=>CoinScreenCenter;
@@ -45,7 +46,7 @@ namespace GlitterPixel
         public void Release(int wallet){Held=false;SetBalance(wallet);}
         public void AddArrival(int value){SetBalance(Balance+Math.Max(0,value));PlayPulse();}
         public void PlayPulse(){Pulse=1;}
-        public void SetBalance(int value){Balance=Math.Max(0,value);amount.text=GlitterCoinBalanceFormat.Compact(Balance);Layout();}
+        public void SetBalance(int value){Balance=Math.Max(0,value);amount.text=GlitterMoneyFormat.Cents(Balance);Layout();}
         public void ResetPresentation(){Held=false;Pulse=0;icon.localScale=amount.transform.localScale=Vector3.one;}
         void Update(){if(Pulse<=0)return;Pulse=Mathf.Max(0,Pulse-Time.unscaledDeltaTime/.18f);Layout();}
         void OnRectTransformDimensionsChange(){if(background&&icon&&amountClip&&amount)Layout();}
@@ -55,7 +56,9 @@ namespace GlitterPixel
             GlitterUILayout.SetRect(background,new Rect(39*u,0,Root.rect.width-39*u,Root.rect.height));
             icon.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(icon,Vector2.one*81*u);GlitterUILayout.SetPivotPosition(icon,new Vector2(42,34.5f)*u);icon.localScale=Vector3.one*(1+.13f*wave);
             GlitterUILayout.SetRect(amountClip,new Rect(82.5f*u,-3.75f*u,w,Root.rect.height));
-            amount.rectTransform.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(amount.rectTransform,amountClip.rect.size);GlitterUILayout.SetPivotPosition(amount.rectTransform,new Vector2(w*.5f,Root.rect.height*.5f));amount.fontSize=Mathf.Max(1,Mathf.RoundToInt(48*u));amount.transform.localScale=Vector3.one*(1+.055f*wave);
+            amount.rectTransform.pivot=new Vector2(.5f,.5f);GlitterUILayout.SetSize(amount.rectTransform,amountClip.rect.size);GlitterUILayout.SetPivotPosition(amount.rectTransform,new Vector2(w*.5f,Root.rect.height*.5f));
+            int fontSize=Mathf.Max(1,Mathf.RoundToInt(48*u));var settings=amount.GetGenerationSettings(new Vector2(15000,15000));settings.fontSize=fontSize;settings.scaleFactor=1;
+            float needed=measure.GetPreferredWidth(amount.text,settings);amount.fontSize=Mathf.Max(1,Mathf.FloorToInt(fontSize*Mathf.Min(1,w/1.055f/Mathf.Max(1,needed))));amount.transform.localScale=Vector3.one*(1+.055f*wave);
         }
     }
 }

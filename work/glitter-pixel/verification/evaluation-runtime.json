@@ -1,0 +1,22 @@
+{
+    "passed": true,
+    "prefabValid": true,
+    "languagesValid": true,
+    "designResolutionValid": true,
+    "firstFourSkipped": true,
+    "interstitialGate": true,
+    "fifthShown": true,
+    "markedOnOpen": true,
+    "blocksInput": true,
+    "starsWork": true,
+    "closeRestoresInput": true,
+    "repeatedFifthSkipped": true,
+    "sixthSkipped": true,
+    "reloadSkipped": true,
+    "profileRestored": true,
+    "preferenceRestored": true,
+    "stage": 99,
+    "visit": 4,
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\bad3f503750f45b49e23e50870dc357a\\player.json",
+    "error": ""
+}

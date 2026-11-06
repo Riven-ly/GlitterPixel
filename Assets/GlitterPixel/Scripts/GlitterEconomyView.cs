@@ -16,7 +16,7 @@ namespace GlitterPixel
         public void Show(GlitterPurchasePanelData data)
         {
             purchaseTitle.text=data.Title;purchaseDescription.text=data.Description;
-            purchaseQuantity.text="×"+data.Quantity;purchasePrice.text=data.Price.ToString();purchaseFree.text="CLAIM";
+            purchaseQuantity.text="×"+data.Quantity;purchasePrice.text=GlitterMoneyFormat.Cents(data.Price);purchaseFree.text="CLAIM";
             purchaseIcon.sprite=data.Icon;if(freeAction)freeAction.interactable=data.FreeAvailable;
             hasData=true;SetPurchaseReceiving(false);LayoutPurchase(data.Coins>=data.Price);
         }

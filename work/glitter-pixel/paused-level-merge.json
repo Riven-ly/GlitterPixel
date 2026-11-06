@@ -16,5 +16,15 @@
     "staticPassed": true,
     "runtime": "work/glitter-pixel/verification/unified-level-runtime.json"
   },
-  "deferredGallery": "用户此前要求图鉴无限/虚拟列表且末尾ComingSoonCard，明确先关卡后图鉴，本轮未修改图鉴"
+  "gallery": {
+    "status": "complete",
+    "cardPool": 20,
+    "scrolling": "Unity ScrollRect和Scrollbar处理拖拽、滚轮、惯性；滚动条背景和滑块均使用原生Image及默认UI素材；onValueChanged驱动卡片复用，旧GlitterGalleryScroll脚本已移除",
+    "authoredTemplates": 1,
+    "entries": "从实际关卡配置读取全部条目，末尾追加唯一ComingSoonCard",
+    "completion": "仅使用每关记录或进度槽的实际完成标记，不按当前关卡索引推断",
+    "validation": "work/glitter-pixel/verification/gallery-virtualization.json",
+    "repositoryValidation": "work/glitter-pixel/verification/gallery-repository.json",
+    "runtimeValidation": "work/glitter-pixel/verification/owned-ui-runtime.json"
+  }
 }

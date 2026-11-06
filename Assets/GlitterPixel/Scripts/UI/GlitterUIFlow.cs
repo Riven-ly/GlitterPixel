@@ -33,8 +33,7 @@ namespace GlitterPixel
         GlitterToolGrant grant;
         string collectionId;
         int routeVersion;
-        bool homePreparing, continuing;
-        float lastCoinSound = -1;
+        bool homePreparing, continuing, collectionMaskHeld;
         CancellationTokenSource completionExport;
 
         void Start() => Initialize();
@@ -42,6 +41,7 @@ namespace GlitterPixel
         {
             if (IsInitialized) return;
             if (!GameManager || !UIManager.Instance || !Audio) throw new InvalidOperationException("UIFlow requires the scene game, UI and audio services.");
+            if (!LanguageManager.Instance) gameObject.AddComponent<LanguageManager>();
             GameManager.Initialize();
             subscribedSession = Session;
             artwork = new GlitterArtworkRepository(Session.Player, Session.Levels, Session.ProgressStore, Session.ArtworkCache, Session.ProfileDirectory);
@@ -78,7 +78,8 @@ namespace GlitterPixel
                 gameplay.SettingsRequested += OpenSettings; gameplay.SkinRequested += OpenSkins;
                 gameplay.SkinCycleRequested += CycleSkin; gameplay.HomeRequested += ReturnHome;
                 gameplay.PurchaseRequested += OpenPurchase; gameplay.CompletionReady += ShowCompletion;
-                gameplay.FireworksRequested += ShowFireworks; gameplay.FireworksCancellationRequested += CancelFireworks;
+                // Previous completion presentation: gameplay.FireworksRequested += ShowFireworks;
+                gameplay.FireworksCancellationRequested += CancelFireworks;
                 gameplay.CompletionStarted += OnCompletionStarted; gameplay.ToastRequested += Toast; gameplay.SoundRequested += PlaySound;
                 gameplay.ToolTutorialVisibilityChanged += SynchronizeGameplayState;
                 gameplay.PresentationLayoutChanged += OnGameplayLayoutChanged;
@@ -93,11 +94,16 @@ namespace GlitterPixel
                 detail.BackRequested += CloseDetail; detail.RetryRequested += RetryDetail;
                 detail.SaveRequested += SaveDetail; detail.ShareRequested += ShareDetail; detail.Hidden += artwork.CloseDetail;
             }
-            else if (panel is GlitterCompletionPanel completion)
-            { completion.Requested += OnCompletionRequest; completion.SoundRequested += PlaySound; completion.Closed += CancelCollection; completion.GoldSourceChanged += OnGoldSourceChanged; }
+            // Previous completion panel wiring retained for reference.
+            // else if (panel is GlitterCompletionPanel completion)
+            // { completion.Requested += OnCompletionRequest; completion.SoundRequested += PlaySound; completion.Closed += CancelCollection; completion.GoldSourceChanged += OnGoldSourceChanged; }
+            else if (panel is LevelSuccessPanel success)
+            { success.SoundRequested += PlaySound; success.Closed += OnLevelSuccessClosed; }
+            else if (panel is EvaluationGamePanel evaluation)
+            { evaluation.SoundRequested += PlaySound; }
             else if (panel is PlayerInfoUI playerInfo)
             { playerInfo.CoinAnchorChanged += OnCoinAnchorChanged; }
-            else if (panel is GlitterGoldFlightPanel gold)
+            else if (panel is GlitterMoneyFlightPanel gold)
             { gold.Arrived += OnCoinArrived; gold.Finished += OnCoinsFinished; gold.Cancelled += OnCoinsCancelled; gold.SoundRequested += PlaySound; }
             else if (panel is GlitterSettingsPanel settings)
             { settings.Changed += ChangeSetting; settings.HomeRequested += ReturnHome; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
@@ -154,13 +160,15 @@ namespace GlitterPixel
             CancelCollection(); CancelReceipt();
             foreach (var instance in new List<GlitterUIPanel>(pages))
             {
-                if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterCompletionFireworksPanel)) continue;
+                // Previous completion kept its fireworks overlay alive here.
+                // if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterCompletionFireworksPanel)) continue;
+                if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterGameplayPanel)) continue;
                 if (instance.gameObject.activeSelf || instance.isOpen) instance.Hide();
             }
             Session.SetGameplayActive(name == "Gameplay");
             var playerInfo = FindPanel<PlayerInfoUI>();
             playerInfo.SetPage(name == "Home");
-            if (name == "Gallery" || name == "Completion") playerInfo.Hide();
+            if (name == "Gallery") playerInfo.Hide();
             else
             {
                 if (!playerInfo.isOpen) UIManager.Instance.OpenUI<PlayerInfoUI>(Session.Coins);
@@ -198,6 +206,8 @@ namespace GlitterPixel
             ChangePage("Gameplay"); Session.LoadLevel(index, true);
             UIManager.Instance.OpenUI<GlitterGameplayPanel>(new GlitterGameplayPageData { Session = Session, Audio = Audio });
             SynchronizeGameplayState();OnGameplayLayoutChanged();
+            if (EvaluationGamePanel.ShouldShowOnLevelStart(Session.LevelIndex))
+                UIManager.Instance.OpenUI<EvaluationGamePanel>();
         }
         public void ShowGallery()
         {
@@ -336,23 +346,95 @@ namespace GlitterPixel
         {
             HideFloating();
             var playerInfo = FindPanel<PlayerInfoUI>();
-            playerInfo.Hide();
             playerInfo.HoldWallet();
         }
 
         void ShowCompletion(GlitterCompletionData data)
         {
             if (data == null || data.SessionId != Session.SessionId) return;
+            Audio.StopCompletion();
+            ChangePage("Completion");
+            FindPanel<PlayerInfoUI>().PrepareCompletion(data.Receipt, data.Wallet);
+            var receipt = data.Receipt;
+            bool pending = receipt != null && !receipt.settled;
+            int amount = pending ? Math.Max(0, receipt.@base) : 0;
+            bool offerBonus = pending && data.OfferBonus && receipt.ad_multiplier > 1;
+            int token = routeVersion;
+            UIManager.Instance.OpenUI<LevelSuccessPanel>(new LevelSuccessPanelData
+            {
+                LevelNumber = data.LevelIndex + 1,
+                NormalRewardAmount = amount,
+                FullRewardAmount = offerBonus ? amount * Math.Max(1, receipt.ad_multiplier) : amount,
+                UseRewardedAd = pending && Session.CompletionUsesRewardedAd,
+                ShowNormalClaim = pending && Session.CompletionUsesRewardedAd,
+                Pending = pending,
+                OnClaim = claim => OnLevelSuccessClaim(claim, data, token)
+            });
+
+            /* Previous completion panel retained for reference.
             if (!Audio.CompletionPlaying || Audio.CompletionResource != "assets/audio/sfx/completion_reveal") Audio.PlayCompletion("assets/audio/sfx/completion_reveal", .7f);
             float remainingCue = Audio.CompletionRevealRemaining;
             ChangePage("Completion");
             FindPanel<PlayerInfoUI>().PrepareCompletion(data.Receipt, data.Wallet);
             UIManager.Instance.OpenUI<GlitterCompletionPanel>(new GlitterCompletionPanelData { Summary = data.Summary, Receipt = data.Receipt, Board = data.Board, Order = data.Order, Skin = data.Skin, GemVariant = data.GemVariant, OfferBonus = data.OfferBonus, Wallet = data.Wallet, RevealCueRemainingSeconds = remainingCue });
+            */
+        }
+        void OnLevelSuccessClaim(LevelSuccessClaim claim, GlitterCompletionData data, int token)
+        {
+            if (!IsInitialized || Session == null || continuing || collectionId != null || collectionMaskHeld || CurrentPage != "Completion" || token != routeVersion || data.SessionId != Session.SessionId) return;
+            int amount = 0;
+            bool settling = data.Receipt != null && !data.Receipt.settled;
+            if (settling && !Session.CollectCompletion(claim.FullReward, out amount)) return;
+            if (settling && !claim.FullReward && AdManager.Instance)
+                AdManager.Instance.OnClickInterstitialAd("LevelSuccessPanel_ClaimNormal");
+            var success = FindPanel<LevelSuccessPanel>();
+            var playerInfo = FindPanel<PlayerInfoUI>();
+            collectionId = Session.CurrentLevel.level_id + ":" + Session.SessionId;
+            collectionMaskHeld = true;
+            UIManager.Instance.OpenUIMask();
+            playerInfo.BeginCollection(collectionId);
+            UIManager.Instance.OpenUI<GlitterMoneyFlightPanel>(new GlitterMoneyFlightData
+            {
+                ReceiptId = collectionId, Amount = amount,
+                ScreenFrom = success.MoneySourceScreenCenter,
+                ScreenTo = playerInfo.CoinScreenCenter
+            });
+        }
+        void ReleaseCollectionMask()
+        {
+            if (!collectionMaskHeld) return;
+            collectionMaskHeld = false;
+            if (UIManager.Instance) UIManager.Instance.HideUIMask();
+        }
+        void OnLevelSuccessClosed()
+        {
+            if (collectionId != null) CancelCollection();
+            else ReleaseCollectionMask();
+        }
+        void CloseLevelSuccessAfterCollection()
+        {
+            int token = routeVersion;
+            var success = FindPanel<LevelSuccessPanel>();
+            if (success && success.isOpen)
+            {
+                success.AddCallback(() =>
+                {
+                    ReleaseCollectionMask();
+                    if (this && IsInitialized && token == routeVersion) ContinueCompletion();
+                });
+                success.Hide();
+            }
+            else
+            {
+                ReleaseCollectionMask();
+                if (IsInitialized && token == routeVersion) ContinueCompletion();
+            }
         }
         void ShowFireworks(Vector2 center) => UIManager.Instance.OpenUI<GlitterCompletionFireworksPanel>(center);
         void CancelFireworks() { if (!UIManager.Instance) return; var effect = FindPanel<GlitterCompletionFireworksPanel>(); if (effect) effect.Hide(); }
         void OnCompletionRequest(GlitterCompletionIntent intent)
         {
+            /* Previous completion actions and coin flight retained for reference.
             if (continuing || CurrentPage != "Completion") return;
             PlaySound("assets/audio/sfx/ui_tap", .7f);
             if (intent == GlitterCompletionIntent.Replay) { FindPanel<GlitterCompletionPanel>().ReplayNow(); return; }
@@ -362,9 +444,10 @@ namespace GlitterPixel
                 collectionId = Session.CurrentLevel.level_id + ":" + Session.SessionId;
                 UIManager.Instance.OpenUI<PlayerInfoUI>();
                 var playerInfo = FindPanel<PlayerInfoUI>(); playerInfo.BeginCollection(collectionId);
-                UIManager.Instance.OpenUI<GlitterGoldFlightPanel>(FindPanel<GlitterCompletionPanel>().CreateCoinFlight(collectionId, amount, playerInfo.CoinScreenCenter));
+                UIManager.Instance.OpenUI<GlitterMoneyFlightPanel>(FindPanel<GlitterCompletionPanel>().CreateCoinFlight(collectionId, amount, playerInfo.CoinScreenCenter));
             }
             else if (intent == GlitterCompletionIntent.Continue) ContinueCompletion();
+            */
         }
         async void ExportCompletion(bool saving)
         {
@@ -384,33 +467,36 @@ namespace GlitterPixel
         {
             if (collectionId != id) return;
             FindPanel<PlayerInfoUI>().ReceiveCoin(id, amount);
-            if (Time.realtimeSinceStartup - lastCoinSound >= .09f) { lastCoinSound = Time.realtimeSinceStartup; PlaySound("assets/audio/sfx/palette_tick3", .63f); }
             Audio.VibrateCoin();
         }
         void OnGoldSourceChanged(string id, Vector2 from)
         {
             if (id != collectionId) return;
-            var gold = FindPanel<GlitterGoldFlightPanel>();
+            var gold = FindPanel<GlitterMoneyFlightPanel>();
             if (gold) gold.UpdateAnchors(id, from, FindPanel<PlayerInfoUI>().CoinScreenCenter);
         }
         void OnCoinAnchorChanged()
         {
             if (collectionId == null) return;
-            OnGoldSourceChanged(collectionId, FindPanel<GlitterCompletionPanel>().CoinSourceScreenCenter);
+            var success = FindPanel<LevelSuccessPanel>();
+            if (success) OnGoldSourceChanged(collectionId, success.MoneySourceScreenCenter);
         }
         void OnCoinsFinished(string id)
         {
             if (collectionId != id) return;
             collectionId = null;
             FindPanel<PlayerInfoUI>().FinishCollection(id, Session.Coins);
-            FindPanel<GlitterCompletionPanel>().FinishCollection(id);
-            UIManager.Instance.HideUI<GlitterGoldFlightPanel>(); StartCoroutine(ContinueAfterCoins(routeVersion));
+            // Previous completion panel: FindPanel<GlitterCompletionPanel>().FinishCollection(id);
+            UIManager.Instance.HideUI<GlitterMoneyFlightPanel>();
+            CloseLevelSuccessAfterCollection();
         }
         IEnumerator ContinueAfterCoins(int token) { yield return new WaitForSecondsRealtime(.18f); if (token == routeVersion) ContinueCompletion(); }
         void ContinueCompletion()
         {
-            if (continuing) return;
-            continuing = true; FindPanel<GlitterCompletionPanel>().SetInteractionState(false, true); Session.Save();
+            if (continuing || CurrentPage != "Completion") return;
+            continuing = true;
+            // Previous completion panel: FindPanel<GlitterCompletionPanel>().SetInteractionState(false, true);
+            Session.Save();
             StartCoroutine(PrepareContinuation(routeVersion));
         }
         IEnumerator PrepareContinuation(int token)
@@ -427,16 +513,18 @@ namespace GlitterPixel
         }
         void CancelCollection()
         {
+            ReleaseCollectionMask();
             var playerInfo = FindPanel<PlayerInfoUI>();
             if (playerInfo && Session != null) playerInfo.CancelCollection(Session.Coins);
             if (collectionId == null) return;
             var id = collectionId; collectionId = null;
-            var completion = FindPanel<GlitterCompletionPanel>(); if (completion) completion.FinishCollection(id);
-            var gold = FindPanel<GlitterGoldFlightPanel>(); if (gold) gold.Cancel(id);
+            // Previous completion panel: FindPanel<GlitterCompletionPanel>()?.FinishCollection(id);
+            var gold = FindPanel<GlitterMoneyFlightPanel>(); if (gold) gold.Cancel(id);
         }
         void OnCoinsCancelled(string id) { if (collectionId == id) CancelCollection(); }
         void Back()
         {
+            if (FindPanel<EvaluationGamePanel>()?.isOpen == true) { FindPanel<EvaluationGamePanel>().Close(); return; }
             if (grant != null) { if (grant.Purchased) { CancelReceipt(); UIManager.Instance.HideUI<GlitterToolPurchasePanel>(); } return; }
             if (FindPanel<GlitterArtworkDetailPanel>()?.isOpen == true) { CloseDetail(); return; }
             if (FindPanel<GlitterSettingsPanel>()?.isOpen == true) { UIManager.Instance.HideUI<GlitterSettingsPanel>(); return; }
@@ -459,6 +547,11 @@ namespace GlitterPixel
                     gameplay.ToolTutorialVisibilityChanged -= SynchronizeGameplayState;
                     gameplay.PresentationLayoutChanged -= OnGameplayLayoutChanged;
                 }
+                else if (panel is LevelSuccessPanel success && success)
+                { success.SoundRequested -= PlaySound; success.Closed -= OnLevelSuccessClosed; }
+                else if (panel is EvaluationGamePanel evaluation && evaluation)
+                { evaluation.SoundRequested -= PlaySound; }
+            CancelCollection();
             CancelExport();
             StopAllCoroutines(); grant = null; collectionId = null;
             // Use the publisher we subscribed to; GameManager may already have cleared Session.

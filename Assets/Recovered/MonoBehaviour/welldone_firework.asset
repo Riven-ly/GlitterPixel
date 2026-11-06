@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a99ddd0f946b88fcf2f3899c19f62ed, type: 3}
+  m_Name: welldone_firework
+  m_EditorClassIdentifier:
+  m_sourceAsset: {fileID: 0}
+  m_audioDataList:
+  - Data:
+      m_clip: {fileID: 8300000, guid: 846ff0f27b0d1ae43ba20024768dc768, type: 3}
+      m_volume: 1
+      m_pitch: 1
+    Weight: 1
+  m_volume: 1
+  m_volumeVariance: 0.05
+  m_pitch: 1
+  m_pitchVariance: 0.03
+  m_cooldownSeconds: 0.15

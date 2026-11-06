@@ -45,8 +45,7 @@ namespace GlitterPixel
         }
         bool Completed(int index)
         {
-            int current=Mathf.Clamp(player.currentLevel,0,Mathf.Max(0,levels.Length-1));
-            return index<current||player.IsLevelCompleted(levels[index].level_id)||progress.IsMarkedCompleted(levels[index].level_id);
+            return player.IsLevelCompleted(levels[index].level_id)||progress.IsMarkedCompleted(levels[index].level_id);
         }
         public GlitterGallerySnapshot BuildGallerySnapshot()
         {

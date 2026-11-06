@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RemissisRg-Bold SDF Material - Well Done Main
+  m_Shader: {fileID: 4800000, guid: 52028e9a882917747ae15dc35f34c9ba, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FaceTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: fc7759e4eaacd684ea20a4e26de95737, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OutlineTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 4.6, y: 1}
+        m_Offset: {x: 5.52, y: -5.92}
+    m_Ints: []
+    m_Floats:
+    - _ActivationTime: 0.3355515
+    - _Ambient: 1
+    - _Bevel: 0.47
+    - _BevelClamp: 0
+    - _BevelOffset: 0
+    - _BevelRoundness: 1
+    - _BevelWidth: 0.13
+    - _BlendDst: 10
+    - _BlendOp: 0
+    - _BlendSrc: 5
+    - _BumpFace: 1
+    - _BumpOutline: 0
+    - _ColorMask: 15
+    - _Cull: 2
+    - _CullMode: 0
+    - _CullV2: 2
+    - _Diffuse: 0
+    - _DstBlend: 0
+    - _FaceDilate: 0
+    - _FaceUVSpeedX: 0
+    - _FaceUVSpeedY: 0
+    - _GlowInner: 0.211
+    - _GlowOffset: 0.047
+    - _GlowOuter: 0.239
+    - _GlowPower: 0.153
+    - _GradientScale: 15
+    - _HasAdditionalTransform: 0
+    - _LightAngle: 3.23
+    - _MaskSoftnessX: 0
+    - _MaskSoftnessY: 0
+    - _OutlineSoftness: 0
+    - _OutlineUVSpeedX: -4.29
+    - _OutlineUVSpeedY: 0
+    - _OutlineWidth: 0.02
+    - _PerspectiveFilter: 0.875
+    - _Reflectivity: 5
+    - _ScaleRatioA: 0.93333334
+    - _ScaleRatioB: 0.7583333
+    - _ScaleRatioC: 0.7583333
+    - _ScaleX: 1
+    - _ScaleY: 1
+    - _ShaderFlags: 0
+    - _Sharpness: 0
+    - _ShineDuration: 1.75
+    - _ShineEnd: 0.32162568
+    - _ShineFrequency: 0.0015
+    - _ShineInterval: 2
+    - _ShineMargin: 0.1
+    - _ShineSpeed: -1.5
+    - _ShineStart: -2.248638
+    - _ShineStrength: 1
+    - _ShineTrigger: 0
+    - _ShineWidth: 0.084
+    - _SpecularPower: 1.72
+    - _SrcBlend: 1
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _TextureHeight: 512
+    - _TextureWidth: 1024
+    - _UnderlayDilate: 0.19
+    - _UnderlayOffsetX: 0.15
+    - _UnderlayOffsetY: -0.3
+    - _UnderlaySoftness: 0
+    - _VertexOffsetX: 0
+    - _VertexOffsetY: 0
+    - _WeightBold: 0.75
+    - _WeightNormal: 0
+    - _ZWrite: 1
+    m_Colors:
+    - _AdditionalTransform0: {r: 1, g: 0, b: 0, a: 0}
+    - _AdditionalTransform1: {r: 0, g: 1, b: 0, a: 0}
+    - _AdditionalTransform2: {r: 0, g: 0, b: 1, a: 0}
+    - _AdditionalTransform3: {r: 0, g: 0, b: 0, a: 1}
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EnvMatrixRotation: {r: 0, g: 0, b: 0, a: 0}
+    - _FaceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GlowColor: {r: 0, g: 1, b: 0, a: 0.5}
+    - _MaskCoord: {r: 0, g: 0, b: 32767, a: 32767}
+    - _OutlineColor: {r: 1, g: 0.977705, b: 0, a: 1}
+    - _ReflectFaceColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReflectOutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ShineDirection: {r: 0.3, g: -0.1, b: 0, a: 0}
+    - _SpecularColor: {r: 0.46226418, g: 0.46226418, b: 0.46226418, a: 1}
+    - _UnderlayColor: {r: 0.75686276, g: 0.7137255, b: 0.8117647, a: 1}
+  m_BuildTextureStacks: []

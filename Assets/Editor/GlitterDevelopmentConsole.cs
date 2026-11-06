@@ -26,6 +26,10 @@ namespace GlitterPixel.Editor
                 {
                     if (GUILayout.Button("快速过关")) panel.DebugCompleteLevel();
                 }
+                using (new EditorGUI.DisabledScope(!panel || !flow.Session.CanDebugOfferFloating))
+                {
+                    if (GUILayout.Button("触发悬浮提示")) flow.Session.DebugOfferFloating();
+                }
                 if (GUILayout.Button("返回大厅")) flow.ShowHome();
                 if (GUILayout.Button("打开图库")) flow.ShowGallery();
             }
