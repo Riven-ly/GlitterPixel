@@ -19,13 +19,13 @@ namespace GlitterPixel
         };
         void TryPresentHardIntro(bool gameplay)
         {
-            if(!gameplay||!session.CurrentLevel.IsHard||FirstTutorialShowing||hadSavedAttempt||State.Count>0||State.Complete||Modal)return;
+            if(levelStartGuidesHeld||!gameplay||!session.CurrentLevel.IsHard||FirstTutorialShowing||hadSavedAttempt||State.Count>0||State.Complete||Modal)return;
             hardIntroActive=true;hardIntroElapsed=0;session.Save();hardIntroMessage.text=HardIntroMessages[Random.Range(0,HardIntroMessages.Length)];SetLocalActive(hardIntroPage,true);ApplyHardIntroPose();hardIntroLastClock=Time.realtimeSinceStartup;
         }
         void CloseHardIntro(){hardIntroActive=false;SetLocalActive(hardIntroPage,false);}
         void TickHardIntro()
         {
-            if(!hardIntroActive||applicationPaused)return;if(!gameObject.activeInHierarchy||Completing||Modal){CloseHardIntro();return;}
+            if(levelStartGuidesHeld||!hardIntroActive||applicationPaused)return;if(!gameObject.activeInHierarchy||Completing||Modal){CloseHardIntro();return;}
             float now=Time.realtimeSinceStartup;hardIntroElapsed+=now-hardIntroLastClock;hardIntroLastClock=now;if(hardIntroElapsed>=1.4f){CloseHardIntro();return;}ApplyHardIntroPose();
         }
         void PauseHardIntro(bool paused){if(hardIntroActive){if(!paused)hardIntroLastClock=Time.realtimeSinceStartup;SetLocalActive(hardIntroPage,!paused);}}

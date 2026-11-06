@@ -98,6 +98,7 @@ namespace GlitterPixel
         public void SelectGroup(int group,bool manual)=>SelectGroupCore(group,manual,false,false);
         void SelectGroupCore(int group,bool manual,bool fromDoubleTap,bool preserveHint)
         {
+            if(manual&&levelStartGuidesHeld)return;
             if(manual&&!fromDoubleTap){ReserveDoubleHandoff(true);if(ForcedDoubleGuide)return;}
             if(group<0||group>=State.Board.Pixels.Length||(State.Hidden[group]&&!paletteItems[group].Removing)||Modal||Completing)return;
             if(tutorialPhase>0&&(tutorialPhase!=1||group!=guideGroup))return;

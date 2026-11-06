@@ -1,0 +1,265 @@
+[
+  {
+    "prefab": "TxElementBtn.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0.5, y: 0.5}",
+      "  m_AnchorMax: {x: 0.5, y: 0.5}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 100, y: 100}"
+    ],
+    "scripts": [],
+    "buttons": [
+      {
+        "id": "3987298233285064282",
+        "path": "TxElementBtn/btn",
+        "methods": []
+      }
+    ],
+    "languages": []
+  },
+  {
+    "prefab": "TxElementFinalStepPanel.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0, y: 0}",
+      "  m_AnchorMax: {x: 1, y: 1}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 4, y: 4}"
+    ],
+    "scripts": [],
+    "buttons": [
+      {
+        "id": "3159493421814772245",
+        "path": "TxElementFinalStepPanel/Root/hideBtn",
+        "methods": []
+      },
+      {
+        "id": "7218416628634977045",
+        "path": "TxElementFinalStepPanel/Root/btn",
+        "methods": []
+      }
+    ],
+    "languages": [
+      {
+        "path": "TxElementFinalStepPanel/Root/btn/Text (Legacy)",
+        "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+        "fields": [
+          "  key: CLAIM"
+        ]
+      },
+      {
+        "path": "TxElementFinalStepPanel/Root/bg/title",
+        "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+        "fields": [
+          "  spriteList:",
+          "  - Key: 0",
+          "    Value: {fileID: 21300000, guid: d81ca5485302f6b45af08bd5d54305a4, type: 3}",
+          "  - Key: 1",
+          "    Value: {fileID: 21300000, guid: ac663127460cd654e9b50bb4b85978df, type: 3}"
+        ]
+      }
+    ]
+  },
+  {
+    "prefab": "TxElementGameStartPanel.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0, y: 0}",
+      "  m_AnchorMax: {x: 1, y: 1}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 4, y: 4}"
+    ],
+    "scripts": [],
+    "buttons": [
+      {
+        "id": "4874856918217244594",
+        "path": "TxElementGameStartPanel/Root/btn",
+        "methods": []
+      }
+    ],
+    "languages": []
+  },
+  {
+    "prefab": "TxElementMananger.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}"
+    ],
+    "scripts": [],
+    "buttons": [],
+    "languages": []
+  },
+  {
+    "prefab": "TxElementPanel.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0, y: 0}",
+      "  m_AnchorMax: {x: 1, y: 1}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 0, y: 0}"
+    ],
+    "scripts": [
+      {
+        "path": "TxElementPanel/Root/selectType",
+        "body": "MonoBehaviour:\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_GameObject: {fileID: 1359091199989990264}\n  m_Enabled: 1\n  m_EditorHideFlags: 0\n  m_Script: {fileID: 11500000, guid: 8875238d93ec4074a840053928b13c1d, type: 3}\n  m_Name: \n  m_EditorClassIdentifier: \n  objA: {fileID: 7741183260255202590}\n  objB: {fileID: 5683047779330297736}\n  updateEveryFrame: 0\n"
+      }
+    ],
+    "buttons": [
+      {
+        "id": "36094546568130276",
+        "path": "TxElementPanel/Root/main/btn",
+        "methods": []
+      },
+      {
+        "id": "6031211063857985883",
+        "path": "TxElementPanel/Root/title/hildeBtn",
+        "methods": []
+      },
+      {
+        "id": "2251555354111940771",
+        "path": "TxElementPanel/Root/selectType/selectTypeEnterBtn",
+        "methods": []
+      }
+    ],
+    "languages": [
+      {
+        "path": "TxElementPanel/Root/selectType/selectTypeEnterBtn/Text (Legacy)",
+        "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+        "fields": [
+          "  key: TxPanel_revise"
+        ]
+      },
+      {
+        "path": "TxElementPanel/Root/title/Image",
+        "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+        "fields": [
+          "  spriteList:",
+          "  - Key: 0",
+          "    Value: {fileID: 21300000, guid: 66fdd5cc5f0bce74db11cbf2ca95b136, type: 3}",
+          "  - Key: 1",
+          "    Value: {fileID: 21300000, guid: 8218ad1bf9b85f24cb2f34fe7503ba10, type: 3}"
+        ]
+      },
+      {
+        "path": "TxElementPanel/Root/main/Image",
+        "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+        "fields": [
+          "  spriteList:",
+          "  - Key: 0",
+          "    Value: {fileID: 21300000, guid: ec8d18e3d5f9064498f4c9b297176e49, type: 3}",
+          "  - Key: 1",
+          "    Value: {fileID: 21300000, guid: 56d0f1651b17785439b51f7f48c54239, type: 3}"
+        ]
+      }
+    ]
+  },
+  {
+    "prefab": "TxElementTypeSelectPanel.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0, y: 0}",
+      "  m_AnchorMax: {x: 1, y: 1}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 4, y: 4}"
+    ],
+    "scripts": [],
+    "buttons": [
+      {
+        "id": "6138590184067628895",
+        "path": "TxElementTypeSelectPanel/Root/HideBtn",
+        "methods": []
+      },
+      {
+        "id": "2838238531867959018",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/4",
+        "methods": []
+      },
+      {
+        "id": "6759209439442228666",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/1",
+        "methods": []
+      },
+      {
+        "id": "6561067268800558392",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/2",
+        "methods": []
+      },
+      {
+        "id": "985663547148182434",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/7",
+        "methods": []
+      },
+      {
+        "id": "7155276851500823490",
+        "path": "TxElementTypeSelectPanel/Root/submitBtn",
+        "methods": []
+      },
+      {
+        "id": "1209961516486992585",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/6",
+        "methods": []
+      },
+      {
+        "id": "1155548482268324644",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/3",
+        "methods": []
+      },
+      {
+        "id": "4442178759200754822",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/8",
+        "methods": []
+      },
+      {
+        "id": "456209884729965267",
+        "path": "TxElementTypeSelectPanel/Root/buttonAll/5",
+        "methods": []
+      }
+    ],
+    "languages": [
+      {
+        "path": "TxElementTypeSelectPanel/Root/submitBtn/Text (Legacy)",
+        "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+        "fields": [
+          "  key: SUBMIT"
+        ]
+      },
+      {
+        "path": "TxElementTypeSelectPanel/Root/title",
+        "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+        "fields": [
+          "  spriteList:",
+          "  - Key: 0",
+          "    Value: {fileID: 21300000, guid: 5e16c52e775c25f4b8df7f3d612fab4e, type: 3}",
+          "  - Key: 1",
+          "    Value: {fileID: 21300000, guid: f3f13c28cc7883944a4b7d5bdb932079, type: 3}"
+        ]
+      },
+      {
+        "path": "TxElementTypeSelectPanel/Root/HideBtn/Text (Legacy)",
+        "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+        "fields": [
+          "  key: CANCLE"
+        ]
+      }
+    ]
+  },
+  {
+    "prefab": "TxProgress.prefab",
+    "root": [
+      "  m_LocalScale: {x: 1, y: 1, z: 1}",
+      "  m_AnchorMin: {x: 0.5, y: 0.5}",
+      "  m_AnchorMax: {x: 0.5, y: 0.5}",
+      "  m_AnchoredPosition: {x: 0, y: 0}",
+      "  m_SizeDelta: {x: 100, y: 100}"
+    ],
+    "scripts": [],
+    "buttons": [
+      {
+        "id": "9197624280908255895",
+        "path": "TxProgress/btn",
+        "methods": []
+      }
+    ],
+    "languages": []
+  }
+]

@@ -77,7 +77,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
         claiming = closing = false;
         FullRewardText.text = FormatCash(request.FullRewardAmount);
         string captionKey = request.LevelNumber >= 1 && request.LevelNumber <= 2
-            ? "Claim" : request.Pending ? "ClaimAll" : "CONTINUE";
+            ? "Claim" : "ClaimAll";
         RewardButtonText.text = LanguageManager.Instance.GetText(captionKey);
         CollectText.text = LanguageManager.Instance.GetText("OnlyClaim") + " " + FormatCash(request.NormalRewardAmount);
         if (request.UseRewardedAd) RewardButton.Init(ClaimFullReward, nameof(LevelSuccessPanel));

@@ -64,7 +64,9 @@ public class CustomToolEditor
         try
         {
             GlitterPixelSaveResetFiles.Delete(savePath);
-            Debug.Log($"Glitter Pixel 游戏数据已重置：{savePath}\n主存档、备份、关卡进度和图库缓存已清除；已导出的图片保留。下次运行将按游戏配置初始化。");
+            PlayerPrefs.DeleteKey(EvaluationGamePanel.ShownPreferenceKey);
+            PlayerPrefs.Save();
+            Debug.Log($"Glitter Pixel 游戏数据已重置：{savePath}\n主存档、备份、关卡进度、图库缓存和评分弹窗记录已清除；已导出的图片保留。下次运行将按游戏配置初始化。");
         }
         catch (Exception error)
         {

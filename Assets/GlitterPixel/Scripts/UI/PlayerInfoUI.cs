@@ -10,6 +10,7 @@ namespace GlitterPixel
         public RectTransform point1, point2;
         public GlitterCompletionCoinBalance balance;
         public Canvas goldCanvas;
+        public RectTransform withdrawalPoint;
         public event Action CoinAnchorChanged;
         public Vector2 CoinScreenCenter => balance.CoinScreenCenter;
         public int DisplayedCoins => balance.Balance;

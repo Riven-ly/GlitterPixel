@@ -10,7 +10,7 @@ namespace GlitterPixel
         public CanvasGroup zoomButtonOpacity;
         bool firstNextPending;
         bool FirstTutorialShowing=>tutorialPhase>0||firstNextPending;
-        bool CanToggleZoom=>State!=null&&gameObject.activeInHierarchy&&!Completing&&!board.IsHintMove&&tutorialPhase==0&&!Modal&&!board.ButtonZoomActive;
+        bool CanToggleZoom=>!levelStartGuidesHeld&&State!=null&&gameObject.activeInHierarchy&&!Completing&&!board.IsHintMove&&tutorialPhase==0&&!Modal&&!board.ButtonZoomActive;
 
         void ResetFirstTutorial()
         {tutorialPhase=0;guideTarget=-1;firstNextPending=false;}
@@ -74,6 +74,7 @@ namespace GlitterPixel
         }
         void ShowGuide(string text,int cell)
         {
+            if(levelStartGuidesHeld)return;
             guideTarget=cell;SetLocalActive(guidePanel,true);referenceGuide.Present(GlitterReferenceGuide.Gesture.Tap,text,Vector2.zero,Vector2.zero);
             if(tutorialPhase==1)referenceGuide.ColorSelection=true;
             else{referenceGuide.SetHandArt(.8f);if(tutorialPhase==3)referenceGuide.Compact(text,1000,160);}
@@ -83,6 +84,7 @@ namespace GlitterPixel
         {
             bool zoomAvailable=CanToggleZoom;
             zoomButton.GetComponent<Button>().interactable=zoomAvailable;zoomButtonOpacity.alpha=zoomAvailable||board.ButtonZoomActive?1:.45f;
+            if(levelStartGuidesHeld)return;
             if(navigationKind!=NavigationKind.None){UpdateNavigationGeometry();return;}
             if(toolIntroMounted){UpdateToolTutorialGeometry();return;}
             if(!guidePanel.activeSelf||State==null)return;

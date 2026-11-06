@@ -23,7 +23,7 @@ namespace GlitterPixel
         {
             get{foreach(string id in toolIntroEligible)if(LevelIndex+1==Config.Unlock(id)&&(ToolRecord(id,"offered")||session.CountTool(id)>0))return true;return false;}
         }
-        bool ToolIntroCaptureInput=>toolIntroId.Length>0&&applicationFocused&&!applicationPaused&&!Modal&&gameObject.activeInHierarchy&&!Completing&&!FirstTutorialShowing&&navigationKind==NavigationKind.None;
+        bool ToolIntroCaptureInput=>!levelStartGuidesHeld&&toolIntroId.Length>0&&applicationFocused&&!applicationPaused&&!Modal&&gameObject.activeInHierarchy&&!Completing&&!FirstTutorialShowing&&navigationKind==NavigationKind.None;
         public bool TutorialCapturesPointer=>ForcedDoubleGuide&&!Modal&&!applicationPaused&&applicationFocused||ToolIntroCaptureInput;
         bool ToolIntroBlocked=>!applicationFocused||applicationPaused||!gameObject.activeInHierarchy||State.Complete||Completing||Modal||FirstTutorialShowing||navigationKind!=NavigationKind.None||hardIntroActive||skinSwitching||board.Moving||board.Rebounding||navigationInput.GestureDragged||NavigationPointerHeld||Mathf.Abs(board.Zoom-board.TargetZoom)>.001f||pendingAutoGroup>=0||Flights.Count>0||Threads.Count>0||shimmerFill.PendingCount>0||feedbacks>0||board.HasGroupFeedback||board.HasFillAnimation||presenting||bombWaves.Count>0||Armed.Length>0&&Armed!=toolIntroId||paletteMotion.TutorialTransitionActive||judgmentFeedback.Playing||progressView.Processing||receiptPresentation;
         Button ToolIntroButton=>toolButtons[Array.IndexOf(toolIds,toolIntroId)];
@@ -52,6 +52,7 @@ namespace GlitterPixel
         {get{foreach(string id in toolIntroEligible)if(id!="hint"&&session.CountTool(id)>0)return true;return false;}}
         void TickToolTutorial(float delta)
         {
+            if(levelStartGuidesHeld)return;
             if(Completing){toolIntroPending.Clear();DismissToolTutorial();return;}
             if(toolIntroId.Length>0&&(LevelIndex+1!=Config.Unlock(toolIntroId)||toolAccessLevel<Config.Unlock(toolIntroId)||session.CountTool(toolIntroId)<=0))DismissToolTutorial();
             if(toolIntroId.Length>0&&Armed.Length>0&&Armed!=toolIntroId)CancelTool();

@@ -269,7 +269,7 @@ namespace GlitterPixel.Editor
                 Native(rect&&UnitScale(rect)&&rect.anchorMin==Vector2.zero&&rect.anchorMax==Vector2.one&&rect.sizeDelta.sqrMagnitude<.0001f,"Gameplay must own an unscaled fullscreen native RectTransform.");
             }
             var purchase=root.GetComponentInChildren<GlitterEconomyView>(true);
-            if(purchase)Native(purchase.purchaseTitle&&purchase.purchaseTitle.fontSize==90&&purchase.purchaseDescription&&purchase.purchaseDescription.fontSize==60&&purchase.purchasePrice&&purchase.purchasePrice.fontSize==75,"Purchase fonts were not saved at their native sizes.");
+            if(purchase)Native(purchase.purchaseTitle&&purchase.purchaseTitle.fontSize==90&&purchase.purchaseDescription&&purchase.purchaseDescription.fontSize==60&&purchase.purchaseFree&&purchase.purchaseFree.fontSize==75,"Purchase fonts were not saved at their native sizes.");
             var gallery=root.GetComponentInChildren<GlitterGalleryView>(true);
             if(gallery)
             {

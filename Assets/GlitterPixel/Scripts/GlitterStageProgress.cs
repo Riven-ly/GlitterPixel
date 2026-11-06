@@ -7,7 +7,6 @@ namespace GlitterPixel
     public sealed class GlitterStageProgress : MonoBehaviour
     {
         public RectTransform layoutSpace;
-        Vector2 DesignPoint(Vector2 screen){GlitterUICoordinates.ScreenPointToLocalPointInRectangle(layoutSpace,screen,out var p);return new Vector2(p.x-layoutSpace.rect.xMin,layoutSpace.rect.yMax-p.y);}
         public Image track,fill,feedbackImage;
         public Image[] nodes,dividers;
         public Sprite[] locked,reached,feedback;
@@ -86,8 +85,7 @@ namespace GlitterPixel
             rendering=true;
             try
             {
-            var canvasRect=layoutSpace;float unit=Mathf.Min(canvasRect.rect.width/1080,canvasRect.rect.height/1920);Rect safe=Screen.safeArea;Vector2 safeTop=DesignPoint(new Vector2(safe.xMin,safe.yMax)),safeBottom=DesignPoint(new Vector2(safe.xMax,safe.yMin));float center=(safeTop.x+safeBottom.x)*.5f;
-            float progressWidth=Mathf.Min(Mathf.Clamp((safeBottom.x-safeTop.x-480*unit)*.75f,1,414*unit),Mathf.Max(2*Mathf.Min(center-safeTop.x-174*unit,safeBottom.x-306*unit-center),1));RectAt((RectTransform)transform,new Vector2(center-progressWidth*.5f,safeTop.y),new Vector2(progressWidth,153*unit));
+            float progressWidth=Mathf.Max(((RectTransform)transform).rect.width,1);
             float u=Unit,width=Mathf.Max(((RectTransform)transform).rect.width-42*u,1);RectAt(track.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));RectAt(fill.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));fill.fillAmount=Displayed;
             for(int i=0;i<3;i++)
             {

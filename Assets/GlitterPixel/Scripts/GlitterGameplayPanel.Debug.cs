@@ -7,7 +7,7 @@ namespace GlitterPixel
     {
         public bool CanDebugCompleteLevel => Application.isPlaying && isActiveAndEnabled &&
             session is GlitterGameSession && session.IsGameplayActive && State != null &&
-            !Completing && !skinSwitching && !applicationPaused && !Modal;
+            !levelStartGuidesHeld && !Completing && !skinSwitching && !applicationPaused && !Modal;
         public bool CanDebugCompleteColor => CanDebugCompleteLevel && !State.Complete;
 
         public bool DebugCompleteColor()

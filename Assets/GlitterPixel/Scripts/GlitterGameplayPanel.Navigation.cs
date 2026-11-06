@@ -21,8 +21,8 @@ namespace GlitterPixel
         float navigationEntered,navigationButtonRead,navigationButtonLastTick=-1;
         bool navigationPinchFinished,navigationButtonSkipped,navigationButtonReset;
         bool NavigationDoubleDone=>Tutorials.Read(GlitterTutorialFlag.DoubleTapHandled)||Tutorials.Read(GlitterTutorialFlag.DoubleTapLearned);
-        public bool ForcedDoubleGuide=>navigationForced&&!navigationDisabled&&LevelIndex==0&&!NavigationDoubleDone;
-        bool NavigationBlocked=>!applicationFocused||applicationPaused||Armed.Length>0||presenting||FirstTutorialShowing||Modal||board.IsHintMove||ToolTutorialActive||Selected<0||skinSwitching;
+        public bool ForcedDoubleGuide=>!levelStartGuidesHeld&&navigationForced&&!navigationDisabled&&LevelIndex==0&&!NavigationDoubleDone;
+        bool NavigationBlocked=>levelStartGuidesHeld||!applicationFocused||applicationPaused||Armed.Length>0||presenting||FirstTutorialShowing||Modal||board.IsHintMove||ToolTutorialActive||Selected<0||skinSwitching;
         bool NavigationMotion=>board.Moving||board.Rebounding||navigationInput.GestureDragged||NavigationPointerHeld||Mathf.Abs(board.Zoom-board.TargetZoom)>.001f||pendingAutoGroup>=0||Flights.Count>0||Threads.Count>0||shimmerFill.PendingCount>0||feedbacks>0||board.HasGroupFeedback||board.HasFillAnimation||paletteMotion.TutorialTransitionActive;
         bool NavigationIdleReady=>navigationLastInput<0||Time.unscaledTime-navigationLastInput>=.5f;
         void ResetNavigation(bool gameplay)
@@ -46,11 +46,12 @@ namespace GlitterPixel
         }
         void TickNavigation()
         {
-            if(navigationDisabled)return;float now=Time.unscaledTime;
+            if(levelStartGuidesHeld||navigationDisabled)return;float now=Time.unscaledTime;
             if(navigationKind==NavigationKind.DoubleTap&&referenceGuide.VisualVisible&&referenceGuide.HandsVisible&&!NavigationBlocked&&!NavigationMotion)
             {if(navigationLastTick>=0)navigationRead+=Mathf.Max(0,now-navigationLastTick);navigationLastTick=now;}else navigationLastTick=-1;
             if(Completing||State.Complete){navigationDisabled=true;navigationForced=false;DismissNavigation();SetGuideCapture(false);return;}
             if(navigationKind==NavigationKind.Success&&now>=navigationSuccessUntil)DismissNavigation();
+            if(LevelIndex==2&&!styleSelectionEnabled){if(navigationKind==NavigationKind.Style)DismissNavigation();return;}
             if(LevelIndex>2||navigationKind==NavigationKind.None&&(LevelIndex==0&&NavigationDoubleDone||LevelIndex==1&&navigationPinchFinished&&NavigationButtonTipDone))return;
             if(NavigationBlocked)
             {HideNavigationForBlock();return;}
@@ -225,6 +226,7 @@ namespace GlitterPixel
         {
             var palette=ScreenRect(paletteScroll.transform);if(point.x<0||point.x>=Screen.width||point.y>Screen.height||point.y<=palette.yMax+9*CanvasScale)return true;
             foreach(var entry in new[]{settingsEntry,zoomButton,skinButton,cycleButton})if(entry.activeInHierarchy&&ScreenRect(entry.transform).Contains(point))return true;
+            if(galleryEntry&&galleryEntry.gameObject.activeInHierarchy&&ScreenRect(galleryEntry).Contains(point))return true;
             foreach(var button in toolButtons)if(button.gameObject.activeInHierarchy&&ScreenRect(button.transform).Contains(point))return true;
             return progressView.ContainsScreenPoint(point);
         }

@@ -65,6 +65,7 @@
     <Compile Include="Assets\Editor\tool\CustomToolEditor.cs" />
     <Compile Include="Assets\Editor\GlitterGalleryRepositoryValidation.cs" />
     <Compile Include="Assets\Editor\GlitterSimulatorInputPlugin.cs" />
+    <Compile Include="Assets\Editor\GlitterGameplayGalleryAuthoring.cs" />
     <Compile Include="Assets\Editor\GlitterUnifiedLevelValidation.cs" />
     <Compile Include="Assets\Editor\GlitterSaveCodecBaseline.cs" />
     <Compile Include="Assets\Editor\GlitterGalleryScrollRectUpgrade.cs" />

@@ -41,6 +41,7 @@ namespace GlitterPixel
         }
         void TickIdleHint(float delta)
         {
+            if(levelStartGuidesHeld)return;
             if(idleDelay!=Config.IdleZoomHintDelaySeconds||idleScaleLimit!=Config.IdleZoomHintScale)
             {idleDelay=Config.IdleZoomHintDelaySeconds;idleScaleLimit=Config.IdleZoomHintScale;ResetIdleHint();}
             if(IdleHintBlocked){ResetIdleHint();return;}idleSeconds+=delta;if(idleSeconds<=idleDelay)return;

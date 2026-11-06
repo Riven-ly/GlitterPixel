@@ -1,0 +1,759 @@
+{
+  "copies": [
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/FlickerEffectAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/FlickerEffectAnim.anim",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/FlickerEffectAnim.anim"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/FlickerEffectAnim.anim.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/FlickerEffectAnim.anim.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/FlickerEffectAnim.anim.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementBtn.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementBtn.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementBtn.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementBtn.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementBtn.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementBtn.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementFinalStepPanel.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementFinalStepPanel.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementFinalStepPanel.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementFinalStepPanel.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementFinalStepPanel.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementFinalStepPanel.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementGameStartPanel.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementGameStartPanel.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementGameStartPanel.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementGameStartPanel.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementGameStartPanel.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementGameStartPanel.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementMananger.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementMananger.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementMananger.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementMananger.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementMananger.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementMananger.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementPanel.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementPanel.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementPanel.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementPanel.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementPanel.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementPanel.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementTypeSelectPanel.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementTypeSelectPanel.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementTypeSelectPanel.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxElementTypeSelectPanel.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxElementTypeSelectPanel.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementTypeSelectPanel.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxProgress.prefab",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxProgress.prefab",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgress.prefab"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxProgress.prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxProgress.prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgress.prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxProgressAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxProgressAnim.anim",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgressAnim.anim"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab/TxProgressAnim.anim.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab/TxProgressAnim.anim.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgressAnim.anim.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/baoxiang.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/baoxiang.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/baoxiang.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/baoxiang.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/baoxiang.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/baoxiang.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/A-hui.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A-hui.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A-hui.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/A-hui.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A-hui.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A-hui.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/A.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/A.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/E-hui.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E-hui.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E-hui.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/E-hui.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E-hui.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E-hui.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/E.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/E.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/FinalStep-pty.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep-pty.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep-pty.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/FinalStep-pty.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep-pty.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep-pty.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/FinalStep.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/FinalStep.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/G-hui.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G-hui.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G-hui.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/G-hui.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G-hui.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G-hui.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/G.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/G.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/R-hui.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R-hui.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R-hui.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/R-hui.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R-hui.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R-hui.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/R.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/R.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/T-hui.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T-hui.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T-hui.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/T-hui.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T-hui.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T-hui.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/T.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/T.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/tanchuang.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/tanchuang.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/tanchuang.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep/tanchuang.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep/tanchuang.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/tanchuang.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/guang1.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/guang1.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/guang1.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/guang1.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/guang1.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/guang1.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/guang2.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/guang2.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/guang2.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/guang2.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/guang2.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/guang2.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/anniu-xiao.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/anniu-xiao.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu-xiao.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/anniu-xiao.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/anniu-xiao.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu-xiao.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/anniu.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/anniu.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/anniu.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/anniu.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/beijing.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/beijing.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/beijing.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/beijing.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/beijing.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/beijing.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/bobao-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/bobao-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/bobao-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/bobao-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/bobao-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/bobao-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/CashBalance-pty.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance-pty.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance-pty.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/CashBalance-pty.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance-pty.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance-pty.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/CashBalance.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/CashBalance.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/ding2.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/ding2.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/ding2.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/ding2.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/ding2.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/ding2.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/jindutiao-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/jindutiao-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/jindutiao.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/jindutiao.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/laba.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/laba.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/laba.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/laba.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/laba.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/laba.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/paypal.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/paypal.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/paypal.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/paypal.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/paypal.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/paypal.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/shengyu-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/shengyu-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/shengyu-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/shengyu-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/shengyu-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/shengyu-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/withdaw-pty.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw-pty.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw-pty.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/withdaw-pty.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw-pty.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw-pty.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/withdaw.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/withdaw.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/x.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/x.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/x.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/x.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/x.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/x.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/xjxx-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/xjxx-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/xjxx-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/xjxx-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/xjxx-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/xjxx-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/zhanghu-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/zhanghu-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/zhanghu-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main/zhanghu-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main/zhanghu-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main/zhanghu-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/anniu.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/anniu.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/anniu.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/anniu.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/anniu.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/anniu.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/jindutiao-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/jindutiao-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/jindutiao.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/jindutiao.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/qipao.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/qipao.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/qipao.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress/qipao.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress/qipao.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress/qipao.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/tanchuang.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/tanchuang.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/tanchuang.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/tanchuang.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/tanchuang.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/tanchuang.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/1.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/1.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/1.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/1.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/1.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/1.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/2.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/2.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/2.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/2.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/2.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/2.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/3.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/3.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/3.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/3.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/3.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/3.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/4.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/4.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/4.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/4.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/4.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/4.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/5.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/5.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/5.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/5.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/5.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/5.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/6.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/6.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/6.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/6.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/6.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/6.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/7.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/7.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/7.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/7.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/7.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/7.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/8.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/8.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/8.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type/8.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type/8.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type/8.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/1.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/1.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/1.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/1.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/1.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/1.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/2.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/2.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/2.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/2.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/2.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/2.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lan.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lan.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lan.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lan.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lan.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lan.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lv.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lv.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lv.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lv.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lv.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lv.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu-di.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu-di.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu-di.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu-di.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu-di.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu-di.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/didididi.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/didididi.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/didididi.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/didididi.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/didididi.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/didididi.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/huidi.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/huidi.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/huidi.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/huidi.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/huidi.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/huidi.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/tanchuang.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/tanchuang.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/tanchuang.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/tanchuang.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/tanchuang.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/tanchuang.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/xuanzhong.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/xuanzhong.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/xuanzhong.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel/xuanzhong.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/xuanzhong.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/xuanzhong.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/Font/GrilledCheese BTN Toasted.ttf",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/Font/GrilledCheese BTN Toasted.ttf",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/Font/GrilledCheese BTN Toasted.ttf"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/Font/GrilledCheese BTN Toasted.ttf.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/Font/GrilledCheese BTN Toasted.ttf.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/Font/GrilledCheese BTN Toasted.ttf.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralHidePanelAnim.anim"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/ABResManager/Texture/chaopiao.png",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/ABRes/ABResManager/Texture/chaopiao.png",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/ABRes/ABResManager/Texture/chaopiao.png"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/ABResManager/Texture/chaopiao.png.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Dependencies/ABRes/ABResManager/Texture/chaopiao.png.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Dependencies/ABRes/ABResManager/Texture/chaopiao.png.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Prefab.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Prefab.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Prefab.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/finalStep.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/finalStep.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/main.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/main.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/main.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/progress.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/progress.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/progress.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/type.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/type.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/type.meta"
+    },
+    {
+      "source": "D:/ww0rmm0905-dot/Git_PlayingCard2/Assets/ABRes/TxElement/Texture/TypeSelectPanel.meta",
+      "target": "D:/AA_GlitterPixel/Git_GlitterPixel/Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel.meta",
+      "relative": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel.meta"
+    }
+  ],
+  "omittedMeta": [
+    "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralOpenPanelAnim.anim.meta",
+    "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralHidePanelAnim.anim.meta"
+  ],
+  "mismatch": []
+}

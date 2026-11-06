@@ -16,7 +16,7 @@ namespace GlitterPixel
         {forcedTouches.Clear();forcedTouchId=-1;forcedPressed=forcedCancelled=false;forcedTapAt=-1;}
         public void CaptureGuideInput()
         {
-            if(!gameObject.activeInHierarchy)return;ReserveDoubleHandoff();
+            if(levelStartGuidesHeld||!gameObject.activeInHierarchy)return;ReserveDoubleHandoff();
             bool capture=ForcedDoubleGuide&&!Modal&&applicationFocused&&!applicationPaused;SetGuideCapture(capture||ToolIntroCaptureInput);if(!capture){if(ForcedDoubleGuide)ResetForcedPointer();ProcessToolGuideInput();TrackNavigationInput();return;}
             if(GlitterTouchInput.TouchCount>0)
             {

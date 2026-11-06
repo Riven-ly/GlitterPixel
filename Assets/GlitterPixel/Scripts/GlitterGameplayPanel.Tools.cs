@@ -25,7 +25,7 @@ namespace GlitterPixel
         {
             bool sameSession=session!=null&&receiptSession==session.SessionId;
             receiptPending=receiptPresentation=false;receiptTool="";RefreshInventory();
-            if(!arm||!sameSession||State.Complete||!isActiveAndEnabled||Modal||presenting||board.Moving||toolId=="hint"||toolAccessLevel<Config.Unlock(toolId)||session.CountTool(toolId)<=0)return;
+            if(!arm||!sameSession||levelStartGuidesHeld||State.Complete||!isActiveAndEnabled||Modal||presenting||board.Moving||toolId=="hint"||toolAccessLevel<Config.Unlock(toolId)||session.CountTool(toolId)<=0)return;
             ClearDoubleTap();Armed=toolId;board.ToolArmed=true;board.MarkDirty();ToolTutorialToolsChanged();RefreshInventory();
         }
         public string InventoryMarker(string id)=>receiptPending&&receiptTool==id?receiptMarker:session.CountTool(id)>0?session.CountTool(id).ToString():"+";
@@ -35,7 +35,7 @@ namespace GlitterPixel
         public void UseTool(string id)
         {
             LastInteraction=Time.unscaledTime;
-            bool blocked=id=="hint"?applicationPaused||!gameObject.activeSelf||Completing||Modal||board.IsHintMove:InputBlocked;
+            bool blocked=id=="hint"?levelStartGuidesHeld||applicationPaused||!gameObject.activeSelf||Completing||Modal||board.IsHintMove:InputBlocked;
             if(blocked||tutorialPhase>0||toolAccessLevel<Config.Unlock(id))return;
             Click();
             if(session.CountTool(id)<=0){CancelTool();PurchaseRequested?.Invoke(id);return;}

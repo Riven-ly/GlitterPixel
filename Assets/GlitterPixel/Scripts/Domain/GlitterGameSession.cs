@@ -347,6 +347,13 @@ namespace GlitterPixel
             record.coinsCollected = true; Player.Save(); WalletChanged?.Invoke(Player.coins); return true;
         }
 
+        public void GrantWithdrawalBonus(int cents)
+        {
+            if (disposed || cents <= 0) return;
+            Player.coins = checked(Player.coins + cents);
+            Player.Save(); WalletChanged?.Invoke(Player.coins);
+        }
+
         public bool TryGrantTool(string id, bool purchased, out GlitterToolGrant grant)
         {
             grant = null;

@@ -244,7 +244,7 @@ namespace GlitterPixel.Editor
             CheckNormal(); view.Tick(2); CheckNormal(); report.freeStayedNormal = true;
 
             CallFlow("OpenPurchase", "magic"); var purchase = UIManager.Instance.GetUI<GlitterToolPurchasePanel>();
-            Require(purchase && purchase.isOpen, "The real purchase route did not open."); purchase.OnBuy();
+            Require(purchase && purchase.isOpen, "The real purchase route did not open."); CallFlow("BuyTool", "magic");
             receipt = UIManager.Instance.GetUI<GlitterToolReceiptPanel>(); view = receipt.GetComponentInChildren<GlitterToolReceiptView>(true);
             CheckRaised(); Require(!purchase.GetComponentInChildren<GlitterEconomyView>(true).purchaseCard.gameObject.activeSelf, "Purchased receipt did not enter receiving state.");
             watchedReceipt = receipt; cancelledReceipts = 0; receipt.Cancelled += WatchReceiptCancelled;

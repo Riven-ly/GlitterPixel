@@ -1,0 +1,485 @@
+{
+  "assets": [
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/FlickerEffectAnim.anim",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/FlickerEffectAnim.anim",
+      "guid": "0a6a7a3a6a8c3f845811980750b18473",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementBtn.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementBtn.prefab",
+      "guid": "c9d92b173c8b1174ca98b598539b6993",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementFinalStepPanel.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementFinalStepPanel.prefab",
+      "guid": "be23d7e77c14e27459a2d42d3e62cade",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementGameStartPanel.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementGameStartPanel.prefab",
+      "guid": "038ef7c62a35a0a4b8c7038c3cebccab",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementMananger.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementMananger.prefab",
+      "guid": "769b95813c2ac9f4e8ece9bdf7c9da03",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementPanel.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementPanel.prefab",
+      "guid": "5fb51cf83d9d4c544a3865ee7560bb5a",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxElementTypeSelectPanel.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxElementTypeSelectPanel.prefab",
+      "guid": "5effbd3cdc43c134ea9c7e739b5cc353",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxProgress.prefab",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgress.prefab",
+      "guid": "3b4804ab15c31fc46a15198f6d4c7dd9",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Prefab/TxProgressAnim.anim",
+      "target": "Assets/Withdrawal/Resources/TxElement/Prefab/TxProgressAnim.anim",
+      "guid": "ec0c50ee46c260c48a08c391833a0a23",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/baoxiang.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/baoxiang.png",
+      "guid": "13f0fc202d6d65b428cec20eef4c9101",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/A-hui.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A-hui.png",
+      "guid": "2fb241525e90f0f49bf265c4fa68d999",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/A.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/A.png",
+      "guid": "f9b308da1c60aec468d95f25707e9bf1",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/E-hui.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E-hui.png",
+      "guid": "dc77caae251cf81458c8aae2354b09d0",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/E.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/E.png",
+      "guid": "7dcb86b616a665f459aeebcb75f03ee8",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/FinalStep-pty.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep-pty.png",
+      "guid": "ac663127460cd654e9b50bb4b85978df",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/FinalStep.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/FinalStep.png",
+      "guid": "d81ca5485302f6b45af08bd5d54305a4",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/G-hui.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G-hui.png",
+      "guid": "c608195f413c6734baf9de0052642923",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/G.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/G.png",
+      "guid": "f679aa01c736eea4ea7799e74a3b2b2a",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/R-hui.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R-hui.png",
+      "guid": "6343292883a0e5545bcf14679d81eef8",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/R.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/R.png",
+      "guid": "aae2825b3a279c44a9683a678f758335",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/T-hui.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T-hui.png",
+      "guid": "f044957e2bba2ca4b9afa230aa46f7e3",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/T.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/T.png",
+      "guid": "4b4bc266f79daba4887efbc02871b860",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/finalStep/tanchuang.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/finalStep/tanchuang.png",
+      "guid": "472c585d4366bf24b8a98460fd35d7e3",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/guang1.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/guang1.png",
+      "guid": "c71439a7b2f502646b72bc64c9deba0c",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/guang2.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/guang2.png",
+      "guid": "63e518a0fd3b9d148874c0490bd957c1",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/anniu-xiao.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu-xiao.png",
+      "guid": "698a21fd1ff286845a5aa01134dd1cd1",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/anniu.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/anniu.png",
+      "guid": "16cf7abc767c3b5488ce66fe6052d4ac",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/beijing.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/beijing.png",
+      "guid": "7c2a8764109c4fb409faf9faa0b49909",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/bobao-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/bobao-di.png",
+      "guid": "28214766cf783d745823696f7301ce54",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/CashBalance-pty.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance-pty.png",
+      "guid": "56d0f1651b17785439b51f7f48c54239",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/CashBalance.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/CashBalance.png",
+      "guid": "ec8d18e3d5f9064498f4c9b297176e49",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/di.png",
+      "guid": "7556e6891239d8b4b8fbb6b7c136e667",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/ding2.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/ding2.png",
+      "guid": "a654a628bf566944aad6b24876c992da",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/jindutiao-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao-di.png",
+      "guid": "015c3d2811424c543aa11e924216e050",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/jindutiao.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/jindutiao.png",
+      "guid": "2a96da0197274014d8e24bede3f915e6",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/laba.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/laba.png",
+      "guid": "0d8086b99f3fe6f4e90b2201aad6c161",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/paypal.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/paypal.png",
+      "guid": "a0c231ad1095c8f4898f4cefeb3db3de",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/shengyu-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/shengyu-di.png",
+      "guid": "68954a1535a81944d85b082b51dc916e",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/withdaw-pty.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw-pty.png",
+      "guid": "8218ad1bf9b85f24cb2f34fe7503ba10",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/withdaw.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/withdaw.png",
+      "guid": "66fdd5cc5f0bce74db11cbf2ca95b136",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/x.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/x.png",
+      "guid": "bc95164be6ff111478196c6f9bfa8bee",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/xjxx-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/xjxx-di.png",
+      "guid": "41ea0b87fcfe9d84693bd379a7564f51",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/main/zhanghu-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/main/zhanghu-di.png",
+      "guid": "504374ebcbd2905488b353f4dff14874",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/progress/anniu.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/progress/anniu.png",
+      "guid": "79bf591a7166f6f41b76ed9f7e2be1f0",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/progress/jindutiao-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao-di.png",
+      "guid": "64498090fe1d3ac49ad822fb932f6d63",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/progress/jindutiao.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/progress/jindutiao.png",
+      "guid": "70da17aae2806e04599e492d2b87800e",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/progress/qipao.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/progress/qipao.png",
+      "guid": "9613c6f9e63720140a585ab0ea5cdc03",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/tanchuang.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/tanchuang.png",
+      "guid": "ff38ed8298585da418a875bd4665805f",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/1.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/1.png",
+      "guid": "a08e129c794ca2842b276abbd1ba6371",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/2.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/2.png",
+      "guid": "42fc8cc249826b2449658ff9da6b003f",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/3.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/3.png",
+      "guid": "65c7bc2976b465c479fe46a9efebf1ba",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/4.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/4.png",
+      "guid": "e71a4217330cde4418308ee4b9a78a86",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/5.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/5.png",
+      "guid": "e5017842ab89b26448e7987cda600475",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/6.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/6.png",
+      "guid": "a1b844fb842850b42a6624195b926eaa",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/7.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/7.png",
+      "guid": "0e41ce67d2cd8dc4aa504d8fbfb07ba4",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/type/8.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/type/8.png",
+      "guid": "c62a7d69cdda04542936744be65ad1ec",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/1.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/1.png",
+      "guid": "68ae8f7920bc53048bcf87c0dbe3f9e8",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/2.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/2.png",
+      "guid": "d7bb9b2783c5c6248812d75f7a76c96e",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lan.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lan.png",
+      "guid": "af9382712e413f44392c585ef6ba5299",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/anniu-lv.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/anniu-lv.png",
+      "guid": "e6c10e9ad10151a4eb80039ca9382c99",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod-pty.png",
+      "guid": "f3f13c28cc7883944a4b7d5bdb932079",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/ChooseYourWithdrawalMethod.png",
+      "guid": "5e16c52e775c25f4b8df7f3d612fab4e",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu-di.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu-di.png",
+      "guid": "94c72a5f0b5e9db4795840ab2e8eb959",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/cuowu.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/cuowu.png",
+      "guid": "3b5b9d76f90e2dc419d3886bb2a66a3e",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/didididi.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/didididi.png",
+      "guid": "0e1e6d2bc7d70d040a332114b4299a9c",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/huidi.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/huidi.png",
+      "guid": "c79a956436362e24c90cbdf3f129b12f",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/tanchuang.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/tanchuang.png",
+      "guid": "10f1e7d825afada4698b4df7907bd5e1",
+      "conflict": null
+    },
+    {
+      "source": "Assets/ABRes/TxElement/Texture/TypeSelectPanel/xuanzhong.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Texture/TypeSelectPanel/xuanzhong.png",
+      "guid": "8f811786890d9ec4ab302950d536c1ed",
+      "conflict": null
+    },
+    {
+      "source": "Assets/Font/GrilledCheese BTN Toasted.ttf",
+      "target": "Assets/Withdrawal/Resources/TxElement/Dependencies/Font/GrilledCheese BTN Toasted.ttf",
+      "guid": "039fb5749e6d2094ebe5386370224dc0",
+      "conflict": null
+    },
+    {
+      "source": "Assets/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "target": "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralOpenPanelAnim.anim",
+      "guid": "0c49c6844a5021742a60f713fe963a25",
+      "conflict": "Assets/RoyalSmash/RatingImported/Animation/UIPanel/GeneralOpenPanelAnim.anim"
+    },
+    {
+      "source": "Assets/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "target": "Assets/Withdrawal/Resources/TxElement/Dependencies/Animation/UIPanel/GeneralHidePanelAnim.anim",
+      "guid": "805a1de42bbb99f4a9c2a97069a4fa92",
+      "conflict": "Assets/RoyalSmash/RatingImported/Animation/UIPanel/GeneralHidePanelAnim.anim"
+    },
+    {
+      "source": "Assets/ABRes/ABResManager/Texture/chaopiao.png",
+      "target": "Assets/Withdrawal/Resources/TxElement/Dependencies/ABRes/ABResManager/Texture/chaopiao.png",
+      "guid": "20ee968c1f2473948ad6dea57d772f26",
+      "conflict": null
+    }
+  ],
+  "scripts": [
+    {
+      "guid": "7ce72a5400777e54eb257da47b72ac9c",
+      "path": "Assets/scripts/TxElement/TxElementBtn.cs"
+    },
+    {
+      "guid": "ca172b1b9ee7cb843a193c935893b1b0",
+      "path": "Assets/scripts/language/MultilingualText.cs"
+    },
+    {
+      "guid": "f1a5ef26c16ff2c478697335a8eac253",
+      "path": "Assets/scripts/TxElement/TxElementFinalStepPanel.cs"
+    },
+    {
+      "guid": "bcf255b0bcb076a42b2c3d1c5b6fba68",
+      "path": "Assets/scripts/language/MultilingualSprite.cs"
+    },
+    {
+      "guid": "f6ea52721e5a0964db76be7847c1d8b0",
+      "path": "Assets/scripts/TxElement/TxElementGameStartPanel.cs"
+    },
+    {
+      "guid": "61dfeb8a70a32a344a2bae461ab9c1dc",
+      "path": "Assets/scripts/TxElement/TxElementMananger.cs"
+    },
+    {
+      "guid": "8875238d93ec4074a840053928b13c1d",
+      "path": "Assets/scripts/TwoPointMiddle.cs"
+    },
+    {
+      "guid": "ebea7e0ac85df084491124f72a08ea73",
+      "path": "Assets/scripts/TxElement/main/TxElementPanel.cs"
+    },
+    {
+      "guid": "bbb75c4d94119054687f4061136c5f64",
+      "path": "Assets/scripts/TxElement/TypeSelectPanel/TxElementTypeSelectPanel.cs"
+    },
+    {
+      "guid": "7c669f8a2e93c884bb076a0ad6f6d597",
+      "path": "Assets/scripts/TxElement/TxProgress.cs"
+    }
+  ],
+  "unresolved": [
+    "12dce32b01824d94ebb9356658e48d22",
+    "2c64450fa688f4f4997f0af2404393cb",
+    "9193021bd5db04c4da3b381b3ffba50f",
+    "3d75a4673227bbc49920b33546323e01",
+    "766ec4d230660c04ab73a20a1ef36025"
+  ]
+}

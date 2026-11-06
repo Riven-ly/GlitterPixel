@@ -232,7 +232,7 @@ namespace GlitterPixel
 
     [Serializable] public partial class GlitterLevelSave
     {
-        public string id, artwork, skin="yarn";
+        public string id, artwork, skin="gem";
         public string completionSkin="",completionVariant="";
         public bool completionStyleInferred;
         public int[] order=Array.Empty<int>();
@@ -258,7 +258,7 @@ namespace GlitterPixel
     {
         public int version=1,currentLevel,coins=200,hints=3,bombs=2,magic=2;
         public long floatingAvailableUnixMs;
-        public string skin="yarn",gemVariant="single";
+        public string skin="gem",gemVariant="single";
         public bool sound=true,vibration=true,highlight=true,autoSwitch=true,tutorialDone,zoomTutorialDone,navigationDone;
         public int navigationVersion;
         public bool navigationSuppressedOnUpgrade,autoColorExplained,doubleTapPending,doubleTapHandled,doubleTapLearned;

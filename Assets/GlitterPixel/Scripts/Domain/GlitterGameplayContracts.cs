@@ -110,6 +110,8 @@ namespace GlitterPixel
     // Independent pages receive semantic data; the reference is to a business port, never another view.
     public sealed class GlitterGameplayPageData
     {
+        public bool Resume;
+        public bool DeferStartGuides;
         public IGlitterGameplaySession Session;
         public IGlitterAudioFeedback Audio;
     }

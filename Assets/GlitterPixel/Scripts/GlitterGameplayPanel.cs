@@ -16,6 +16,8 @@ namespace GlitterPixel
         public GlitterBoardInput boardInput;
         public GlitterShimmerFill shimmerFill;
         public GameObject settingsEntry,zoomButton,skinButton,cycleButton,guidePanel;
+        public RectTransform galleryEntry;
+        public Button galleryButton;
         public Text progressLabel;
         public Image progressFill;
         public Image[] milestoneImages;
@@ -35,8 +37,9 @@ namespace GlitterPixel
         public GlitterGuideInput guideInput;
         public GlitterGuideCaptureFilter guideCapture;
         public GlitterZoomIcon zoomIcon;
+        [SerializeField] bool styleSelectionEnabled;
 
-        public event Action SettingsRequested,SkinRequested,SkinCycleRequested,HomeRequested,ClaimFloatingHintRequested,CompletionStarted;
+        public event Action SettingsRequested,SkinRequested,SkinCycleRequested,HomeRequested,GalleryRequested,ClaimFloatingHintRequested,CompletionStarted;
         public event Action<string> PurchaseRequested;
         public event Action<string> ToastRequested;
         public event Action<GlitterCompletionData> CompletionReady;
@@ -57,11 +60,14 @@ namespace GlitterPixel
         public float LastInteraction;
         public Rect ViewportScreenBounds=>board!=null?ScreenRect(board.viewport):default;
         public bool Modal=>GlitterUIPanel.AnyBlockingOverlay;
-        public bool CanOpenSettings=>session!=null&&isActiveAndEnabled&&LevelIndex!=0&&tutorialPhase==0&&!ToolIntroCaptureInput&&!Completing&&!Modal&&!skinSwitching;
-        public string SkinUnavailableReason=>skinSwitching?"Finishing the switch…":Completing?"Skin changes are unavailable during completion.":FirstTutorialShowing?"Finish the tutorial first.":"";
+        public bool CanOpenSettings=>!levelStartGuidesHeld&&session!=null&&isActiveAndEnabled&&LevelIndex!=0&&tutorialPhase==0&&!ToolIntroCaptureInput&&!Completing&&!Modal&&!skinSwitching;
+        public bool CanOpenGallery=>!levelStartGuidesHeld&&session!=null&&State!=null&&isActiveAndEnabled&&applicationFocused&&!applicationPaused&&!Modal&&!Completing&&!FirstTutorialShowing&&!ForcedDoubleGuide&&!ToolIntroCaptureInput&&!skinSwitching&&!hardIntroActive;
+        public bool StyleSelectionEnabled=>styleSelectionEnabled;
+        public string SkinUnavailableReason=>!styleSelectionEnabled?"Style selection is unavailable.":skinSwitching?"Finishing the switch…":Completing?"Skin changes are unavailable during completion.":FirstTutorialShowing?"Finish the tutorial first.":"";
         public bool ToolTutorialActive=>toolIntroVisible;
-        public bool InputBlocked=>applicationPaused||skinSwitching||State==null||!isActiveAndEnabled||Completing||Modal||board.Moving||presenting;
+        public bool InputBlocked=>levelStartGuidesHeld||applicationPaused||skinSwitching||State==null||!isActiveAndEnabled||Completing||Modal||board.Moving||presenting;
         public bool GesturesBlocked=>InputBlocked||tutorialPhase>0||ForcedDoubleGuide||ToolIntroCaptureInput;
+        public bool LevelStartGuidesHeld=>levelStartGuidesHeld;
         public readonly List<GlitterFlight> Flights=new List<GlitterFlight>();
         public readonly List<GlitterThread> Threads=new List<GlitterThread>();
         readonly List<GlitterBombWave> bombWaves=new List<GlitterBombWave>();
@@ -69,6 +75,8 @@ namespace GlitterPixel
         long nextFlightSequence,nextRequestId;
         int nextGemLane;
         bool presenting,applicationPaused,applicationFocused=true,skinSwitching,silentPresentation,connected;
+        bool levelStartGuidesHeld,levelStartGuidesPending;
+        int levelStartGuidesGeneration;
         bool hadSavedAttempt=>session.WasSavedAttempt;
         string presentingId="";
         int toolCell=-1;
@@ -102,6 +110,7 @@ namespace GlitterPixel
             hintClick=toolButtons[0];bombClick=toolButtons[1];magicClick=toolButtons[2];
             settingsClick.onClick.AddListener(OpenSettings);zoomClick.onClick.AddListener(ToggleZoom);
             skinClick.onClick.AddListener(OpenSkins);cycleClick.onClick.AddListener(CycleSkin);
+            if(galleryButton)galleryButton.onClick.AddListener(OpenGallery);
             hintClick.onClick.AddListener(Hint);bombClick.onClick.AddListener(Bomb);magicClick.onClick.AddListener(Magic);
 
             RectTransform rect = root.GetComponent<RectTransform>();
@@ -114,6 +123,7 @@ namespace GlitterPixel
             if(zoomClick)zoomClick.onClick.RemoveListener(ToggleZoom);
             if(skinClick)skinClick.onClick.RemoveListener(OpenSkins);
             if(cycleClick)cycleClick.onClick.RemoveListener(CycleSkin);
+            if(galleryButton)galleryButton.onClick.RemoveListener(OpenGallery);
             if(hintClick)hintClick.onClick.RemoveListener(Hint);
             if(bombClick)bombClick.onClick.RemoveListener(Bomb);
             if(magicClick)magicClick.onClick.RemoveListener(Magic);
@@ -122,14 +132,16 @@ namespace GlitterPixel
         public override void Refresh(object data)
         {
             base.Refresh(data);
-            var incoming=(data as GlitterGameplayPageData)?.Session;
+            var page=data as GlitterGameplayPageData;
+            var incoming=page?.Session;
             if(incoming==null)throw new ArgumentException("Gameplay requires a business session.",nameof(data));
+            levelStartGuidesHeld=page.DeferStartGuides&&!page.Resume;levelStartGuidesPending=false;
             if(session!=null)
             {
                 CancelTool();CancelHint();silentPresentation=true;
                 try{session.SettlePending();}finally{silentPresentation=false;}
             }
-            DisconnectSession();session=incoming;audioFeedback=(data as GlitterGameplayPageData).Audio;ConnectLocal();ConnectSession();PresentLevel();
+            DisconnectSession();session=incoming;audioFeedback=page.Audio;ConnectLocal();ConnectSession();PresentLevel(page.Resume);
         }
         void ConnectLocal()
         {
@@ -156,8 +168,10 @@ namespace GlitterPixel
             session.SelectionChanged-=OnSelectionChanged;session.LevelLoaded-=PresentLevel;session.BoardFilled-=OnBoardFilled;
             session.InventoryChanged-=RefreshInventory;session.PreferencesChanged-=OnPreferencesChanged;
         }
-        void PresentLevel()
+        void PresentLevel()=>PresentLevel(false);
+        void PresentLevel(bool resume)
         {
+            if(resume)levelStartGuidesHeld=false;levelStartGuidesPending=false;
             toolAccessLevel=Math.Max(session.UnlockedLevel,LevelIndex+1);
             generation++;toolGeneration++;selectionGeneration++;feedbackGeneration++;StopAllCoroutines();feedbacks=0;
             ClearVisualFlights();ClearProgressFlights();pendingFillSources.Clear();operationByCell.Clear();requestSources.Clear();
@@ -166,23 +180,68 @@ namespace GlitterPixel
             navigationInput=boardInput;ResetFirstTutorial();ClearToolTutorial();CloseHardIntro();judgmentFeedback.Stop();ResetCompletionPresentation();
             Selected=board.Selected=-1;board.MarkDirty();ResetNavigation(true);SetupToolTutorial(true);
             bool firstLesson=!Tutorials.Read(GlitterTutorialFlag.TutorialDone)&&LevelIndex==0&&State.Count==0;
-            if(!ToolTutorialDefersColor&&!firstLesson)session.SelectGroup(session.Selected>=0?session.Selected:State.NextGroup(-1),false);
+            if(!ToolTutorialDefersColor&&!firstLesson)
+            {
+                int selected=session.Selected;
+                if(selected>=0&&State.Hidden[selected])selected=session.AutoSwitch?State.NextGroup(selected):-1;
+                else if(selected<0&&!resume)selected=State.NextGroup(-1);
+                session.SelectGroup(selected,false);
+            }
             else session.SelectGroup(-1,false);
             Selected=board.Selected=session.Selected;
             SetupPalette();progressView.SetProgress(State.Progress,false);displayedProgress=progressView.Displayed;
             receiptPending=receiptPresentation=false;receiptTool="";
-            RefreshChrome();LastInteraction=lastCheckpoint=Time.unscaledTime;PrepareInitialToolTutorialView();SetupIdleHint(true);
+            RefreshChrome();LastInteraction=lastCheckpoint=Time.unscaledTime;
+            if(levelStartGuidesHeld)
+            {
+                levelStartGuidesPending=true;levelStartGuidesGeneration=generation;SetupIdleHint(false);
+                SetLocalActive(guidePanel,false);referenceGuide.SetVisualVisible(false);SetGuideCapture(false);
+            }
+            else StartLevelGuides(resume);
+            ApplyLevelStartInputGate();UpdateVisualFrames();
+            if(State.Complete&&State.Visible>=State.Board.Total){Completing=true;CompletionReady?.Invoke(session.FinalizeCompletion());}
+        }
+        public void HoldLevelStartGuides()
+        {
+            levelStartGuidesHeld=true;ApplyLevelStartInputGate();
+            if(boardInput!=null)boardInput.CancelForStyle();
+            if(paletteMotion!=null)paletteMotion.ResetMotion(true);
+            if(!connected||session==null)return;
+            ClearDoubleTap();ResetForcedPointer();ResetToolGuideInput();SetGuideCapture(false);
+            HideNavigationForBlock();SetToolTutorialVisible(false);SetLocalActive(guidePanel,false);
+            referenceGuide.SetVisualVisible(false);ResetIdleHint();CloseHardIntro();
+        }
+        public void ReleaseLevelStartGuides()
+        {
+            if(!levelStartGuidesHeld)return;
+            levelStartGuidesHeld=false;
+            bool start=levelStartGuidesPending&&levelStartGuidesGeneration==generation;
+            levelStartGuidesPending=false;
+            if(start&&session!=null&&State!=null&&isActiveAndEnabled&&!Completing&&!State.Complete)
+            {
+                ResetNavigation(true);LastInteraction=Time.unscaledTime;StartLevelGuides(false);
+            }
+            ApplyLevelStartInputGate();
+            if(session!=null&&State!=null&&isActiveAndEnabled)UpdateGuide();
+        }
+        void StartLevelGuides(bool resume)
+        {
+            PrepareInitialToolTutorialView();SetupIdleHint(true);
             if(!Tutorials.Read(GlitterTutorialFlag.TutorialDone)&&LevelIndex==0&&State.Count>0){Tutorials.Mark(GlitterTutorialFlag.TutorialDone);session.Save();}
             if(!Tutorials.Read(GlitterTutorialFlag.TutorialDone)&&LevelIndex==0)BeginTutorial();
-            TryPresentHardIntro(true);UpdateVisualFrames();
-            if(State.Complete&&State.Visible>=State.Board.Total){Completing=true;CompletionReady?.Invoke(session.FinalizeCompletion());}
+            TryPresentHardIntro(!resume);
+        }
+        void ApplyLevelStartInputGate()
+        {
+            if(boardInput!=null){boardInput.InputBlocked=InputBlocked;boardInput.GesturesBlocked=GesturesBlocked;}
+            if(paletteMotion!=null)paletteMotion.Blocked=session==null||State==null||levelStartGuidesHeld||Modal||Completing||TutorialCapturesPointer;
         }
         void Update()
         {
             if(session==null||State==null||applicationPaused)return;
             float now=Time.unscaledTime;
             boardInput.InputBlocked=InputBlocked;boardInput.GesturesBlocked=GesturesBlocked;
-            paletteMotion.Blocked=Modal||Completing||TutorialCapturesPointer;
+            paletteMotion.Blocked=levelStartGuidesHeld||Modal||Completing||TutorialCapturesPointer;
             if(guideInput==null)ReadGuideInput();
             if(doubleTime>=0&&(GlitterTouchInput.UnscaledTime-doubleTime>=DoubleTapInterval&&!DoubleTapPressPending||Modal||board.Moving||Completing))ClearDoubleTap();
             float wheel=Input.mouseScrollDelta.y;if(wheel!=0&&!GesturesBlocked){board.RequestWheelZoom(Mathf.Pow(1.2f,wheel));OnManualZoom();}
@@ -197,14 +256,15 @@ namespace GlitterPixel
             if(session==null||State==null)return;
             progressView.Render();PresentationLayoutChanged?.Invoke();
         }
-        void ReadGuideInput(){if(session==null||State==null)return;TrackIdleHintInput();CaptureGuideInput();}
+        void ReadGuideInput(){if(levelStartGuidesHeld||session==null||State==null)return;TrackIdleHintInput();CaptureGuideInput();}
         void OnInteraction(){LastInteraction=Time.unscaledTime;ResetIdleHint();}
         void OnPaletteSelected(int group)=>SelectGroup(group,true);
         void OnShimmerGroupStarted()=>PlaySound("assets/audio/sfx/color_complete",1.05f);
         void RefreshChrome()
         {
             RefreshInventory();progressView.Render();settingsEntry.SetActive(tutorialPhase==0&&LevelIndex!=0);zoomButton.SetActive(true);
-            skinButton.SetActive(!FirstTutorialShowing);cycleButton.SetActive(!FirstTutorialShowing);foreach(var button in toolButtons)button.gameObject.SetActive(!FirstTutorialShowing);
+            skinButton.SetActive(styleSelectionEnabled&&!FirstTutorialShowing);cycleButton.SetActive(styleSelectionEnabled&&!FirstTutorialShowing);foreach(var button in toolButtons)button.gameObject.SetActive(!FirstTutorialShowing);
+            if(galleryEntry)galleryEntry.gameObject.SetActive(!FirstTutorialShowing);
         }
         public void PlaySound(string file,float volume=1){if(session!=null&&session.Sound){if(SoundRequested!=null)SoundRequested.Invoke(file,volume);else audioFeedback?.Play(file,volume);}}
         public void Click()=>PlaySound("assets/audio/sfx/ui_tap",.7f);
@@ -235,8 +295,9 @@ namespace GlitterPixel
         public GlitterScreenTarget GetToolTarget(string id)
         {int i=Array.IndexOf(toolIds,id);if(i<0)return default;var r=ScreenRect(toolButtons[i].transform);return new GlitterScreenTarget(r.center,r.size);}
         public void OpenSettings(){if(!CanOpenSettings)return;CancelTool();HideNavigationForBlock();ResetIdleHint();SettingsRequested?.Invoke();}
-        public void OpenSkins(){if(Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();CancelTool();NavigationStyleEntryPressed();HideNavigationForBlock();ResetIdleHint();SkinRequested?.Invoke();}
-        public void CycleSkin(){if(Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();NavigationStyleEntryPressed();SkinCycleRequested?.Invoke();}
+        public void OpenGallery(){if(!CanOpenGallery)return;CancelTool();CancelHint();ClearDoubleTap();HideNavigationForBlock();ResetIdleHint();session.Save();GalleryRequested?.Invoke();}
+        public void OpenSkins(){if(levelStartGuidesHeld||!styleSelectionEnabled||Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();CancelTool();NavigationStyleEntryPressed();HideNavigationForBlock();ResetIdleHint();SkinRequested?.Invoke();}
+        public void CycleSkin(){if(levelStartGuidesHeld||!styleSelectionEnabled||Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();NavigationStyleEntryPressed();SkinCycleRequested?.Invoke();}
         public void ShowHome(){CancelTool();session?.Save();HomeRequested?.Invoke();}
         public void SystemBack(){if(!Modal)OpenSettings();}
         public void ClaimFloatingHint()=>ClaimFloatingHintRequested?.Invoke();
@@ -271,7 +332,7 @@ namespace GlitterPixel
             }
             finally
             {
-                silentPresentation=false;DisconnectSession();session=null;receiptPending=receiptPresentation=false;receiptTool="";
+                silentPresentation=false;DisconnectSession();session=null;levelStartGuidesHeld=levelStartGuidesPending=false;receiptPending=receiptPresentation=false;receiptTool="";
                 try{StopAllCoroutines();if(connected){ClearVisualFlights();ClearProgressFlights();CloseHardIntro();if(judgmentFeedback!=null)judgmentFeedback.Stop();}}
                 finally{base.OnDisable();}
             }

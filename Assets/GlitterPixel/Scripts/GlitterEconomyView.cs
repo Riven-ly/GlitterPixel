@@ -6,48 +6,33 @@ namespace GlitterPixel
     // All controls below are children of ToolPurchase; no unlock or receipt view is held here.
     public sealed class GlitterEconomyView : MonoBehaviour
     {
-        public RectTransform purchaseCard,buyButton,freeButton,priceRow,freeRow;
-        public Image purchaseShade,freeIcon,buyIcon,purchaseIcon;
-        public Text purchaseTitle,purchaseDescription,purchaseQuantity,purchasePrice,purchaseFree;
-        public Button freeAction;
+        public RectTransform purchaseCard,freeButton;
+        public Image purchaseShade,purchaseIcon;
+        public Text purchaseTitle,purchaseDescription,purchaseQuantity,purchaseFree;
         readonly TextGenerator measure=new TextGenerator();
-        bool hasData,canAfford;
+        bool hasData;
         RectTransform Root=>(RectTransform)transform;
         public void Show(GlitterPurchasePanelData data)
         {
             purchaseTitle.text=data.Title;purchaseDescription.text=data.Description;
-            purchaseQuantity.text="×"+data.Quantity;purchasePrice.text=GlitterMoneyFormat.Cents(data.Price);purchaseFree.text="CLAIM";
-            purchaseIcon.sprite=data.Icon;if(freeAction)freeAction.interactable=data.FreeAvailable;
-            hasData=true;SetPurchaseReceiving(false);LayoutPurchase(data.Coins>=data.Price);
+            purchaseQuantity.text=data.Quantity.ToString();purchaseFree.text=LanguageManager.Instance.GetText("Claim");
+            purchaseIcon.sprite=data.Icon;
+            hasData=true;SetPurchaseReceiving(false);LayoutPurchase();
         }
-        void OnRectTransformDimensionsChange(){if(hasData)LayoutPurchase(canAfford);}
+        void OnRectTransformDimensionsChange(){if(hasData)LayoutPurchase();}
         static void Rect(RectTransform r,float x,float y,float width,float height)=>GlitterUILayout.SetRect(r,new UnityEngine.Rect(x,y,width,height));
         float Width(Text text,string value,int size)
         {var settings=text.GetGenerationSettings(new Vector2(15000,15000));settings.fontSize=size;settings.scaleFactor=1;return measure.GetPreferredWidth(value,settings);}
-        void Caption(Text text,Image icon,RectTransform row,string value,float iconWidth,float separation,float top)
+        public void LayoutPurchase()
         {
-            float measured=Width(text,value,75),available=372-iconWidth-separation-12;
-            text.fontSize=Mathf.Min(75,Mathf.Max(30,Mathf.FloorToInt(75*available/Mathf.Max(measured,1))));
-            float captionWidth=Width(text,value,text.fontSize),total=iconWidth+separation+captionWidth;
-            Rect(icon.rectTransform,(372-total)*.5f,(156-icon.rectTransform.sizeDelta.y)*.5f,iconWidth,icon.rectTransform.sizeDelta.y);
-            Rect(text.rectTransform,(372-total)*.5f+iconWidth+separation,top,captionWidth,156);
-        }
-        public void LayoutPurchase(bool affordable)
-        {
-            canAfford=affordable;
             purchaseTitle.fontSize=90;Rect(purchaseTitle.rectTransform,99,0,738,Mathf.Max(123,purchaseTitle.fontSize*1.5f));
             float description=GlitterLocalCardLayout.DescriptionHeight(purchaseDescription,99),extra=description-99;
             Rect(purchaseDescription.rectTransform,52.5f,459,831,description);GlitterUILayout.SetSize(purchaseCard,new Vector2(936,780+extra));
-            Rect(buyButton,27,576+extra,420,177);Rect(freeButton,489,576+extra,420,177);
+            Rect(freeButton,117,576+extra,702,154);
             float quantityWidth=Width(purchaseQuantity,purchaseQuantity.text,63);
             purchaseQuantity.fontSize=Mathf.Min(63,Mathf.Max(18,Mathf.FloorToInt(63*111/Mathf.Max(quantityWidth,1))));
             float h=Mathf.Max(81,purchaseQuantity.fontSize*1.5f);Rect(purchaseQuantity.rectTransform,513,456-h-12,123,h);
-            Caption(purchasePrice,buyIcon,priceRow,purchasePrice.text,81,15,-1.5f);
-            Caption(purchaseFree,freeIcon,freeRow,purchaseFree.text,freeIcon.gameObject.activeSelf?85.5f:0,freeIcon.gameObject.activeSelf?40.5f:0,-6.75f);
-            Color tint=canAfford?Color.white:new Color(.72f,.72f,.72f,1);
-            buyButton.GetComponent<Image>().color=tint;buyIcon.color=tint;purchasePrice.color=tint;
-            var outline=purchasePrice.GetComponent<GlitterTextOutline>();if(outline)outline.stroke=new Color32(76,136,19,255)*tint;
-            purchasePrice.SetVerticesDirty();GlitterLocalCardLayout.CenterCard(Root,purchaseCard);
+            purchaseFree.fontSize=75;GlitterLocalCardLayout.CenterCard(Root,purchaseCard);
         }
         public void SetPurchaseReceiving(bool value){purchaseCard.gameObject.SetActive(!value);purchaseShade.gameObject.SetActive(!value);}
     }
