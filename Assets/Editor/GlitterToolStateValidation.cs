@@ -9,7 +9,7 @@ namespace GlitterPixel.Editor
     [InitializeOnLoad]
     public static class GlitterToolStateValidation
     {
-        const string Key="GlitterPixel.ToolStateValidation.",Profile="GlitterPixel17PreviewSave",Campaign="GlitterPixel18PreviewGroup",Unset="__UNSET__";
+        const string Key="GlitterPixel.ToolStateValidation.",Profile="GlitterPixel17PreviewSave",Unset="__UNSET__";
         const string ReportPath="work/glitter-pixel/verification/tool-state-runtime.json";
         [Serializable] sealed class Report
         {
@@ -35,11 +35,10 @@ namespace GlitterPixel.Editor
             Require(!EditorApplication.isPlayingOrWillChangePlaymode&&!EditorApplication.isCompiling,"Start from stable Edit mode.");
             Require(!Active&&!SessionState.GetBool("GlitterPixel.OwnedConsole.Active",false),"An isolated preview is already active.");
             SessionState.SetString(Key+"Profile",SessionState.GetString(Profile,Unset));
-            SessionState.SetInt(Key+"Campaign",SessionState.GetInt(Campaign,int.MinValue));
             SessionState.SetBool(Key+"Paused",EditorApplication.isPaused);
             SessionState.SetString(Key+"Deadline",DateTime.UtcNow.AddSeconds(90).Ticks.ToString());
             SessionState.SetBool(Key+"Active",true);Save(new Report());
-            try{GlitterConsolePreview.Start(GlitterConfig.Load().BombUnlockLevel-1,1,"gem");}
+            try{GlitterConsolePreview.Start(GlitterConfig.Load().BombUnlockLevel-1,"gem");}
             catch(Exception error){Finish(false,error.ToString());if(!EditorApplication.isPlayingOrWillChangePlaymode)Restore();}
         }
         static void OnPlayState(PlayModeStateChange state)
@@ -117,10 +116,10 @@ namespace GlitterPixel.Editor
         {
             if(!Active||EditorApplication.isPlayingOrWillChangePlaymode)return;
             var report=Read();report.profileRestored=!SessionState.GetBool("GlitterPixel.OwnedConsole.Active",false)&&
-                SessionState.GetString(Profile,Unset)==SessionState.GetString(Key+"Profile",Unset)&&SessionState.GetInt(Campaign,int.MinValue)==SessionState.GetInt(Key+"Campaign",int.MinValue);
+                SessionState.GetString(Profile,Unset)==SessionState.GetString(Key+"Profile",Unset);
             report.passed&=report.profileRestored;EditorApplication.isPaused=SessionState.GetBool(Key+"Paused",false);
             Directory.CreateDirectory(Path.GetDirectoryName(ReportPath));File.WriteAllText(ReportPath,JsonUtility.ToJson(report,true));
-            SessionState.EraseBool(Key+"Active");SessionState.EraseBool(Key+"Paused");SessionState.EraseString(Key+"Report");SessionState.EraseString(Key+"Deadline");SessionState.EraseString(Key+"Profile");SessionState.EraseInt(Key+"Campaign");
+            SessionState.EraseBool(Key+"Active");SessionState.EraseBool(Key+"Paused");SessionState.EraseString(Key+"Report");SessionState.EraseString(Key+"Deadline");SessionState.EraseString(Key+"Profile");
             flow=null;panel=null;
             if(report.passed)Debug.Log("[Tool State] Passed: "+ReportPath);else Debug.LogError("[Tool State] Failed: "+report.error+" "+ReportPath);
         }

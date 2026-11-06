@@ -34,17 +34,8 @@ namespace GlitterPixel.Editor
                     Require(board.Colors[i].Equals(color)&&board.Groups[i]==p.groupIndex,name+" pixel "+i);
                 }
             }
-            for(int group=0;group<3;group++)
-            {
-                var levels=GlitterLevel.Load(group);Require(levels.Length==100,"Catalog size");
-                for(int i=0;i<levels.Length;i++)
-                {
-                    var b=GlitterBoard.Load(levels[i].artwork_id);
-                    Require(levels[i].level_id=="level_"+(i+1).ToString("000"),"Level order");
-                    Require(b.Width==levels[i].grid_width&&b.Height==levels[i].grid_height,"Catalog image dimensions");
-                }
-            }
-            File.WriteAllText(Path.Combine(root,"data-unity-result.json"),"{\"success\":true,\"fixturesMatchOriginal\":true,\"catalogReferencesResolve\":true,\"scope\":\"03 data only; no visual validation\"}");
+            var levels=GlitterLevel.Load();GlitterRegressionChecks.ValidateLevelCatalog(levels);
+            File.WriteAllText(Path.Combine(root,"data-unity-result.json"),"{\"success\":true,\"fixturesMatchOriginal\":true,\"catalogReferencesResolve\":true,\"catalogUnique\":true,\"levels\":"+levels.Length+",\"scope\":\"03 data only; no visual validation\"}");
             Debug.Log("[GlitterPixel 03] Unity board data matches unmodified original GDScript fixtures. Catalog references resolve. Visual validation remains separate.");
         }
         static void Require(bool value,string detail){if(!value)throw new InvalidDataException("[GlitterPixel 03] "+detail);}

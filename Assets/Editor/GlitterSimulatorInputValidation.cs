@@ -11,7 +11,7 @@ namespace GlitterPixel.Editor
     public static class GlitterSimulatorInputValidation
     {
         const string Key="GlitterPixel.SimulatorInputValidation.";
-        const string Profile="GlitterPixel17PreviewSave",Campaign="GlitterPixel18PreviewGroup",Unset="__UNSET__";
+        const string Profile="GlitterPixel17PreviewSave",Unset="__UNSET__";
         const string ReportPath="work/simulator-input/fix-report.json";
         [Serializable] sealed class Report
         {
@@ -42,10 +42,9 @@ namespace GlitterPixel.Editor
             Require(!EditorApplication.isPlayingOrWillChangePlaymode&&!EditorApplication.isCompiling,"Start from stable Edit mode.");
             Require(!Active&&!SessionState.GetBool("GlitterPixel.OwnedConsole.Active",false),"An isolated preview is already active.");
             SessionState.SetString(Key+"Profile",SessionState.GetString(Profile,Unset));
-            SessionState.SetInt(Key+"Campaign",SessionState.GetInt(Campaign,int.MinValue));
             SessionState.SetString(Key+"Deadline",DateTime.UtcNow.AddSeconds(90).Ticks.ToString());
             SessionState.SetBool(Key+"Active",true);Save(new Report());
-            try{GlitterConsolePreview.Start(3,1,"gem");}
+            try{GlitterConsolePreview.Start(3,"gem");}
             catch(Exception error){var report=Read();report.error=error.ToString();report.stage=99;Save(report);Restore();throw;}
         }
         static void OnPlayState(PlayModeStateChange state)
@@ -135,12 +134,11 @@ namespace GlitterPixel.Editor
             if(!Active||EditorApplication.isPlayingOrWillChangePlaymode)return;
             Cleanup();var report=Read();
             report.profileRestored=!SessionState.GetBool("GlitterPixel.OwnedConsole.Active",false)&&
-                SessionState.GetString(Profile,Unset)==SessionState.GetString(Key+"Profile",Unset)&&
-                SessionState.GetInt(Campaign,int.MinValue)==SessionState.GetInt(Key+"Campaign",int.MinValue);
+                SessionState.GetString(Profile,Unset)==SessionState.GetString(Key+"Profile",Unset);
             report.sourceCleared=!GlitterTouchInput.IsSimulated;report.passed&=report.profileRestored&&report.sourceCleared;
             Directory.CreateDirectory(Path.GetDirectoryName(ReportPath));File.WriteAllText(ReportPath,JsonUtility.ToJson(report,true));
             SessionState.EraseBool(Key+"Active");SessionState.EraseString(Key+"Report");SessionState.EraseString(Key+"Deadline");
-            SessionState.EraseString(Key+"Profile");SessionState.EraseInt(Key+"Campaign");
+            SessionState.EraseString(Key+"Profile");
             flow=null;panel=null;
             if(report.passed)Debug.Log("[Simulator Input] Passed: "+ReportPath);else Debug.LogError("[Simulator Input] Failed: "+report.error+" "+ReportPath);
         }

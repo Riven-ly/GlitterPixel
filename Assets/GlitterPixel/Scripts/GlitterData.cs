@@ -59,7 +59,7 @@ namespace GlitterPixel
             }
         }
         [Serializable] class Catalog { public GlitterLevel[] levels; }
-        public static GlitterLevel[] Load(int group) => JsonUtility.FromJson<Catalog>(GlitterAssets.Text("assets/data/campaign/level" + "ABC"[Mathf.Clamp(group, 0, 2)])).levels;
+        public static GlitterLevel[] Load() => JsonUtility.FromJson<Catalog>(GlitterAssets.Text("assets/data/campaign/level")).levels;
     }
 
     public sealed class GlitterBoard

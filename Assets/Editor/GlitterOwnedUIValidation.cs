@@ -322,14 +322,14 @@ namespace GlitterPixel.Editor
     {
         const string Prefix="GlitterPixel.OwnedUIValidation.";
         const string SetupKey=Prefix+"Setup",PhaseKey=Prefix+"Phase",ReportKey=Prefix+"Report",LogKey=Prefix+"Logs";
-        const string ProfileKey="GlitterPixel17PreviewSave",CampaignKey="GlitterPixel18PreviewGroup";
+        const string ProfileKey="GlitterPixel17PreviewSave";
         const string Unset="__GlitterOwnedUIValidation_Unset_27564974__";
         const string ReportPath="work/glitter-pixel/verification/owned-ui-runtime.json";
         const string ScreenshotDirectory="work/glitter-pixel/verification/native1080";
         [Serializable] sealed class SceneRow {public string path;public bool isLoaded,isActive;}
         [Serializable] sealed class Setup
         {
-            public SceneRow[] scenes;public string preview,playStartScene,directory,profile;public int campaign;public bool paused;
+            public SceneRow[] scenes;public string preview,playStartScene,directory,profile;public bool paused;
         }
         [Serializable] sealed class Logs {public List<string> messages=new List<string>();}
         [Serializable] sealed class RuntimeReport
@@ -384,14 +384,14 @@ namespace GlitterPixel.Editor
             var setup=new Setup
             {
                 scenes=sceneSetup.Select(scene=>new SceneRow{path=scene.path,isLoaded=scene.isLoaded,isActive=scene.isActive}).ToArray(),
-                preview=SessionState.GetString(ProfileKey,Unset),campaign=SessionState.GetInt(CampaignKey,int.MinValue),
+                preview=SessionState.GetString(ProfileKey,Unset),
                 playStartScene=AssetDatabase.GetAssetPath(EditorSceneManager.playModeStartScene),paused=EditorApplication.isPaused,directory=directory,profile=profile
             };
             SessionState.SetString(SetupKey,JsonUtility.ToJson(setup));SessionState.SetString(ReportKey,JsonUtility.ToJson(new RuntimeReport{profilePath=profile}));
             SessionState.SetString(LogKey,JsonUtility.ToJson(new Logs()));SessionState.SetString(PhaseKey,"waiting");started=false;
             try
             {
-                SessionState.SetString(ProfileKey,profile);SessionState.SetInt(CampaignKey,1);
+                SessionState.SetString(ProfileKey,profile);
                 EditorSceneManager.playModeStartScene=AssetDatabase.LoadAssetAtPath<SceneAsset>(GlitterOwnedUIValidation.ScenePath);
                 EditorSceneManager.OpenScene(GlitterOwnedUIValidation.ScenePath,OpenSceneMode.Single);
                 EditorApplication.isPaused=false;EditorApplication.isPlaying=true;
@@ -406,7 +406,7 @@ namespace GlitterPixel.Editor
                 autoColorExplained=true,doubleTapHandled=true,doubleTapLearned=true,zoomHintShown=true,zoomButtonsShown=true,zoomButtonUsed=true};
             if(completedHistory)
             {
-                var first=player.Level(GlitterLevel.Load(1)[0]);first.completed=first.coinsGranted=first.coinsCollected=true;
+                var first=player.Level(GlitterLevel.Load()[0]);first.completed=first.coinsGranted=first.coinsCollected=true;
                 first.completionSkin=player.skin;first.completionVariant=player.gemVariant;
             }
             Directory.CreateDirectory(Path.GetDirectoryName(profile));File.WriteAllText(profile,JsonUtility.ToJson(player,true));
@@ -787,7 +787,7 @@ namespace GlitterPixel.Editor
         {
             var setup=ReadSetup();string profile=Path.Combine(setup.directory,"business","player.json");WriteFixture(profile,false);
             string current=SessionState.GetString(ProfileKey,Unset);
-            try{SessionState.SetString(ProfileKey,profile);business=new GlitterGameSession(1);}
+            try{SessionState.SetString(ProfileKey,profile);business=new GlitterGameSession();}
             finally{if(current==Unset)SessionState.EraseString(ProfileKey);else SessionState.SetString(ProfileKey,current);}
             Require(SamePath(business.Player.LoadedProfilePath,profile),"The independent business session did not bind its own temporary profile.");
             business.LoadLevel(1,true);GlitterFillCommitted committed=null;int arrivalEvents=0,commitEvents=0;
@@ -829,7 +829,7 @@ namespace GlitterPixel.Editor
         {
             var setup=ReadSetup();string profile=Path.Combine(setup.directory,"policies","player.json");WriteFixture(profile,false);
             string current=SessionState.GetString(ProfileKey,Unset);
-            try{SessionState.SetString(ProfileKey,profile);business=new GlitterGameSession(1);}
+            try{SessionState.SetString(ProfileKey,profile);business=new GlitterGameSession();}
             finally{if(current==Unset)SessionState.EraseString(ProfileKey);else SessionState.SetString(ProfileKey,current);}
             Require(SamePath(business.Player.LoadedProfilePath,profile),"Policy checks did not bind their separate temporary profile.");
             // Change only this fixture session's in-memory configuration, not project resources or the routed session.
@@ -931,7 +931,6 @@ namespace GlitterPixel.Editor
             {
                 // Restore every key even when restoring a scene or deleting a test fixture fails.
                 try{if(setup.preview==Unset)SessionState.EraseString(ProfileKey);else SessionState.SetString(ProfileKey,setup.preview);}catch(Exception error){report.restorationError+="\nProfile override: "+error;}
-                try{if(setup.campaign==int.MinValue)SessionState.EraseInt(CampaignKey);else SessionState.SetInt(CampaignKey,setup.campaign);}catch(Exception error){report.restorationError+="\nCampaign override: "+error;}
                 try{EditorSceneManager.playModeStartScene=string.IsNullOrEmpty(setup.playStartScene)?null:AssetDatabase.LoadAssetAtPath<SceneAsset>(setup.playStartScene);EditorApplication.isPaused=setup.paused;}catch(Exception error){report.restorationError+="\nEditor state: "+error;}
                 try
                 {

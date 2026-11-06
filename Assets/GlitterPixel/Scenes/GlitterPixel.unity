@@ -166,7 +166,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff951c2258680f84393b8e6998c0a200, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  campaignGroup: 1
 --- !u!1 &384628200
 GameObject:
   m_ObjectHideFlags: 0
@@ -1729,7 +1728,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5028cd7d18a7d04ba2efbd9eafe42eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canvas: {fileID: 422016231}
   UIPanelLayer1: {fileID: 1705264384}
   UIPanelLayer2: {fileID: 1969941592}
   PlayerInfoUI: {fileID: 744990668}
@@ -1737,7 +1735,6 @@ MonoBehaviour:
   GameScene: {fileID: 1035451261}
   GoldFlyLayer: {fileID: 1004235679}
   uiMask: {fileID: 1582162552}
-  specialUIPrefabs: []
 --- !u!114 &2140755419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1751,7 +1748,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   GameManager: {fileID: 206555560}
-  UI: {fileID: 2140755418}
   Audio: {fileID: 788707942}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

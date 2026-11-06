@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "date": "2026-11-06",
+  "objective": "按实际图片内容对270关去重，仅保留第一次出现的完整配置",
+  "previousCount": 270,
+  "count": 138,
+  "removed": 132,
+  "catalog": "Assets/GlitterPixel/Resources/Original/assets/data/campaign/level.json",
+  "order": "剩余条目相对顺序及配置不变",
+  "sourceAudit": "work/glitter-pixel/level-catalog-source/removed-duplicates.json",
+  "savePolicy": "用户明确存档不管、会自行清除数据；已删除关卡迁移模块、调用、版本字段和旧映射元数据，不处理实际用户数据",
+  "validation": {
+    "static": "work/glitter-pixel/verification/unified-level-regression.json",
+    "compilePassed": true,
+    "runtimePassed": true,
+    "staticPassed": true,
+    "runtime": "work/glitter-pixel/verification/unified-level-runtime.json"
+  },
+  "deferredGallery": "用户此前要求图鉴无限/虚拟列表且末尾ComingSoonCard，明确先关卡后图鉴，本轮未修改图鉴"
+}

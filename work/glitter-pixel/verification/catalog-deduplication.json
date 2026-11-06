@@ -1,0 +1,37 @@
+{
+  "previousLevels": 270,
+  "levels": 138,
+  "removed": 132,
+  "uniqueIds": 138,
+  "uniqueArtworks": 138,
+  "policy": "按宽高与实际RGBA像素去重，只保留当前顺序首次出现的完整配置（难度不同也去重）",
+  "retainedOrderAndMetadataVerified": true,
+  "examples": [
+    {
+      "previousLevel": 99,
+      "previousId": "level_c_043",
+      "retainedId": "level_c_043",
+      "newLevel": 66
+    },
+    {
+      "previousLevel": 100,
+      "previousId": "level_a_044",
+      "retainedId": "level_c_043",
+      "newLevel": 66
+    },
+    {
+      "previousLevel": 101,
+      "previousId": "level_044",
+      "retainedId": "level_c_043",
+      "newLevel": 66
+    },
+    {
+      "previousLevel": 102,
+      "previousId": "level_c_044",
+      "retainedId": "level_c_044",
+      "newLevel": 67
+    }
+  ],
+  "runtimeVerification": "passed",
+  "saveCompatibility": "未实现旧档兼容；用户自行清除数据，已移除关卡迁移代码及运行配置中的旧映射"
+}

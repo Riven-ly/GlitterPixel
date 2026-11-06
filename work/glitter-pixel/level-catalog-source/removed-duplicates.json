@@ -1,0 +1,1058 @@
+[
+  {
+    "previous_level": 17,
+    "level_id": "level_a_009",
+    "artwork_id": "artwork_010",
+    "kept_previous_level": 12,
+    "kept_level": 12,
+    "kept_id": "level_006"
+  },
+  {
+    "previous_level": 24,
+    "level_id": "level_012",
+    "artwork_id": "artwork_013",
+    "kept_previous_level": 9,
+    "kept_level": 9,
+    "kept_id": "level_a_005"
+  },
+  {
+    "previous_level": 26,
+    "level_id": "level_013",
+    "artwork_id": "artwork_011",
+    "kept_previous_level": 23,
+    "kept_level": 22,
+    "kept_id": "level_a_012"
+  },
+  {
+    "previous_level": 33,
+    "level_id": "level_a_017",
+    "artwork_id": "artwork_002",
+    "kept_previous_level": 8,
+    "kept_level": 8,
+    "kept_id": "level_004"
+  },
+  {
+    "previous_level": 35,
+    "level_id": "level_a_018",
+    "artwork_id": "artwork_001",
+    "kept_previous_level": 30,
+    "kept_level": 27,
+    "kept_id": "level_015"
+  },
+  {
+    "previous_level": 36,
+    "level_id": "level_018",
+    "artwork_id": "artwork_018",
+    "kept_previous_level": 11,
+    "kept_level": 11,
+    "kept_id": "level_a_006"
+  },
+  {
+    "previous_level": 41,
+    "level_id": "level_a_021",
+    "artwork_id": "artwork_006",
+    "kept_previous_level": 16,
+    "kept_level": 16,
+    "kept_id": "level_008"
+  },
+  {
+    "previous_level": 44,
+    "level_id": "level_022",
+    "artwork_id": "artwork_007",
+    "kept_previous_level": 43,
+    "kept_level": 36,
+    "kept_id": "level_a_022"
+  },
+  {
+    "previous_level": 45,
+    "level_id": "level_a_023",
+    "artwork_id": "artwork_005",
+    "kept_previous_level": 20,
+    "kept_level": 19,
+    "kept_id": "level_010"
+  },
+  {
+    "previous_level": 46,
+    "level_id": "level_023",
+    "artwork_id": "artwork_009",
+    "kept_previous_level": 19,
+    "kept_level": 18,
+    "kept_id": "level_a_010"
+  },
+  {
+    "previous_level": 50,
+    "level_id": "level_025",
+    "artwork_id": "artwork_078",
+    "kept_previous_level": 49,
+    "kept_level": 39,
+    "kept_id": "level_a_025"
+  },
+  {
+    "previous_level": 54,
+    "level_id": "level_027",
+    "artwork_id": "artwork_073",
+    "kept_previous_level": 53,
+    "kept_level": 42,
+    "kept_id": "level_a_027"
+  },
+  {
+    "previous_level": 57,
+    "level_id": "level_a_029",
+    "artwork_id": "artwork_021",
+    "kept_previous_level": 38,
+    "kept_level": 32,
+    "kept_id": "level_019"
+  },
+  {
+    "previous_level": 58,
+    "level_id": "level_029",
+    "artwork_id": "artwork_012",
+    "kept_previous_level": 21,
+    "kept_level": 20,
+    "kept_id": "level_a_011"
+  },
+  {
+    "previous_level": 62,
+    "level_id": "level_031",
+    "artwork_id": "artwork_030",
+    "kept_previous_level": 61,
+    "kept_level": 47,
+    "kept_id": "level_a_031"
+  },
+  {
+    "previous_level": 65,
+    "level_id": "level_032",
+    "artwork_id": "artwork_052",
+    "kept_previous_level": 64,
+    "kept_level": 49,
+    "kept_id": "level_a_032"
+  },
+  {
+    "previous_level": 68,
+    "level_id": "level_033",
+    "artwork_id": "artwork_008",
+    "kept_previous_level": 67,
+    "kept_level": 51,
+    "kept_id": "level_a_033"
+  },
+  {
+    "previous_level": 71,
+    "level_id": "level_034",
+    "artwork_id": "artwork_015",
+    "kept_previous_level": 70,
+    "kept_level": 53,
+    "kept_id": "level_a_034"
+  },
+  {
+    "previous_level": 74,
+    "level_id": "level_035",
+    "artwork_id": "artwork_016",
+    "kept_previous_level": 73,
+    "kept_level": 55,
+    "kept_id": "level_a_035"
+  },
+  {
+    "previous_level": 75,
+    "level_id": "level_c_035",
+    "artwork_id": "artwork_074",
+    "kept_previous_level": 3,
+    "kept_level": 3,
+    "kept_id": "level_a_002"
+  },
+  {
+    "previous_level": 77,
+    "level_id": "level_036",
+    "artwork_id": "artwork_061",
+    "kept_previous_level": 76,
+    "kept_level": 56,
+    "kept_id": "level_a_036"
+  },
+  {
+    "previous_level": 79,
+    "level_id": "level_a_037",
+    "artwork_id": "artwork_064",
+    "kept_previous_level": 63,
+    "kept_level": 48,
+    "kept_id": "level_c_031"
+  },
+  {
+    "previous_level": 80,
+    "level_id": "level_037",
+    "artwork_id": "artwork_064",
+    "kept_previous_level": 63,
+    "kept_level": 48,
+    "kept_id": "level_c_031"
+  },
+  {
+    "previous_level": 81,
+    "level_id": "level_c_037",
+    "artwork_id": "artwork_019",
+    "kept_previous_level": 37,
+    "kept_level": 31,
+    "kept_id": "level_a_019"
+  },
+  {
+    "previous_level": 83,
+    "level_id": "level_038",
+    "artwork_id": "artwork_014",
+    "kept_previous_level": 82,
+    "kept_level": 58,
+    "kept_id": "level_a_038"
+  },
+  {
+    "previous_level": 86,
+    "level_id": "level_039",
+    "artwork_id": "artwork_060",
+    "kept_previous_level": 85,
+    "kept_level": 60,
+    "kept_id": "level_a_039"
+  },
+  {
+    "previous_level": 87,
+    "level_id": "level_c_039",
+    "artwork_id": "artwork_077",
+    "kept_previous_level": 55,
+    "kept_level": 43,
+    "kept_id": "level_a_028"
+  },
+  {
+    "previous_level": 89,
+    "level_id": "level_040",
+    "artwork_id": "artwork_062",
+    "kept_previous_level": 88,
+    "kept_level": 61,
+    "kept_id": "level_a_040"
+  },
+  {
+    "previous_level": 90,
+    "level_id": "level_c_040",
+    "artwork_id": "artwork_061",
+    "kept_previous_level": 76,
+    "kept_level": 56,
+    "kept_id": "level_a_036"
+  },
+  {
+    "previous_level": 92,
+    "level_id": "level_041",
+    "artwork_id": "artwork_051",
+    "kept_previous_level": 91,
+    "kept_level": 62,
+    "kept_id": "level_a_041"
+  },
+  {
+    "previous_level": 93,
+    "level_id": "level_c_041",
+    "artwork_id": "artwork_029",
+    "kept_previous_level": 59,
+    "kept_level": 45,
+    "kept_id": "level_a_030"
+  },
+  {
+    "previous_level": 95,
+    "level_id": "level_042",
+    "artwork_id": "artwork_031",
+    "kept_previous_level": 94,
+    "kept_level": 63,
+    "kept_id": "level_a_042"
+  },
+  {
+    "previous_level": 98,
+    "level_id": "level_043",
+    "artwork_id": "artwork_036",
+    "kept_previous_level": 97,
+    "kept_level": 65,
+    "kept_id": "level_a_043"
+  },
+  {
+    "previous_level": 100,
+    "level_id": "level_a_044",
+    "artwork_id": "artwork_037",
+    "kept_previous_level": 99,
+    "kept_level": 66,
+    "kept_id": "level_c_043"
+  },
+  {
+    "previous_level": 101,
+    "level_id": "level_044",
+    "artwork_id": "artwork_037",
+    "kept_previous_level": 99,
+    "kept_level": 66,
+    "kept_id": "level_c_043"
+  },
+  {
+    "previous_level": 104,
+    "level_id": "level_045",
+    "artwork_id": "artwork_097",
+    "kept_previous_level": 103,
+    "kept_level": 68,
+    "kept_id": "level_a_045"
+  },
+  {
+    "previous_level": 107,
+    "level_id": "level_046",
+    "artwork_id": "artwork_033",
+    "kept_previous_level": 106,
+    "kept_level": 70,
+    "kept_id": "level_a_046"
+  },
+  {
+    "previous_level": 110,
+    "level_id": "level_047",
+    "artwork_id": "artwork_035",
+    "kept_previous_level": 109,
+    "kept_level": 72,
+    "kept_id": "level_a_047"
+  },
+  {
+    "previous_level": 113,
+    "level_id": "level_048",
+    "artwork_id": "artwork_063",
+    "kept_previous_level": 112,
+    "kept_level": 74,
+    "kept_id": "level_a_048"
+  },
+  {
+    "previous_level": 116,
+    "level_id": "level_049",
+    "artwork_id": "artwork_096",
+    "kept_previous_level": 115,
+    "kept_level": 76,
+    "kept_id": "level_a_049"
+  },
+  {
+    "previous_level": 118,
+    "level_id": "level_a_050",
+    "artwork_id": "artwork_068",
+    "kept_previous_level": 114,
+    "kept_level": 75,
+    "kept_id": "level_c_048"
+  },
+  {
+    "previous_level": 119,
+    "level_id": "level_050",
+    "artwork_id": "artwork_068",
+    "kept_previous_level": 114,
+    "kept_level": 75,
+    "kept_id": "level_c_048"
+  },
+  {
+    "previous_level": 122,
+    "level_id": "level_051",
+    "artwork_id": "artwork_032",
+    "kept_previous_level": 121,
+    "kept_level": 79,
+    "kept_id": "level_a_051"
+  },
+  {
+    "previous_level": 123,
+    "level_id": "level_c_051",
+    "artwork_id": "artwork_075",
+    "kept_previous_level": 7,
+    "kept_level": 7,
+    "kept_id": "level_a_004"
+  },
+  {
+    "previous_level": 125,
+    "level_id": "level_052",
+    "artwork_id": "artwork_040",
+    "kept_previous_level": 124,
+    "kept_level": 80,
+    "kept_id": "level_a_052"
+  },
+  {
+    "previous_level": 128,
+    "level_id": "level_053",
+    "artwork_id": "artwork_034",
+    "kept_previous_level": 127,
+    "kept_level": 82,
+    "kept_id": "level_a_053"
+  },
+  {
+    "previous_level": 129,
+    "level_id": "level_c_053",
+    "artwork_id": "artwork_097",
+    "kept_previous_level": 103,
+    "kept_level": 68,
+    "kept_id": "level_a_045"
+  },
+  {
+    "previous_level": 131,
+    "level_id": "level_054",
+    "artwork_id": "artwork_039",
+    "kept_previous_level": 130,
+    "kept_level": 83,
+    "kept_id": "level_a_054"
+  },
+  {
+    "previous_level": 134,
+    "level_id": "level_055",
+    "artwork_id": "artwork_066",
+    "kept_previous_level": 133,
+    "kept_level": 85,
+    "kept_id": "level_a_055"
+  },
+  {
+    "previous_level": 135,
+    "level_id": "level_c_055",
+    "artwork_id": "artwork_076",
+    "kept_previous_level": 5,
+    "kept_level": 5,
+    "kept_id": "level_a_003"
+  },
+  {
+    "previous_level": 137,
+    "level_id": "level_056",
+    "artwork_id": "artwork_069",
+    "kept_previous_level": 136,
+    "kept_level": 86,
+    "kept_id": "level_a_056"
+  },
+  {
+    "previous_level": 140,
+    "level_id": "level_057",
+    "artwork_id": "artwork_065",
+    "kept_previous_level": 139,
+    "kept_level": 88,
+    "kept_id": "level_a_057"
+  },
+  {
+    "previous_level": 141,
+    "level_id": "level_c_057",
+    "artwork_id": "artwork_051",
+    "kept_previous_level": 91,
+    "kept_level": 62,
+    "kept_id": "level_a_041"
+  },
+  {
+    "previous_level": 143,
+    "level_id": "level_058",
+    "artwork_id": "artwork_070",
+    "kept_previous_level": 142,
+    "kept_level": 89,
+    "kept_id": "level_a_058"
+  },
+  {
+    "previous_level": 146,
+    "level_id": "level_059",
+    "artwork_id": "artwork_151",
+    "kept_previous_level": 145,
+    "kept_level": 91,
+    "kept_id": "level_a_059"
+  },
+  {
+    "previous_level": 147,
+    "level_id": "level_c_059",
+    "artwork_id": "artwork_033",
+    "kept_previous_level": 106,
+    "kept_level": 70,
+    "kept_id": "level_a_046"
+  },
+  {
+    "previous_level": 148,
+    "level_id": "level_a_060",
+    "artwork_id": "artwork_112",
+    "kept_previous_level": 102,
+    "kept_level": 67,
+    "kept_id": "level_c_044"
+  },
+  {
+    "previous_level": 149,
+    "level_id": "level_060",
+    "artwork_id": "artwork_112",
+    "kept_previous_level": 102,
+    "kept_level": 67,
+    "kept_id": "level_c_044"
+  },
+  {
+    "previous_level": 150,
+    "level_id": "level_c_060",
+    "artwork_id": "artwork_014",
+    "kept_previous_level": 82,
+    "kept_level": 58,
+    "kept_id": "level_a_038"
+  },
+  {
+    "previous_level": 152,
+    "level_id": "level_061",
+    "artwork_id": "artwork_017",
+    "kept_previous_level": 151,
+    "kept_level": 92,
+    "kept_id": "level_a_061"
+  },
+  {
+    "previous_level": 153,
+    "level_id": "level_c_061",
+    "artwork_id": "artwork_062",
+    "kept_previous_level": 88,
+    "kept_level": 61,
+    "kept_id": "level_a_040"
+  },
+  {
+    "previous_level": 155,
+    "level_id": "level_062",
+    "artwork_id": "artwork_004",
+    "kept_previous_level": 154,
+    "kept_level": 93,
+    "kept_id": "level_a_062"
+  },
+  {
+    "previous_level": 156,
+    "level_id": "level_c_062",
+    "artwork_id": "artwork_096",
+    "kept_previous_level": 115,
+    "kept_level": 76,
+    "kept_id": "level_a_049"
+  },
+  {
+    "previous_level": 158,
+    "level_id": "level_063",
+    "artwork_id": "artwork_098",
+    "kept_previous_level": 157,
+    "kept_level": 94,
+    "kept_id": "level_a_063"
+  },
+  {
+    "previous_level": 160,
+    "level_id": "level_a_064",
+    "artwork_id": "artwork_090",
+    "kept_previous_level": 105,
+    "kept_level": 69,
+    "kept_id": "level_c_045"
+  },
+  {
+    "previous_level": 161,
+    "level_id": "level_064",
+    "artwork_id": "artwork_090",
+    "kept_previous_level": 105,
+    "kept_level": 69,
+    "kept_id": "level_c_045"
+  },
+  {
+    "previous_level": 164,
+    "level_id": "level_065",
+    "artwork_id": "artwork_094",
+    "kept_previous_level": 163,
+    "kept_level": 97,
+    "kept_id": "level_a_065"
+  },
+  {
+    "previous_level": 167,
+    "level_id": "level_066",
+    "artwork_id": "artwork_167",
+    "kept_previous_level": 166,
+    "kept_level": 99,
+    "kept_id": "level_a_066"
+  },
+  {
+    "previous_level": 169,
+    "level_id": "level_a_067",
+    "artwork_id": "artwork_080",
+    "kept_previous_level": 132,
+    "kept_level": 84,
+    "kept_id": "level_c_054"
+  },
+  {
+    "previous_level": 170,
+    "level_id": "level_067",
+    "artwork_id": "artwork_080",
+    "kept_previous_level": 132,
+    "kept_level": 84,
+    "kept_id": "level_c_054"
+  },
+  {
+    "previous_level": 171,
+    "level_id": "level_c_067",
+    "artwork_id": "artwork_167",
+    "kept_previous_level": 166,
+    "kept_level": 99,
+    "kept_id": "level_a_066"
+  },
+  {
+    "previous_level": 172,
+    "level_id": "level_a_068",
+    "artwork_id": "artwork_085",
+    "kept_previous_level": 162,
+    "kept_level": 96,
+    "kept_id": "level_c_064"
+  },
+  {
+    "previous_level": 173,
+    "level_id": "level_068",
+    "artwork_id": "artwork_085",
+    "kept_previous_level": 162,
+    "kept_level": 96,
+    "kept_id": "level_c_064"
+  },
+  {
+    "previous_level": 174,
+    "level_id": "level_c_068",
+    "artwork_id": "artwork_040",
+    "kept_previous_level": 124,
+    "kept_level": 80,
+    "kept_id": "level_a_052"
+  },
+  {
+    "previous_level": 176,
+    "level_id": "level_069",
+    "artwork_id": "artwork_084",
+    "kept_previous_level": 175,
+    "kept_level": 101,
+    "kept_id": "level_a_069"
+  },
+  {
+    "previous_level": 177,
+    "level_id": "level_c_069",
+    "artwork_id": "artwork_070",
+    "kept_previous_level": 142,
+    "kept_level": 89,
+    "kept_id": "level_a_058"
+  },
+  {
+    "previous_level": 179,
+    "level_id": "level_070",
+    "artwork_id": "artwork_089",
+    "kept_previous_level": 178,
+    "kept_level": 102,
+    "kept_id": "level_a_070"
+  },
+  {
+    "previous_level": 181,
+    "level_id": "level_a_071",
+    "artwork_id": "artwork_166",
+    "kept_previous_level": 117,
+    "kept_level": 77,
+    "kept_id": "level_c_049"
+  },
+  {
+    "previous_level": 182,
+    "level_id": "level_071",
+    "artwork_id": "artwork_166",
+    "kept_previous_level": 117,
+    "kept_level": 77,
+    "kept_id": "level_c_049"
+  },
+  {
+    "previous_level": 183,
+    "level_id": "level_c_071",
+    "artwork_id": "artwork_024",
+    "kept_previous_level": 31,
+    "kept_level": 28,
+    "kept_id": "level_a_016"
+  },
+  {
+    "previous_level": 185,
+    "level_id": "level_072",
+    "artwork_id": "artwork_152",
+    "kept_previous_level": 184,
+    "kept_level": 104,
+    "kept_id": "level_a_072"
+  },
+  {
+    "previous_level": 186,
+    "level_id": "level_c_072",
+    "artwork_id": "artwork_084",
+    "kept_previous_level": 175,
+    "kept_level": 101,
+    "kept_id": "level_a_069"
+  },
+  {
+    "previous_level": 188,
+    "level_id": "level_073",
+    "artwork_id": "artwork_091",
+    "kept_previous_level": 187,
+    "kept_level": 105,
+    "kept_id": "level_a_073"
+  },
+  {
+    "previous_level": 189,
+    "level_id": "level_c_073",
+    "artwork_id": "artwork_039",
+    "kept_previous_level": 130,
+    "kept_level": 83,
+    "kept_id": "level_a_054"
+  },
+  {
+    "previous_level": 191,
+    "level_id": "level_074",
+    "artwork_id": "artwork_104",
+    "kept_previous_level": 190,
+    "kept_level": 106,
+    "kept_id": "level_a_074"
+  },
+  {
+    "previous_level": 194,
+    "level_id": "level_075",
+    "artwork_id": "artwork_108",
+    "kept_previous_level": 193,
+    "kept_level": 108,
+    "kept_id": "level_a_075"
+  },
+  {
+    "previous_level": 197,
+    "level_id": "level_076",
+    "artwork_id": "artwork_083",
+    "kept_previous_level": 196,
+    "kept_level": 110,
+    "kept_id": "level_a_076"
+  },
+  {
+    "previous_level": 198,
+    "level_id": "level_c_076",
+    "artwork_id": "artwork_151",
+    "kept_previous_level": 145,
+    "kept_level": 91,
+    "kept_id": "level_a_059"
+  },
+  {
+    "previous_level": 200,
+    "level_id": "level_077",
+    "artwork_id": "artwork_105",
+    "kept_previous_level": 199,
+    "kept_level": 111,
+    "kept_id": "level_a_077"
+  },
+  {
+    "previous_level": 203,
+    "level_id": "level_078",
+    "artwork_id": "artwork_109",
+    "kept_previous_level": 202,
+    "kept_level": 113,
+    "kept_id": "level_a_078"
+  },
+  {
+    "previous_level": 204,
+    "level_id": "level_c_078",
+    "artwork_id": "artwork_091",
+    "kept_previous_level": 187,
+    "kept_level": 105,
+    "kept_id": "level_a_073"
+  },
+  {
+    "previous_level": 206,
+    "level_id": "level_079",
+    "artwork_id": "artwork_044",
+    "kept_previous_level": 205,
+    "kept_level": 114,
+    "kept_id": "level_a_079"
+  },
+  {
+    "previous_level": 207,
+    "level_id": "level_c_079",
+    "artwork_id": "artwork_108",
+    "kept_previous_level": 193,
+    "kept_level": 108,
+    "kept_id": "level_a_075"
+  },
+  {
+    "previous_level": 209,
+    "level_id": "level_080",
+    "artwork_id": "artwork_038",
+    "kept_previous_level": 208,
+    "kept_level": 115,
+    "kept_id": "level_a_080"
+  },
+  {
+    "previous_level": 210,
+    "level_id": "level_c_080",
+    "artwork_id": "artwork_036",
+    "kept_previous_level": 97,
+    "kept_level": 65,
+    "kept_id": "level_a_043"
+  },
+  {
+    "previous_level": 212,
+    "level_id": "level_081",
+    "artwork_id": "artwork_047",
+    "kept_previous_level": 211,
+    "kept_level": 116,
+    "kept_id": "level_a_081"
+  },
+  {
+    "previous_level": 215,
+    "level_id": "level_082",
+    "artwork_id": "artwork_026",
+    "kept_previous_level": 214,
+    "kept_level": 118,
+    "kept_id": "level_a_082"
+  },
+  {
+    "previous_level": 216,
+    "level_id": "level_c_082",
+    "artwork_id": "artwork_152",
+    "kept_previous_level": 184,
+    "kept_level": 104,
+    "kept_id": "level_a_072"
+  },
+  {
+    "previous_level": 218,
+    "level_id": "level_083",
+    "artwork_id": "artwork_054",
+    "kept_previous_level": 217,
+    "kept_level": 119,
+    "kept_id": "level_a_083"
+  },
+  {
+    "previous_level": 219,
+    "level_id": "level_c_083",
+    "artwork_id": "artwork_089",
+    "kept_previous_level": 178,
+    "kept_level": 102,
+    "kept_id": "level_a_070"
+  },
+  {
+    "previous_level": 221,
+    "level_id": "level_084",
+    "artwork_id": "artwork_043",
+    "kept_previous_level": 220,
+    "kept_level": 120,
+    "kept_id": "level_a_084"
+  },
+  {
+    "previous_level": 222,
+    "level_id": "level_c_084",
+    "artwork_id": "artwork_017",
+    "kept_previous_level": 151,
+    "kept_level": 92,
+    "kept_id": "level_a_061"
+  },
+  {
+    "previous_level": 224,
+    "level_id": "level_085",
+    "artwork_id": "artwork_003",
+    "kept_previous_level": 223,
+    "kept_level": 121,
+    "kept_id": "level_a_085"
+  },
+  {
+    "previous_level": 225,
+    "level_id": "level_c_085",
+    "artwork_id": "artwork_094",
+    "kept_previous_level": 163,
+    "kept_level": 97,
+    "kept_id": "level_a_065"
+  },
+  {
+    "previous_level": 227,
+    "level_id": "level_086",
+    "artwork_id": "artwork_049",
+    "kept_previous_level": 226,
+    "kept_level": 122,
+    "kept_id": "level_a_086"
+  },
+  {
+    "previous_level": 228,
+    "level_id": "level_c_086",
+    "artwork_id": "artwork_022",
+    "kept_previous_level": 27,
+    "kept_level": 24,
+    "kept_id": "level_a_014"
+  },
+  {
+    "previous_level": 230,
+    "level_id": "level_087",
+    "artwork_id": "artwork_023",
+    "kept_previous_level": 229,
+    "kept_level": 123,
+    "kept_id": "level_a_087"
+  },
+  {
+    "previous_level": 231,
+    "level_id": "level_c_087",
+    "artwork_id": "artwork_034",
+    "kept_previous_level": 127,
+    "kept_level": 82,
+    "kept_id": "level_a_053"
+  },
+  {
+    "previous_level": 233,
+    "level_id": "level_088",
+    "artwork_id": "artwork_048",
+    "kept_previous_level": 232,
+    "kept_level": 124,
+    "kept_id": "level_a_088"
+  },
+  {
+    "previous_level": 234,
+    "level_id": "level_c_088",
+    "artwork_id": "artwork_065",
+    "kept_previous_level": 139,
+    "kept_level": 88,
+    "kept_id": "level_a_057"
+  },
+  {
+    "previous_level": 236,
+    "level_id": "level_089",
+    "artwork_id": "artwork_046",
+    "kept_previous_level": 235,
+    "kept_level": 125,
+    "kept_id": "level_a_089"
+  },
+  {
+    "previous_level": 237,
+    "level_id": "level_c_089",
+    "artwork_id": "artwork_104",
+    "kept_previous_level": 190,
+    "kept_level": 106,
+    "kept_id": "level_a_074"
+  },
+  {
+    "previous_level": 239,
+    "level_id": "level_090",
+    "artwork_id": "artwork_056",
+    "kept_previous_level": 238,
+    "kept_level": 126,
+    "kept_id": "level_a_090"
+  },
+  {
+    "previous_level": 240,
+    "level_id": "level_c_090",
+    "artwork_id": "artwork_020",
+    "kept_previous_level": 25,
+    "kept_level": 23,
+    "kept_id": "level_a_013"
+  },
+  {
+    "previous_level": 242,
+    "level_id": "level_091",
+    "artwork_id": "artwork_057",
+    "kept_previous_level": 241,
+    "kept_level": 127,
+    "kept_id": "level_a_091"
+  },
+  {
+    "previous_level": 245,
+    "level_id": "level_092",
+    "artwork_id": "artwork_053",
+    "kept_previous_level": 244,
+    "kept_level": 129,
+    "kept_id": "level_a_092"
+  },
+  {
+    "previous_level": 246,
+    "level_id": "level_c_092",
+    "artwork_id": "artwork_035",
+    "kept_previous_level": 109,
+    "kept_level": 72,
+    "kept_id": "level_a_047"
+  },
+  {
+    "previous_level": 248,
+    "level_id": "level_093",
+    "artwork_id": "artwork_042",
+    "kept_previous_level": 247,
+    "kept_level": 130,
+    "kept_id": "level_a_093"
+  },
+  {
+    "previous_level": 249,
+    "level_id": "level_c_093",
+    "artwork_id": "artwork_032",
+    "kept_previous_level": 121,
+    "kept_level": 79,
+    "kept_id": "level_a_051"
+  },
+  {
+    "previous_level": 251,
+    "level_id": "level_094",
+    "artwork_id": "artwork_050",
+    "kept_previous_level": 250,
+    "kept_level": 131,
+    "kept_id": "level_a_094"
+  },
+  {
+    "previous_level": 252,
+    "level_id": "level_c_094",
+    "artwork_id": "artwork_069",
+    "kept_previous_level": 136,
+    "kept_level": 86,
+    "kept_id": "level_a_056"
+  },
+  {
+    "previous_level": 254,
+    "level_id": "level_095",
+    "artwork_id": "artwork_045",
+    "kept_previous_level": 253,
+    "kept_level": 132,
+    "kept_id": "level_a_095"
+  },
+  {
+    "previous_level": 255,
+    "level_id": "level_c_095",
+    "artwork_id": "artwork_030",
+    "kept_previous_level": 61,
+    "kept_level": 47,
+    "kept_id": "level_a_031"
+  },
+  {
+    "previous_level": 257,
+    "level_id": "level_096",
+    "artwork_id": "artwork_058",
+    "kept_previous_level": 256,
+    "kept_level": 133,
+    "kept_id": "level_a_096"
+  },
+  {
+    "previous_level": 260,
+    "level_id": "level_097",
+    "artwork_id": "artwork_055",
+    "kept_previous_level": 259,
+    "kept_level": 135,
+    "kept_id": "level_a_097"
+  },
+  {
+    "previous_level": 261,
+    "level_id": "level_c_097",
+    "artwork_id": "artwork_063",
+    "kept_previous_level": 112,
+    "kept_level": 74,
+    "kept_id": "level_a_048"
+  },
+  {
+    "previous_level": 262,
+    "level_id": "level_a_098",
+    "artwork_id": "artwork_095",
+    "kept_previous_level": 201,
+    "kept_level": 112,
+    "kept_id": "level_c_077"
+  },
+  {
+    "previous_level": 263,
+    "level_id": "level_098",
+    "artwork_id": "artwork_095",
+    "kept_previous_level": 201,
+    "kept_level": 112,
+    "kept_id": "level_c_077"
+  },
+  {
+    "previous_level": 265,
+    "level_id": "level_a_099",
+    "artwork_id": "artwork_099",
+    "kept_previous_level": 192,
+    "kept_level": 107,
+    "kept_id": "level_c_074"
+  },
+  {
+    "previous_level": 266,
+    "level_id": "level_099",
+    "artwork_id": "artwork_099",
+    "kept_previous_level": 192,
+    "kept_level": 107,
+    "kept_id": "level_c_074"
+  },
+  {
+    "previous_level": 267,
+    "level_id": "level_c_099",
+    "artwork_id": "artwork_066",
+    "kept_previous_level": 133,
+    "kept_level": 85,
+    "kept_id": "level_a_055"
+  },
+  {
+    "previous_level": 269,
+    "level_id": "level_100",
+    "artwork_id": "artwork_100",
+    "kept_previous_level": 268,
+    "kept_level": 137,
+    "kept_id": "level_a_100"
+  }
+]

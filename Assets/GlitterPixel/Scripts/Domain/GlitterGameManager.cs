@@ -7,16 +7,12 @@ namespace GlitterPixel
     [DisallowMultipleComponent]
     public sealed class GlitterGameManager : MonoBehaviour
     {
-        [Range(0, 2)] public int campaignGroup = 1;
         public GlitterGameSession Session { get; private set; }
         bool focused = true, paused;
         public void Initialize()
         {
             if (Session != null) return;
-#if UNITY_EDITOR
-            campaignGroup = UnityEditor.SessionState.GetInt("GlitterPixel18PreviewGroup", campaignGroup);
-#endif
-            Session = new GlitterGameSession(campaignGroup);
+            Session = new GlitterGameSession();
             Application.targetFrameRate = 60; Screen.sleepTimeout = SleepTimeout.NeverSleep;
         }
         void Update() => Session?.Tick(Time.unscaledDeltaTime);

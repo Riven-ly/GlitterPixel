@@ -1,0 +1,20 @@
+{
+    "passed": true,
+    "catalogUnique": true,
+    "boundaryLoads": true,
+    "independentRecords": true,
+    "firstCompleted": true,
+    "firstRewardOnce": true,
+    "lastCompleted": true,
+    "lastRewardOnce": true,
+    "lastReturnedHome": true,
+    "profileRestored": true,
+    "stage": 99,
+    "visit": 0,
+    "boundaryVisits": 6,
+    "firstWallet": 200,
+    "lastWallet": 245,
+    "actualCount": 138,
+    "profilePath": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\GlitterPixelConsole\\50f868503abc4467b70d76f1f3551e42\\player.json",
+    "error": ""
+}

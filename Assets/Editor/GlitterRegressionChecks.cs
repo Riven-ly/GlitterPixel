@@ -19,33 +19,40 @@ namespace GlitterPixel.Editor
         public static string Run()
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode before running build regression checks.");
-            var boards=new Dictionary<string,GlitterBoard>();int levelCount=0;
-            for(int campaign=0;campaign<3;campaign++)
-            {
-                var levels=GlitterLevel.Load(campaign);
-                Require(levels!=null&&levels.Length==100,"Campaign "+"ABC"[campaign]+" must contain 100 levels.");
-                var ids=new HashSet<string>();
-                foreach(var level in levels)
-                {
-                    Require(level!=null&&!string.IsNullOrEmpty(level.level_id)&&ids.Add(level.level_id),"Missing or duplicate level identity in campaign "+"ABC"[campaign]+".");
-                    Require(!string.IsNullOrEmpty(level.artwork_id)&&level.grid_width>0&&level.grid_height>0&&level.fill_steps>0,"Invalid level data: "+level.level_id);
-                    if(!boards.TryGetValue(level.artwork_id,out var board))
-                    {board=CheckBoard(level.artwork_id);boards.Add(level.artwork_id,board);}
-                    Require(board.Width==level.grid_width&&board.Height==level.grid_height,"Board dimensions differ from catalog: "+level.level_id+" / "+level.artwork_id);
-                    levelCount++;
-                }
-            }
+            var levels=GlitterLevel.Load();
+            ValidateLevelCatalog(levels);
             CheckProgressSlots();
             CheckGameDataReset();
             var profile=JObject.Parse(GlitterProfileStorageChecks.Run());
             Require(profile.Value<bool?>("allPassed")==true,"Profile storage checks failed: "+profile);
             string result=new JObject
             {
-                ["allPassed"]=true,["campaigns"]=3,["levels"]=levelCount,
-                ["boards"]=boards.Count,["progressSlotsPassed"]=true,["profileStoragePassed"]=true,["gameDataResetPassed"]=true
+                ["allPassed"]=true,["catalogs"]=1,["levels"]=levels.Length,["catalogUnique"]=true,
+                ["boards"]=levels.Length,["progressSlotsPassed"]=true,["profileStoragePassed"]=true,["gameDataResetPassed"]=true
             }.ToString(Newtonsoft.Json.Formatting.None);
             Debug.Log("[GlitterPixel] Regression checks: "+result);
             return result;
+        }
+
+        public static void ValidateLevelCatalog(GlitterLevel[] levels)
+        {
+            Require(levels!=null&&levels.Length>0,"The level catalog is empty.");
+            var ids=new HashSet<string>();
+            var artworks=new HashSet<string>();var pictures=new HashSet<string>();
+            for(int i=0;i<levels.Length;i++)
+            {
+                var level=levels[i];
+                Require(level!=null&&!string.IsNullOrEmpty(level.level_id)&&ids.Add(level.level_id),"Missing or duplicate level identity in the level catalog.");
+                Require(!string.IsNullOrEmpty(level.artwork_id)&&artworks.Add(level.artwork_id)&&level.grid_width>0&&level.grid_height>0&&level.fill_steps>0,"Invalid or duplicate artwork: "+level.level_id);
+                var board=CheckBoard(level.artwork_id);
+                Require(board.Width==level.grid_width&&board.Height==level.grid_height,"Board dimensions differ from catalog: "+level.level_id+" / "+level.artwork_id);
+                var rgba=new byte[checked(board.Colors.Length*4)];
+                for(int cell=0;cell<board.Colors.Length;cell++)
+                {var color=board.Colors[cell];int at=cell*4;rgba[at]=color.r;rgba[at+1]=color.g;rgba[at+2]=color.b;rgba[at+3]=color.a;}
+                using(var sha=System.Security.Cryptography.SHA256.Create())
+                    Require(pictures.Add(board.Width+"x"+board.Height+":"+BitConverter.ToString(sha.ComputeHash(rgba))),"Duplicate RGBA image in the catalog: "+level.artwork_id);
+            }
+
         }
 
         static GlitterBoard CheckBoard(string artwork)

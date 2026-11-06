@@ -10,7 +10,6 @@
             <ui:VisualElement name="commands">
                 <ui:VisualElement class="section">
                     <ui:Label text="关卡与外观" class="section-title" />
-                    <ui:DropdownField name="campaign" label="关卡组" />
                     <ui:DropdownField name="skin" label="复现皮肤" />
                     <ui:IntegerField name="level" label="目标关卡" value="1" />
                     <ui:Label name="range" class="muted" />

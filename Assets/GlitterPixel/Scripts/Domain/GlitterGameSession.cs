@@ -74,11 +74,11 @@ namespace GlitterPixel
         public event Action InventoryChanged, PreferencesChanged, LevelLoaded, BoardFilled;
         public event Action<int> WalletChanged;
 
-        public GlitterGameSession(int campaign)
+        public GlitterGameSession()
         {
             Config = GlitterConfig.Load();
             Player = GlitterPlayer.Load(Config);
-            Levels = GlitterLevel.Load(campaign);
+            Levels = GlitterLevel.Load();
             ProfileDirectory = Path.GetDirectoryName(Player.ProfilePath);
             ArtworkCache = new GlitterArtworkCache(ProfileDirectory);
             ProgressStore = new GlitterProgressStore(ProfileDirectory, Player, ArtworkCache);

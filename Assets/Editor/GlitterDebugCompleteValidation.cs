@@ -8,7 +8,7 @@ namespace GlitterPixel.Editor
     [InitializeOnLoad]
     public static class GlitterDebugCompleteValidation
     {
-        const string Key = "GlitterPixel.DebugCompleteValidation.", Profile = "GlitterPixel17PreviewSave", Campaign = "GlitterPixel18PreviewGroup", Unset = "__UNSET__";
+        const string Key = "GlitterPixel.DebugCompleteValidation.", Profile = "GlitterPixel17PreviewSave", Unset = "__UNSET__";
         const string ReportPath = "work/glitter-pixel/verification/debug-complete-runtime.json";
         static readonly string[] Skins = { "gem", "yarn", "shimmer" };
         [Serializable] sealed class Report
@@ -39,11 +39,10 @@ namespace GlitterPixel.Editor
                 SessionState.GetString("GlitterPixel.PlayerInfoValidation.Setup", "").Length == 0 &&
                 SessionState.GetString("GlitterPixel.OwnedUIValidation.Setup", "").Length == 0, "Another isolated preview is active.");
             SessionState.SetString(Key + "Profile", SessionState.GetString(Profile, Unset));
-            SessionState.SetInt(Key + "Campaign", SessionState.GetInt(Campaign, int.MinValue));
             SessionState.SetBool(Key + "Paused", EditorApplication.isPaused);
             SessionState.SetString(Key + "Deadline", DateTime.UtcNow.AddSeconds(150).Ticks.ToString());
             SessionState.SetBool(Key + "Active", true); Save(new Report());
-            try { GlitterConsolePreview.Start(1, 1, "gem"); }
+            try { GlitterConsolePreview.Start(1, "gem"); }
             catch (Exception error) { Finish(false, error.ToString()); if (!EditorApplication.isPlayingOrWillChangePlaymode) Restore(); }
         }
         static void OnPlayState(PlayModeStateChange state)
@@ -137,11 +136,11 @@ namespace GlitterPixel.Editor
         {
             if (!Active || EditorApplication.isPlayingOrWillChangePlaymode) return;
             var report = Read(); report.profileRestored = !SessionState.GetBool("GlitterPixel.OwnedConsole.Active", false) &&
-                SessionState.GetString(Profile, Unset) == SessionState.GetString(Key + "Profile", Unset) && SessionState.GetInt(Campaign, int.MinValue) == SessionState.GetInt(Key + "Campaign", int.MinValue);
+                SessionState.GetString(Profile, Unset) == SessionState.GetString(Key + "Profile", Unset);
             report.passed &= report.profileRestored; EditorApplication.isPaused = SessionState.GetBool(Key + "Paused", false);
             Directory.CreateDirectory(Path.GetDirectoryName(ReportPath)); File.WriteAllText(ReportPath, JsonUtility.ToJson(report, true));
             SessionState.EraseBool(Key + "Active"); SessionState.EraseBool(Key + "Paused"); SessionState.EraseString(Key + "Report");
-            SessionState.EraseString(Key + "Deadline"); SessionState.EraseString(Key + "Profile"); SessionState.EraseInt(Key + "Campaign"); flow = null; panel = null;
+            SessionState.EraseString(Key + "Deadline"); SessionState.EraseString(Key + "Profile"); flow = null; panel = null;
             if (report.passed) Debug.Log("[Debug Complete] Passed: " + ReportPath); else Debug.LogError("[Debug Complete] Failed: " + report.error + " " + ReportPath);
         }
     }

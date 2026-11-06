@@ -1,0 +1,1244 @@
+[
+  {
+    "level": 1,
+    "previous_level": 1,
+    "source": "A",
+    "source_level": 1,
+    "level_id": "level_a_001",
+    "artwork_id": "artwork_072",
+    "picture_key": "64x64:82a8ea72fafa8fc288d162d36bf71e00cae9b85f063ff3ebedfd3e84da108a7a"
+  },
+  {
+    "level": 2,
+    "previous_level": 2,
+    "source": "B",
+    "source_level": 1,
+    "level_id": "level_001",
+    "artwork_id": "artwork_sy_0",
+    "picture_key": "43x38:708f64fdae33c6be646dcc8514d8f1b78abb358f5ef567e7414a60a6562b6542"
+  },
+  {
+    "level": 3,
+    "previous_level": 3,
+    "source": "A",
+    "source_level": 2,
+    "level_id": "level_a_002",
+    "artwork_id": "artwork_074",
+    "picture_key": "64x64:2c271e5f95d747f2496d301d4a38c429569f982ace84b90a3ac9b59b7cba1163"
+  },
+  {
+    "level": 4,
+    "previous_level": 4,
+    "source": "B",
+    "source_level": 2,
+    "level_id": "level_002",
+    "artwork_id": "artwork_169",
+    "picture_key": "59x59:b3c3e8b2e9a1d27babcc4415a1a1109c3bbb4beecf680134a13553a5c626644f"
+  },
+  {
+    "level": 5,
+    "previous_level": 5,
+    "source": "A",
+    "source_level": 3,
+    "level_id": "level_a_003",
+    "artwork_id": "artwork_076",
+    "picture_key": "64x64:d659dde08d1f0348fb82435c6edc8515d908bbe07e7966626d38b892aea50fdb"
+  },
+  {
+    "level": 6,
+    "previous_level": 6,
+    "source": "B",
+    "source_level": 3,
+    "level_id": "level_003",
+    "artwork_id": "artwork_171",
+    "picture_key": "59x59:0af6e8a2260ed223f3facc2276a27096552ec05bd286e29873d203f5f8d450aa"
+  },
+  {
+    "level": 7,
+    "previous_level": 7,
+    "source": "A",
+    "source_level": 4,
+    "level_id": "level_a_004",
+    "artwork_id": "artwork_075",
+    "picture_key": "64x64:a017deb08b7fb71825fde0391d0936f6a62f82ae50c8e4ab7639c4db9e66ff16"
+  },
+  {
+    "level": 8,
+    "previous_level": 8,
+    "source": "B",
+    "source_level": 4,
+    "level_id": "level_004",
+    "artwork_id": "artwork_002",
+    "picture_key": "100x100:b3bd2a1f79449e83a9c911185ace954beef35a1db4049d8ed07741fbe2ee667d"
+  },
+  {
+    "level": 9,
+    "previous_level": 9,
+    "source": "A",
+    "source_level": 5,
+    "level_id": "level_a_005",
+    "artwork_id": "artwork_013",
+    "picture_key": "101x101:14b2eaae10bd15a137533b98dba9fb7272a2d50d1904be5cda2b58d9201ba58f"
+  },
+  {
+    "level": 10,
+    "previous_level": 10,
+    "source": "B",
+    "source_level": 5,
+    "level_id": "level_005",
+    "artwork_id": "artwork_172",
+    "picture_key": "59x59:08ced044c7a91fccf912cdcfab1d38367c62a99c4a3385fd46d191a58a2902cf"
+  },
+  {
+    "level": 11,
+    "previous_level": 11,
+    "source": "A",
+    "source_level": 6,
+    "level_id": "level_a_006",
+    "artwork_id": "artwork_018",
+    "picture_key": "100x100:74fe2e8bd0b7e32b22d11ff890333b720dd0ecc65b2986aca4ac2609eaa182ef"
+  },
+  {
+    "level": 12,
+    "previous_level": 12,
+    "source": "B",
+    "source_level": 6,
+    "level_id": "level_006",
+    "artwork_id": "artwork_010",
+    "picture_key": "101x101:7a0aa7ca4a349a37d9492547444b8a4e4dcc39b697553eccc5d64739c6347375"
+  },
+  {
+    "level": 13,
+    "previous_level": 13,
+    "source": "A",
+    "source_level": 7,
+    "level_id": "level_a_007",
+    "artwork_id": "artwork_027",
+    "picture_key": "100x101:be28fcf25a18e963ff25007d1def6fbd7f99b4d53262187d1a6a34665552d7e5"
+  },
+  {
+    "level": 14,
+    "previous_level": 14,
+    "source": "B",
+    "source_level": 7,
+    "level_id": "level_007",
+    "artwork_id": "artwork_170",
+    "picture_key": "59x59:fcede921a3527c9190454b8f82cbaacddad855c36f6f80c292e181a961d6e213"
+  },
+  {
+    "level": 15,
+    "previous_level": 15,
+    "source": "A",
+    "source_level": 8,
+    "level_id": "level_a_008",
+    "artwork_id": "artwork_041",
+    "picture_key": "128x128:2e37c0d90dcebbca7f38d5b5b4a4bc81846ea6b8cb642e5e2d5c7a089e3196c6"
+  },
+  {
+    "level": 16,
+    "previous_level": 16,
+    "source": "B",
+    "source_level": 8,
+    "level_id": "level_008",
+    "artwork_id": "artwork_006",
+    "picture_key": "100x100:318b405e87e4a82a0589ec267ebd061db7a51d515a2f0616f239fa3f287aad2f"
+  },
+  {
+    "level": 17,
+    "previous_level": 18,
+    "source": "B",
+    "source_level": 9,
+    "level_id": "level_009",
+    "artwork_id": "artwork_sy_4",
+    "picture_key": "54x54:7f0d18dcc31a6efa24c5629a1bbd4dcdafe0fbed34555b155105b73219db3ebf"
+  },
+  {
+    "level": 18,
+    "previous_level": 19,
+    "source": "A",
+    "source_level": 10,
+    "level_id": "level_a_010",
+    "artwork_id": "artwork_009",
+    "picture_key": "101x101:7754d0fbecf8afa3fb79bea924413428b6e58744c48d1aaa8e90dd04b3ba794c"
+  },
+  {
+    "level": 19,
+    "previous_level": 20,
+    "source": "B",
+    "source_level": 10,
+    "level_id": "level_010",
+    "artwork_id": "artwork_005",
+    "picture_key": "101x101:a13fdd773d8b5150628029dc53343830f60dd0607fdb3993ea3dd3a2b99290d7"
+  },
+  {
+    "level": 20,
+    "previous_level": 21,
+    "source": "A",
+    "source_level": 11,
+    "level_id": "level_a_011",
+    "artwork_id": "artwork_012",
+    "picture_key": "101x101:f30846244cb613c8ba8055477443008fc79f722f5a99dbe5c1d7261bddd75c35"
+  },
+  {
+    "level": 21,
+    "previous_level": 22,
+    "source": "B",
+    "source_level": 11,
+    "level_id": "level_011",
+    "artwork_id": "artwork_sy_2",
+    "picture_key": "73x62:d0e67ad3f728113e1c823856f62f02162e46da0d656021dbed94189652a6650f"
+  },
+  {
+    "level": 22,
+    "previous_level": 23,
+    "source": "A",
+    "source_level": 12,
+    "level_id": "level_a_012",
+    "artwork_id": "artwork_011",
+    "picture_key": "101x101:041661a666b2d9d34a5e4a4d92a54082ade6f30b8e50f2cc1395c1422456c456"
+  },
+  {
+    "level": 23,
+    "previous_level": 25,
+    "source": "A",
+    "source_level": 13,
+    "level_id": "level_a_013",
+    "artwork_id": "artwork_020",
+    "picture_key": "100x100:35c60d413bd8738da5fb658711bc697a6a5bf3104f0857f4215766cf58ae0bd1"
+  },
+  {
+    "level": 24,
+    "previous_level": 27,
+    "source": "A",
+    "source_level": 14,
+    "level_id": "level_a_014",
+    "artwork_id": "artwork_022",
+    "picture_key": "100x100:377c69397fe3514709f59d4dd4b09e72b33952543f7292d3d563a482fdd69fc4"
+  },
+  {
+    "level": 25,
+    "previous_level": 28,
+    "source": "B",
+    "source_level": 14,
+    "level_id": "level_014",
+    "artwork_id": "artwork_sy_1",
+    "picture_key": "84x73:4b5ba3540207322ba0a957a6c5c3f7652cbf1ddffeccb2358766cacb36330912"
+  },
+  {
+    "level": 26,
+    "previous_level": 29,
+    "source": "A",
+    "source_level": 15,
+    "level_id": "level_a_015",
+    "artwork_id": "artwork_025",
+    "picture_key": "101x101:e36dbcbe5d348e34ed4be614372d4bffe375787f6dbcfe0738fd10d019d9979b"
+  },
+  {
+    "level": 27,
+    "previous_level": 30,
+    "source": "B",
+    "source_level": 15,
+    "level_id": "level_015",
+    "artwork_id": "artwork_001",
+    "picture_key": "100x100:8dbca13d70e5d3f96a7e71ffcbe105bc521aca5068cb637914326a74ef366041"
+  },
+  {
+    "level": 28,
+    "previous_level": 31,
+    "source": "A",
+    "source_level": 16,
+    "level_id": "level_a_016",
+    "artwork_id": "artwork_024",
+    "picture_key": "101x101:52948637952182b1b5c5df0ee2a55c70e5c42693cf5ab9d70436d50d75b55852"
+  },
+  {
+    "level": 29,
+    "previous_level": 32,
+    "source": "B",
+    "source_level": 16,
+    "level_id": "level_016",
+    "artwork_id": "artwork_121",
+    "picture_key": "100x100:7aadaa2b83ee527a56eab851f7e69769cb6c16001c7467631804980226d3937a"
+  },
+  {
+    "level": 30,
+    "previous_level": 34,
+    "source": "B",
+    "source_level": 17,
+    "level_id": "level_017",
+    "artwork_id": "artwork_sy_3",
+    "picture_key": "63x63:06f1be94e8726636499a29695bc29fdcb4f66c847f2fe66cb6bf190e92488c31"
+  },
+  {
+    "level": 31,
+    "previous_level": 37,
+    "source": "A",
+    "source_level": 19,
+    "level_id": "level_a_019",
+    "artwork_id": "artwork_019",
+    "picture_key": "101x101:99726ac6d60376d208157df017fbc0986e8215e049d100ded73ee08f173c9e03"
+  },
+  {
+    "level": 32,
+    "previous_level": 38,
+    "source": "B",
+    "source_level": 19,
+    "level_id": "level_019",
+    "artwork_id": "artwork_021",
+    "picture_key": "101x101:267fd5d27194cee651cb18f9555563a460b4d0e5092e19d16348eb04f9e13e42"
+  },
+  {
+    "level": 33,
+    "previous_level": 39,
+    "source": "A",
+    "source_level": 20,
+    "level_id": "level_a_020",
+    "artwork_id": "artwork_059",
+    "picture_key": "101x101:5216ffc8d8caaff4c90fdb7b955a2899302a0a25e34d6025b23fe6a74578b10a"
+  },
+  {
+    "level": 34,
+    "previous_level": 40,
+    "source": "B",
+    "source_level": 20,
+    "level_id": "level_020",
+    "artwork_id": "artwork_136",
+    "picture_key": "101x101:35ad733ab51c149624d7f1fa2139c9d1b631893496b9864059bf1ef13244defc"
+  },
+  {
+    "level": 35,
+    "previous_level": 42,
+    "source": "B",
+    "source_level": 21,
+    "level_id": "level_021",
+    "artwork_id": "artwork_168",
+    "picture_key": "59x59:2a99cda81cc0ca763d201c86dab0f31f55a0a009ae099f63d01cff6494437a23"
+  },
+  {
+    "level": 36,
+    "previous_level": 43,
+    "source": "A",
+    "source_level": 22,
+    "level_id": "level_a_022",
+    "artwork_id": "artwork_007",
+    "picture_key": "101x101:35cb9ab00e86c88227e9145690ea6ecb66529b640efd320e73350d08bc054969"
+  },
+  {
+    "level": 37,
+    "previous_level": 47,
+    "source": "A",
+    "source_level": 24,
+    "level_id": "level_a_024",
+    "artwork_id": "artwork_028",
+    "picture_key": "100x100:f47931ff91789cd743a8c8bbd46bd54d7e232324e22dd417ec35441ad79f723b"
+  },
+  {
+    "level": 38,
+    "previous_level": 48,
+    "source": "B",
+    "source_level": 24,
+    "level_id": "level_024",
+    "artwork_id": "artwork_135",
+    "picture_key": "92x92:3f05f818ef5f3bb935efae738934367f51c679f74e531231d0b370450147b4c4"
+  },
+  {
+    "level": 39,
+    "previous_level": 49,
+    "source": "A",
+    "source_level": 25,
+    "level_id": "level_a_025",
+    "artwork_id": "artwork_078",
+    "picture_key": "96x96:6401baed2c656786e932449a77c54bfbb0d22a7596770d66aa1ada29d843d19d"
+  },
+  {
+    "level": 40,
+    "previous_level": 51,
+    "source": "A",
+    "source_level": 26,
+    "level_id": "level_a_026",
+    "artwork_id": "artwork_079",
+    "picture_key": "104x104:9d63503b983a8bcd7290a5439fac89bf94a2f2242b741445d85660e0aa9fd89b"
+  },
+  {
+    "level": 41,
+    "previous_level": 52,
+    "source": "B",
+    "source_level": 26,
+    "level_id": "level_026",
+    "artwork_id": "artwork_134",
+    "picture_key": "101x100:a6ab0a999345194639576b6a0c4d7afb73dfd6e0986402afb874c2c44fbee560"
+  },
+  {
+    "level": 42,
+    "previous_level": 53,
+    "source": "A",
+    "source_level": 27,
+    "level_id": "level_a_027",
+    "artwork_id": "artwork_073",
+    "picture_key": "64x64:3b525557d1927aea7d3fb0a4360692a1cf1aa25703a0ccb6de7a08ed50095250"
+  },
+  {
+    "level": 43,
+    "previous_level": 55,
+    "source": "A",
+    "source_level": 28,
+    "level_id": "level_a_028",
+    "artwork_id": "artwork_077",
+    "picture_key": "90x90:1b1ebad8381c5f733c1e162d974eb8843cc6e96e6d8eb84583315205bc9d724d"
+  },
+  {
+    "level": 44,
+    "previous_level": 56,
+    "source": "B",
+    "source_level": 28,
+    "level_id": "level_028",
+    "artwork_id": "artwork_122",
+    "picture_key": "100x100:184829dd45ebc3f8e153b9427ea08c2c1f9f2d4f3d2b3624b8889e267f4ae303"
+  },
+  {
+    "level": 45,
+    "previous_level": 59,
+    "source": "A",
+    "source_level": 30,
+    "level_id": "level_a_030",
+    "artwork_id": "artwork_029",
+    "picture_key": "100x100:a8128f7630ff5af3ab1d4e4537245f1bcc38aacd7250fbdcf35a7cea9fb67ceb"
+  },
+  {
+    "level": 46,
+    "previous_level": 60,
+    "source": "B",
+    "source_level": 30,
+    "level_id": "level_030",
+    "artwork_id": "artwork_155",
+    "picture_key": "100x101:5c2e72ad1ab0ed6e9a5befa0d9668c4ea1d869975c5e508d6a5cba621dcf209e"
+  },
+  {
+    "level": 47,
+    "previous_level": 61,
+    "source": "A",
+    "source_level": 31,
+    "level_id": "level_a_031",
+    "artwork_id": "artwork_030",
+    "picture_key": "100x101:5f49cb039ccfbbaa7a7eba45c4dcf0ce99d22ad74997308970e6ddd2ff97dcf6"
+  },
+  {
+    "level": 48,
+    "previous_level": 63,
+    "source": "C",
+    "source_level": 31,
+    "level_id": "level_c_031",
+    "artwork_id": "artwork_064",
+    "picture_key": "100x100:1093e89ba25c6a5c0f8d37eb1a6570746fa135af96b992b017f1fece49db80c3"
+  },
+  {
+    "level": 49,
+    "previous_level": 64,
+    "source": "A",
+    "source_level": 32,
+    "level_id": "level_a_032",
+    "artwork_id": "artwork_052",
+    "picture_key": "100x100:2900228e4effd0582665316464cc83a5a5406261db1d38250558efb9718411f8"
+  },
+  {
+    "level": 50,
+    "previous_level": 66,
+    "source": "C",
+    "source_level": 32,
+    "level_id": "level_c_032",
+    "artwork_id": "artwork_149",
+    "picture_key": "101x100:0309e429569d49686a2cc3fd0142ab8879ca15ef2c5f1e0c0d920b36f0e872ca"
+  },
+  {
+    "level": 51,
+    "previous_level": 67,
+    "source": "A",
+    "source_level": 33,
+    "level_id": "level_a_033",
+    "artwork_id": "artwork_008",
+    "picture_key": "101x101:2582a78545247e9c5e34b6aa7c33d86f6f5596f95af8e4bce6e974022d34a44f"
+  },
+  {
+    "level": 52,
+    "previous_level": 69,
+    "source": "C",
+    "source_level": 33,
+    "level_id": "level_c_033",
+    "artwork_id": "artwork_071",
+    "picture_key": "101x101:c8072b467d6e207ae60b9b5af2368ed9f91f57017f2f618df22245a35d51fad6"
+  },
+  {
+    "level": 53,
+    "previous_level": 70,
+    "source": "A",
+    "source_level": 34,
+    "level_id": "level_a_034",
+    "artwork_id": "artwork_015",
+    "picture_key": "101x101:3eb24a820a87de1346721f11acaa77da3cd002d4bad380fcfe0dad7836ed7e26"
+  },
+  {
+    "level": 54,
+    "previous_level": 72,
+    "source": "C",
+    "source_level": 34,
+    "level_id": "level_c_034",
+    "artwork_id": "artwork_119",
+    "picture_key": "100x100:e74fad2fbaae3c86ad4948300962a52cb8ebd938d6e8d5c6be01b46701aa7e8f"
+  },
+  {
+    "level": 55,
+    "previous_level": 73,
+    "source": "A",
+    "source_level": 35,
+    "level_id": "level_a_035",
+    "artwork_id": "artwork_016",
+    "picture_key": "101x101:aa3ad7971a2f667f41b36b99f1f408f659cce70b62333549ae1392f763ba9cfe"
+  },
+  {
+    "level": 56,
+    "previous_level": 76,
+    "source": "A",
+    "source_level": 36,
+    "level_id": "level_a_036",
+    "artwork_id": "artwork_061",
+    "picture_key": "100x100:3e2a35f058a8cadbd2d87bcd968fd43082bf1adf8c0b800b932db742fe56750a"
+  },
+  {
+    "level": 57,
+    "previous_level": 78,
+    "source": "C",
+    "source_level": 36,
+    "level_id": "level_c_036",
+    "artwork_id": "artwork_150",
+    "picture_key": "100x101:89298f75d905ac95523ebfe287094ebb40a275cda1dc51c68d4f9fa69bdc90ac"
+  },
+  {
+    "level": 58,
+    "previous_level": 82,
+    "source": "A",
+    "source_level": 38,
+    "level_id": "level_a_038",
+    "artwork_id": "artwork_014",
+    "picture_key": "101x101:7cdd5c7c9dc9d19c94e4c93c0dc7c559b0c02c5bfc539c62a22b8f9cb98f8b2e"
+  },
+  {
+    "level": 59,
+    "previous_level": 84,
+    "source": "C",
+    "source_level": 38,
+    "level_id": "level_c_038",
+    "artwork_id": "artwork_153",
+    "picture_key": "100x101:426056e9a722d045262851f77b983fa8ed4fdb3d1a7b0bf2716792ad403c363d"
+  },
+  {
+    "level": 60,
+    "previous_level": 85,
+    "source": "A",
+    "source_level": 39,
+    "level_id": "level_a_039",
+    "artwork_id": "artwork_060",
+    "picture_key": "100x100:ef87c2c67aea7504872a1789078036f7b637132c18716158878b4cd7a2703245"
+  },
+  {
+    "level": 61,
+    "previous_level": 88,
+    "source": "A",
+    "source_level": 40,
+    "level_id": "level_a_040",
+    "artwork_id": "artwork_062",
+    "picture_key": "100x100:7925e58fd817e0c126ac5026581456d75de4c5a9857115006afe5d0b9e9a12eb"
+  },
+  {
+    "level": 62,
+    "previous_level": 91,
+    "source": "A",
+    "source_level": 41,
+    "level_id": "level_a_041",
+    "artwork_id": "artwork_051",
+    "picture_key": "100x100:6753112e9d61c6de6f4335acc7fc6e006e3c31156b9d0793c86bf0fa33e33b02"
+  },
+  {
+    "level": 63,
+    "previous_level": 94,
+    "source": "A",
+    "source_level": 42,
+    "level_id": "level_a_042",
+    "artwork_id": "artwork_031",
+    "picture_key": "100x100:5353a95d0a8f42ea5a4c252bece9ea753fab5819a4bd793fa6e338005fcf231a"
+  },
+  {
+    "level": 64,
+    "previous_level": 96,
+    "source": "C",
+    "source_level": 42,
+    "level_id": "level_c_042",
+    "artwork_id": "artwork_127",
+    "picture_key": "101x101:7d735cd54935cb03528de07458adff3eff4772cfdfae68979b8e41aa142b6cba"
+  },
+  {
+    "level": 65,
+    "previous_level": 97,
+    "source": "A",
+    "source_level": 43,
+    "level_id": "level_a_043",
+    "artwork_id": "artwork_036",
+    "picture_key": "101x101:6d1ecca214f8b0df3f517cc95f89cfc11de79e83a199d8db327cc4c4b9896a4d"
+  },
+  {
+    "level": 66,
+    "previous_level": 99,
+    "source": "C",
+    "source_level": 43,
+    "level_id": "level_c_043",
+    "artwork_id": "artwork_037",
+    "picture_key": "100x101:69edd830ecfe8b9d01f796b13d6b4d62fc8dbca3a58704080afe4e5bc6d69811"
+  },
+  {
+    "level": 67,
+    "previous_level": 102,
+    "source": "C",
+    "source_level": 44,
+    "level_id": "level_c_044",
+    "artwork_id": "artwork_112",
+    "picture_key": "101x101:230bd1f6b60a157285493490f59eb5a23bccd2003332b839c9fadbf675031885"
+  },
+  {
+    "level": 68,
+    "previous_level": 103,
+    "source": "A",
+    "source_level": 45,
+    "level_id": "level_a_045",
+    "artwork_id": "artwork_097",
+    "picture_key": "96x96:80e3e2109344c287251b8ee523d2c804dd9ed6b756b680d2e61ec3307eed9c2b"
+  },
+  {
+    "level": 69,
+    "previous_level": 105,
+    "source": "C",
+    "source_level": 45,
+    "level_id": "level_c_045",
+    "artwork_id": "artwork_090",
+    "picture_key": "96x87:f06f5a87f780e46e4aab628a4650718e09bb2a0ca8504040a8c2651e1f428aa9"
+  },
+  {
+    "level": 70,
+    "previous_level": 106,
+    "source": "A",
+    "source_level": 46,
+    "level_id": "level_a_046",
+    "artwork_id": "artwork_033",
+    "picture_key": "100x100:adbd39fe438846c76eabc5f0cfc6f30a5114dfc0edecb41f4ffbdd654964c07a"
+  },
+  {
+    "level": 71,
+    "previous_level": 108,
+    "source": "C",
+    "source_level": 46,
+    "level_id": "level_c_046",
+    "artwork_id": "artwork_140",
+    "picture_key": "101x101:8086c0ac9558c264982cba03f32dedd3d31f219e756d5bb9c39a02dd34559a7e"
+  },
+  {
+    "level": 72,
+    "previous_level": 109,
+    "source": "A",
+    "source_level": 47,
+    "level_id": "level_a_047",
+    "artwork_id": "artwork_035",
+    "picture_key": "101x100:fead58aebddd4a8e717f712371f4097b2684930a23805cc6c2e18ac200d2ab78"
+  },
+  {
+    "level": 73,
+    "previous_level": 111,
+    "source": "C",
+    "source_level": 47,
+    "level_id": "level_c_047",
+    "artwork_id": "artwork_067",
+    "picture_key": "101x101:817b6bb4992d14f1eb0e6fca413698636862eafa3fb0fe69ca4d1ac4902542b4"
+  },
+  {
+    "level": 74,
+    "previous_level": 112,
+    "source": "A",
+    "source_level": 48,
+    "level_id": "level_a_048",
+    "artwork_id": "artwork_063",
+    "picture_key": "100x100:45b732b32dc0ac916df452a8f498df96d1650df9f0b8d266e119e222ae458a83"
+  },
+  {
+    "level": 75,
+    "previous_level": 114,
+    "source": "C",
+    "source_level": 48,
+    "level_id": "level_c_048",
+    "artwork_id": "artwork_068",
+    "picture_key": "101x101:e090b1f81a3aa57ad807cab978e8a2d897fcdc4902ebabbabe62c66681d95b12"
+  },
+  {
+    "level": 76,
+    "previous_level": 115,
+    "source": "A",
+    "source_level": 49,
+    "level_id": "level_a_049",
+    "artwork_id": "artwork_096",
+    "picture_key": "90x90:b2db8403dc16c663564b14da35ec7108b6c632ac62e50982e19f322f6d11824f"
+  },
+  {
+    "level": 77,
+    "previous_level": 117,
+    "source": "C",
+    "source_level": 49,
+    "level_id": "level_c_049",
+    "artwork_id": "artwork_166",
+    "picture_key": "101x101:38ca622a9bc01a23dbcf10fd3d430833832ec08d45f7a505d2fc7ebc166dd4d3"
+  },
+  {
+    "level": 78,
+    "previous_level": 120,
+    "source": "C",
+    "source_level": 50,
+    "level_id": "level_c_050",
+    "artwork_id": "artwork_163",
+    "picture_key": "101x101:e68846813eac070847c24acbe2622c8162d8d74f969e1bd2fcf5deabb5215d0a"
+  },
+  {
+    "level": 79,
+    "previous_level": 121,
+    "source": "A",
+    "source_level": 51,
+    "level_id": "level_a_051",
+    "artwork_id": "artwork_032",
+    "picture_key": "101x101:79ced5728d6bcaf0c79c9d4e345861c21b4a2944fc7d6493c0494220fbaaa067"
+  },
+  {
+    "level": 80,
+    "previous_level": 124,
+    "source": "A",
+    "source_level": 52,
+    "level_id": "level_a_052",
+    "artwork_id": "artwork_040",
+    "picture_key": "128x128:4d5c97fc45b7bb910e36ad7552d93b9d9b89057f2a88ababee1d61a64dfec7b8"
+  },
+  {
+    "level": 81,
+    "previous_level": 126,
+    "source": "C",
+    "source_level": 52,
+    "level_id": "level_c_052",
+    "artwork_id": "artwork_113",
+    "picture_key": "100x100:a433d8e1e968fd653ec103f1d953e424460d91ce46733eb02ffaae3ce56460fc"
+  },
+  {
+    "level": 82,
+    "previous_level": 127,
+    "source": "A",
+    "source_level": 53,
+    "level_id": "level_a_053",
+    "artwork_id": "artwork_034",
+    "picture_key": "126x126:2e361c7b4936de09b37204ad98950d96b9c0664358b0e63bb2be3f384cbb17f8"
+  },
+  {
+    "level": 83,
+    "previous_level": 130,
+    "source": "A",
+    "source_level": 54,
+    "level_id": "level_a_054",
+    "artwork_id": "artwork_039",
+    "picture_key": "100x100:c673e5a46e8b589c0640a8fb4985a159a712accfd1c77792b624f1ab3828d0f9"
+  },
+  {
+    "level": 84,
+    "previous_level": 132,
+    "source": "C",
+    "source_level": 54,
+    "level_id": "level_c_054",
+    "artwork_id": "artwork_080",
+    "picture_key": "119x119:999be2b96ffe7ff3f187f35379e74d8233f5cb847c4ea911b57698260bac77ce"
+  },
+  {
+    "level": 85,
+    "previous_level": 133,
+    "source": "A",
+    "source_level": 55,
+    "level_id": "level_a_055",
+    "artwork_id": "artwork_066",
+    "picture_key": "101x101:ca21f33041d54bf7906cf74a4670a2d62d4d7847b7262c711954586d4cb4a122"
+  },
+  {
+    "level": 86,
+    "previous_level": 136,
+    "source": "A",
+    "source_level": 56,
+    "level_id": "level_a_056",
+    "artwork_id": "artwork_069",
+    "picture_key": "101x101:32afdc692a00a41d791b721a212be39766c36ee6f0f44ed8f361dd58bb5e33bb"
+  },
+  {
+    "level": 87,
+    "previous_level": 138,
+    "source": "C",
+    "source_level": 56,
+    "level_id": "level_c_056",
+    "artwork_id": "artwork_162",
+    "picture_key": "101x100:9f170bab8a6ade8b3d268d590f7a89b693a5b808dcf0434fb7468b16b2b012fc"
+  },
+  {
+    "level": 88,
+    "previous_level": 139,
+    "source": "A",
+    "source_level": 57,
+    "level_id": "level_a_057",
+    "artwork_id": "artwork_065",
+    "picture_key": "101x101:d731caf2730d05d27978f8759da004c8f3ba21c5840a72d34f8b693f6a10f920"
+  },
+  {
+    "level": 89,
+    "previous_level": 142,
+    "source": "A",
+    "source_level": 58,
+    "level_id": "level_a_058",
+    "artwork_id": "artwork_070",
+    "picture_key": "96x96:ecb323b69e7a048366994d260155995e58226be4f96afe70122f43377d198c1f"
+  },
+  {
+    "level": 90,
+    "previous_level": 144,
+    "source": "C",
+    "source_level": 58,
+    "level_id": "level_c_058",
+    "artwork_id": "artwork_137",
+    "picture_key": "101x100:292cc4ac4ea67c87487c115aad69904c93edc507f6428442ef098724fb7345dd"
+  },
+  {
+    "level": 91,
+    "previous_level": 145,
+    "source": "A",
+    "source_level": 59,
+    "level_id": "level_a_059",
+    "artwork_id": "artwork_151",
+    "picture_key": "101x101:f93c9f13c629c8883f6dd5959052428eee6fda2665361e19fc643044e4e8c5bb"
+  },
+  {
+    "level": 92,
+    "previous_level": 151,
+    "source": "A",
+    "source_level": 61,
+    "level_id": "level_a_061",
+    "artwork_id": "artwork_017",
+    "picture_key": "101x101:b90ce77688bcd96dfec5feecfe69384fdab4e149b51024b8e5d193d4f127830a"
+  },
+  {
+    "level": 93,
+    "previous_level": 154,
+    "source": "A",
+    "source_level": 62,
+    "level_id": "level_a_062",
+    "artwork_id": "artwork_004",
+    "picture_key": "120x120:668ddc5daec1d8085a8ef34c07b387302428d2f3a581273c3c3ef6011c781338"
+  },
+  {
+    "level": 94,
+    "previous_level": 157,
+    "source": "A",
+    "source_level": 63,
+    "level_id": "level_a_063",
+    "artwork_id": "artwork_098",
+    "picture_key": "100x100:ce463a26c2dbced0c77800de6fa1549c29fedaa45ebf7c43c9c280459e70c24b"
+  },
+  {
+    "level": 95,
+    "previous_level": 159,
+    "source": "C",
+    "source_level": 63,
+    "level_id": "level_c_063",
+    "artwork_id": "artwork_118",
+    "picture_key": "101x101:24bd7df43a16998539642cd387c659b00952abff7777c2a9f65daba694fee0ea"
+  },
+  {
+    "level": 96,
+    "previous_level": 162,
+    "source": "C",
+    "source_level": 64,
+    "level_id": "level_c_064",
+    "artwork_id": "artwork_085",
+    "picture_key": "101x101:4aae5af8d6e45784c9b2a7f7ede3eebb9a94e6f3c3df795c443c7ec1f50998b6"
+  },
+  {
+    "level": 97,
+    "previous_level": 163,
+    "source": "A",
+    "source_level": 65,
+    "level_id": "level_a_065",
+    "artwork_id": "artwork_094",
+    "picture_key": "121x121:0c3e814f68f10669bb6f01ef65acbda394f26de6b99d729417424689e8cbcfc9"
+  },
+  {
+    "level": 98,
+    "previous_level": 165,
+    "source": "C",
+    "source_level": 65,
+    "level_id": "level_c_065",
+    "artwork_id": "artwork_087",
+    "picture_key": "101x102:8d46a261869d2e3adafa3acae39ee054f532eb387f7c43ca716e14c1ce8fd4c2"
+  },
+  {
+    "level": 99,
+    "previous_level": 166,
+    "source": "A",
+    "source_level": 66,
+    "level_id": "level_a_066",
+    "artwork_id": "artwork_167",
+    "picture_key": "101x100:b5a4c578975013d37449dd1264b30f6ab5e8440ce022fb700a40c05f388abd2f"
+  },
+  {
+    "level": 100,
+    "previous_level": 168,
+    "source": "C",
+    "source_level": 66,
+    "level_id": "level_c_066",
+    "artwork_id": "artwork_125",
+    "picture_key": "100x100:3ddec7f51a1397e11669d048e8be28e0104a41771bb1fc0930f5dd09d936cf70"
+  },
+  {
+    "level": 101,
+    "previous_level": 175,
+    "source": "A",
+    "source_level": 69,
+    "level_id": "level_a_069",
+    "artwork_id": "artwork_084",
+    "picture_key": "97x97:87ea57f9ab2d7b82b2e67e5fb18cf94c10036629c4f131b4b2f012778e28d7ae"
+  },
+  {
+    "level": 102,
+    "previous_level": 178,
+    "source": "A",
+    "source_level": 70,
+    "level_id": "level_a_070",
+    "artwork_id": "artwork_089",
+    "picture_key": "121x131:e277c83dbfac9fd2522061269f184cfd0814ec0a50953d3a4b5036d2511f13b2"
+  },
+  {
+    "level": 103,
+    "previous_level": 180,
+    "source": "C",
+    "source_level": 70,
+    "level_id": "level_c_070",
+    "artwork_id": "artwork_082",
+    "picture_key": "101x101:c6be70728ba8335b8ac9f772d40b183bd00ba5280a8d9188f997f042e182d52f"
+  },
+  {
+    "level": 104,
+    "previous_level": 184,
+    "source": "A",
+    "source_level": 72,
+    "level_id": "level_a_072",
+    "artwork_id": "artwork_152",
+    "picture_key": "101x100:b4da7fc5d2f7a3f6651a7fa05b5b501e0c736007b66627defaf2b4e59202e7b2"
+  },
+  {
+    "level": 105,
+    "previous_level": 187,
+    "source": "A",
+    "source_level": 73,
+    "level_id": "level_a_073",
+    "artwork_id": "artwork_091",
+    "picture_key": "101x101:2ab10a2f7d72f0e15e14b1e484ec2c28a2b89a7062d34859fdab17c32616e4c1"
+  },
+  {
+    "level": 106,
+    "previous_level": 190,
+    "source": "A",
+    "source_level": 74,
+    "level_id": "level_a_074",
+    "artwork_id": "artwork_104",
+    "picture_key": "96x96:f85b645eb4ba0578b82142ab1a7e15f5a2dffa3f4aeb2c4c77ca1ee31044a1ee"
+  },
+  {
+    "level": 107,
+    "previous_level": 192,
+    "source": "C",
+    "source_level": 74,
+    "level_id": "level_c_074",
+    "artwork_id": "artwork_099",
+    "picture_key": "100x100:964bb15712e51e6a8a7299a98741f37982c3cefd87507ed58d87428665a2f64a"
+  },
+  {
+    "level": 108,
+    "previous_level": 193,
+    "source": "A",
+    "source_level": 75,
+    "level_id": "level_a_075",
+    "artwork_id": "artwork_108",
+    "picture_key": "112x112:cb2ead5ec38945842ace31b2097bd4e5a21c4c0a7627a2d6127ad4951fed0529"
+  },
+  {
+    "level": 109,
+    "previous_level": 195,
+    "source": "C",
+    "source_level": 75,
+    "level_id": "level_c_075",
+    "artwork_id": "artwork_126",
+    "picture_key": "100x100:17813e7105d2a81449f5e245ffd94701bb78de7c8f3009f8783e2f8a603f5bc2"
+  },
+  {
+    "level": 110,
+    "previous_level": 196,
+    "source": "A",
+    "source_level": 76,
+    "level_id": "level_a_076",
+    "artwork_id": "artwork_083",
+    "picture_key": "100x100:34364a2c663ddc5f0082a67dda1d503eea83ad6a1c5a85d0bd433e1bc08aa687"
+  },
+  {
+    "level": 111,
+    "previous_level": 199,
+    "source": "A",
+    "source_level": 77,
+    "level_id": "level_a_077",
+    "artwork_id": "artwork_105",
+    "picture_key": "100x100:e4ff1abc25d5f34cc6d98b8947a39cc9b7b6fe6e9f7d7ef207d47d6b9867dea3"
+  },
+  {
+    "level": 112,
+    "previous_level": 201,
+    "source": "C",
+    "source_level": 77,
+    "level_id": "level_c_077",
+    "artwork_id": "artwork_095",
+    "picture_key": "90x90:5f9110a6e33f9572dc2401e5ca0c93f8053f515ac9db22e8868247288ae845e0"
+  },
+  {
+    "level": 113,
+    "previous_level": 202,
+    "source": "A",
+    "source_level": 78,
+    "level_id": "level_a_078",
+    "artwork_id": "artwork_109",
+    "picture_key": "90x90:0c055759aa305632b686d25cc3a8eababf3253fed888acc2572c433e250f82c1"
+  },
+  {
+    "level": 114,
+    "previous_level": 205,
+    "source": "A",
+    "source_level": 79,
+    "level_id": "level_a_079",
+    "artwork_id": "artwork_044",
+    "picture_key": "100x100:197c61008858a99a916d5b7f9ec02b37ac7447e1562985bbc749cad0800ecba8"
+  },
+  {
+    "level": 115,
+    "previous_level": 208,
+    "source": "A",
+    "source_level": 80,
+    "level_id": "level_a_080",
+    "artwork_id": "artwork_038",
+    "picture_key": "100x100:d1d6c989a3fca117be3620e8d0f43fe3b0076687817b3b3e552c206730dfba72"
+  },
+  {
+    "level": 116,
+    "previous_level": 211,
+    "source": "A",
+    "source_level": 81,
+    "level_id": "level_a_081",
+    "artwork_id": "artwork_047",
+    "picture_key": "100x100:fbf939fd73de89f32ed433d8f068d1de218922aecd63c371dd8f81a9de8383c3"
+  },
+  {
+    "level": 117,
+    "previous_level": 213,
+    "source": "C",
+    "source_level": 81,
+    "level_id": "level_c_081",
+    "artwork_id": "artwork_130",
+    "picture_key": "100x101:7fa79e007478330b03767f470bb3772cc2f8de9224a22e628ff94f77a88c78c2"
+  },
+  {
+    "level": 118,
+    "previous_level": 214,
+    "source": "A",
+    "source_level": 82,
+    "level_id": "level_a_082",
+    "artwork_id": "artwork_026",
+    "picture_key": "100x100:4dcac349553f4134a24af1d75aff1ec1f9f035bd1733873c4366fa6969e3fedd"
+  },
+  {
+    "level": 119,
+    "previous_level": 217,
+    "source": "A",
+    "source_level": 83,
+    "level_id": "level_a_083",
+    "artwork_id": "artwork_054",
+    "picture_key": "100x100:315feff23176f696c81efa4599242382bfcf16471dbab25dcab3063a6c6e0da5"
+  },
+  {
+    "level": 120,
+    "previous_level": 220,
+    "source": "A",
+    "source_level": 84,
+    "level_id": "level_a_084",
+    "artwork_id": "artwork_043",
+    "picture_key": "100x100:808382d38ede1c20a0dd9793440417c1a8098b62d3ff1f546c7e921161d678a0"
+  },
+  {
+    "level": 121,
+    "previous_level": 223,
+    "source": "A",
+    "source_level": 85,
+    "level_id": "level_a_085",
+    "artwork_id": "artwork_003",
+    "picture_key": "200x200:0abc45c9065822ef12c39e3f7b0759d1b7a7f147e77b49b6d0156afb28c32e25"
+  },
+  {
+    "level": 122,
+    "previous_level": 226,
+    "source": "A",
+    "source_level": 86,
+    "level_id": "level_a_086",
+    "artwork_id": "artwork_049",
+    "picture_key": "100x100:c422ca57a90aefd0d4eabc22403b72a1bb09095d19f879c99d5fc1138d5cad39"
+  },
+  {
+    "level": 123,
+    "previous_level": 229,
+    "source": "A",
+    "source_level": 87,
+    "level_id": "level_a_087",
+    "artwork_id": "artwork_023",
+    "picture_key": "101x101:3a729b2db2336c7abf84c32c82c80e162bb17d6fac9bc0b12c8be9d576f22794"
+  },
+  {
+    "level": 124,
+    "previous_level": 232,
+    "source": "A",
+    "source_level": 88,
+    "level_id": "level_a_088",
+    "artwork_id": "artwork_048",
+    "picture_key": "100x100:e4558a0dd251874f61d273c1dfbe96b4144bc7e965326f3a1e9b9b3cdb2dc66d"
+  },
+  {
+    "level": 125,
+    "previous_level": 235,
+    "source": "A",
+    "source_level": 89,
+    "level_id": "level_a_089",
+    "artwork_id": "artwork_046",
+    "picture_key": "100x100:2f81d4f8198be7345adea4930b7a04049ceb39c54047a4ad28fc787e399a9e41"
+  },
+  {
+    "level": 126,
+    "previous_level": 238,
+    "source": "A",
+    "source_level": 90,
+    "level_id": "level_a_090",
+    "artwork_id": "artwork_056",
+    "picture_key": "100x100:42a12e5020669816eab5107be62e9881f8d08be04cee66c9c16f353fd76e5d43"
+  },
+  {
+    "level": 127,
+    "previous_level": 241,
+    "source": "A",
+    "source_level": 91,
+    "level_id": "level_a_091",
+    "artwork_id": "artwork_057",
+    "picture_key": "100x100:bbb22c67641f0d849a89fe6cf7d7c0a6796f97134864c705d2f9a61267b9e438"
+  },
+  {
+    "level": 128,
+    "previous_level": 243,
+    "source": "C",
+    "source_level": 91,
+    "level_id": "level_c_091",
+    "artwork_id": "artwork_139",
+    "picture_key": "101x101:818e476a41baef7992c72bce06ea2e0590e1d94011776c2be7abc6099dc2fd0a"
+  },
+  {
+    "level": 129,
+    "previous_level": 244,
+    "source": "A",
+    "source_level": 92,
+    "level_id": "level_a_092",
+    "artwork_id": "artwork_053",
+    "picture_key": "100x100:5b98d28c307e4e353ecdbf308c8cfae9406c5ffc48e481b56ce2afc98f91905e"
+  },
+  {
+    "level": 130,
+    "previous_level": 247,
+    "source": "A",
+    "source_level": 93,
+    "level_id": "level_a_093",
+    "artwork_id": "artwork_042",
+    "picture_key": "100x100:7662fb74464f80f04746b9371d12780a85c9063d55cb1067e78ecd2c430b6509"
+  },
+  {
+    "level": 131,
+    "previous_level": 250,
+    "source": "A",
+    "source_level": 94,
+    "level_id": "level_a_094",
+    "artwork_id": "artwork_050",
+    "picture_key": "100x100:400e3d500ffb45d34ee8fb96399195c90203c4b6d2a64c08a14a500188e795c7"
+  },
+  {
+    "level": 132,
+    "previous_level": 253,
+    "source": "A",
+    "source_level": 95,
+    "level_id": "level_a_095",
+    "artwork_id": "artwork_045",
+    "picture_key": "100x100:497dee42d18230ddc9e37a3fe6a1d6e6cf27d27843e2f9d1010c21588b680426"
+  },
+  {
+    "level": 133,
+    "previous_level": 256,
+    "source": "A",
+    "source_level": 96,
+    "level_id": "level_a_096",
+    "artwork_id": "artwork_058",
+    "picture_key": "112x112:42cf4c9d8d42d4e2fb7fb6a2c6a87fd3fa6e90af55e665ce5dc357bbc434b692"
+  },
+  {
+    "level": 134,
+    "previous_level": 258,
+    "source": "C",
+    "source_level": 96,
+    "level_id": "level_c_096",
+    "artwork_id": "artwork_147",
+    "picture_key": "101x100:fb0db3470ed86358c6ee388d5583b9475615d08ee72a927c933f9c42881f86bd"
+  },
+  {
+    "level": 135,
+    "previous_level": 259,
+    "source": "A",
+    "source_level": 97,
+    "level_id": "level_a_097",
+    "artwork_id": "artwork_055",
+    "picture_key": "100x100:d5bbdf50a237bac4edff8dfa9b9d42ec0e6dbd57ad38c38e21c9aff0d5865ccc"
+  },
+  {
+    "level": 136,
+    "previous_level": 264,
+    "source": "C",
+    "source_level": 98,
+    "level_id": "level_c_098",
+    "artwork_id": "artwork_117",
+    "picture_key": "100x100:1ac9259f07aa7b895942a2219f1706b8eb66bc97156d8b39b797ab1634239bb3"
+  },
+  {
+    "level": 137,
+    "previous_level": 268,
+    "source": "A",
+    "source_level": 100,
+    "level_id": "level_a_100",
+    "artwork_id": "artwork_100",
+    "picture_key": "108x108:f1d6bda60d9ea92d9090f2a5a3619916607b530d65914c450cba5a08e0b0ebfd"
+  },
+  {
+    "level": 138,
+    "previous_level": 270,
+    "source": "C",
+    "source_level": 100,
+    "level_id": "level_c_100",
+    "artwork_id": "artwork_157",
+    "picture_key": "101x101:0ae7f7f9761dcdd5dbdb88e02fd228942bb2469cea2220a17e2b11c419dbcc05"
+  }
+]
