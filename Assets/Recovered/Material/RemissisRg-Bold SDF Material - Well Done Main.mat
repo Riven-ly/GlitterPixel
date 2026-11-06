@@ -45,7 +45,7 @@ Material:
         m_Offset: {x: 5.52, y: -5.92}
     m_Ints: []
     m_Floats:
-    - _ActivationTime: 31.516563
+    - _ActivationTime: 40.979755
     - _Ambient: 1
     - _Bevel: 0.47
     - _BevelClamp: 0
@@ -89,12 +89,12 @@ Material:
     - _ShaderFlags: 0
     - _Sharpness: 0
     - _ShineDuration: 1.75
-    - _ShineEnd: 0.26427788
+    - _ShineEnd: 0.32162568
     - _ShineFrequency: 0.0015
     - _ShineInterval: 2
     - _ShineMargin: 0.1
     - _ShineSpeed: -1.5
-    - _ShineStart: -1.847693
+    - _ShineStart: -2.248638
     - _ShineStrength: 1
     - _ShineTrigger: 0
     - _ShineWidth: 0.084

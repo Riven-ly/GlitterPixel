@@ -11,7 +11,7 @@ namespace GlitterPixel.Editor
     {
         const string PrefabPath="Assets/Resources/UI/Panel/GlitterGalleryPanelController.prefab";
 
-        [MenuItem("Glitter Pixel/Verification/Use native Gallery ScrollRect")]
+        [MenuItem("Glitter Pixel/Authoring/Use native Gallery ScrollRect")]
         static void RunMenu()=>Debug.Log(Run());
 
         public static string Run()

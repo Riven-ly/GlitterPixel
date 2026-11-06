@@ -8,7 +8,7 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
 {
     public const string ShownPreferenceKey = "EvaluationGame";
     public static bool HasBeenShown => !string.IsNullOrEmpty(PlayerPrefs.GetString(ShownPreferenceKey, ""));
-    public static bool ShouldShowOnLevelStart(int levelIndex) => levelIndex == 4 && !HasBeenShown;
+    public static bool ShouldShowOnLevelStart(int levelIndex) => levelIndex >= 4 && !HasBeenShown;
 
     public Transform bg1, bg2;
     public Button btn1, btn2, btn3, btn4;

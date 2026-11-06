@@ -12,7 +12,7 @@ namespace GlitterPixel
         public int InitialCoins = 200, NormalLevelCoinReward = 45, HardLevelCoinReward = 50;
         public int CompletionAdMultiplier = 3, CompletionAdUnlockLevel = 999, CompletionHomeLevel = 10;
         public int HintUnlockLevel = 3, BombUnlockLevel = 6, MagicWandUnlockLevel = 9;
-        public int TipBoosteramount = 3, BombBoosteramount = 2, MagicWandBoosteramount = 2;
+        public int TipBoosteramount = 2, BombBoosteramount = 1, MagicWandBoosteramount = 1;
         public int HintCoinPrice = 200, BombCoinPrice = 230, MagicWandCoinPrice = 270;
         public int RDTipBoosteramountA = 2, RDBombBoosteramountA = 1, RDMagicWandBoosteramountA = 1;
         public int RDTipBoosteramountB = 2, RDTipBoostertimeB = 10, RDTipBoosterDelayB = 15, RDTipBoosterCDB = 30;
@@ -256,7 +256,7 @@ namespace GlitterPixel
     }
     [Serializable] public partial class GlitterPlayer
     {
-        public int version=1,currentLevel,coins=200,hints=3,bombs=2,magic=2;
+        public int version=1,currentLevel,coins=200,hints=2,bombs=1,magic=1;
         public long floatingAvailableUnixMs;
         public string skin="gem",gemVariant="single";
         public bool music=true,sound=true,vibration=true,highlight=true,autoSwitch=true,tutorialDone,zoomTutorialDone,navigationDone;

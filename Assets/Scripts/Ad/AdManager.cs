@@ -143,7 +143,11 @@ public class AdManager : MonoBehaviour
             return;
         }
 
-        if (!EvaluationGamePanel.HasBeenShown) return;
+        if (!EvaluationGamePanel.HasBeenShown)
+        {
+            Debug.Log($"[AdManager] 插屏跳过：没出现评分弹窗");
+            return;
+        }
 
         int requiredCount = 4;
         interstitialTriggerCount = Mathf.Min(interstitialTriggerCount + 1, requiredCount);

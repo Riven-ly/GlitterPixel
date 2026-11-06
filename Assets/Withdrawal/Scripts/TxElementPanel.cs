@@ -101,7 +101,6 @@ namespace GlitterPixel.Withdrawal
         {
             if (closing) return;
             if (manager) manager.PlayClickSound();
-            if (AdManager.Instance) AdManager.Instance.OnClickInterstitialAd(nameof(TxElementPanel));
             Hide();
         }
         void OnSelectTypeClicked()
