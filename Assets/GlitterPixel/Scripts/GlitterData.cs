@@ -268,10 +268,10 @@ namespace GlitterPixel
             var entry=levels.Find(s=>s.id==level.level_id && s.artwork==level.artwork_id);
             if(entry==null){entry=new GlitterLevelSave{id=level.level_id,artwork=level.artwork_id,statisticsVersion=1};InheritLevelHistory(entry,levels.LastOrDefault(record=>record.id==level.level_id));levels.Add(entry);}ShareLevelCompletion(entry);return entry;
         }
-        public void RecordCompletion(GlitterLevelSave record,int index,int levelCount)
+        public void RecordCompletion(GlitterLevelSave record,int index)
         {
             record.completed=true;
-            currentLevel=Math.Max(currentLevel,Math.Min(index+1,levelCount-1));
+            currentLevel=Math.Max(currentLevel,Math.Min(index+1,int.MaxValue-1));
         }
         public static string SavePath
         {

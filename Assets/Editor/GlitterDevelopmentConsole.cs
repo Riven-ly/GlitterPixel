@@ -13,7 +13,7 @@ namespace GlitterPixel.Editor
         static void Open() => GetWindow<GlitterDevelopmentConsole>("Glitter Pixel");
         void OnGUI()
         {
-            level = EditorGUILayout.IntSlider("关卡", level, 1, GlitterLevel.Load().Length);
+            level = Math.Max(1, EditorGUILayout.IntField("关卡", level));
             skin = EditorGUILayout.Popup("皮肤", skin, Skins);
             if (GUILayout.Button("独立存档运行")) GlitterConsolePreview.Start(level, Skins[skin]);
             var flow = UnityEngine.Object.FindObjectOfType<GlitterUIFlow>();

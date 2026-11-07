@@ -41,8 +41,7 @@ namespace GlitterPixel
         long withdrawalIntroSession;
         Coroutine withdrawalIntroDelay;
         bool withdrawalIntroReady;
-        int completionTargetLevel = -1;
-        bool completionTargetIsReplay, continuing, collectionMaskHeld;
+        bool continuing, collectionMaskHeld;
         CancellationTokenSource completionExport;
 
         public void PrepareStartup()
@@ -185,7 +184,7 @@ namespace GlitterPixel
 
         void ChangePage(string name, bool resumeGameplay = false)
         {
-            routeVersion++; CurrentPage = name; continuing = completionTargetIsReplay = false; completionTargetLevel = -1;
+            routeVersion++; CurrentPage = name; continuing = false;
             CancelLevelStart();
             CancelExport();
             if (name != "Completion") CancelColorRewards();
@@ -214,7 +213,7 @@ namespace GlitterPixel
             bool resumeGameplay = !showLevelStart && Session.State != null && Session.LevelIndex == index;
             ChangePage("Gameplay", resumeGameplay);
             int token = routeVersion;
-            int levelIndex = Mathf.Clamp(index, 0, Session.Levels.Length - 1);
+            int levelIndex = Mathf.Clamp(index, 0, int.MaxValue - 1);
             bool showIntro = showLevelStart && withdrawal && levelIndex > 0 && levelIndex < 50;
             bool deferGuides = showLevelStart && (showIntro || EvaluationGamePanel.ShouldShowOnLevelStart(levelIndex));
             if (deferGuides)
@@ -224,7 +223,7 @@ namespace GlitterPixel
                 FindPanel<GlitterGameplayPanel>()?.HoldLevelStartGuides();
             }
             // Gallery only suspends the session; resume its selection, attempt and progress in place.
-            if (!resumeGameplay) Session.LoadLevel(index, true);
+            if (!resumeGameplay) Session.LoadLevel(levelIndex, true);
             if (token != routeVersion || CurrentPage != "Gameplay") return;
             withdrawalIntroSession = Session.SessionId;
             UIManager.Instance.OpenUI<GlitterGameplayPanel>(new GlitterGameplayPageData { Session = Session, Audio = Audio, Resume = !showLevelStart, DeferStartGuides = deferGuides });
@@ -477,11 +476,18 @@ namespace GlitterPixel
             CancelReceipt();
             var purchase = FindPanel<GlitterToolPurchasePanel>(); if (purchase) purchase.Hide();
         }
-        static Vector2 FloatingAnchor(Rect viewport) => new Vector2(viewport.xMin, viewport.yMax);
+        static Vector2 FloatingAnchor(Rect viewport) => new Vector2(0, viewport.yMax);
         void OnFloatingOffer(GlitterFloatingOffer offer)
         {
             var gameplay = FindPanel<GlitterGameplayPanel>(); if (CurrentPage != "Gameplay" || !gameplay) return;
-            UIManager.Instance.OpenUI<GlitterFloatingHintPanel>(new GlitterFloatingPanelData { OfferId = offer.Id, Amount = offer.Amount, Duration = offer.Duration, ScreenAnchor = FloatingAnchor(gameplay.ViewportScreenBounds) });
+            UIManager.Instance.OpenUI<GlitterFloatingHintPanel>(new GlitterFloatingPanelData
+            {
+                OfferId = offer.Id,
+                Amount = offer.Amount,
+                Duration = offer.Duration,
+                ScreenAnchor = FloatingAnchor(gameplay.ViewportScreenBounds),
+                UseRewardedAd = Session.UsesRewardedAds
+            });
             SynchronizeGameplayState();OnGameplayLayoutChanged();
         }
         void ClaimFloating(string id, float age) { var reward = Session.ClaimFloating(id, age); if (reward != null) BeginReceipt(reward); }
@@ -530,7 +536,7 @@ namespace GlitterPixel
             if (withdrawal)
             {
                 int before = Session.Coins;
-                withdrawal.Manager.RecordClaimedLevel(data.LevelIndex + 1, Session.CurrentLevel.level_id);
+                withdrawal.Manager.RecordClaimedLevel(data.LevelIndex + 1, Session.CurrentArtworkLevelId);
                 amount += Math.Max(0, Session.Coins - before);
             }
             if (!claim.FullReward && AdManager.Instance)
@@ -646,16 +652,17 @@ namespace GlitterPixel
             if (!IsInitialized || Session == null || continuing || CurrentPage != "Completion") return;
             continuing = true;
             Session.Save();
-            if (completionTargetLevel < 0)
+            int next = Session.LevelIndex + 1;
+            if (next == int.MaxValue)
             {
-                completionTargetIsReplay = Session.CampaignReplayEnabled || Session.LevelIndex + 1 >= Session.Levels.Length;
-                completionTargetLevel = completionTargetIsReplay ? Session.SelectCampaignReplayLevel() : Session.LevelIndex + 1;
+                FindPanel<LevelSuccessPanel>()?.Hide();
+                return;
             }
-            StartCoroutine(PrepareContinuation(completionTargetLevel, completionTargetIsReplay, routeVersion));
+            StartCoroutine(PrepareContinuation(next, routeVersion));
         }
-        IEnumerator PrepareContinuation(int next, bool replay, int token)
+        IEnumerator PrepareContinuation(int next, int token)
         {
-            var job = Session.LevelPreparation.Request(Session.Levels[next]);
+            var job = Session.PrepareLevel(next);
             while (!job.Completed) yield return null;
             if (!IsInitialized || token != routeVersion || CurrentPage != "Completion") yield break;
             if (!job.Success)
@@ -663,13 +670,7 @@ namespace GlitterPixel
                 OfferContinuationRetry(next, job.Error);
                 yield break;
             }
-            if (replay && !TryResetReplayLevel(next)) yield break;
             CloseLevelSuccessAndPlay(next, token);
-        }
-        bool TryResetReplayLevel(int next)
-        {
-            try { Session.ResetForCampaignReplay(next); return true; }
-            catch (Exception error) { OfferContinuationRetry(next, error.Message); return false; }
         }
         void OfferContinuationRetry(int next, string error)
         {

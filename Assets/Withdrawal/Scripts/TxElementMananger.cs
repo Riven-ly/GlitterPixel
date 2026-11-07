@@ -21,17 +21,7 @@ namespace GlitterPixel.Withdrawal
         public bool IsInitialized { get; private set; }
         public int WalletCents => Session?.Coins ?? 0;
         public int CurrentLevel => Session == null ? 1 : Session.State != null ? Session.LevelIndex + 1 : Session.Player.currentLevel + 1;
-        public int ClearedLevelCount
-        {
-            get
-            {
-                if (Session == null || Session.Levels.Length == 0) return 0;
-                int count = Math.Max(0, Session.Player.currentLevel);
-                // currentLevel is the next zero-based index, clamped at the last catalog entry.
-                if (Session.Player.IsLevelCompleted(Session.Levels[Session.Levels.Length - 1].level_id)) count = Session.Levels.Length;
-                return Math.Min(count, Session.Levels.Length);
-            }
-        }
+        public int ClearedLevelCount => Math.Max(0, Session?.Player.currentLevel ?? 0);
 
         Action openMain, requestPlay;
         Action<string, float> playSound;

@@ -66,6 +66,7 @@ namespace GlitterPixel
         public int Amount;
         public float Duration = 10;
         public Vector2 ScreenAnchor;
+        public bool UseRewardedAd;
     }
 
     // Geometry conversion belongs to the view's own RectTransform and Canvas hierarchy.

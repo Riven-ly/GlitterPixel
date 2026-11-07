@@ -23240,7 +23240,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 43, y: -220}
-  m_SizeDelta: {x: 334, y: 85}
+  m_SizeDelta: {x: 250, y: 85}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &1604517042956865543
 CanvasRenderer:
@@ -23274,7 +23274,7 @@ MonoBehaviour:
     m_Font: {fileID: 12800000, guid: 8f2c5a7141c871243af471879d09c13f, type: 3}
     m_FontSize: 60
     m_FontStyle: 0
-    m_BestFit: 0
+    m_BestFit: 1
     m_MinSize: 10
     m_MaxSize: 60
     m_Alignment: 3
@@ -23283,7 +23283,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Level 1
+  m_Text: Level 1000
 --- !u!114 &6367901427344041656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140148,8 +140148,6 @@ MonoBehaviour:
   - {fileID: 8040534266221081438}
   - {fileID: 8072075323067713522}
   - {fileID: 1580890197825447115}
-  toolPlusBadgeSprite: {fileID: 21300000, guid: 65dd8aceb06d6804c96b9635da9a7754, type: 3}
-  toolCountBadgeSprite: {fileID: 21300000, guid: 7f040cd9b54041a3a91e18263dc83913, type: 3}
   toolBadges:
   - {fileID: 2703649550751319382}
   - {fileID: 7448414483884964411}
@@ -140162,6 +140160,8 @@ MonoBehaviour:
   - {fileID: 1424906193900856563}
   - {fileID: 1898264782555339129}
   - {fileID: 2005428962557082193}
+  toolPlusBadgeSprite: {fileID: 21300000, guid: 65dd8aceb06d6804c96b9635da9a7754, type: 3}
+  toolCountBadgeSprite: {fileID: 21300000, guid: 7f040cd9b54041a3a91e18263dc83913, type: 3}
   toolEffectIcon: {fileID: 6334530073597279619}
   magicToolEffectSprite: {fileID: 21300000, guid: 23671d3b8f5e9c74c920a0fb9b43b64a, type: 3}
   effects: {fileID: 7910070159571216048}

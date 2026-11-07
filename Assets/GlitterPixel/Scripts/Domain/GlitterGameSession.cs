@@ -35,6 +35,8 @@ namespace GlitterPixel
         double checkpoint;
         string skin, variant;
         GlitterCompletionData completion;
+        GlitterLevel currentLevel, currentSource, preparedReplaySource;
+        int preparedReplayIndex = -1;
 
         public GlitterConfig Config { get; }
         public GlitterPlayer Player { get; }
@@ -42,12 +44,12 @@ namespace GlitterPixel
         public GlitterProgressStore ProgressStore { get; }
         public GlitterArtworkCache ArtworkCache { get; }
         public GlitterArtworkJob CurrentArtworkJob { get; private set; }
-        public GlitterLevelPreparation LevelPreparation => preparation;
         public GlitterLaunchEntries LaunchEntries { get; }
         public string ProfileDirectory { get; }
         public long SessionId { get; private set; }
         public GlitterState State { get; private set; }
-        public GlitterLevel CurrentLevel => State == null ? null : Levels[LevelIndex];
+        public GlitterLevel CurrentLevel => State == null ? null : currentLevel;
+        public string CurrentArtworkLevelId => currentSource?.level_id;
         public int LevelIndex { get; private set; }
         public bool UsesRewardedAds => LevelIndex + 1 >= Math.Max(1, Config.AdStartLevel);
         public int UnlockedLevel => Player.currentLevel + 1;
@@ -62,7 +64,6 @@ namespace GlitterPixel
         public bool AutoSwitch => Player.autoSwitch;
         public bool WasSavedAttempt { get; private set; }
         public bool HasCompletedBoard => State != null && State.Complete;
-        public bool CampaignReplayEnabled => Levels.Length > 0 && Player.IsLevelCompleted(Levels[Levels.Length - 1].level_id);
         public bool IsGameplayActive { get; private set; }
         public bool Paused { get; private set; }
         public bool InputBlocked { get; private set; }
@@ -100,46 +101,68 @@ namespace GlitterPixel
 
         public int ResolveResumeIndex()
         {
-            int index = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
-            string replayId = Player.campaignReplayLevelId;
-            if (!string.IsNullOrEmpty(replayId))
+            int index = Math.Max(0, Math.Min(Player.currentLevel, int.MaxValue - 1));
+            // Earlier saves stopped at the catalog finale and stored a separate replay ID.
+            if (!string.IsNullOrEmpty(Player.campaignReplayLevelId) ||
+                index == Levels.Length - 1 && Player.IsLevelCompleted(Levels[index].level_id))
             {
-                if (CampaignReplayEnabled)
-                {
-                    int replayIndex = Array.FindIndex(Levels, level => level.level_id == replayId);
-                    if (replayIndex >= 0 && Player.IsLevelCompleted(replayId)) return replayIndex;
-                }
-                else
-                {
-                    // New levels follow the old finale even if its board was cleared for a replay.
-                    while (index < Levels.Length - 1 && Player.IsLevelCompleted(Levels[index].level_id)) index++;
-                    Player.currentLevel = Math.Max(Player.currentLevel, index);
-                }
+                while (index < Levels.Length && Player.IsLevelCompleted(Levels[index].level_id)) index++;
+                Player.currentLevel = index;
                 Player.campaignReplayLevelId = "";
                 Player.Save();
             }
-            while (index < Levels.Length - 1)
+            while (index < int.MaxValue - 1)
             {
-                var level = Levels[index]; var saved = Player.Level(level);
-                var board = preparation.Load(level);
+                if (index >= Levels.Length && !Player.levels.Any(saved => saved.id == ReplayLevelId(index))) break;
+                var level = ResolveLevel(index, out var source);
+                var saved = Player.Level(level);
+                var board = preparation.Load(source);
                 if (!new GlitterState(board, ProgressStore.Load(level, board, saved).Order).Complete) break;
-                RecordCompletedLevel(saved, index);
+                Player.RecordCompletion(saved, index);
                 Player.Save();
-                int next = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
-                if (next <= index) break;
-                index = next;
+                index = Player.currentLevel;
             }
             return index;
         }
 
-        public int SelectCampaignReplayLevel()
+        static string ReplayLevelId(int index) => "campaign_replay_" + (index + 1).ToString(System.Globalization.CultureInfo.InvariantCulture);
+
+        GlitterLevel ResolveLevel(int index, out GlitterLevel source)
         {
-            var completedIds = new HashSet<string>(Player.levels.Where(saved => saved.completed).Select(saved => saved.id));
-            var candidates = Enumerable.Range(0, Levels.Length)
-                .Skip(100)
-                .Where(index => index != LevelIndex && completedIds.Contains(Levels[index].level_id))
-                .ToArray();
-            return candidates.Length == 0 ? LevelIndex : candidates[UnityEngine.Random.Range(0, candidates.Length)];
+            if (index < Levels.Length) return source = Levels[index];
+
+            string id = ReplayLevelId(index);
+            string savedArtwork = Player.levels.FindLast(saved => saved.id == id)?.artwork;
+            source = Array.Find(Levels, level => level.artwork_id == savedArtwork) ?? PickReplaySource(index);
+            return new GlitterLevel
+            {
+                level_id = id,
+                artwork_id = source.artwork_id,
+                grid_width = source.grid_width,
+                grid_height = source.grid_height,
+                difficulty = source.difficulty,
+                fill_steps = source.fill_steps
+            };
+        }
+
+        GlitterLevel PickReplaySource(int index)
+        {
+            if (preparedReplayIndex == index) return preparedReplaySource;
+
+            // Keep the existing late-campaign pool when the catalog has enough boards.
+            int first = Levels.Length > 100 ? 100 : 0;
+            int previous = Array.IndexOf(Levels, currentSource);
+            bool avoidPrevious = previous >= first && Levels.Length - first > 1;
+            int pick = UnityEngine.Random.Range(first, Levels.Length - (avoidPrevious ? 1 : 0));
+            if (avoidPrevious && pick >= previous) pick++;
+            preparedReplayIndex = index;
+            return preparedReplaySource = Levels[pick];
+        }
+
+        public GlitterPreparedBoard PrepareLevel(int index)
+        {
+            ResolveLevel(index, out var source);
+            return preparation.Request(source);
         }
 
         public void LoadLevel(int index, bool gameplay = true)
@@ -147,9 +170,12 @@ namespace GlitterPixel
             Save(); EndProgress();
             LaunchEntries.Release(this); if (gameplay) LaunchEntries.Acquire(this);
             SessionId++; tools.Clear(); hints.Clear(); operations.Clear();
-            LevelIndex = Math.Max(0, Math.Min(index, Levels.Length - 1));
-            var level = Levels[LevelIndex]; record = Player.Level(level);
-            var raw = preparation.Load(level);
+            LevelIndex = Math.Max(0, Math.Min(index, int.MaxValue - 1));
+            var level = ResolveLevel(LevelIndex, out var source);
+            record = Player.Level(level);
+            var raw = preparation.Load(source);
+            currentLevel = level;
+            currentSource = source;
             State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
             RememberLoadedColorRewards();
             record.order = State.Order.ToArray();
@@ -336,11 +362,6 @@ namespace GlitterPixel
         }
 #endif
 
-        void RecordCompletedLevel(GlitterLevelSave saved, int index)
-        {
-            Player.RecordCompletion(saved, index, Levels.Length);
-        }
-
         public GlitterCompletionData FinalizeCompletion()
         {
             if (State == null || !State.Complete || State.Visible < State.Board.Total) return null;
@@ -353,10 +374,10 @@ namespace GlitterPixel
             var frozen = ArtworkCache.ResolveStyle(CurrentLevel, record);
             CurrentArtworkJob = ArtworkCache.Ensure(CurrentLevel, State.Board, frozen.Skin);
             var summary = new GlitterCompletionSummary(record.elapsed, CurrentLevel.fill_steps, Config.AverageFillStepSeconds, onePass.MaxCombo, onePass.Grade, Skin, UnityEngine.Random.Range);
-            RecordCompletedLevel(record, LevelIndex);
+            Player.RecordCompletion(record, LevelIndex);
             Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
             completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Wallet = Player.coins };
-            if (LevelIndex + 1 < Levels.Length) preparation.Request(Levels[LevelIndex + 1]);
+            if (LevelIndex < int.MaxValue - 1) PrepareLevel(LevelIndex + 1);
             return completion;
         }
 
@@ -445,24 +466,6 @@ namespace GlitterPixel
             State = null;
             Player.Save();
             LoadLevel(LevelIndex, true);
-        }
-
-        public void ResetForCampaignReplay(int index)
-        {
-            if (index < 0 || index >= Levels.Length) throw new ArgumentOutOfRangeException(nameof(index));
-            var level = Levels[index];
-            if (!CampaignReplayEnabled || !Player.IsLevelCompleted(level.level_id))
-                throw new InvalidOperationException("Campaign replay requires a previously completed level.");
-
-            Save();
-            EndProgress();
-            var target = Player.Level(level);
-            ResetProgress(target);
-            target.elapsed = 0;
-            target.elapsedMs = 0;
-            target.hintUses = 0;
-            Player.campaignReplayLevelId = level.level_id;
-            Player.Save();
         }
 
         void ResetProgress(GlitterLevelSave target)

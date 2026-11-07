@@ -16,6 +16,7 @@ namespace GlitterPixel
         public Phase CurrentPhase {get;private set;}=Phase.Disabled;
         public float VisibleElapsed {get;private set;}
         public float PhaseElapsed {get;private set;}
+        public bool CanClaim => !paused && !suspended && CurrentPhase == Phase.Visible && !claimed;
         float duration,exitIconScale=1;
         Vector2 screenAnchor;
         bool claimed,paused,suspended;
@@ -74,7 +75,7 @@ namespace GlitterPixel
         }
         public void Claim()
         {
-            if(paused||suspended||CurrentPhase!=Phase.Visible||claimed)return;
+            if(!CanClaim)return;
             claimed=true;StartExit();ClaimRequested?.Invoke();
         }
         public void Stop(){generation++;CurrentPhase=Phase.Disabled;VisibleElapsed=PhaseElapsed=0;SetSuspended(false);}
