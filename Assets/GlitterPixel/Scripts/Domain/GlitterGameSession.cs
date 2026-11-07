@@ -49,7 +49,7 @@ namespace GlitterPixel
         public GlitterState State { get; private set; }
         public GlitterLevel CurrentLevel => State == null ? null : Levels[LevelIndex];
         public int LevelIndex { get; private set; }
-        public bool CompletionUsesRewardedAd => LevelIndex >= 2;
+        public bool UsesRewardedAds => LevelIndex + 1 >= Math.Max(1, Config.AdStartLevel);
         public int UnlockedLevel => Player.currentLevel + 1;
         public int Selected { get; private set; } = -1;
         public int Coins => Player.coins;
@@ -382,7 +382,7 @@ namespace GlitterPixel
             amount = 0;
             var receipt = completion?.Receipt;
             if (!finalized || receipt == null || receipt.settled) return false;
-            if (!bonus && !CompletionUsesRewardedAd) return false;
+            if (!bonus && !UsesRewardedAds) return false;
             if (bonus)
             {
                 if (!receipt.ClaimBonus(ref Player.coins)) return false;

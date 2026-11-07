@@ -93,7 +93,6 @@ namespace GlitterPixel
             foreach(var strand in Threads)if(paletteItems[strand.group].ThreadOrigin(out var origin))strand.lastOrigin=origin;
             if(flightGraphics!=null)foreach(var graphic in flightGraphics)if(graphic!=null)graphic.Present(frame,Flights,Threads);
             shimmerFill.Present(frame);effects.Present(frame,presentingId,ToolAge,toolCell>=0?DesignPoint(frame.ScreenCenter(toolCell)):Vector2.zero);
-            if(zoomIcon!=null)zoomIcon.ShouldResetZoom=board.ShouldResetZoom;
         }
         public void SelectGroup(int group,bool manual)=>SelectGroupCore(group,manual,false,false);
         void SelectGroupCore(int group,bool manual,bool fromDoubleTap,bool preserveHint)

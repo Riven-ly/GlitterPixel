@@ -83,7 +83,8 @@ namespace GlitterPixel
         void UpdateGuide()
         {
             bool zoomAvailable=CanToggleZoom;
-            zoomButton.GetComponent<Button>().interactable=zoomAvailable;zoomButtonOpacity.alpha=zoomAvailable||board.ButtonZoomActive?1:.45f;
+            zoomClick.interactable=zoomAvailable;
+            zoomButtonOpacity.alpha=zoomAvailable||board.ButtonZoomActive?1:.45f;
             if(levelStartGuidesHeld)return;
             if(navigationKind!=NavigationKind.None){UpdateNavigationGeometry();return;}
             if(toolIntroMounted){UpdateToolTutorialGeometry();return;}

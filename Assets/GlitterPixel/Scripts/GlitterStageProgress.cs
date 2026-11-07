@@ -8,6 +8,7 @@ namespace GlitterPixel
     {
         public RectTransform layoutSpace;
         public Image track,fill,feedbackImage;
+        public RectTransform badgeGem;
         public Image[] nodes,dividers;
         public Sprite[] locked,reached,feedback;
         public Text caption;
@@ -66,12 +67,17 @@ namespace GlitterPixel
         }
         public Vector2 MilestoneScreen(int index)
         {
+            if(badgeGem)return GlitterUICoordinates.WorldToScreenPoint(badgeGem,badgeGem.TransformPoint(badgeGem.rect.center));
             var rect=(RectTransform)transform;float u=Unit,width=Mathf.Max(rect.rect.width-42*u,1);
             var point=new Vector2(rect.rect.xMin+21*u+width*Milestones[index],rect.rect.yMax-(58.125f-Ink[index].height*.5f)*u);return GlitterUICoordinates.WorldToScreenPoint(rect,rect.TransformPoint(point));
         }
         public bool ContainsScreenPoint(Vector2 point)
         {
-            if(!gameObject.activeInHierarchy)return false;var rect=(RectTransform)transform;GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rect,point,out Vector2 local);float u=Unit;return new Rect(rect.rect.xMin+3*u,rect.rect.yMax-141*u,Mathf.Max(rect.rect.width-6*u,1),126*u).Contains(local);
+            if(!gameObject.activeInHierarchy)return false;
+            var rect=(RectTransform)transform;
+            if(!GlitterUICoordinates.ScreenPointToLocalPointInRectangle(rect,point,out Vector2 local))return false;
+            if(badgeGem)return rect.rect.Contains(local);
+            float u=Unit;return new Rect(rect.rect.xMin+3*u,rect.rect.yMax-141*u,Mathf.Max(rect.rect.width-6*u,1),126*u).Contains(local);
         }
         void OnRectTransformDimensionsChange()=>Render();
         static void RectAt(RectTransform rect,Vector2 position,Vector2 size)
@@ -85,23 +91,39 @@ namespace GlitterPixel
             rendering=true;
             try
             {
+            caption.text=Mathf.FloorToInt(Displayed*100+.00001f)+"%";
+            float u=Unit;
+            RenderFeedback(u);
+            if(badgeGem)
+            {
+                float phase=Mathf.Max(Pulses[0],Mathf.Max(Pulses[1],Pulses[2]))/.65f;
+                badgeGem.localScale=Vector3.one*(phase>0?1+Mathf.Sin((1-phase)*Mathf.PI)*.18f:1);
+                return;
+            }
             float progressWidth=Mathf.Max(((RectTransform)transform).rect.width,1);
-            float u=Unit,width=Mathf.Max(((RectTransform)transform).rect.width-42*u,1);RectAt(track.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));RectAt(fill.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));fill.fillAmount=Displayed;
+            float width=Mathf.Max(((RectTransform)transform).rect.width-42*u,1);RectAt(track.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));RectAt(fill.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));fill.fillAmount=Displayed;
             for(int i=0;i<3;i++)
             {
                 float phase=Pulses[i]/.65f,k=phase>0?1+Mathf.Sin((1-phase)*Mathf.PI)*.18f:1;nodes[i].sprite=(LitMask&(1<<i))!=0?reached[i]:locked[i];
                 Vector2 anchor=new Vector2(21*u+width*Milestones[i],58.125f*u),inkAnchor=new Vector2(Ink[i].center.x,Ink[i].yMax)*u*k;RectAt(nodes[i].rectTransform,anchor-inkAnchor,new Vector2(75,54)*u*k);
                 RectAt(dividers[i].rectTransform,new Vector2(anchor.x-1.5f*u,63*u),new Vector2(3,33)*u);
             }
-            bool show=feedbackIndex>=0&&Pulses[feedbackIndex]>0;feedbackImage.gameObject.SetActive(show);
-            if(show)
-            {
-                float phase=Pulses[feedbackIndex]/.65f;Vector2 size=new Vector2(312,216)*u*.7f*(.9f+Mathf.Sin((1-phase)*Mathf.PI)*.1f),anchor=new Vector2(((RectTransform)transform).rect.width*.5f,(217.5f-(1-phase)*33)*u);feedbackImage.sprite=feedback[feedbackIndex];feedbackImage.color=new Color(1,1,1,Mathf.Min(phase*4,1));RectAt(feedbackImage.rectTransform,anchor-size*.5f,size);
-            }
-            caption.text=Mathf.FloorToInt(Displayed*100+.00001f)+"%";
             int fontSize=Mathf.Max(18,Mathf.RoundToInt(37.5f*u));caption.fontSize=fontSize;RectAt(caption.rectTransform,new Vector2(0,132*u-fontSize*1.1f),new Vector2(progressWidth,fontSize*1.5f));var outline=caption.GetComponent<GlitterTextOutline>();if(outline!=null)outline.radius=Mathf.Max(1,Mathf.RoundToInt(6*u));
             }
             finally{rendering=false;}
+        }
+        void RenderFeedback(float unit)
+        {
+            bool show=feedbackIndex>=0&&Pulses[feedbackIndex]>0;
+            feedbackImage.gameObject.SetActive(show);
+            if(!show)return;
+
+            float phase=Pulses[feedbackIndex]/.65f;
+            Vector2 size=new Vector2(312,216)*unit*.7f*(.9f+Mathf.Sin((1-phase)*Mathf.PI)*.1f);
+            Vector2 center=new Vector2(((RectTransform)transform).rect.width*.5f,(217.5f-(1-phase)*33)*unit);
+            feedbackImage.sprite=feedback[feedbackIndex];
+            feedbackImage.color=new Color(1,1,1,Mathf.Min(phase*4,1));
+            RectAt(feedbackImage.rectTransform,center-size*.5f,size);
         }
     }
 }

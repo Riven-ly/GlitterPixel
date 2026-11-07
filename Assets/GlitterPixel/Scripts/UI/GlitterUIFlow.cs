@@ -425,7 +425,17 @@ namespace GlitterPixel
             if (CurrentPage != "Gameplay" || Session == null || Session.LevelIndex < 2 || BlocksGameplayInput || !Session.ToolUnlocked(tool)) return;
             string title = tool == "hint" ? "Hint" : tool == "bomb" ? "Color Bomb" : "Magic Wand";
             string copy = tool == "hint" ? "Find your next spot to color." : tool == "bomb" ? "Complete a large section of coloring." : "Fill all areas with the same number.";
-            UIManager.Instance.OpenUI<GlitterToolPurchasePanel>(new GlitterPurchasePanelData { ToolId = tool, Title = title, Description = copy, Icon = GlitterAssets.Sprite("assets/ui/gameplay/tool_purchase/" + (tool == "magic" ? "wand" : tool)), Quantity = Session.Config.Reward(tool), Price = Session.Config.Price(tool), Coins = Session.Coins });
+            UIManager.Instance.OpenUI<GlitterToolPurchasePanel>(new GlitterPurchasePanelData
+            {
+                ToolId = tool,
+                Title = title,
+                Description = copy,
+                Icon = GlitterAssets.Sprite("assets/ui/gameplay/tool_purchase/" + (tool == "magic" ? "wand" : tool)),
+                Quantity = Session.Config.Reward(tool),
+                Price = Session.Config.Price(tool),
+                Coins = Session.Coins,
+                UseRewardedAd = Session.UsesRewardedAds
+            });
         }
         void BuyTool(string tool) => GrantTool(tool, true);
         void FreeTool(string tool) => GrantTool(tool, false);
@@ -502,8 +512,8 @@ namespace GlitterPixel
                 LevelNumber = data.LevelIndex + 1,
                 NormalRewardAmount = amount,
                 FullRewardAmount = offerBonus ? amount * Math.Max(1, receipt.ad_multiplier) : amount,
-                UseRewardedAd = Session.CompletionUsesRewardedAd,
-                ShowNormalClaim = Session.CompletionUsesRewardedAd,
+                UseRewardedAd = Session.UsesRewardedAds,
+                ShowNormalClaim = Session.UsesRewardedAds,
                 Pending = true,
                 OnClaim = claim => OnLevelSuccessClaim(claim, data, token)
             });

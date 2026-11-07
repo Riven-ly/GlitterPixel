@@ -7,6 +7,7 @@ public static class EnglishLanguageConfig
     {
         {"Loading", "Loading"},
         {"Level", "Level"},
+        {"Gallery", "Gallery"},
         {"LEVEL", "LEVEL"},
         {"NoThanks", "No,Thanks"},
         {"CLAIMX10", "CLAIMX10"},

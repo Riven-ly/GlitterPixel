@@ -10,6 +10,8 @@ public static class PortugueseLanguageConfig
     {
         {"CLAIM", "RESGATAR"},
         {"Claim", "Resgatar"},
+        {"Level", "Nível"},
+        {"Gallery", "Galeria"},
         {"ONLY", "APENAS"},
         {"ClaimAll", "Resgatar Tudo"},
         {"OnlyClaim", "Resgatar Apenas"},

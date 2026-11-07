@@ -19,6 +19,8 @@ namespace GlitterPixel
         [NonSerialized] public GameObject guidePanel;
         public RectTransform galleryEntry;
         public Button galleryButton;
+        [SerializeField] Sprite resetZoomSprite;
+        public Text levelLabel,galleryLabel;
         public Text progressLabel;
         public Image progressFill;
         public Image[] milestoneImages;
@@ -31,13 +33,13 @@ namespace GlitterPixel
         public Image[] toolIcons,toolLocks,toolBadges;
         public Text[] toolCounts,toolLockLabels;
         public Image toolEffectIcon;
+        public Sprite magicToolEffectSprite;
         public GlitterEffectsGraphic effects;
         [NonSerialized] public GlitterJudgmentFeedback judgmentFeedback;
         public ShaderVariantCollection gameplayShaders;
         public GlitterFlightGraphic[] flightGraphics;
         public GlitterGuideInput guideInput;
         [NonSerialized] public GlitterGuideCaptureFilter guideCapture;
-        public GlitterZoomIcon zoomIcon;
         [SerializeField] bool styleSelectionEnabled;
 
         public event Action SettingsRequested,SkinRequested,SkinCycleRequested,GalleryRequested,ClaimFloatingHintRequested,CompletionStarted;
@@ -51,6 +53,8 @@ namespace GlitterPixel
         IGlitterGameplaySession session;
         IGlitterAudioFeedback audioFeedback;
         Button settingsClick,zoomClick,skinClick,cycleClick,hintClick,bombClick,magicClick;
+        Image zoomButtonImage;
+        Sprite zoomInSprite;
         IGlitterTutorialProgress Tutorials=>session.Tutorials;
         public GlitterState State=>session?.State;
         public GlitterConfig Config=>session?.Config;
@@ -109,7 +113,15 @@ namespace GlitterPixel
             settingsClick=settingsEntry.GetComponent<Button>();zoomClick=zoomButton.GetComponent<Button>();
             skinClick=skinButton.GetComponent<Button>();cycleClick=cycleButton.GetComponent<Button>();
             hintClick=toolButtons[0];bombClick=toolButtons[1];magicClick=toolButtons[2];
-            settingsClick.onClick.AddListener(OpenSettings);zoomClick.onClick.AddListener(ToggleZoom);
+            settingsClick.onClick.AddListener(OpenSettings);
+            zoomClick.onClick.AddListener(ToggleZoom);
+            zoomButtonImage = zoomClick.targetGraphic as Image;
+            if(zoomButtonImage && resetZoomSprite)
+            {
+                zoomInSprite = zoomButtonImage.sprite;
+                board.ZoomButtonStateChanged += RefreshZoomButtonIcon;
+                RefreshZoomButtonIcon(board.ShouldResetZoom);
+            }
             skinClick.onClick.AddListener(OpenSkins);cycleClick.onClick.AddListener(CycleSkin);
             if(galleryButton)galleryButton.onClick.AddListener(OpenGallery);
             hintClick.onClick.AddListener(Hint);bombClick.onClick.AddListener(Bomb);magicClick.onClick.AddListener(Magic);
@@ -118,10 +130,16 @@ namespace GlitterPixel
             float topBlockHeight = Screen.height - Screen.safeArea.yMax;
             rect.offsetMax = new Vector2(0, -topBlockHeight);
         }
+        void RefreshZoomButtonIcon(bool shouldReset)
+        {
+            zoomButtonImage.sprite = shouldReset ? resetZoomSprite : zoomInSprite;
+        }
+
         void DisconnectButtons()
         {
             if(settingsClick)settingsClick.onClick.RemoveListener(OpenSettings);
             if(zoomClick)zoomClick.onClick.RemoveListener(ToggleZoom);
+            if(board)board.ZoomButtonStateChanged -= RefreshZoomButtonIcon;
             if(skinClick)skinClick.onClick.RemoveListener(OpenSkins);
             if(cycleClick)cycleClick.onClick.RemoveListener(CycleSkin);
             if(galleryButton)galleryButton.onClick.RemoveListener(OpenGallery);
@@ -175,6 +193,13 @@ namespace GlitterPixel
         {
             if(resume)levelStartGuidesHeld=false;levelStartGuidesPending=false;
             toolAccessLevel=Math.Max(session.UnlockedLevel,LevelIndex+1);
+            var language=LanguageManager.Instance;
+            if(levelLabel)
+            {
+                string levelCaption=language?language.GetText("Level"):"Level";
+                levelLabel.text=$"{levelCaption} {LevelIndex+1}";
+            }
+            if(galleryLabel)galleryLabel.text=language?language.GetText("Gallery"):"Gallery";
             generation++;toolGeneration++;selectionGeneration++;feedbackGeneration++;StopAllCoroutines();feedbacks=0;
             ClearVisualFlights();ClearProgressFlights();pendingFillSources.Clear();operationByCell.Clear();requestSources.Clear();
             Completing=presenting=false;presentingId=Armed="";toolToken=hintToken=0;toolEffectIcon.gameObject.SetActive(false);

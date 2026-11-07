@@ -10,7 +10,8 @@ namespace GlitterPixel
     {
         [Serializable] private class Envelope { public GlitterConfig values; }
         public int InitialCoins = 200, NormalLevelCoinReward = 45, HardLevelCoinReward = 50;
-        public int CompletionAdMultiplier = 3, CompletionAdUnlockLevel = 999;
+        public int CompletionAdMultiplier = 3;
+        public int AdStartLevel = 999;//起始广告关卡
         public int HintUnlockLevel = 3, BombUnlockLevel = 6, MagicWandUnlockLevel = 9;
         public int TipBoosteramount = 2, BombBoosteramount = 1, MagicWandBoosteramount = 1;
         public int HintCoinPrice = 200, BombCoinPrice = 230, MagicWandCoinPrice = 270;

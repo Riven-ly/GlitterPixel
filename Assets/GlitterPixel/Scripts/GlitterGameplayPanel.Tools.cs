@@ -96,7 +96,9 @@ namespace GlitterPixel
             if(!State.CanFill(cell)||presenting)return;toolToken=session.BeginTool(id,cell);if(toolToken==0)return;
             if(toolIntroMounted)SetToolTutorialVisible(false);else if(navigationKind==NavigationKind.None)SetLocalActive(guidePanel,false);
             presenting=true;presentingId=id;toolCell=cell;toolSourceScreen=screen;toolStarted=Time.unscaledTime;int token=++toolGeneration;effects.BeginTool();
-            toolEffectIcon.sprite=GlitterAssets.Sprite("assets/ui/gameplay/tools/"+(id=="magic"?"wand":"bomb"));
+            toolEffectIcon.sprite=id=="magic"&&magicToolEffectSprite
+                ?magicToolEffectSprite
+                :GlitterAssets.Sprite("assets/ui/gameplay/tools/"+(id=="magic"?"wand":"bomb"));
             toolEffectIcon.gameObject.SetActive(true);
             UpdateToolPose();StartCoroutine(ToolPresentation(id,cell,token,generation));
         }
@@ -152,7 +154,9 @@ namespace GlitterPixel
         }
         public void ToggleZoom()
         {
-            if(!CanToggleZoom||ForcedDoubleGuide)return;bool reset=board.ShouldResetZoom;float target=reset?1:board.MaxZoom;
+            if(!CanToggleZoom||ForcedDoubleGuide)return;
+            bool reset=board.ShouldResetZoom;
+            float target=reset?1:board.MaxZoom;
             NavigationZoomButtonPressed();if(!Mathf.Approximately(target,board.Zoom))OnManualZoom();Click();
             board.MoveTo(target,reset?Vector2.zero:board.Pan,.32f,false,null,true);
         }

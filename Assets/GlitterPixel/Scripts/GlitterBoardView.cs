@@ -19,6 +19,8 @@ namespace GlitterPixel
         public bool Highlight = true, ToolArmed, Preview;
         public bool SurfacePaused;
         public event Action ShimmerGroupStarted;
+        public event Action<bool> ZoomButtonStateChanged;
+        bool shouldResetZoom;
         public bool HasGroupFeedback=>shimmerGroups.Count>0;
         public bool HasFillAnimation=>cellEffects.Count>0||groupEffects.Count>0;
         public int GroupFeedbackVersion {get;private set;}
@@ -72,6 +74,7 @@ namespace GlitterPixel
             progress.SetPixels32(progressBytes);progress.Apply(false);
             image.uvRect = new Rect(0,1,1,-1); image.texture = colors;
             ChangeSkin(skin);ApplyTransform();
+            NotifyZoomButtonState();
         }
         Texture2D NewTexture(int w,int h,string label) => new Texture2D(w,h,TextureFormat.RGBA32,false,true)
             { name=label,filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Clamp };
@@ -206,6 +209,7 @@ namespace GlitterPixel
         public void SetCompletionPose(float zoom,Vector2 pan)
         {
             Zoom=zoomGoal=zoom;Pan=rawPan=pan;Moving=Rebounding=elastic=pinching=wheelZoom=false;zoomVelocity=0;afterMove=null;ApplyTransform();DisplayMaterial.SetFloat("scale",zoom);
+            NotifyZoomButtonState();
         }
         void Update()
         {
@@ -227,8 +231,16 @@ namespace GlitterPixel
                     float e=linearMove?t:hintEase?GlitterRules.HintEase(t):GlitterRules.Ease(t);
                     Zoom=logZoom?Mathf.Exp(Mathf.Lerp(Mathf.Log(fromZoom),Mathf.Log(toZoom),e)):Mathf.Lerp(fromZoom,toZoom,e);
                     Pan=resetZoomMotion?fromPan*fromZoom*(1-e)/Mathf.Max(Zoom,.0001f):Vector2.Lerp(fromPan,toPan,e);ApplyTransform();lastMoveRender=now;
+                    if(t>=1)
+                    {
+                        Moving=false;
+                        var callback=afterMove;
+                        afterMove=null;
+                        NotifyZoomButtonState();
+                        callback?.Invoke();
+                    }
+                    else NotifyZoomButtonState();
                 }
-                if(t>=1){Moving=false;var callback=afterMove;afterMove=null;callback?.Invoke();}
             }
             else
             {
@@ -237,6 +249,7 @@ namespace GlitterPixel
                     Zoom=Mathf.SmoothDamp(Zoom,zoomGoal,ref zoomVelocity,.08f,float.PositiveInfinity,Time.unscaledDeltaTime);
                     Zoom=Mathf.Clamp(Zoom,.9f,MaxZoom);Pan=elastic?ElasticPan():ClampPan(Pan,Zoom);
                     if(Mathf.Abs(Zoom-zoomGoal)<.00001f){Zoom=zoomGoal;wheelZoom=false;}
+                    NotifyZoomButtonState();
                 }
                 if(Rebounding)
                 {
@@ -335,9 +348,18 @@ namespace GlitterPixel
             fromZoom=Zoom;toZoom=zoom;fromPan=Pan;toPan=ClampPan(pan,zoom);moveDuration=Mathf.Max(.001f,seconds);
             hintEase=hint;logZoom=logarithmic;linearMove=linear;moveRenderInterval=renderInterval;lastMoveRender=-1000;moveStarted=Time.unscaledTime;Moving=true;afterMove=done;
             zoomGoal=zoom;zoomVelocity=0;elastic=pinching=Rebounding=wheelZoom=false;resetZoomMotion=logarithmic&&pan==Vector2.zero&&zoom<=1.0001f;
+            NotifyZoomButtonState();
         }
-        public void CancelMove(){Moving=false;afterMove=null;zoomGoal=Zoom;wheelZoom=false;zoomVelocity=0;}
-        public void SetTutorialView(){zoomGoal=Zoom;rawPan=Pan;ApplyTransform();}
+        public void CancelMove(){Moving=false;afterMove=null;zoomGoal=Zoom;wheelZoom=false;zoomVelocity=0;NotifyZoomButtonState();}
+        public void SetTutorialView(){zoomGoal=Zoom;rawPan=Pan;ApplyTransform();NotifyZoomButtonState();}
+
+        void NotifyZoomButtonState()
+        {
+            bool reset = ShouldResetZoom;
+            if(shouldResetZoom == reset)return;
+            shouldResetZoom = reset;
+            ZoomButtonStateChanged?.Invoke(reset);
+        }
         public void ClearHint()
         {
             HintTarget=-1;HintStarted=0;if(DisplayMaterial==null)return;DisplayMaterial.SetFloat("hint_pulse_on",0);DisplayMaterial.SetVector("flashing_pixel",new Vector4(-1,-1,0,0));DisplayMaterial.SetFloat("flashing_intensity",0);
@@ -365,6 +387,7 @@ namespace GlitterPixel
             float target=Mathf.Clamp(Zoom*ratio,.9f,MaxZoom);var offset=new Vector2(focal.x,-focal.y);
             rawPan+=offset/(BaseCell*Zoom)-offset/(BaseCell*target)-new Vector2(designDelta.x,-designDelta.y)/(BaseCell*target);
             Zoom=zoomGoal=target;wheelZoom=false;zoomVelocity=0;Pan=ElasticPan();ApplyTransform();
+            NotifyZoomButtonState();
         }
         public void RequestWheelZoom(float ratio)
         {if(ratio<=0)return;zoomGoal=Mathf.Clamp(zoomGoal*ratio,.9f,MaxZoom);wheelZoom=true;elastic=pinching=Rebounding=false;}

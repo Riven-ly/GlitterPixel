@@ -16,7 +16,7 @@
 	"NormalLevelCoinReward": 45,
 	"HardLevelCoinReward": 50,
 	"CompletionAdMultiplier": 3,
-	"CompletionAdUnlockLevel": 999,
+	"AdStartLevel": 999,
 	"HintUnlockLevel": 3,
 	"BombUnlockLevel": 6,
 	"MagicWandUnlockLevel": 9,

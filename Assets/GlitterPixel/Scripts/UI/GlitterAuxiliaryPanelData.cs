@@ -43,6 +43,7 @@ namespace GlitterPixel
         public Sprite Icon;
         public int Quantity, Price, Coins;
         public bool FreeAvailable = true;
+        public bool UseRewardedAd = true;
     }
 
     public sealed class GlitterUnlockPanelData

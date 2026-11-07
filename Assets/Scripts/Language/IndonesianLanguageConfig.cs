@@ -10,6 +10,8 @@ public static class IndonesianLanguageConfig
     {
         {"CLAIM", "AMBIL"},
         {"Claim", "Klaim"},
+        {"Level", "Level"},
+        {"Gallery", "Galeri"},
         {"ONLY", "HANYA"},
         {"ClaimAll", "Klaim Semua"},
         {"OnlyClaim", "Hanya Klaim"},

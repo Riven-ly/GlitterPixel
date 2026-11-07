@@ -22,7 +22,8 @@ namespace GlitterPixel
         {
             if(!(data is GlitterPurchasePanelData snapshot))throw new ArgumentException("ToolPurchase requires a product snapshot.");
             toolId=snapshot.ToolId;freeAvailable=snapshot.FreeAvailable;
-            rewardButton.Init(OnRewarded,nameof(GlitterToolPurchasePanel));
+            if (snapshot.UseRewardedAd) rewardButton.Init(OnRewarded, nameof(GlitterToolPurchasePanel));
+            else rewardButton.InitDirectClaim(OnRewarded);
             if(!freeAvailable)rewardButton.CancelPendingRequest();
             view.Show(snapshot);
         }
