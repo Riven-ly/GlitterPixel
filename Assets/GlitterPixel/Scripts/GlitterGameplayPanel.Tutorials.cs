@@ -104,8 +104,8 @@ namespace GlitterPixel
         Vector2 TutorialPalettePanelCenter(Vector2 target)
         {
             float u=CanvasScale,factor=referenceGuide.Factor*u,height=referenceGuide.PanelSize.y*factor;
-            float top=ScreenRect(board.viewport).yMax,bottom=ScreenRect(paletteScroll.transform).yMax+9*u;
-            float targetY=Screen.height-target.y,topY=Screen.height-top+18*u,bottomY=Screen.height-bottom-18*u;
+            float targetY=Screen.height-target.y;
+            float topY=Screen.height-TutorialNoticeTop(),bottomY=Screen.height-TutorialBottomControlsTop()-18*u;
             float above=targetY-190*factor-18*u-height*.5f+60*u;
             float below=targetY+190*factor+18*u+height*.5f;
             float y=above-height*.5f<topY?below:above;y=Mathf.Clamp(y,topY+height*.5f,Mathf.Max(topY+height*.5f,bottomY-height*.5f));
@@ -117,15 +117,27 @@ namespace GlitterPixel
         }
         float TutorialNoticeTop()
         {
-            float top=TutorialHeaderClearTop();
-            if(zoomButton.activeInHierarchy)top=Mathf.Min(top,ScreenRect(zoomButton.transform).yMin-15*CanvasScale);
+            float headerBottom=ScreenRect(progressView.transform).yMin;
+            if(settingsEntry.activeInHierarchy)headerBottom=Mathf.Min(headerBottom,ScreenRect(settingsEntry.transform).yMin);
+            return Mathf.Min(headerBottom,ScreenRect(board.viewport).yMax)-18*CanvasScale;
+        }
+        float TutorialBottomControlsTop()
+        {
+            float top=ScreenRect(paletteScroll.transform).yMax;
+            if(zoomButton.activeInHierarchy)top=Mathf.Max(top,ScreenRect(zoomButton.transform).yMax);
+            if(galleryEntry&&galleryEntry.gameObject.activeInHierarchy)top=Mathf.Max(top,ScreenRect(galleryEntry).yMax);
+            if(skinButton.activeInHierarchy)top=Mathf.Max(top,ScreenRect(skinButton.transform).yMax);
+            if(cycleButton.activeInHierarchy)top=Mathf.Max(top,ScreenRect(cycleButton.transform).yMax);
+            foreach(var button in toolButtons)
+                if(button.gameObject.activeInHierarchy)top=Mathf.Max(top,ScreenRect(button.transform).yMax);
             return top;
         }
-        float TutorialHeaderClearTop()=>Mathf.Min(ScreenRect(progressFill.transform.parent).yMin-12*CanvasScale,ScreenRect(settingsEntry.transform).yMin-12*CanvasScale);
         static Rect ScreenRect(Transform transform)
         {
-            var corners=new Vector3[4];((RectTransform)transform).GetWorldCorners(corners);
-            Vector2 low=GlitterUICoordinates.WorldToScreenPoint(transform,corners[0]),high=GlitterUICoordinates.WorldToScreenPoint(transform,corners[2]);return new Rect(low,high-low);
+            var rect=((RectTransform)transform).rect;
+            Vector2 low=GlitterUICoordinates.WorldToScreenPoint(transform,transform.TransformPoint(rect.min));
+            Vector2 high=GlitterUICoordinates.WorldToScreenPoint(transform,transform.TransformPoint(rect.max));
+            return new Rect(low,high-low);
         }
     }
 }

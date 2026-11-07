@@ -91,9 +91,6 @@ namespace GlitterPixel
             previewsPending=false;RefreshPreviews();
         }
         void OnRectTransformDimensionsChange(){if(Ready)Layout();}
-        float SafeTop()=>GlitterArtworkCoordinates.Point((RectTransform)transform,new Vector2(Screen.safeArea.xMin,Screen.safeArea.yMax)).y;
-        static void Place(RectTransform rect,float x,float y,float w,float h)
-        {GlitterUILayout.SetRect(rect,new Rect(x,y,w,h));}
         public static void CalculateLayout(float width,int count,out int columns,out float edge,out float left,out float height)
         {
             columns=Mathf.Max(2,Mathf.FloorToInt((width-45+21)/441));
@@ -104,14 +101,7 @@ namespace GlitterPixel
         public void Layout()
         {
             if(layingOut)return;layingOut=true;
-            try
-            {
-                var size=((RectTransform)transform).rect.size;float u=Mathf.Min(size.x/1080,size.y/1920),safe=SafeTop();
-                float backAnchorX=Mathf.LerpUnclamped(backButton.anchorMin.x,backButton.anchorMax.x,backButton.pivot.x);
-                Place(titleBase,(size.x-558*u)*.5f,safe+40.5f*u,558*u,91.5f*u);Place(backButton,(size.x-1080*u)*backAnchorX+39*u,safe+37.5f*u,96*u,96*u);
-                float y=safe+226.5f*u;Place(viewport,0,y,size.x,Mathf.Max(1,size.y-y));
-                LayoutCards(size.x);
-            }
+            try{LayoutCards(viewport.rect.width);}
             finally{layingOut=false;}
         }
         public void LayoutCards(float width)

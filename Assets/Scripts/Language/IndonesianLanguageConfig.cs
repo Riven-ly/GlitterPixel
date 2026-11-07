@@ -10,6 +10,12 @@ public static class IndonesianLanguageConfig
     {
         {"CLAIM", "AMBIL"},
         {"Claim", "Klaim"},
+        {"Booster", "PENGUAT"},
+        {"BoosterHint", "Temukan bagian berikutnya untuk diwarnai"},
+        {"BoosterBomb", "Warnai area yang luas sekaligus"},
+        {"BoosterWand", "Warnai semua area dengan angka yang sama"},
+        {"Settings", "PENGATURAN"},
+        {"Continue", "Lanjutkan"},
         {"Level", "Level"},
         {"Gallery", "Galeri"},
         {"ONLY", "HANYA"},

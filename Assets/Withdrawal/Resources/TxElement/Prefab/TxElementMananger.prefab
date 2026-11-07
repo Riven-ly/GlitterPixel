@@ -62,7 +62,7 @@ MonoBehaviour:
       avgCnt: 0
       todayStr: 
   accountTypeSprites:
-  - {fileID: 21300000, guid: a08e129c794ca2842b276abbd1ba6371, type: 3}
+  - {fileID: 21300000, guid: 730439d422d9bcd49833165c413d404d, type: 3}
   - {fileID: 21300000, guid: 42fc8cc249826b2449658ff9da6b003f, type: 3}
   - {fileID: 21300000, guid: 65c7bc2976b465c479fe46a9efebf1ba, type: 3}
   - {fileID: 21300000, guid: e71a4217330cde4418308ee4b9a78a86, type: 3}
@@ -70,3 +70,4 @@ MonoBehaviour:
   - {fileID: 21300000, guid: a1b844fb842850b42a6624195b926eaa, type: 3}
   - {fileID: 21300000, guid: 0e41ce67d2cd8dc4aa504d8fbfb07ba4, type: 3}
   - {fileID: 21300000, guid: c62a7d69cdda04542936744be65ad1ec, type: 3}
+  progress: {fileID: 0}

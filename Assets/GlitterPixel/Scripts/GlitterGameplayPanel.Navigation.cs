@@ -17,7 +17,6 @@ namespace GlitterPixel
         bool navigationDisabled,navigationForced,navigationHasView,navigationHasSearch,navigationDoublePresented;
         int navigationTarget=-1,pendingAutoGroup=-1;
         float navigationCheck,navigationStable=-1,navigationLastInput=-1,navigationSuccessUntil,navigationRead,navigationLastTick=-1;
-        Vector2 navigationSuccessCenter;
         float navigationEntered,navigationButtonRead,navigationButtonLastTick=-1;
         bool navigationPinchFinished,navigationButtonSkipped,navigationButtonReset;
         bool NavigationDoubleDone=>Tutorials.Read(GlitterTutorialFlag.DoubleTapHandled)||Tutorials.Read(GlitterTutorialFlag.DoubleTapLearned);
@@ -145,25 +144,15 @@ namespace GlitterPixel
             {referenceGuide.SetGeometry(ScreenRect(board.viewport).center-new Vector2(0,60*CanvasScale),TutorialNoticeCenter());return;}
             if(navigationKind==NavigationKind.Buttons){UpdateZoomButtonGuideGeometry();return;}
             Vector2 target=navigationTarget>=0?board.ScreenCenter(navigationTarget):Vector2.zero;
-            referenceGuide.SetGeometry(target,navigationKind==NavigationKind.Success?navigationSuccessCenter:TutorialNoticeCenter());
+            referenceGuide.SetGeometry(target,TutorialNoticeCenter());
             if(navigationKind==NavigationKind.DoubleTap&&navigationTarget>=0)referenceGuide.HighlightScreen(DoubleTargetClickRect());
         }
         void UpdateZoomButtonGuideGeometry()
         {
             if(navigationButtonReset!=board.ShouldResetZoom){navigationButtonReset=board.ShouldResetZoom;referenceGuide.ActionRows();referenceGuide.SetHandsVisible(false);}
-            Rect button=ScreenRect(zoomButton.transform);float factor=referenceGuide.Factor*CanvasScale,margin=24*factor,right=button.xMin-24*CanvasScale;
-            float top=Screen.height-button.center.y-69*factor;top=Mathf.Max(top,Screen.height-TutorialHeaderClearTop());Vector2 center;
-            if((right-margin)/factor>=840)
-            {
-                referenceGuide.SetActionPanelWidth((right-margin)/factor);Vector2 size=referenceGuide.PanelSize*factor;
-                center=new Vector2(right-size.x*.5f,Screen.height-top-size.y*.5f);
-            }
-            else
-            {
-                referenceGuide.SetActionPanelWidth(900);Vector2 size=referenceGuide.PanelSize*factor;
-                top=Mathf.Max(Screen.height-ScreenRect(board.viewport).yMax+27*CanvasScale,Screen.height-button.yMin+18*CanvasScale);
-                float x=Mathf.Clamp(button.center.x,margin+size.x*.5f,Screen.width-margin-size.x*.5f);center=new Vector2(x,Screen.height-top-size.y*.5f);
-            }
+            Rect button=ScreenRect(zoomButton.transform);
+            float u=CanvasScale,halfHeight=referenceGuide.PanelSize.y*referenceGuide.Factor*u*.5f;
+            var center=new Vector2(Screen.width*.5f,TutorialBottomControlsTop()+24*u+halfHeight);
             referenceGuide.SetGeometry(button.center,center);referenceGuide.HighlightScreen(Grow(button,-12*CanvasScale));
         }
         Rect DoubleTargetClickRect()
@@ -194,8 +183,8 @@ namespace GlitterPixel
         {
             if(navigationDisabled||Tutorials.Read(GlitterTutorialFlag.DoubleTapLearned)||Completing||LevelIndex!=0&&!Tutorials.Read(GlitterTutorialFlag.AutoColorExplained)&&!Tutorials.Read(GlitterTutorialFlag.DoubleTapHandled)&&!Tutorials.Read(GlitterTutorialFlag.DoubleTapPending))return;
             Tutorials.Mark(GlitterTutorialFlag.DoubleTapLearned);Tutorials.Mark(GlitterTutorialFlag.DoubleTapHandled);Tutorials.Mark(GlitterTutorialFlag.DoubleTapPending,false);navigationForced=false;ResetForcedPointer();SaveNavigation();
-            if(LevelIndex!=0)return;navigationSuccessCenter=ScreenRect(referenceGuide.panel).center;DismissNavigation();navigationKind=NavigationKind.Success;SetLocalActive(guidePanel,true);
-            const string message="Color switched! Tap a highlighted area.";referenceGuide.Present(GlitterReferenceGuide.Gesture.Text,message,Vector2.zero,navigationSuccessCenter);referenceGuide.Compact(message,900);navigationSuccessUntil=Time.unscaledTime+2;SetGuideCapture(false);UpdateNavigationGeometry();
+            if(LevelIndex!=0)return;DismissNavigation();navigationKind=NavigationKind.Success;SetLocalActive(guidePanel,true);
+            const string message="Color switched! Tap a highlighted area.";referenceGuide.Present(GlitterReferenceGuide.Gesture.Text,message,Vector2.zero,Vector2.zero);referenceGuide.Compact(message,900);navigationSuccessUntil=Time.unscaledTime+2;SetGuideCapture(false);UpdateNavigationGeometry();
         }
         void NavigationSelection(bool manual,bool fromDouble)
         {if(manual&&!fromDouble&&FinishDoubleHint())return;if(navigationKind==NavigationKind.DoubleTap)DismissNavigation();InvalidateNavigation();}

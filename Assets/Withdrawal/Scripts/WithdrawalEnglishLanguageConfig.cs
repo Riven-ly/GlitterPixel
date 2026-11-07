@@ -99,7 +99,9 @@ internal static class WithdrawalEnglishLanguageConfig
         {"GuidePanel_Architecture2", "Once buildings are unlocked, they generate {0}. Clear more stages to unlock new buildings and upgrade them!"},
         {"GuidePanel_dailychangle", "Daily Challenge Unlocked! Clear stages to earn massive rewards!"},
         //Tx
-        {"TxPanel_revise", "REVISE"},
+        {"TxPanel_title", "WITHDRAW"},
+        {"TxPanel_balance", "CASH BALANCE"},
+        {"TxPanel_revise", "Revise"},
         {"TxPanel_BoBao", "Congrats {0} {1} {2} successful!"},
         {"TxProgress_Tips", "Pass Level + Progress {0} All When Full!"},
         {"TxPanel_onlyleft", "only {0} left"},
@@ -109,16 +111,18 @@ internal static class WithdrawalEnglishLanguageConfig
         {"TxPanel_3Str", "Avg Attempts:"},
         {"selectType_explain", "Please enter your account information"},
 
+        {"FinalStep_title", "FINAL STEP"},
         {"FinalStep_explain", "Complete the collection tasks below to verify your account activity."},
         {"FinalStep_explain2", "Get letter props by clearing levels; extra letters auto-convert to {0}."},
 
-        {"TxElementTypeSelectPanel_explain", "Please enter your account"},
+        {"TxElementTypeSelectPanel_title", "CHOOSE YOUR WITHDRAWAL METHOD"},
+        {"TxElementTypeSelectPanel_explain", "Please enter your PayPal account"},
         {"TxElementTypeSelectPanel_input1", "Please enter your {0} account"},
         {"TxElementTypeSelectPanel_input2", "Verify your {0} account"},
         {"TxElementTypeSelectPanel_Error", "Accounts are inconsistent!"},
-        {"TxElementTypeSelectPanel_Error2", "Incorrect accounts input!"},
-        {"CANCLE", "CANCLE"},
-        {"SUBMIT", "SUBMIT"},
+        {"TxElementTypeSelectPanel_Error2", "Account entry error, please re-enter."},
+        {"CANCLE", "Cancel"},
+        {"SUBMIT", "Submit"},
 
         {"TxElementGameStartPanel_t1", "When progress reaches 100%"},
         {"TxElementGameStartPanel_t2", "{0} All {1}"},

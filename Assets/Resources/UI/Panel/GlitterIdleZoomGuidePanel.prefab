@@ -67,6 +67,8 @@ MonoBehaviour:
   AnimateHands: 1
   TapLoopSeconds: 1.1
   PinchLoopSeconds: 0.89
+  handSize: {x: 186.59155, y: 192}
+  handTip: {x: 24.338028, y: 10.816901}
 --- !u!225 &4639448604142869841
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -114,8 +116,8 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 550, y: -729}
-  m_SizeDelta: {x: 172, y: 192}
-  m_Pivot: {x: 0.25581396, y: 0.8958333}
+  m_SizeDelta: {x: 186.59155, y: 192}
+  m_Pivot: {x: 0.13043478, y: 0.943662}
 --- !u!222 &3076824002617451549
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -144,7 +146,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 82e9629596e96ca4aba246654078cd44, type: 3}
+  m_Texture: {fileID: 2800000, guid: f0c97392a7f368742a204f1a7cadfe70, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -274,7 +276,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.23137255, g: 0.29803923, b: 0.47843137, a: 1}
+  m_Color: {r: 0.7490196, g: 0.3882353, b: 0.20784314, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -282,7 +284,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: cf82c200fb89f4946ad4ffba927f747d, type: 3}
+    m_Font: {fileID: 12800000, guid: 8f2c5a7141c871243af471879d09c13f, type: 3}
     m_FontSize: 44
     m_FontStyle: 0
     m_BestFit: 0
@@ -396,8 +398,8 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 530, y: -729}
-  m_SizeDelta: {x: 172, y: 192}
-  m_Pivot: {x: 0.74418604, y: 0.8958333}
+  m_SizeDelta: {x: 186.59155, y: 192}
+  m_Pivot: {x: 0.86956525, y: 0.943662}
 --- !u!222 &5528079858338372596
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -426,7 +428,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 82e9629596e96ca4aba246654078cd44, type: 3}
+  m_Texture: {fileID: 2800000, guid: f0c97392a7f368742a204f1a7cadfe70, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 1
@@ -530,7 +532,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.23137255, g: 0.29803923, b: 0.47843137, a: 1}
+  m_Color: {r: 0.7490196, g: 0.3882353, b: 0.20784314, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -538,7 +540,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: cf82c200fb89f4946ad4ffba927f747d, type: 3}
+    m_Font: {fileID: 12800000, guid: 8f2c5a7141c871243af471879d09c13f, type: 3}
     m_FontSize: 44
     m_FontStyle: 0
     m_BestFit: 0
@@ -649,7 +651,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.23137255, g: 0.29803923, b: 0.47843137, a: 1}
+  m_Color: {r: 0.7490196, g: 0.3882353, b: 0.20784314, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -657,7 +659,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: cf82c200fb89f4946ad4ffba927f747d, type: 3}
+    m_Font: {fileID: 12800000, guid: 8f2c5a7141c871243af471879d09c13f, type: 3}
     m_FontSize: 44
     m_FontStyle: 0
     m_BestFit: 0
@@ -869,7 +871,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7879c0ff9c213a24c9b6ac66fbfb8953, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 60ccee1bde94d9144946ba74dd95020c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1

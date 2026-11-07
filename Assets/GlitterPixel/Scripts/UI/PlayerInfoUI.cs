@@ -26,7 +26,7 @@ namespace GlitterPixel
         {
             RectTransform rect = root.GetComponent<RectTransform>();
             float topBlockHeight = Screen.height - Screen.safeArea.yMax;
-            rect.offsetMax = new Vector2(0, -topBlockHeight);
+            rect.offsetMax = new Vector2(0, -topBlockHeight + 50f);
         }
         public override void Refresh(object data = null)
         {

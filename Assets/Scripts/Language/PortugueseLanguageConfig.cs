@@ -10,6 +10,12 @@ public static class PortugueseLanguageConfig
     {
         {"CLAIM", "RESGATAR"},
         {"Claim", "Resgatar"},
+        {"Booster", "IMPULSO"},
+        {"BoosterHint", "Encontre o próximo espaço para colorir"},
+        {"BoosterBomb", "Pinte uma grande área de uma vez"},
+        {"BoosterWand", "Pinte todas as áreas com o mesmo número"},
+        {"Settings", "CONFIGURAÇÕES"},
+        {"Continue", "Continuar"},
         {"Level", "Nível"},
         {"Gallery", "Galeria"},
         {"ONLY", "APENAS"},

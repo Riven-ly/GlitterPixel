@@ -9,13 +9,12 @@ public sealed class SettingPanel : GlitterUIPanel
     public Button hideBtn, privacyPolicy, termsOfServic;
     public Button musicBtn, nomusicBtn, soundBtn, nosoundBtn, vibrationBtn, novibrationBtn;
     public Transform btnAll, panel1, panel1_btnRoot, panel2, panel2_btnRoot;
-    public Button continueBtn, resetGameBtn;
+    public Button continueBtn;
     public event Action<GlitterSettingId, bool> Changed;
-    public event Action RestartRequested;
     public event Action<string, float> SoundRequested;
 
     Button[] buttons;
-    bool connected, settingsClosing, fromHome, musicEnabled, soundEnabled, vibrationEnabled;
+    bool connected, settingsClosing, musicEnabled, soundEnabled, vibrationEnabled;
 
     void Awake() => ConnectButtons();
 
@@ -24,13 +23,12 @@ public sealed class SettingPanel : GlitterUIPanel
         if (connected) return;
         if (!hideBtn || !privacyPolicy || !termsOfServic || !musicBtn || !nomusicBtn ||
             !soundBtn || !nosoundBtn || !vibrationBtn || !novibrationBtn ||
-            !btnAll || !panel1 || !panel2 || !panel2_btnRoot || !continueBtn || !resetGameBtn)
+            !btnAll || !panel1 || !panel2 || !panel2_btnRoot || !continueBtn)
             throw new InvalidOperationException("SettingPanel is missing its authored controls.");
         buttons = new[] { hideBtn, privacyPolicy, termsOfServic, musicBtn, nomusicBtn,
-            soundBtn, nosoundBtn, vibrationBtn, novibrationBtn, continueBtn, resetGameBtn };
+            soundBtn, nosoundBtn, vibrationBtn, novibrationBtn, continueBtn };
         hideBtn.onClick.AddListener(Close);
         continueBtn.onClick.AddListener(Close);
-        resetGameBtn.onClick.AddListener(ResetLevel);
         musicBtn.onClick.AddListener(DisableMusic);
         nomusicBtn.onClick.AddListener(EnableMusic);
         soundBtn.onClick.AddListener(DisableSound);
@@ -54,20 +52,18 @@ public sealed class SettingPanel : GlitterUIPanel
         panel2.gameObject.SetActive(true);
         btnAll.SetParent(panel2_btnRoot, false);
         btnAll.localPosition = Vector3.zero;
-        continueBtn.gameObject.SetActive(false);
+        continueBtn.gameObject.SetActive(true);
         ApplySnapshot(snapshot);
     }
 
     public void ApplySnapshot(GlitterSettingsPanelData snapshot)
     {
-        fromHome = snapshot.FromHome;
         musicEnabled = snapshot.Music;
         soundEnabled = snapshot.Sound;
         vibrationEnabled = snapshot.Vibration;
         ShowPair(musicBtn, nomusicBtn, musicEnabled);
         ShowPair(soundBtn, nosoundBtn, soundEnabled);
         ShowPair(vibrationBtn, novibrationBtn, vibrationEnabled);
-        resetGameBtn.gameObject.SetActive(!fromHome);
     }
 
     static void ShowPair(Button on, Button off, bool enabled)
@@ -102,16 +98,6 @@ public sealed class SettingPanel : GlitterUIPanel
         Hide();
     }
 
-    void ResetLevel()
-    {
-        if (!CanInteract || fromHome) return;
-        Click();
-        AddCallback(RequestRestart);
-        Hide();
-    }
-
-    void RequestRestart() => RestartRequested?.Invoke();
-
     void OpenPrivacyPolicy()
     {
         if (!CanInteract) return;
@@ -140,7 +126,6 @@ public sealed class SettingPanel : GlitterUIPanel
         {
             if (hideBtn) hideBtn.onClick.RemoveListener(Close);
             if (continueBtn) continueBtn.onClick.RemoveListener(Close);
-            if (resetGameBtn) resetGameBtn.onClick.RemoveListener(ResetLevel);
             if (musicBtn) musicBtn.onClick.RemoveListener(DisableMusic);
             if (nomusicBtn) nomusicBtn.onClick.RemoveListener(EnableMusic);
             if (soundBtn) soundBtn.onClick.RemoveListener(DisableSound);

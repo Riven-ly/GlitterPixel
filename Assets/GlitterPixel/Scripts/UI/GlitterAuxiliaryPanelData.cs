@@ -27,7 +27,7 @@ namespace GlitterPixel
 
     public sealed class GlitterSettingsPanelData
     {
-        public bool FromHome, Sound, Vibration, Highlight, AutoSwitch, Music;
+        public bool Sound, Vibration, Highlight, AutoSwitch, Music;
         public bool Value(GlitterSettingId setting) => setting == GlitterSettingId.Music ? Music : setting == GlitterSettingId.Sound ? Sound :
             setting == GlitterSettingId.Vibration ? Vibration : setting == GlitterSettingId.Highlight ? Highlight : AutoSwitch;
     }

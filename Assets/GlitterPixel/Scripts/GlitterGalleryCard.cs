@@ -35,7 +35,7 @@ namespace GlitterPixel
         {
             if(entry==null)throw new System.ArgumentNullException(nameof(entry));
             ConnectButton();
-            Entry=entry;index=entry.Index;button.interactable=entry.Completed;caption.text="Level "+(index+1);
+            Entry=entry;index=entry.Index;button.interactable=entry.Completed;caption.text="Level."+(index+1);
             artwork.material=entry.Completed?null:grayMaterial;SetPreview(null,entry.Status);
         }
         public void Unbind()

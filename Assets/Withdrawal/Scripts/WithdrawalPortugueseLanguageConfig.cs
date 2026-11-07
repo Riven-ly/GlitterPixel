@@ -102,7 +102,9 @@ internal static class WithdrawalPortugueseLanguageConfig
         {"GuidePanel_Architecture2", "Edifícios desbloqueados geram {0}. Conclua fases para liberar e melhorar edifícios!"},
         {"GuidePanel_dailychangle", "Desafio Diário Desbloqueado! Conclua fases para ganhar grandes recompensas!"},
         //Tx
-        {"TxPanel_revise", "REVISAR"},
+        {"TxPanel_title", "RETIRAR"},
+        {"TxPanel_balance", "SALDO EM DINHEIRO"},
+        {"TxPanel_revise", "Revisar"},
         {"TxPanel_BoBao", "Parabéns! {0} {1} {2} com sucesso!"},
         {"TxProgress_Tips", "Passe de Nível + Progresso {0} Todos Quando Completos!"},
         {"TxPanel_onlyleft", "restam apenas {0}"},
@@ -112,16 +114,18 @@ internal static class WithdrawalPortugueseLanguageConfig
         {"TxPanel_3Str", "Média de Tentativas:"},
         {"selectType_explain", "Insira os dados da conta"},
 
+        {"FinalStep_title", "ETAPA FINAL"},
         {"FinalStep_explain", "Conclua as tarefas de coleta abaixo para verificar a atividade da conta."},
         {"FinalStep_explain2", "Conclua fases para ganhar itens de letra; letras extras convertidas automaticamente em {0}."},
 
-        {"TxElementTypeSelectPanel_explain", "Por favor, insira sua conta"},
+        {"TxElementTypeSelectPanel_title", "ESCOLHA O MÉTODO DE RETIRADA"},
+        {"TxElementTypeSelectPanel_explain", "Insira sua conta do PayPal"},
         {"TxElementTypeSelectPanel_input1", "Por favor, insira sua conta de {0}"},
         {"TxElementTypeSelectPanel_input2", "Verifique sua conta de {0}"},
         {"TxElementTypeSelectPanel_Error", "Contas inconsistentes!"},
-        {"TxElementTypeSelectPanel_Error2", "Conta inserida incorreta!"},
-        {"CANCLE", "CANCELAR"},
-        {"SUBMIT", "ENVIAR"},
+        {"TxElementTypeSelectPanel_Error2", "Erro ao inserir a conta. Digite novamente."},
+        {"CANCLE", "Cancelar"},
+        {"SUBMIT", "Enviar"},
 
         {"TxElementGameStartPanel_t1", "Quando o progresso chegar a 100%"},
         {"TxElementGameStartPanel_t2", "{0} Todos {1}"},

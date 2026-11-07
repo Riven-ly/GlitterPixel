@@ -132,7 +132,7 @@ namespace GlitterPixel
             else if (panel is GlitterColorMoneyFlightPanel colorMoney)
             { colorMoney.Arrived += OnColorMoneyArrived; colorMoney.Finished += OnColorMoneyFinished; colorMoney.Cancelled += OnColorMoneyFinished; colorMoney.SoundRequested += PlaySound; }
             else if (panel is SettingPanel settings)
-            { settings.Changed += ChangeSetting; settings.RestartRequested += RestartLevel; settings.SoundRequested += PlaySound; }
+            { settings.Changed += ChangeSetting; settings.SoundRequested += PlaySound; }
             else if (panel is GlitterSkinPickerPanel skins)
             { skins.Selected += SelectSkin; skins.GemVariantSelected += SelectGemVariant; skins.SoundRequested += PlaySound; }
             else if (panel is GlitterToolPurchasePanel purchase)
@@ -361,11 +361,6 @@ namespace GlitterPixel
             if (!gameplay || gameplay.SkinUnavailableReason.Length > 0) return;
             gameplay.PrepareForStyleChange(); Session.SelectSkin("gem", variant); UIManager.Instance.HideUI<GlitterSkinPickerPanel>();
         }
-        void RestartLevel()
-        {
-            var settings = FindPanel<SettingPanel>(); if (settings) settings.Hide();
-            Session.Restart();
-        }
         void CycleSkin()
         {
             string[] choices = { "gem", "yarn", "shimmer" };
@@ -423,13 +418,12 @@ namespace GlitterPixel
         void OpenPurchase(string tool)
         {
             if (CurrentPage != "Gameplay" || Session == null || Session.LevelIndex < 2 || BlocksGameplayInput || !Session.ToolUnlocked(tool)) return;
-            string title = tool == "hint" ? "Hint" : tool == "bomb" ? "Color Bomb" : "Magic Wand";
-            string copy = tool == "hint" ? "Find your next spot to color." : tool == "bomb" ? "Complete a large section of coloring." : "Fill all areas with the same number.";
+            string descriptionKey = tool == "hint" ? "BoosterHint" : tool == "bomb" ? "BoosterBomb" : "BoosterWand";
             UIManager.Instance.OpenUI<GlitterToolPurchasePanel>(new GlitterPurchasePanelData
             {
                 ToolId = tool,
-                Title = title,
-                Description = copy,
+                Title = LanguageManager.Instance.GetText("Booster"),
+                Description = LanguageManager.Instance.GetText(descriptionKey),
                 Icon = GlitterAssets.Sprite("assets/ui/gameplay/tool_purchase/" + (tool == "magic" ? "wand" : tool)),
                 Quantity = Session.Config.Reward(tool),
                 Price = Session.Config.Price(tool),
@@ -737,7 +731,7 @@ namespace GlitterPixel
                 else if (panel is EvaluationGamePanel evaluation && evaluation)
                 { evaluation.SoundRequested -= PlaySound; }
                 else if (panel is SettingPanel settings && settings)
-                { settings.Changed -= ChangeSetting; settings.RestartRequested -= RestartLevel; settings.SoundRequested -= PlaySound; }
+                { settings.Changed -= ChangeSetting; settings.SoundRequested -= PlaySound; }
                 else if (panel is GlitterColorMoneyFlightPanel colorMoney && colorMoney)
                 { colorMoney.Arrived -= OnColorMoneyArrived; colorMoney.Finished -= OnColorMoneyFinished; colorMoney.Cancelled -= OnColorMoneyFinished; colorMoney.SoundRequested -= PlaySound; }
                 else if (panel is PlayerInfoUI playerInfo && playerInfo)

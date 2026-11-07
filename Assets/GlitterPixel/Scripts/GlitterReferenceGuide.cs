@@ -23,15 +23,18 @@ namespace GlitterPixel
         public bool ColorSelection;
         public bool AnimateHands=true;
         public float TapLoopSeconds=1.1f,PinchLoopSeconds=2.4f;
+        [SerializeField] Vector2 handSize=new Vector2(172,192);
+        [SerializeField] Vector2 handTip=new Vector2(44,20);
         public Vector2 PanelSize=>panel.sizeDelta;
         public bool VisualVisible=>gameObject.activeInHierarchy&&design.gameObject.activeSelf;
-        Vector2 target,handOffset,artSize=new Vector2(172,192),artAnchor=new Vector2(44,20);
+        Vector2 target,handOffset;
+        float handArtScale=1;
         readonly TextGenerator measurement=new TextGenerator();
 
         public void Present(Gesture gesture,string message,Vector2 targetScreen,Vector2 centerScreen)
         {
             GlitterGameplayGuidePanel.SetVisible(gameObject,true);design.gameObject.SetActive(true);Layout();Mode=gesture;Elapsed=0;HandsVisible=true;ColorSelection=false;AnimateHands=true;
-            artSize=new Vector2(172,192);artAnchor=new Vector2(44,20);handOffset=Vector2.zero;
+            handArtScale=1;handOffset=Vector2.zero;
             focus.gameObject.SetActive(false);actionRows.gameObject.SetActive(false);panel.gameObject.SetActive(true);panel.sizeDelta=new Vector2(900,200);
             label.gameObject.SetActive(true);SetLabelRect(new Vector2(30,27));FitText(message,30,gesture==Gesture.Pinch?60:44);
             SetGeometry(targetScreen,centerScreen);DrawHands();
@@ -40,7 +43,7 @@ namespace GlitterPixel
         public void SetVisualVisible(bool visible){if(visible&&!design.gameObject.activeSelf)Elapsed=0;if(visible)GlitterGameplayGuidePanel.SetVisible(gameObject,true);design.gameObject.SetActive(visible);}
         public void SetHandsVisible(bool visible){HandsVisible=visible;DrawHands();}
         public void ResumeDemo(float elapsed){Elapsed=elapsed;SetHandsVisible(true);}
-        public void SetHandArt(float scale){artSize=new Vector2(172,192)*scale;artAnchor=new Vector2(44,20)*scale;DrawHands();}
+        public void SetHandArt(float scale){handArtScale=scale;DrawHands();}
         public void SetHandOffset(Vector2 screenOffset){handOffset=new Vector2(screenOffset.x,-screenOffset.y)/GlitterUICoordinates.PixelsPerUnit(design);}
         public void Compact(string message,float width=600,float height=144)
         {
@@ -182,7 +185,8 @@ namespace GlitterPixel
         void PlaceHand(int index,Vector2 tip,bool mirrored,float scale)
         {
             var hand=hands[index];var rt=hand.rectTransform;
-            Vector2 size=Mode==Gesture.Pinch?new Vector2(172,192):artSize,anchor=Mode==Gesture.Pinch?new Vector2(44,20):artAnchor;
+            float artScale=Mode==Gesture.Pinch?1:handArtScale;
+            Vector2 size=handSize*artScale,anchor=handTip*artScale;
             if(mirrored)anchor.x=size.x-anchor.x;
             Vector2 low=ToDesign(new Vector2(0,Screen.height))+Vector2.one*2,high=ToDesign(new Vector2(Screen.width,0))-Vector2.one*2;
             scale=Mathf.Min(scale,(tip.x-low.x)/anchor.x,(high.x-tip.x)/(size.x-anchor.x),(tip.y-low.y)/anchor.y,(high.y-tip.y)/(size.y-anchor.y));scale=Mathf.Max(.05f,scale);
