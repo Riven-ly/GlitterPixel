@@ -153,7 +153,8 @@ namespace GlitterPixel
             Rect button=ScreenRect(zoomButton.transform);
             float u=CanvasScale,halfHeight=referenceGuide.PanelSize.y*referenceGuide.Factor*u*.5f;
             var center=new Vector2(Screen.width*.5f,TutorialBottomControlsTop()+24*u+halfHeight);
-            referenceGuide.SetGeometry(button.center,center);referenceGuide.HighlightScreen(Grow(button,-12*CanvasScale));
+            referenceGuide.SetGeometry(button.center,center);
+            referenceGuide.HighlightScreen(button, circular: true);
         }
         Rect DoubleTargetClickRect()
         {

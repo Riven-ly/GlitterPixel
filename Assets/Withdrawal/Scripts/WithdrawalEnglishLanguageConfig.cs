@@ -27,7 +27,7 @@ internal static class WithdrawalEnglishLanguageConfig
         {"NetworkStr", "Network connection lost. Please check your internet and try again."},       
         //Lobby
         {"HOME", "HOME"},
-        {"PLAY", "PLAY"},
+        {"PLAY", "Play"},
         {"DAILYCHALLENGE", "DAILY CHALLENGE"},
         //建筑
         {"UpgradeArchitecture", "Upgrade the {0}"},
@@ -131,7 +131,7 @@ internal static class WithdrawalEnglishLanguageConfig
         {"Special_Diamond__unit", "JA=="},//特殊钻石符号$
         {"CHT", "Y2FzaCBvdXQ="},//Cash out
         {"CH", "Q2FzaA=="},//Cash 
-        {"WD", "V0lUSERSQVc="},//Withdraw?
+        {"WD", "V2l0aGRyYXc="},//Withdraw
         {"wd", "d2l0aGRyYXc="},
         {"Wh", "V2l0aGRyYXdhbA=="},//Withdrawal 
         {"wh", "d2l0aGRyYXdhbA=="},

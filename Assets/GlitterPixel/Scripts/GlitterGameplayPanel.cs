@@ -32,6 +32,7 @@ namespace GlitterPixel
         public Button[] toolButtons;
         public Image[] toolIcons,toolLocks,toolBadges;
         public Text[] toolCounts,toolLockLabels;
+        [SerializeField] Sprite toolPlusBadgeSprite, toolCountBadgeSprite;
         public Image toolEffectIcon;
         public Sprite magicToolEffectSprite;
         public GlitterEffectsGraphic effects;
@@ -55,6 +56,8 @@ namespace GlitterPixel
         Button settingsClick,zoomClick,skinClick,cycleClick,hintClick,bombClick,magicClick;
         Image zoomButtonImage;
         Sprite zoomInSprite;
+        RectTransform headerPlate;
+        float headerPlateTopOffset;
         IGlitterTutorialProgress Tutorials=>session.Tutorials;
         public GlitterState State=>session?.State;
         public GlitterConfig Config=>session?.Config;
@@ -128,7 +131,30 @@ namespace GlitterPixel
 
             RectTransform rect = root.GetComponent<RectTransform>();
             float topBlockHeight = Screen.height - Screen.safeArea.yMax;
-            rect.offsetMax = new Vector2(0, -topBlockHeight + 50f);
+            rect.offsetMax = new Vector2(0, topBlockHeight > 0f ? 50f - topBlockHeight : 0f);
+
+            headerPlate = root.Find("HeaderPlate") as RectTransform;
+            if (headerPlate) headerPlateTopOffset = headerPlate.offsetMax.y;
+            StretchHeaderForNotch();
+        }
+        void StretchHeaderForNotch()
+        {
+            if (!headerPlate) return;
+
+            float top = headerPlateTopOffset;
+            var parent = (RectTransform)root;
+            if (Screen.safeArea.yMax < Screen.height &&
+                GlitterUICoordinates.ScreenPointToLocalPointInRectangle(
+                    parent, new Vector2(Screen.width * .5f, Screen.height), out var screenTop))
+            {
+                float anchorTop = Mathf.Lerp(parent.rect.yMin, parent.rect.yMax, headerPlate.anchorMax.y);
+                top = Mathf.Max(top, screenTop.y - anchorTop);
+            }
+
+            Vector2 offsetMax = headerPlate.offsetMax;
+            if (Mathf.Approximately(offsetMax.y, top)) return;
+            offsetMax.y = top;
+            headerPlate.offsetMax = offsetMax;
         }
         void RefreshZoomButtonIcon(bool shouldReset)
         {
@@ -151,6 +177,7 @@ namespace GlitterPixel
         public override void Refresh(object data)
         {
             base.Refresh(data);
+            StretchHeaderForNotch();
             var page=data as GlitterGameplayPageData;
             var incoming=page?.Session;
             if(incoming==null)throw new ArgumentException("Gameplay requires a business session.",nameof(data));
@@ -280,6 +307,7 @@ namespace GlitterPixel
         void LateUpdate(){if(session!=null&&State!=null)UpdateVisualFrames();}
         void OnRectTransformDimensionsChange()
         {
+            StretchHeaderForNotch();
             if(session==null||State==null)return;
             progressView.Render();PresentationLayoutChanged?.Invoke();
         }

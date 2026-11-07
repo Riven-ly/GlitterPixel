@@ -317,7 +317,7 @@ namespace GlitterPixel
             OpenGameplay(gallerySourceLevel, false);
         }
         void OpenDetail(int index) { PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<GlitterArtworkDetailPanel>(artwork.OpenDetail(index)); }
-        void CloseDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); artwork.CloseDetail(); UIManager.Instance.HideUI<GlitterArtworkDetailPanel>(); }
+        void CloseDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.HideUI<GlitterArtworkDetailPanel>(); }
         void RetryDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); artwork.RetryDetail(); }
         void SaveDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); ExportDetail(true); }
         void ShareDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); ExportDetail(false); }

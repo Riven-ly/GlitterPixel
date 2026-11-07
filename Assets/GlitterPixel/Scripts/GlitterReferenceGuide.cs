@@ -89,13 +89,13 @@ namespace GlitterPixel
             center=new Vector2(Mathf.Clamp(center.x,low.x,high.x),Mathf.Clamp(center.y,low.y,high.y));
             GlitterUILayout.SetRect(panel,new Rect(center-half,panel.rect.size));DrawHands();
         }
-        public void HighlightScreen(Rect screenRect)
+        public void HighlightScreen(Rect screenRect, bool circular = false)
         {
             // Unity Rect uses bottom-left screen coordinates; the native shader uses top-left design coordinates.
             Vector2 topLeft=ToDesign(new Vector2(screenRect.xMin,screenRect.yMax)),bottomRight=ToDesign(new Vector2(screenRect.xMax,screenRect.yMin));
             Vector2 viewTop=ToDesign(new Vector2(0,Screen.height)),viewBottom=ToDesign(new Vector2(Screen.width,0));
             GlitterUILayout.SetRect(focus.rectTransform,new Rect(viewTop,viewBottom-viewTop));
-            focus.gameObject.SetActive(true);focus.SetHole(new Rect(topLeft-viewTop,bottomRight-topLeft));
+            focus.gameObject.SetActive(true);focus.SetHole(new Rect(topLeft-viewTop,bottomRight-topLeft),circular);
         }
         void Layout()
         {

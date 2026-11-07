@@ -22,7 +22,13 @@ namespace GlitterPixel
         public double FeedbackAge {get;private set;}=-1;
         Texture2D ownImage;
         GlitterArtworkDetailSnapshot lastSnapshot;
+        bool showSaveButton, showShareButton;
         public event Action BackRequested,RetryRequested,SaveRequested,ShareRequested,Hidden;
+        void Awake()
+        {
+            showSaveButton = save.gameObject.activeSelf;
+            showShareButton = share.gameObject.activeSelf;
+        }
         public void Show(GlitterArtworkDetailSnapshot data)
         {
             if(data==null)throw new ArgumentNullException(nameof(data));
@@ -40,7 +46,13 @@ namespace GlitterPixel
         {if(ownImage==null)return;var size=artworkClip.rect.size;float fit=Mathf.Min(size.x/ownImage.width,size.y/ownImage.height);GlitterUILayout.SetSize(artwork.rectTransform,new Vector2(ownImage.width,ownImage.height)*fit);}
         public void SetLoading(bool visible,bool actionsWhenReady=true)
         {
-            Loading=visible;loading.SetActive(visible);ActionsVisible=!visible&&actionsWhenReady;save.gameObject.SetActive(ActionsVisible);share.gameObject.SetActive(ActionsVisible);save.interactable=share.interactable=ActionsVisible;retry.gameObject.SetActive(!visible&&!actionsWhenReady);
+            Loading = visible;
+            loading.SetActive(visible);
+            ActionsVisible = !visible && actionsWhenReady && (showSaveButton || showShareButton);
+            save.gameObject.SetActive(ActionsVisible && showSaveButton);
+            share.gameObject.SetActive(ActionsVisible && showShareButton);
+            save.interactable = share.interactable = ActionsVisible;
+            retry.gameObject.SetActive(!visible && !actionsWhenReady);
         }
         public void Retry()
         {if(!Showing||Loading||ActionBusy)return;retry.gameObject.SetActive(false);feedback.gameObject.SetActive(false);FeedbackAge=-1;SetLoading(true);RetryRequested?.Invoke();}

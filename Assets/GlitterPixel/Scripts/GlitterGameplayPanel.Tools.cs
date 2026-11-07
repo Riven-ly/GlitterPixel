@@ -51,7 +51,11 @@ namespace GlitterPixel
                 string id=toolIds[i];bool unlocked=toolAccessLevel>=Config.Unlock(id);
                 toolIcons[i].gameObject.SetActive(unlocked);toolLocks[i].gameObject.SetActive(!unlocked);toolLockLabels[i].gameObject.SetActive(!unlocked);
                 toolLockLabels[i].text="Lv."+Config.Unlock(id);toolBadges[i].gameObject.SetActive(unlocked);
-                string marker=InventoryMarker(id);toolCounts[i].text=marker;toolCounts[i].gameObject.SetActive(marker!="+");toolCounts[i].fontSize=30;toolBadges[i].sprite=GlitterAssets.Sprite(marker=="+"?"assets/ui/gameplay/tools/stock_plus":"assets/ui/gameplay/img_hongdian");
+                string marker = InventoryMarker(id);
+                bool hasStock = marker != "+";
+                toolCounts[i].text = marker;
+                toolCounts[i].gameObject.SetActive(hasStock);
+                toolBadges[i].sprite = hasStock ? toolCountBadgeSprite : toolPlusBadgeSprite;
                 toolButtons[i].targetGraphic.color=Armed==id?new Color32(231,219,255,255):Color.white;
             }
         }
