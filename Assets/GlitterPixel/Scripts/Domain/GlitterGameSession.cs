@@ -62,6 +62,7 @@ namespace GlitterPixel
         public bool AutoSwitch => Player.autoSwitch;
         public bool WasSavedAttempt { get; private set; }
         public bool HasCompletedBoard => State != null && State.Complete;
+        public bool CampaignReplayEnabled => Levels.Length > 0 && Player.IsLevelCompleted(Levels[Levels.Length - 1].level_id);
         public bool IsGameplayActive { get; private set; }
         public bool Paused { get; private set; }
         public bool InputBlocked { get; private set; }
@@ -97,9 +98,26 @@ namespace GlitterPixel
             }
         }
 
-        public int ResolveHomeIndex()
+        public int ResolveResumeIndex()
         {
             int index = Math.Max(0, Math.Min(Player.currentLevel, Levels.Length - 1));
+            string replayId = Player.campaignReplayLevelId;
+            if (!string.IsNullOrEmpty(replayId))
+            {
+                if (CampaignReplayEnabled)
+                {
+                    int replayIndex = Array.FindIndex(Levels, level => level.level_id == replayId);
+                    if (replayIndex >= 0 && Player.IsLevelCompleted(replayId)) return replayIndex;
+                }
+                else
+                {
+                    // New levels follow the old finale even if its board was cleared for a replay.
+                    while (index < Levels.Length - 1 && Player.IsLevelCompleted(Levels[index].level_id)) index++;
+                    Player.currentLevel = Math.Max(Player.currentLevel, index);
+                }
+                Player.campaignReplayLevelId = "";
+                Player.Save();
+            }
             while (index < Levels.Length - 1)
             {
                 var level = Levels[index]; var saved = Player.Level(level);
@@ -112,6 +130,16 @@ namespace GlitterPixel
                 index = next;
             }
             return index;
+        }
+
+        public int SelectCampaignReplayLevel()
+        {
+            var completedIds = new HashSet<string>(Player.levels.Where(saved => saved.completed).Select(saved => saved.id));
+            var candidates = Enumerable.Range(0, Levels.Length)
+                .Skip(100)
+                .Where(index => index != LevelIndex && completedIds.Contains(Levels[index].level_id))
+                .ToArray();
+            return candidates.Length == 0 ? LevelIndex : candidates[UnityEngine.Random.Range(0, candidates.Length)];
         }
 
         public void LoadLevel(int index, bool gameplay = true)
@@ -412,9 +440,40 @@ namespace GlitterPixel
         public void Restart()
         {
             if (State == null) return;
-            EndProgress(); ProgressStore.ClearProgress(CurrentLevel.level_id);
-            record.order = Array.Empty<int>(); record.maxCombo = record.onePassColors = 0; record.onePass = new GlitterOnePassSnapshot();
-            record.replayCount++; record.lastAttemptReplayed = true; record.attempted = false; State = null; Player.Save(); LoadLevel(LevelIndex, true);
+            EndProgress();
+            ResetProgress(record);
+            State = null;
+            Player.Save();
+            LoadLevel(LevelIndex, true);
+        }
+
+        public void ResetForCampaignReplay(int index)
+        {
+            if (index < 0 || index >= Levels.Length) throw new ArgumentOutOfRangeException(nameof(index));
+            var level = Levels[index];
+            if (!CampaignReplayEnabled || !Player.IsLevelCompleted(level.level_id))
+                throw new InvalidOperationException("Campaign replay requires a previously completed level.");
+
+            Save();
+            EndProgress();
+            var target = Player.Level(level);
+            ResetProgress(target);
+            target.elapsed = 0;
+            target.elapsedMs = 0;
+            target.hintUses = 0;
+            Player.campaignReplayLevelId = level.level_id;
+            Player.Save();
+        }
+
+        void ResetProgress(GlitterLevelSave target)
+        {
+            ProgressStore.ClearProgress(target.id);
+            target.order = Array.Empty<int>();
+            target.maxCombo = target.onePassColors = 0;
+            target.onePass = new GlitterOnePassSnapshot();
+            target.replayCount++;
+            target.lastAttemptReplayed = true;
+            target.attempted = false;
         }
 
         GlitterProgressPayload Payload()

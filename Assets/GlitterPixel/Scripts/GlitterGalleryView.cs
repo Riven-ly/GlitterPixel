@@ -228,9 +228,9 @@ namespace GlitterPixel
             if(InputBlocked||!positions.TryGetValue(index,out int position)||!entries[position].Completed)return;
             DetailRequested?.Invoke(index);
         }
-        public void ReturnHome()
+        public void RequestBack()
         {if(InputBlocked)return;Transitioning=true;PublishInput();ResetScrollMotion();BackRequested?.Invoke();}
-        public void SystemBack()=>ReturnHome();
+        public void SystemBack()=>RequestBack();
         void ClearBindings()
         {
             bound.Clear();available.Clear();

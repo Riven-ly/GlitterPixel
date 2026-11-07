@@ -15,7 +15,6 @@ namespace GlitterPixel
         public event Action Closed;
         int state,releaseFrame=-1;
         float elapsed,alphaFrom,scaleFrom;
-        bool fromHome;
         readonly bool[] initialized=new bool[4],values=new bool[4];
         readonly float[] knobAge=new float[4],knobFrom=new float[4],knobTarget=new float[4],knobX=new float[4];
         public int SettingsState=>state;
@@ -23,9 +22,9 @@ namespace GlitterPixel
         RectTransform Root=>(RectTransform)transform;
         static float BackOut(float t){float p=t-1;return 1+2.70158f*p*p*p+1.70158f*p*p;}
 
-        public void OpenSettings(bool home,bool animate=true)
+        public void OpenSettings(bool animate=true)
         {
-            LayoutSettings(home);state=animate?1:2;elapsed=0;releaseFrame=-1;
+            LayoutSettings();state=animate?1:2;elapsed=0;releaseFrame=-1;
             settingsOpacity.alpha=animate?0:1;settingsCard.localScale=Vector3.one*(animate ? .9f : 1f);
         }
         public void CloseSettings()
@@ -63,7 +62,7 @@ namespace GlitterPixel
             return false;
         }
         void Update(){if(Tick(Time.unscaledDeltaTime))Closed?.Invoke();}
-        void OnRectTransformDimensionsChange(){if(state!=0)LayoutSettings(fromHome);}
+        void OnRectTransformDimensionsChange(){if(state!=0)LayoutSettings();}
         public void SetToggle(int i,bool value,bool animate)
         {
             if(i<0||i>=4||i>=settingTracks.Length||i>=settingKnobs.Length)throw new ArgumentOutOfRangeException(nameof(i));
@@ -73,12 +72,13 @@ namespace GlitterPixel
             if(knobAge[i]>=.12f)PlaceKnob(i,target);
             initialized[i]=true;values[i]=value;
         }
-        public void LayoutSettings(bool home)
+        public void LayoutSettings()
         {
-            fromHome=home;
             var size=Root.rect.size;settingsCard.pivot=new Vector2(.5f,.5f);
             GlitterUILayout.SetPivotPosition(settingsCard,new Vector2(size.x*.5f,909+(size.y-1920)*.5f));
-            GlitterUILayout.SetSize(settingsCard,new Vector2(993,home?853.5f:1044));homeAction.SetActive(!home);continueAction.SetActive(!home);
+            GlitterUILayout.SetSize(settingsCard,new Vector2(993,1044));
+            if(homeAction)homeAction.SetActive(false);
+            continueAction.SetActive(true);
         }
     }
 }

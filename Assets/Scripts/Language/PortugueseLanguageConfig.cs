@@ -14,6 +14,7 @@ public static class PortugueseLanguageConfig
         {"ClaimAll", "Resgatar Tudo"},
         {"OnlyClaim", "Resgatar Apenas"},
         {"CONTINUE", "CONTINUAR"},
+        {"RETRY", "TENTAR NOVAMENTE"},
         {"RESET", "REINICIAR"},
         {"PrivacyPolicy", "Política de Privacidade"},
         {"TermsofService", "Termos de Serviço"},

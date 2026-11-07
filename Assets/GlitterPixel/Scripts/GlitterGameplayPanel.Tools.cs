@@ -84,7 +84,9 @@ namespace GlitterPixel
             int chosen=target;hintToken=session.BeginHint(chosen);if(hintToken==0)return;long spendToken=hintToken;
             board.MoveTo(zoom,pan,duration,true,()=>
             {
-                if(token!=hintGeneration||page!=generation||!session.CommitHint(spendToken))return;hintToken=0;
+                if(token!=hintGeneration||page!=generation||!session.CommitHint(spendToken))return;
+                hintToken=0;
+                PlaySound("assets/audio/sfx/UseItem", .7f);
                 LearnToolTutorial("hint");RefreshInventory();board.HintTarget=chosen;board.HintStarted=Time.unscaledTime;
             },linear:already,renderInterval:b.Width*b.Height>20000?.032f:0);
             TickToolTutorial(0);
@@ -96,7 +98,6 @@ namespace GlitterPixel
             presenting=true;presentingId=id;toolCell=cell;toolSourceScreen=screen;toolStarted=Time.unscaledTime;int token=++toolGeneration;effects.BeginTool();
             toolEffectIcon.sprite=GlitterAssets.Sprite("assets/ui/gameplay/tools/"+(id=="magic"?"wand":"bomb"));
             toolEffectIcon.gameObject.SetActive(true);
-            if(id=="magic")PlayToolCue("assets/audio/sfx/hint_activate",.45f);
             UpdateToolPose();StartCoroutine(ToolPresentation(id,cell,token,generation));
         }
         IEnumerator ToolPresentation(string id,int cell,int token,int page)
@@ -105,11 +106,10 @@ namespace GlitterPixel
             while(Time.unscaledTime-toolStarted<contact)
             {if(token!=toolGeneration||page!=generation||Modal){CancelTool();yield break;}yield return null;}
             if(token!=toolGeneration||page!=generation||!State.CanFill(cell)||session.CountTool(id)<=0){CancelTool();yield break;}
-            if(id=="bomb")PlayToolCue("assets/audio/tools/bomb_pop",.8f);
             long spendToken=toolToken;toolToken=0;requestSources[spendToken]=toolSourceScreen;
             if(!session.CommitTool(spendToken)){requestSources.Remove(spendToken);CancelTool();yield break;}
+            PlaySound("assets/audio/sfx/UseItem", .7f);
             presenting=false;Armed="";board.ToolArmed=false;board.MarkDirty();ToolTutorialToolsChanged();RefreshInventory();LearnToolTutorial(id);
-            if(id=="magic")PlayToolCue("assets/audio/sfx/group_connect",.65f);
             effects.TriggerImpact(id,cell,board.ScreenCenter(cell),board.Zoom);
             float end=id=="magic"?1.2f:.84f;
             while(Time.unscaledTime-toolStarted<end){if(token!=toolGeneration||page!=generation)yield break;yield return null;}
@@ -125,7 +125,6 @@ namespace GlitterPixel
             audioFeedback?.StopTool();ToolTutorialToolsChanged();RefreshInventory();
         }
         void StopToolPresentation(){toolGeneration++;presentingId="";toolEffectIcon.gameObject.SetActive(false);audioFeedback?.StopTool();}
-        void PlayToolCue(string path,float gain){audioFeedback?.StopTool();if(session.Sound)audioFeedback?.PlayTool(path,.7f*gain);}
         void UpdateToolPose()
         {
             if(presentingId.Length==0||toolCell<0||State==null)return;
@@ -134,7 +133,6 @@ namespace GlitterPixel
             float age=ToolAge;Vector2 center=DesignPoint(board.ScreenCenter(toolCell));var rt=toolEffectIcon.rectTransform;
             if(presentingId=="magic")
             {
-                if(age<.92f&&age>=.78f)audioFeedback?.SetToolGain(.315f*(1-Mathf.Clamp01((age-.78f)/.14f)));
                 Vector2 offset;
                 if(age<.72f){float a=age/.72f*Mathf.PI*4;offset=new Vector2(Mathf.Cos(a)*39,Mathf.Sin(a)*21-48);}
                 else if(age<.92f)offset=Vector2.Lerp(new Vector2(39,-48),Vector2.zero,GlitterRules.Ease((age-.72f)/.2f));

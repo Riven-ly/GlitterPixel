@@ -34,7 +34,6 @@ namespace GlitterPixel.Editor
                 {
                     if (GUILayout.Button("触发悬浮提示")) flow.Session.DebugOfferFloating();
                 }
-                if (GUILayout.Button("返回大厅")) flow.ShowHome();
                 if (GUILayout.Button("打开图库")) flow.ShowGallery();
             }
             EditorGUILayout.HelpBox("界面控件在各预制体内管理。独立运行使用临时档案；退出后恢复原存档入口。", MessageType.Info);

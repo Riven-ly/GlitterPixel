@@ -14,6 +14,7 @@ public static class IndonesianLanguageConfig
         {"ClaimAll", "Klaim Semua"},
         {"OnlyClaim", "Hanya Klaim"},
         {"CONTINUE", "LANJUTKAN"},
+        {"RETRY", "COBA LAGI"},
         {"RESET", "ULANGI"},
         {"PrivacyPolicy", "Kebijakan Privasi"},
         {"TermsofService", "Ketentuan Layanan"},

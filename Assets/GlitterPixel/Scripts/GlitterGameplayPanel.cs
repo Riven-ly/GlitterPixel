@@ -40,7 +40,7 @@ namespace GlitterPixel
         public GlitterZoomIcon zoomIcon;
         [SerializeField] bool styleSelectionEnabled;
 
-        public event Action SettingsRequested,SkinRequested,SkinCycleRequested,HomeRequested,GalleryRequested,ClaimFloatingHintRequested,CompletionStarted;
+        public event Action SettingsRequested,SkinRequested,SkinCycleRequested,GalleryRequested,ClaimFloatingHintRequested,CompletionStarted;
         public event Action<string> PurchaseRequested;
         public event Action<string> ToastRequested;
         public event Action<GlitterCompletionData> CompletionReady;
@@ -300,7 +300,6 @@ namespace GlitterPixel
         public void OpenGallery(){if(!CanOpenGallery)return;CancelTool();CancelHint();ClearDoubleTap();HideNavigationForBlock();ResetIdleHint();session.Save();GalleryRequested?.Invoke();}
         public void OpenSkins(){if(levelStartGuidesHeld||!styleSelectionEnabled||Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();CancelTool();NavigationStyleEntryPressed();HideNavigationForBlock();ResetIdleHint();SkinRequested?.Invoke();}
         public void CycleSkin(){if(levelStartGuidesHeld||!styleSelectionEnabled||Modal||Completing||FirstTutorialShowing||skinSwitching)return;Click();NavigationStyleEntryPressed();SkinCycleRequested?.Invoke();}
-        public void ShowHome(){CancelTool();session?.Save();HomeRequested?.Invoke();}
         public void SystemBack(){if(!Modal)OpenSettings();}
         public void ClaimFloatingHint()=>ClaimFloatingHintRequested?.Invoke();
         public void Toast(string message)=>ToastRequested?.Invoke(message);

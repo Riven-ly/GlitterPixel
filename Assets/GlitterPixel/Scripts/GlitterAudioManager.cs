@@ -52,7 +52,12 @@ namespace GlitterPixel
             if (!enabled) source.Stop();
         }
         public void Play(string resource, float gain = 1)
-        { if (soundEnabled && sound) { var clip = GlitterAssets.Audio(resource); if (clip) sound.PlayOneShot(clip, gain); } }
+        {
+            if (!soundEnabled || !sound) return;
+            if (resource == "assets/audio/sfx/ui_tap") resource = "assets/audio/sfx/Button";
+            var clip = GlitterAssets.Audio(resource);
+            if (clip) sound.PlayOneShot(clip, gain);
+        }
         static void Stop(AudioSource source) { if (source) source.Stop(); }
         void StartSource(AudioSource source, string resource, float gain, bool looping)
         {

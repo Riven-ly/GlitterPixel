@@ -113,8 +113,8 @@
     <Compile Include="Assets\RoyalSmash\RecoveredData\Foundation_TextAnimations\Foundation\TextAnimations\TextAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterUIFlow.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterCompletionFireworksPanel.cs" />
-    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolReceiptPanel.cs" />
     <Compile Include="Assets\Scripts\Ad\RewardAdButton.cs" />
+    <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterToolReceiptPanel.cs" />
     <Compile Include="Assets\RoyalSmash\Scripts\RecoveredTextAnimation.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterDialogShade.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGalleryDetailView.cs" />

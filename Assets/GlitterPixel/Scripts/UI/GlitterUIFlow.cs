@@ -35,14 +35,14 @@ namespace GlitterPixel
         WithdrawalRuntime withdrawal;
         GlitterToolGrant grant;
         string collectionId;
-        string gallerySourcePage;
         int gallerySourceLevel;
         int routeVersion;
         int withdrawalIntroRoute = -1;
         long withdrawalIntroSession;
         Coroutine withdrawalIntroDelay;
         bool withdrawalIntroReady;
-        bool homePreparing, continuing, collectionMaskHeld;
+        int completionTargetLevel = -1;
+        bool completionTargetIsReplay, continuing, collectionMaskHeld;
         CancellationTokenSource completionExport;
 
         void Start() => Initialize();
@@ -72,7 +72,7 @@ namespace GlitterPixel
             UIManager.Instance.OpenUI<PlayerInfoUI>(Session.Coins);
             withdrawal.Manager.AttachToPlayerInfo(FindPanel<PlayerInfoUI>());
             SynchronizeGameplayState();
-            ShowGameplay(Session.Tutorials.Read(GlitterTutorialFlag.TutorialDone) ? Session.ResolveHomeIndex() : 0);
+            ShowGameplay(Session.Tutorials.Read(GlitterTutorialFlag.TutorialDone) ? Session.ResolveResumeIndex() : 0);
         }
 
         static void RegisterGuidePanel<T>() where T : GlitterGameplayGuidePanel
@@ -95,13 +95,11 @@ namespace GlitterPixel
         }
         void Wire(GlitterUIPanel panel)
         {
-            if (panel is GlitterHomePanel home)
-            { home.PlayRequested += PlayHome; home.GalleryRequested += ShowGallery; home.SettingsRequested += OpenSettings; }
-            else if (panel is GlitterGameplayPanel gameplay)
+            if (panel is GlitterGameplayPanel gameplay)
             {
                 gameplay.SettingsRequested += OpenSettings; gameplay.SkinRequested += OpenSkins;
                 gameplay.GalleryRequested += ShowGallery;
-                gameplay.SkinCycleRequested += CycleSkin; gameplay.HomeRequested += ReturnHome;
+                gameplay.SkinCycleRequested += CycleSkin;
                 gameplay.PurchaseRequested += OpenPurchase; gameplay.CompletionReady += ShowCompletion;
                 // Previous completion presentation: gameplay.FireworksRequested += ShowFireworks;
                 gameplay.FireworksCancellationRequested += CancelFireworks;
@@ -182,9 +180,9 @@ namespace GlitterPixel
             if (Input.GetKeyDown(KeyCode.Escape)) Back();
         }
 
-        void ChangePage(string name)
+        void ChangePage(string name, bool resumeGameplay = false)
         {
-            routeVersion++; CurrentPage = name; homePreparing = continuing = false;
+            routeVersion++; CurrentPage = name; continuing = completionTargetIsReplay = false; completionTargetLevel = -1;
             CancelLevelStart();
             CancelExport();
             if (name != "Completion") CancelColorRewards();
@@ -196,9 +194,9 @@ namespace GlitterPixel
                 if (!instance || instance is PlayerInfoUI || (name == "Completion" && (instance is GlitterGameplayPanel || instance is GlitterColorMoneyFlightPanel))) continue;
                 if (instance.gameObject.activeSelf || instance.isOpen) instance.Hide();
             }
-            Session.SetGameplayActive(name == "Gameplay");
+            Session.SetGameplayActive(name == "Gameplay" && resumeGameplay);
             var playerInfo = FindPanel<PlayerInfoUI>();
-            playerInfo.SetPage(name == "Home");
+            playerInfo.SetPage(false);
             if (name == "Gallery") playerInfo.Hide();
             else
             {
@@ -206,36 +204,12 @@ namespace GlitterPixel
             }
             SynchronizeGameplayState();
         }
-        public void ShowHome()
-        {
-            if (!IsInitialized) return;
-            ChangePage("Home");
-            Session.LoadLevel(Session.ResolveHomeIndex(), false);
-            FindPanel<PlayerInfoUI>().WalletChanged(Session.Coins);
-            UIManager.Instance.OpenUI<GlitterHomePanel>(HomeSnapshot());
-        }
-        void ReturnHome() { PlaySound("assets/audio/sfx/ui_tap", .7f); ShowHome(); }
-        GlitterHomeSnapshot HomeSnapshot(bool busy = false) => new GlitterHomeSnapshot
-        { Index = Session.LevelIndex, Coins = Session.Player.coins, Hard = Session.CurrentLevel.IsHard, Busy = busy, Skin = Session.Player.skin, PreviewState = Session.State };
-        void PlayHome()
-        {
-            if (CurrentPage != "Home" || homePreparing || BlocksGameplayInput) return;
-            homePreparing = true; PlaySound("assets/audio/sfx/ui_tap", .7f);
-            FindPanel<GlitterHomePanel>().Refresh(HomeSnapshot(true));
-            int index = Session.LevelIndex, token = routeVersion;
-            StartCoroutine(PrepareHome(index, token));
-        }
-        IEnumerator PrepareHome(int index, int token)
-        {
-            var job = Session.LevelPreparation.Request(Session.Levels[index]);
-            while (!job.Completed) yield return null;
-            if (token == routeVersion && CurrentPage == "Home") ShowGameplay(index);
-        }
         public void ShowGameplay(int index) => OpenGameplay(index, true);
         void OpenGameplay(int index, bool showLevelStart)
         {
             if (!IsInitialized) return;
-            ChangePage("Gameplay");
+            bool resumeGameplay = !showLevelStart && Session.State != null && Session.LevelIndex == index;
+            ChangePage("Gameplay", resumeGameplay);
             int token = routeVersion;
             int levelIndex = Mathf.Clamp(index, 0, Session.Levels.Length - 1);
             bool showIntro = showLevelStart && withdrawal && levelIndex > 0 && levelIndex < 50;
@@ -247,7 +221,7 @@ namespace GlitterPixel
                 FindPanel<GlitterGameplayPanel>()?.HoldLevelStartGuides();
             }
             // Gallery only suspends the session; resume its selection, attempt and progress in place.
-            if (showLevelStart || Session.State == null || Session.LevelIndex != index) Session.LoadLevel(index, true);
+            if (!resumeGameplay) Session.LoadLevel(index, true);
             if (token != routeVersion || CurrentPage != "Gameplay") return;
             withdrawalIntroSession = Session.SessionId;
             UIManager.Instance.OpenUI<GlitterGameplayPanel>(new GlitterGameplayPageData { Session = Session, Audio = Audio, Resume = !showLevelStart, DeferStartGuides = deferGuides });
@@ -318,18 +292,18 @@ namespace GlitterPixel
         }
         void ShowWithdrawal()
         {
-            if (!IsInitialized || !withdrawal || BlocksGameplayInput || (CurrentPage != "Home" && CurrentPage != "Gameplay")) return;
+            if (!IsInitialized || !withdrawal || BlocksGameplayInput || CurrentPage != "Gameplay") return;
             var gameplay = FindPanel<GlitterGameplayPanel>();
-            if (CurrentPage == "Gameplay" && gameplay && gameplay.Completing) return;
+            if (!gameplay || gameplay.Completing) return;
             withdrawal.ShowMain();
         }
-        void PlayFromWithdrawal() { if (IsInitialized && CurrentPage == "Home") PlayHome(); }
+        void PlayFromWithdrawal() { if (IsInitialized && CurrentPage == "Gameplay") SynchronizeGameplayState(); }
         public void ShowGallery()
         {
-            if (!IsInitialized || homePreparing || BlocksGameplayInput || (CurrentPage != "Home" && CurrentPage != "Gameplay")) return;
+            if (!IsInitialized || BlocksGameplayInput || CurrentPage != "Gameplay") return;
             var gameplay = FindPanel<GlitterGameplayPanel>();
-            if (CurrentPage == "Gameplay" && (!gameplay || !gameplay.CanOpenGallery)) return;
-            gallerySourcePage = CurrentPage; gallerySourceLevel = Session.LevelIndex;
+            if (!gameplay || !gameplay.CanOpenGallery) return;
+            gallerySourceLevel = Session.LevelIndex;
             PlaySound("assets/audio/sfx/ui_tap", .7f); ChangePage("Gallery");
             UIManager.Instance.OpenUI<GlitterGalleryPanelController>(artwork.BuildGallerySnapshot());
         }
@@ -337,8 +311,7 @@ namespace GlitterPixel
         {
             if (!IsInitialized || CurrentPage != "Gallery") return;
             PlaySound("assets/audio/sfx/ui_tap", .7f);
-            if (gallerySourcePage == "Gameplay") OpenGameplay(gallerySourceLevel, false);
-            else ShowHome();
+            OpenGameplay(gallerySourceLevel, false);
         }
         void OpenDetail(int index) { PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<GlitterArtworkDetailPanel>(artwork.OpenDetail(index)); }
         void CloseDetail() { PlaySound("assets/audio/sfx/ui_tap", .7f); artwork.CloseDetail(); UIManager.Instance.HideUI<GlitterArtworkDetailPanel>(); }
@@ -357,12 +330,13 @@ namespace GlitterPixel
 
         public void OpenSettings()
         {
-            if (!IsInitialized || BlocksGameplayInput || CurrentPage == "Completion") return;
-            if (CurrentPage == "Gameplay" && !FindPanel<GlitterGameplayPanel>().CanOpenSettings) return;
+            if (!IsInitialized || BlocksGameplayInput || CurrentPage != "Gameplay") return;
+            var gameplay = FindPanel<GlitterGameplayPanel>();
+            if (!gameplay || !gameplay.CanOpenSettings) return;
             PlaySound("assets/audio/sfx/ui_tap", .7f); UIManager.Instance.OpenUI<SettingPanel>(SettingsSnapshot());
         }
         GlitterSettingsPanelData SettingsSnapshot() => new GlitterSettingsPanelData
-        { FromHome = CurrentPage != "Gameplay", Music = Session.Music, Sound = Session.Sound, Vibration = Session.Vibration, Highlight = Session.Highlight, AutoSwitch = Session.AutoSwitch };
+        { Music = Session.Music, Sound = Session.Sound, Vibration = Session.Vibration, Highlight = Session.Highlight, AutoSwitch = Session.AutoSwitch };
         void ChangeSetting(GlitterSettingId setting, bool value)
         {
             string key = setting == GlitterSettingId.Music ? "music" : setting == GlitterSettingId.Sound ? "sound" : setting == GlitterSettingId.Vibration ? "vibration" : setting == GlitterSettingId.Highlight ? "highlight" : "autoSwitch";
@@ -578,23 +552,22 @@ namespace GlitterPixel
             if (collectionId != null) CancelCollection();
             else ReleaseCollectionMask();
         }
-        void CloseLevelSuccessAfterCollection()
+        void CloseLevelSuccessAndPlay(int next, int token)
         {
-            int token = routeVersion;
             var success = FindPanel<LevelSuccessPanel>();
             if (success && success.isOpen)
             {
                 success.AddCallback(() =>
                 {
                     ReleaseCollectionMask();
-                    if (this && IsInitialized && token == routeVersion) ContinueCompletion();
+                    if (this && IsInitialized && token == routeVersion) ShowGameplay(next);
                 });
                 success.Hide();
             }
             else
             {
                 ReleaseCollectionMask();
-                if (IsInitialized && token == routeVersion) ContinueCompletion();
+                if (IsInitialized && token == routeVersion) ShowGameplay(next);
             }
         }
         void ShowFireworks(Vector2 center) => UIManager.Instance.OpenUI<GlitterCompletionFireworksPanel>(center);
@@ -659,28 +632,46 @@ namespace GlitterPixel
             FindPanel<PlayerInfoUI>().FinishCollection(id, Session.Coins);
             // Previous completion panel: FindPanel<GlitterCompletionPanel>().FinishCollection(id);
             UIManager.Instance.HideUI<GlitterMoneyFlightPanel>();
-            CloseLevelSuccessAfterCollection();
+            ContinueCompletion();
         }
-        IEnumerator ContinueAfterCoins(int token) { yield return new WaitForSecondsRealtime(.18f); if (token == routeVersion) ContinueCompletion(); }
         void ContinueCompletion()
         {
-            if (continuing || CurrentPage != "Completion") return;
+            if (!IsInitialized || Session == null || continuing || CurrentPage != "Completion") return;
             continuing = true;
-            // Previous completion panel: FindPanel<GlitterCompletionPanel>().SetInteractionState(false, true);
             Session.Save();
-            StartCoroutine(PrepareContinuation(routeVersion));
-        }
-        IEnumerator PrepareContinuation(int token)
-        {
-            int next = Session.LevelIndex + 1;
-            if (next < Session.Config.CompletionHomeLevel && next < Session.Levels.Length)
+            if (completionTargetLevel < 0)
             {
-                var job = Session.LevelPreparation.Request(Session.Levels[next]);
-                while (!job.Completed) yield return null;
-                if (token != routeVersion) yield break;
-                if (job.Success) { ShowGameplay(next); yield break; }
+                completionTargetIsReplay = Session.CampaignReplayEnabled || Session.LevelIndex + 1 >= Session.Levels.Length;
+                completionTargetLevel = completionTargetIsReplay ? Session.SelectCampaignReplayLevel() : Session.LevelIndex + 1;
             }
-            if (token == routeVersion) ShowHome();
+            StartCoroutine(PrepareContinuation(completionTargetLevel, completionTargetIsReplay, routeVersion));
+        }
+        IEnumerator PrepareContinuation(int next, bool replay, int token)
+        {
+            var job = Session.LevelPreparation.Request(Session.Levels[next]);
+            while (!job.Completed) yield return null;
+            if (!IsInitialized || token != routeVersion || CurrentPage != "Completion") yield break;
+            if (!job.Success)
+            {
+                OfferContinuationRetry(next, job.Error);
+                yield break;
+            }
+            if (replay && !TryResetReplayLevel(next)) yield break;
+            CloseLevelSuccessAndPlay(next, token);
+        }
+        bool TryResetReplayLevel(int next)
+        {
+            try { Session.ResetForCampaignReplay(next); return true; }
+            catch (Exception error) { OfferContinuationRetry(next, error.Message); return false; }
+        }
+        void OfferContinuationRetry(int next, string error)
+        {
+            continuing = false;
+            CancelCollection();
+            var success = FindPanel<LevelSuccessPanel>();
+            if (success && success.isOpen) success.ShowContinueRetry(ContinueCompletion);
+            Debug.LogWarning($"Unable to open level {next + 1}: {error}", this);
+            Toast("Couldn't open the next level. Try again.");
         }
         void CancelCollection()
         {

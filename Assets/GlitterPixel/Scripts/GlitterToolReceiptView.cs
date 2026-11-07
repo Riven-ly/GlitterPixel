@@ -24,7 +24,8 @@ namespace GlitterPixel
             generation++;
             rewardIcon.sprite=data.Icon;rewardAmount.text="+"+data.Amount;
             targetScreen=data.TargetScreen;targetSizePixels=data.TargetSizePixels;
-            Elapsed=0;HasArrived=false;Running=true;ApplyReceipt(0);SoundRequested?.Invoke("assets/audio/sfx/reward_claim",.7f);
+            Elapsed=0;HasArrived=false;Running=true;ApplyReceipt(0);
+            SoundRequested?.Invoke("assets/audio/sfx/GetItem",.7f);
         }
         public void UpdateTarget(Vector2 screen,Vector2 sizePixels){targetScreen=screen;targetSizePixels=sizePixels;}
         void OnApplicationPause(bool value)=>paused=value;

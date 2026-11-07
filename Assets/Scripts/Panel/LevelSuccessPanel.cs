@@ -48,6 +48,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
     }
 
     LevelSuccessPanelData snapshot;
+    Action continueRetry;
     Sequence showSequence;
     Tween breath;
     Vector3 rewardScale = Vector3.one, collectScale = Vector3.one;
@@ -73,6 +74,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
         if (!(data is LevelSuccessPanelData request))
             throw new ArgumentException("LevelSuccessPanel requires reward data.", nameof(data));
         ConnectButtons();
+        continueRetry = null;
         snapshot = request;
         claiming = closing = false;
         FullRewardText.text = FormatCash(request.FullRewardAmount);
@@ -84,13 +86,38 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
         else RewardButton.InitDirectClaim(ClaimFullReward);
         CollectButton.interactable = request.ShowNormalClaim;
         PlayClaimButtons();
-        SoundRequested?.Invoke("assets/audio/sfx/completion_reveal", .7f);
+        SoundRequested?.Invoke("assets/audio/sfx/LevelComplete", .7f);
     }
 
     static string FormatCash(int cents) => GlitterPixel.GlitterMoneyFormat.Cents(cents);
 
     bool CanClaim() => snapshot != null && isOpen && isActiveAndEnabled && !claiming && !closing &&
         Presentation && !Presentation.InputLocked && !Presentation.ContinueConsumed;
+
+    bool CanContinueRetry() => continueRetry != null && claiming && isOpen && isActiveAndEnabled && !closing;
+
+    public void ShowContinueRetry(Action onContinue)
+    {
+        if (onContinue == null) throw new ArgumentNullException(nameof(onContinue));
+        ConnectButtons();
+        continueRetry = onContinue;
+        claiming = true;
+        StopAnimations();
+        CollectButton.interactable = false;
+        CollectRoot.gameObject.SetActive(false);
+        RewardButton.gameObject.SetActive(true);
+        RewardButtonText.text = LanguageManager.Instance.GetText("RETRY");
+        RewardButton.InitDirectClaim(ContinueRetry);
+    }
+
+    void ContinueRetry()
+    {
+        if (!CanContinueRetry()) return;
+        var onContinue = continueRetry;
+        continueRetry = null;
+        RewardButton.CancelPendingRequest();
+        onContinue.Invoke();
+    }
 
     public void ClaimNormalReward()
     {
@@ -116,7 +143,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
 
     void PlayClickSound()
     {
-        if (CanClaim()) SoundRequested?.Invoke("assets/audio/sfx/ui_tap", .7f);
+        if (CanClaim() || CanContinueRetry()) SoundRequested?.Invoke("assets/audio/sfx/ui_tap", .7f);
     }
 
     void PlayClaimButtons()
@@ -171,6 +198,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
 
     public override void Hide()
     {
+        continueRetry = null;
         closing = true;
         if (RewardButton) RewardButton.CancelPendingRequest();
         base.Hide();
@@ -178,6 +206,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
 
     protected override void OnDisable()
     {
+        continueRetry = null;
         closing = true;
         StopAnimations();
         if (RewardButton) RewardButton.CancelPendingRequest();
@@ -188,6 +217,7 @@ public sealed class LevelSuccessPanel : GlitterPixel.GlitterUIPanel
 
     protected override void OnDestroy()
     {
+        continueRetry = null;
         StopAnimations();
         if (connected)
         {
