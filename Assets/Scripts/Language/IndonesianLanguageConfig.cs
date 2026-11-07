@@ -8,6 +8,7 @@ public static class IndonesianLanguageConfig
 {
     public static Dictionary<string, string> currentTexts = new Dictionary<string, string>()
     {
+        {"Loading", "Memuat"},
         {"CLAIM", "AMBIL"},
         {"Claim", "Klaim"},
         {"Booster", "PENGUAT"},

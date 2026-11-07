@@ -43,17 +43,23 @@ namespace GlitterPixel
         {
             tutorialPhase=2;SetLocalActive(guidePanel,false);guideTarget=TutorialTarget(group);board.HintTarget=guideTarget;
             int target=guideTarget,token=++hintGeneration,page=generation;var b=State.Board;var p=b.Cell(target);
-            float zoom=Mathf.Clamp(1.8f,.9f,board.MaxZoom);Vector2 pan=board.ClampPan(new Vector2(p.x+.5f-b.Width*.5f,p.y+.5f-b.Height*.5f),zoom);
+            const float minimumGuideCellSize=54f;
+            float zoom=Mathf.Min(board.MaxZoom,Mathf.Max(1.8f,minimumGuideCellSize/Mathf.Max(.001f,board.BaseCell)));
+            Vector2 pan=board.ClampPan(new Vector2(p.x+.5f-b.Width*.5f,p.y+.5f-b.Height*.5f),zoom);
             Vector2 delta=(pan-board.Pan)*board.BaseCell*zoom;bool already=Mathf.Abs(zoom-board.Zoom)<=.001f&&Mathf.Abs(delta.x)<=1.5f&&Mathf.Abs(delta.y)<=1.5f;
             float duration=already?.12f:b.Width*b.Height>20000?.3f:.5f;if(already)pan.y+=16f/(board.BaseCell*zoom);
             board.MoveTo(zoom,pan,duration,true,()=>
             {
                 if(token!=hintGeneration||page!=generation||tutorialPhase!=2)return;
-                board.HintTarget=target;board.HintStarted=Time.unscaledTime;RevealTutorialTarget();
+                RevealTutorialTarget();
             },linear:already,renderInterval:b.Width*b.Height>20000?.032f:0);
         }
         void RevealTutorialTarget()
-        {tutorialPhase=3;ShowGuide("Tap any highlighted area to fill that region.",guideTarget);}
+        {
+            tutorialPhase=3;
+            board.StartHintPulse(guideTarget, new Color32(204, 32, 109, 255));
+            ShowGuide("Tap any highlighted area to fill that region.",guideTarget);
+        }
         void InterruptTutorialFocus()
         {
             // The native awaiting caller advances to TARGET_CELL even when its free focus was cancelled.

@@ -8,6 +8,7 @@ public static class PortugueseLanguageConfig
 {
     public static Dictionary<string, string> currentTexts = new Dictionary<string, string>()
     {
+        {"Loading", "Carregando"},
         {"CLAIM", "RESGATAR"},
         {"Claim", "Resgatar"},
         {"Booster", "IMPULSO"},

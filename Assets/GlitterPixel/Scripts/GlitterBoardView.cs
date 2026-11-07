@@ -26,6 +26,7 @@ namespace GlitterPixel
         public int GroupFeedbackVersion {get;private set;}
         public bool GroupFeedbackPending(int group)=>shimmerGroups.Contains(group);
         public float HintStarted;
+        Color32? hintPulseColor;
         public float CellSize => State == null ? 1 : BaseCell * Zoom;
         public float BaseCell => State == null ? 1 : Mathf.Min(viewport.rect.width / State.Board.Width, viewport.rect.height / State.Board.Height);
         public bool Moving { get; private set; }
@@ -267,7 +268,7 @@ namespace GlitterPixel
             {
                 float cycle=(now-HintStarted)%.8f;float strength=cycle<.5f?Mathf.Sin(cycle/.5f*Mathf.PI):0;
                 var p=State.Board.Cell(HintTarget);DisplayMaterial.SetVector("flashing_pixel",new Vector4(p.x,p.y,0,0));
-                DisplayMaterial.SetColor("flashing_color",State.Board.Colors[HintTarget]);DisplayMaterial.SetFloat("flashing_intensity",strength);
+                DisplayMaterial.SetColor("flashing_color",hintPulseColor??State.Board.Colors[HintTarget]);DisplayMaterial.SetFloat("flashing_intensity",strength);
             }
             else DisplayMaterial.SetFloat("flashing_intensity",0);
             bool changed=false;remove.Clear();
@@ -360,8 +361,16 @@ namespace GlitterPixel
             shouldResetZoom = reset;
             ZoomButtonStateChanged?.Invoke(reset);
         }
+        internal void StartHintPulse(int target, Color32 color)
+        {
+            HintTarget = target;
+            HintStarted = Time.unscaledTime;
+            hintPulseColor = color;
+        }
+
         public void ClearHint()
         {
+            hintPulseColor = null;
             HintTarget=-1;HintStarted=0;if(DisplayMaterial==null)return;DisplayMaterial.SetFloat("hint_pulse_on",0);DisplayMaterial.SetVector("flashing_pixel",new Vector4(-1,-1,0,0));DisplayMaterial.SetFloat("flashing_intensity",0);
         }
         public void BeginPan()

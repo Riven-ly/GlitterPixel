@@ -1,16 +1,16 @@
 {
   "levels": [
     {
-      "level_id": "level_a_001",
-      "artwork_id": "artwork_072",
-      "grid_width": 64,
-      "grid_height": 64,
+      "level_id": "level_008",
+      "artwork_id": "artwork_006",
+      "grid_width": 100,
+      "grid_height": 100,
       "category_ids": [
         "campaign"
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 33
+      "fill_steps": 45
     },
     {
       "level_id": "level_001",
@@ -181,16 +181,16 @@
       "fill_steps": 98
     },
     {
-      "level_id": "level_008",
-      "artwork_id": "artwork_006",
-      "grid_width": 100,
-      "grid_height": 100,
+      "level_id": "level_a_001",
+      "artwork_id": "artwork_072",
+      "grid_width": 64,
+      "grid_height": 64,
       "category_ids": [
         "campaign"
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 45
+      "fill_steps": 33
     },
     {
       "level_id": "level_009",

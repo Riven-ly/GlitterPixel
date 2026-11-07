@@ -102,6 +102,7 @@
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterJudgmentFeedback.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterMoneyFormat.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterEconomyView.cs" />
+    <Compile Include="Assets\Scripts\Panel\GameLoadingPanel.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterShimmerSurface.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\GlitterGameplayPanel.GuidePanels.cs" />
     <Compile Include="Assets\GlitterPixel\Scripts\UI\GlitterFloatingHintPanel.cs" />

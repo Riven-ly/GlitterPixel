@@ -45,14 +45,17 @@ namespace GlitterPixel
         bool completionTargetIsReplay, continuing, collectionMaskHeld;
         CancellationTokenSource completionExport;
 
-        void Start() => Initialize();
+        public void PrepareStartup()
+        {
+            if (!GameManager || !UIManager.Instance || !Audio)
+                throw new InvalidOperationException("UIFlow requires the scene game, UI and audio services.");
+            GameManager.Initialize();
+        }
+
         public void Initialize()
         {
             if (IsInitialized) return;
-            if (!GameManager || !UIManager.Instance || !Audio) throw new InvalidOperationException("UIFlow requires the scene game, UI and audio services.");
-            if (!LanguageManager.Instance) gameObject.AddComponent<LanguageManager>();
-            GameManager.Initialize();
-            subscribedSession = Session;
+            subscribedSession = Session ?? throw new InvalidOperationException("The game session must be prepared before opening gameplay.");
             artwork = new GlitterArtworkRepository(Session.Player, Session.Levels, Session.ProgressStore, Session.ArtworkCache, Session.ProfileDirectory);
             artwork.GalleryPreviewReady += OnPreviewReady; artwork.GalleryPreviewEvicted += OnPreviewEvicted;
             artwork.GalleryPreviewsInvalidated += OnPreviewsInvalidated; artwork.DetailChanged += OnDetailChanged;
@@ -62,7 +65,6 @@ namespace GlitterPixel
             subscribedSession.ColorRewardGranted += OnColorRewardGranted;
             GlitterUIPanel.Opening += OnPanelOpening;
             GlitterUIPanel.BlockingOverlaysChanged += SynchronizeGameplayState;
-            IsInitialized = true; OnPreferencesChanged();
             withdrawal = gameObject.AddComponent<WithdrawalRuntime>();
             withdrawal.Initialize(Session, ShowWithdrawal, PlayFromWithdrawal, PlaySound, Session.GrantWithdrawalBonus);
             RegisterGuidePanel<GlitterTutorialGuidePanel>();
@@ -71,6 +73,7 @@ namespace GlitterPixel
             RegisterGuidePanel<GlitterJudgmentFeedbackPanel>();
             UIManager.Instance.OpenUI<PlayerInfoUI>(Session.Coins);
             withdrawal.Manager.AttachToPlayerInfo(FindPanel<PlayerInfoUI>());
+            IsInitialized = true; OnPreferencesChanged();
             SynchronizeGameplayState();
             ShowGameplay(Session.Tutorials.Read(GlitterTutorialFlag.TutorialDone) ? Session.ResolveResumeIndex() : 0);
         }
