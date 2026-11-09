@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726083153255",
+    "project_id": "pixel-jewel-coloring",
+    "storage_bucket": "pixel-jewel-coloring.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726083153255:android:ffe9855cfb800b2c56d3c2",
+        "android_client_info": {
+          "package_name": "com.pixelpuzzl.jewelcoloring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNzzl37pRg8QpoF5lCttcpC6ycjJkKXng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

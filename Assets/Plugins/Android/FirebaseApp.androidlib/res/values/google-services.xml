@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">726083153255</string>
+  <string name="google_storage_bucket" translatable="false">pixel-jewel-coloring.firebasestorage.app</string>
+  <string name="project_id" translatable="false">pixel-jewel-coloring</string>
+  <string name="google_api_key" translatable="false">AIzaSyDNzzl37pRg8QpoF5lCttcpC6ycjJkKXng</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDNzzl37pRg8QpoF5lCttcpC6ycjJkKXng</string>
+  <string name="google_app_id" translatable="false">1:726083153255:android:ffe9855cfb800b2c56d3c2</string>
+</resources>

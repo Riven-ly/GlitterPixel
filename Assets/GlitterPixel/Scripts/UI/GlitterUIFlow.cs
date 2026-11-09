@@ -43,12 +43,15 @@ namespace GlitterPixel
         bool withdrawalIntroReady;
         bool continuing, collectionMaskHeld;
         CancellationTokenSource completionExport;
-
         public void PrepareStartup()
         {
-            if (!GameManager || !UIManager.Instance || !Audio)
-                throw new InvalidOperationException("UIFlow requires the scene game, UI and audio services.");
+            if (!GameManager || !UIManager.Instance || !Audio || !NetworkChecker.Instance)
+                throw new InvalidOperationException("UIFlow requires the scene game, UI, audio and network services.");
             GameManager.Initialize();
+            NetworkChecker.Instance.Initialize((path, volume) =>
+            {
+                if (Session?.Sound == true) PlaySound(path, volume);
+            });
         }
 
         public void Initialize()
@@ -193,7 +196,8 @@ namespace GlitterPixel
             {
                 // Previous completion kept its fireworks overlay alive here.
                 // if (!instance || instance is PlayerInfoUI || (name == "Completion" && instance is GlitterCompletionFireworksPanel)) continue;
-                if (!instance || instance is PlayerInfoUI || (name == "Completion" && (instance is GlitterGameplayPanel || instance is GlitterColorMoneyFlightPanel))) continue;
+                if (!instance || instance is PlayerInfoUI || instance is NetworkCheckerPanel ||
+                    (name == "Completion" && (instance is GlitterGameplayPanel || instance is GlitterColorMoneyFlightPanel))) continue;
                 if (instance.gameObject.activeSelf || instance.isOpen) instance.Hide();
             }
             Session.SetGameplayActive(name == "Gameplay" && resumeGameplay);
@@ -694,6 +698,7 @@ namespace GlitterPixel
         void OnCoinsCancelled(string id) { if (collectionId == id) CancelCollection(); }
         void Back()
         {
+            if (NetworkChecker.Instance && NetworkChecker.Instance.IsBlocking) return;
             if (withdrawal)
             {
                 var account = UIManager.Instance.GetUI<TxElementTypeSelectPanel>();

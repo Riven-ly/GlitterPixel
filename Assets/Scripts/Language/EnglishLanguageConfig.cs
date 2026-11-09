@@ -34,6 +34,7 @@ public static class EnglishLanguageConfig
         {"TermsofService", "Terms of Service"},
         //网络
         {"RETRY", "RETRY"},
+        {"NetworkTitle", "NETWORK ERROR"},
         {"NetworkStr", "Network connection lost. Please check your internet and try again."},       
         //Lobby
         {"HOME", "HOME"},

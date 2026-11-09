@@ -10,6 +10,7 @@ public sealed class GameLoadingPanel : UIBase
     public Slider slider;
     public Text loadingText, progressText;
     [SerializeField] GlitterUIFlow startupFlow;
+    Tween progressTween;
 
     void OnEnable() => isOpen = true;
 
@@ -40,26 +41,40 @@ public sealed class GameLoadingPanel : UIBase
     {
         yield return null;
         startupFlow.PrepareStartup();
+        NetworkChecker.Instance.BlockingChanged += OnNetworkBlockingChanged;
         // Render 0% first and let the synchronous preparation frame finish before tweening.
         yield return null;
         yield return AnimateProgress(.9f, 1.8f).WaitForCompletion();
-        yield return AnimateProgress(1, .2f).WaitForCompletion();
-        yield return new WaitForSecondsRealtime(.1f);
+        yield return AnimateProgress(1, .2f, .1f).WaitForCompletion();
 
         AddCallback(startupFlow.Initialize);
         Hide();
     }
 
-    Tween AnimateProgress(float target, float duration) =>
-        slider.DOValue(target, duration)
-            .SetEase(Ease.Linear).SetUpdate(true).SetTarget(this)
-            .OnUpdate(RefreshProgressText);
+    Tween AnimateProgress(float target, float duration, float hold = 0)
+    {
+        var sequence = DOTween.Sequence().SetUpdate(true).SetTarget(this);
+        sequence.Append(slider.DOValue(target, duration).SetEase(Ease.Linear).OnUpdate(RefreshProgressText));
+        if (hold > 0) sequence.AppendInterval(hold);
+        progressTween = sequence;
+        if (NetworkChecker.Instance.IsBlocking) progressTween.Pause();
+        return progressTween;
+    }
+
+    void OnNetworkBlockingChanged(bool blocked)
+    {
+        if (progressTween == null || !progressTween.IsActive()) return;
+        if (blocked) progressTween.Pause();
+        else progressTween.Play();
+    }
 
     void RefreshProgressText() => progressText.text = Mathf.RoundToInt(slider.value * 100) + "%";
 
     void OnDisable()
     {
         isOpen = false;
+        if (NetworkChecker.Instance) NetworkChecker.Instance.BlockingChanged -= OnNetworkBlockingChanged;
+        progressTween = null;
         StopAllCoroutines();
         DOTween.Kill(this);
     }

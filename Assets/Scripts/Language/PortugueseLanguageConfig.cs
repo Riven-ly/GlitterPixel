@@ -24,6 +24,8 @@ public static class PortugueseLanguageConfig
         {"OnlyClaim", "Resgatar Apenas"},
         {"CONTINUE", "CONTINUAR"},
         {"RETRY", "TENTAR NOVAMENTE"},
+        {"NetworkTitle", "ERRO DE CONEXÃO"},
+        {"NetworkStr", "Conexão perdida. Verifique sua internet e tente novamente."},
         {"RESET", "REINICIAR"},
         {"PrivacyPolicy", "Política de Privacidade"},
         {"TermsofService", "Termos de Serviço"},

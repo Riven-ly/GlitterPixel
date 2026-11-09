@@ -24,6 +24,8 @@ public static class IndonesianLanguageConfig
         {"OnlyClaim", "Hanya Klaim"},
         {"CONTINUE", "LANJUTKAN"},
         {"RETRY", "COBA LAGI"},
+        {"NetworkTitle", "GANGGUAN JARINGAN"},
+        {"NetworkStr", "Koneksi terputus. Periksa internet Anda dan coba lagi."},
         {"RESET", "ULANGI"},
         {"PrivacyPolicy", "Kebijakan Privasi"},
         {"TermsofService", "Ketentuan Layanan"},
