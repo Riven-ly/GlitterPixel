@@ -29,6 +29,7 @@ namespace GlitterPixel.Withdrawal
             explain.text = WithdrawalLocalization.Get("FinalStep_explain");
             explain2.text = string.Format(WithdrawalLocalization.Get("FinalStep_explain2"), WithdrawalLocalization.GetEncrypted("CH"));
             RefreshValues();
+            OtherSdkManager.Instance.CustomEvent("withdraw_two_show", "show", "");
         }
         void RefreshValues()
         {

@@ -30,7 +30,7 @@ namespace GlitterPixel
         readonly GlitterLevelPreparation preparation = new GlitterLevelPreparation();
         GlitterLevelSave record;
         long nextToken, nextOperation;
-        int combo, skinRevision;
+        int combo, skinRevision, levelStepCount;
         bool disposed, savePending, boardFilled, finalized;
         double checkpoint;
         string skin, variant;
@@ -177,6 +177,7 @@ namespace GlitterPixel
             currentLevel = level;
             currentSource = source;
             State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
+            levelStepCount = 0;
             RememberLoadedColorRewards();
             record.order = State.Order.ToArray();
             WasSavedAttempt = !record.completed && !record.lastAttemptReplayed && (record.attempted || record.elapsed > 0 || record.hintUses > 0);
@@ -187,7 +188,12 @@ namespace GlitterPixel
             skin = style.Skin; variant = style.Variant;
             judgment.Reset(); onePass.Restore(record.onePass ?? new GlitterOnePassSnapshot(), level.CacheFingerprint, raw.Pixels.Select(p => p.Count).ToArray(), State.GroupCount);
             Selected = onePass.ActiveGroup >= 0 ? onePass.ActiveGroup : State.NextGroup(-1);
-            saves.Begin(); if (gameplay) StoreOnePass();
+            saves.Begin();
+            if (gameplay)
+            {
+                StoreOnePass();
+                OtherSdkManager.Instance.CustomEvent("level_start", "level_id", LevelIndex + 1);
+            }
             LevelLoaded?.Invoke();
         }
 
@@ -269,11 +275,29 @@ namespace GlitterPixel
             if (!hints.TryGetValue(token, out var authorization)) return false;
             hints.Remove(token);
             if (authorization.Session != SessionId || !CanAct || !State.CanFill(authorization.Cell) || Player.hints <= 0) return false;
-            Player.hints--; record.hintUses++; Player.Save(); InventoryChanged?.Invoke(); return true;
+            Player.hints--; record.hintUses++; Player.Save();
+            ReportLevelStep("hint");
+            InventoryChanged?.Invoke();
+            return true;
         }
         public void CancelHint(long token) => hints.Remove(token);
 
-        bool CommitFill(List<int> source, int seed, string tool, long requestId)
+        void ReportLevelStep(string tool)
+        {
+            int levelId = LevelIndex + 1;
+            OtherSdkManager.Instance.CustomEvent("level_step", "level_id", levelId, "step_count", ++levelStepCount);
+            int propId;
+            switch (tool)
+            {
+                case "hint": propId = 1; break;
+                case "bomb": propId = 2; break;
+                case "magic": propId = 3; break;
+                default: return;
+            }
+            OtherSdkManager.Instance.CustomEvent("prop_use", "level_id", levelId, "prop_id_number", propId);
+        }
+
+        bool CommitFill(List<int> source, int seed, string tool, long requestId, bool reportAnalytics = true)
         {
             var targets = source.Where(State.CanFill).GroupBy(cell => State.Board.Groups[cell]).SelectMany(group => group).ToArray();
             if (targets.Length == 0) return false;
@@ -291,6 +315,7 @@ namespace GlitterPixel
             long operationId = ++nextOperation;
             var operation = new FillOperation { Session = SessionId }; foreach (int cell in targets) operation.Pending.Add(cell);
             operations.Add(operationId, operation);
+            if (reportAnalytics) ReportLevelStep(tool);
             FillCommitted?.Invoke(new GlitterFillCommitted { SessionId = SessionId, OperationId = operationId, RequestId = requestId, Seed = seed, Group = primary, Tool = tool, Targets = targets });
             return true;
         }
@@ -345,7 +370,7 @@ namespace GlitterPixel
             var targets = State.Board.Pixels[group].Where(State.CanFill).ToList();
             if (targets.Count == 0) return false;
             // Use immediate arrivals while retaining normal color rewards and completion events.
-            return CommitFill(targets, targets[0], "magic", 0);
+            return CommitFill(targets, targets[0], "magic", 0, reportAnalytics: false);
         }
 
         public bool DebugCompleteLevel()
@@ -355,7 +380,7 @@ namespace GlitterPixel
             for (int group = 0; group < State.Board.Pixels.Length; group++)
             {
                 var targets = State.Board.Pixels[group].Where(State.CanFill).ToList();
-                if (targets.Count > 0) CommitFill(targets, targets[0], "", 0);
+                if (targets.Count > 0) CommitFill(targets, targets[0], "", 0, reportAnalytics: false);
             }
             SettlePending();
             return State.Complete && State.Visible >= State.Board.Total;
@@ -377,6 +402,8 @@ namespace GlitterPixel
             Player.RecordCompletion(record, LevelIndex);
             Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
             completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Wallet = Player.coins };
+            if (boardFilled)
+                OtherSdkManager.Instance.CustomEvent("level_complete", "level_id", LevelIndex + 1);
             if (LevelIndex < int.MaxValue - 1) PrepareLevel(LevelIndex + 1);
             return completion;
         }

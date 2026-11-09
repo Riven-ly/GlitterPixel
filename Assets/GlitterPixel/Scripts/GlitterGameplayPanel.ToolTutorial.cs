@@ -10,6 +10,7 @@ namespace GlitterPixel
         readonly List<string> toolIntroEligible=new List<string>(),toolIntroPending=new List<string>();
         string toolIntroId="";
         bool toolIntroMounted,toolIntroTargetMode,toolIntroEntryPrepared,toolIntroVisible,toolIntroHasView;
+        readonly HashSet<string> reportedToolGuides = new HashSet<string>();
         float toolIntroStable,toolIntroFade,toolIntroRevealAt;
         int toolIntroCell=-1,toolIntroEntryCell=-1;
         ToolIntroView toolIntroView;
@@ -31,6 +32,7 @@ namespace GlitterPixel
         {
             bool wasVisible=toolIntroVisible;
             toolIntroEligible.Clear();toolIntroPending.Clear();toolIntroId="";toolIntroMounted=toolIntroTargetMode=toolIntroEntryPrepared=toolIntroVisible=toolIntroHasView=false;
+            reportedToolGuides.Clear();
             toolIntroStable=toolIntroFade=0;toolIntroCell=toolIntroEntryCell=-1;referenceGuide.opacity.alpha=1;hardIntroActive=false;ResetToolGuideInput();
             if(wasVisible)ToolTutorialVisibilityChanged?.Invoke();
         }
@@ -106,6 +108,21 @@ namespace GlitterPixel
             if(visible&&!toolIntroVisible){toolIntroFade=0;toolIntroRevealAt=Time.unscaledTime;referenceGuide.opacity.alpha=0;ResetIdleHint();}
             toolIntroVisible=visible;referenceGuide.SetVisualVisible(visible);
             if(visible)SetLocalActive(guidePanel,true);
+            if (changed && visible && reportedToolGuides.Add(toolIntroId))
+            {
+                switch (toolIntroId)
+                {
+                    case "hint":
+                        OtherSdkManager.Instance.CustomEvent("game_guide1");
+                        break;
+                    case "bomb":
+                        OtherSdkManager.Instance.CustomEvent("game_guide2");
+                        break;
+                    case "magic":
+                        OtherSdkManager.Instance.CustomEvent("game_guide3");
+                        break;
+                }
+            }
             if(changed)ToolTutorialVisibilityChanged?.Invoke();
         }
         void DismissToolTutorial()

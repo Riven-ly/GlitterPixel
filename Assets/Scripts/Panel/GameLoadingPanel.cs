@@ -7,6 +7,8 @@ using UnityEngine.UI;
 
 public sealed class GameLoadingPanel : UIBase
 {
+    const float LoadingReportDelay = 1f;
+
     public Slider slider;
     public Text loadingText, progressText;
     [SerializeField] GlitterUIFlow startupFlow;
@@ -44,21 +46,24 @@ public sealed class GameLoadingPanel : UIBase
         NetworkChecker.Instance.BlockingChanged += OnNetworkBlockingChanged;
         // Render 0% first and let the synchronous preparation frame finish before tweening.
         yield return null;
-        yield return AnimateProgress(.9f, 1.8f).WaitForCompletion();
+        yield return AnimateProgress(.9f, 1.8f)
+            .InsertCallback(LoadingReportDelay, () => OtherSdkManager.Instance.CustomEvent("load_page_start"))
+            .WaitForCompletion();
         yield return AnimateProgress(1, .2f, .1f).WaitForCompletion();
 
+        OtherSdkManager.Instance.CustomEvent("load_page_end");
         AddCallback(startupFlow.Initialize);
         Hide();
     }
 
-    Tween AnimateProgress(float target, float duration, float hold = 0)
+    Sequence AnimateProgress(float target, float duration, float hold = 0)
     {
         var sequence = DOTween.Sequence().SetUpdate(true).SetTarget(this);
         sequence.Append(slider.DOValue(target, duration).SetEase(Ease.Linear).OnUpdate(RefreshProgressText));
         if (hold > 0) sequence.AppendInterval(hold);
         progressTween = sequence;
         if (NetworkChecker.Instance.IsBlocking) progressTween.Pause();
-        return progressTween;
+        return sequence;
     }
 
     void OnNetworkBlockingChanged(bool blocked)

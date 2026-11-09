@@ -67,6 +67,7 @@ namespace GlitterPixel.Withdrawal
             wh = WithdrawalLocalization.GetEncrypted("wh");
             unit = WithdrawalLocalization.GetEncrypted("Special_Diamond__unit");
             RefreshValues(); PlayBoBao();
+            OtherSdkManager.Instance.CustomEvent("withdraw_popup_show", "show", "");
         }
         void RefreshValues()
         {

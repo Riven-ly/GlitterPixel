@@ -46,7 +46,9 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
     public override void Open(object data = null, Action onClosed = null)
     {
         base.Open(data, onClosed);
-        if (!isOpen || !isActiveAndEnabled || HasBeenShown) return;
+        if (!isOpen || !isActiveAndEnabled) return;
+        OtherSdkManager.Instance.CustomEvent("game_rating_show", "time", RatingEventTime());
+        if (HasBeenShown) return;
         PlayerPrefs.SetString(ShownPreferenceKey, "shown");
         PlayerPrefs.Save();
     }
@@ -113,6 +115,7 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
     {
         if (!CanInteract) return;
         ratingClosing = true;
+        OtherSdkManager.Instance.CustomEvent("rating_close_time", "time", RatingEventTime());
         foreach (var button in buttons) button.interactable = false;
         AddCallback(ResetInterstitial);
         base.Hide();
@@ -121,6 +124,12 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
     static void ResetInterstitial()
     {
         if (AdManager.Instance) AdManager.Instance.ResetInterstitialAfterEvaluation();
+    }
+
+    static string RatingEventTime()
+    {
+        long seconds = (long)Time.realtimeSinceStartupAsDouble;
+        return $"{seconds / 3600:D2}:{seconds / 60 % 60:D2}:{seconds % 60:D2}";
     }
 
     static void OpenStore()

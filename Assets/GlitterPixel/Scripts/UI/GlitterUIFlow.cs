@@ -537,6 +537,8 @@ namespace GlitterPixel
         {
             if (!IsInitialized || Session == null || continuing || collectionId != null || collectionMaskHeld || CurrentPage != "Completion" || token != routeVersion || data.SessionId != Session.SessionId) return;
             if (!Session.CollectCompletion(claim.FullReward, out int amount)) return;
+            if (claim.FullReward && Session.UsesRewardedAds)
+                OtherSdkManager.Instance.CustomEvent("level_ad", "level_id", data.LevelIndex + 1);
             if (withdrawal)
             {
                 int before = Session.Coins;
