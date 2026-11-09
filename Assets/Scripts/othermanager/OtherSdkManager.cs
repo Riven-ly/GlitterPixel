@@ -38,7 +38,7 @@ public class OtherSdkManager : MonoBehaviour
     private void AdjustInit()
     {
         CurrentAdjustAdgroup = PlayerPrefs.GetString(AdgroupPlayerPrefsKey, string.Empty).Trim();
-        string adjust_AppToken = "fysn0creqj9c";
+        string adjust_AppToken = "lg6m3370derk";
         AdjustConfig adjustConfig = new AdjustConfig(adjust_AppToken, AdjustEnvironment.Production);
         adjustConfig.LogLevel = AdjustLogLevel.Verbose;
         adjustConfig.AttributionChangedDelegate = AttributionChangedCallback;
@@ -134,7 +134,7 @@ public class OtherSdkManager : MonoBehaviour
     //------------------------------------------------------------------------------------------------
     private void SolarEngineInit()
     {
-        string AppKey = "45052e699e37a6da";
+        string AppKey = "ff87f6eb301f50ad";
         SolarEngine.Analytics.preInitSeSdk(AppKey);
 
         SESDKRemoteConfig remoteConfig = new SESDKRemoteConfig();

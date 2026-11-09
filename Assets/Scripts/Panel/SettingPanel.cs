@@ -102,14 +102,14 @@ public sealed class SettingPanel : GlitterUIPanel
     {
         if (!CanInteract) return;
         Click();
-        Application.OpenURL("https://sites.google.com/view/smash-blast-block-puzzle");
+        Application.OpenURL("https://sites.google.com/view/pixel-jewel-coloring");
     }
 
     void OpenTermsOfService()
     {
         if (!CanInteract) return;
         Click();
-        Application.OpenURL("https://sites.google.com/view/smash-blast-puzzle-terms");
+        Application.OpenURL("https://sites.google.com/view/pixel-jewel-coloring-terms");
     }
 
     public override void Hide()

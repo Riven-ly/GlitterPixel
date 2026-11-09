@@ -23,12 +23,9 @@ public class AdManager : MonoBehaviour
 
     //-------------------------------
     // SDK integration is not included in this project. Keep the original wiring for reconnecting it.
-    /*
     public ApplovinMaxRewardOperator applovinMaxRewardOperator;
     public ApplovinMaxInterstitialOperator applovinMaxInterstitialOperator;
     private string SDK_key = "Ln2RV6HJ04ROhFwDvZSZN6m8R3eE0WqG176WFgLJtvswHiS5Ef612kvC7naAKssQp3Ltx8t_Zw1Twoy_PsKgxw";
-
-    */
 
     private void Awake()
     {
@@ -44,7 +41,6 @@ public class AdManager : MonoBehaviour
         insertClickCoolingTime = 0f;
         isInit = true;
 
-        /*
         MaxSdkCallbacks.OnSdkInitializedEvent += (MaxSdk.SdkConfiguration sdkConfiguration) =>
         {
             Debug.Log("Max SDK succes");
@@ -54,7 +50,6 @@ public class AdManager : MonoBehaviour
 
         MaxSdk.SetSdkKey(SDK_key);
         MaxSdk.InitializeSdk();
-        */
     }
 
     private void Update()
@@ -89,7 +84,6 @@ public class AdManager : MonoBehaviour
 
     public void ShowRewardedAd(string _page_id, Action _rewardCallback, Action _displayErrorCallback)
     {
-        /*
         if (!applovinMaxRewardOperator)
         {
             _displayErrorCallback?.Invoke();
@@ -97,12 +91,11 @@ public class AdManager : MonoBehaviour
         }
         applovinMaxRewardOperator.ShowRewardedAd(() =>
         {
+            insertClickCoolingTime = Mathf.Max(0f, ad_mau_inter_time);
+            ResetInterstitialTimer(insertTime);
             _rewardCallback?.Invoke();
         }, _displayErrorCallback);
-        return;
-        */
-        // The current no-SDK placeholder succeeds; replace it with the SDK reward callback when integrating.
-        _rewardCallback?.Invoke();
+
     }
     /// <summary>
     /// 激励广告(有)
@@ -173,7 +166,7 @@ public class AdManager : MonoBehaviour
         insertClickCoolingTime = Mathf.Max(0f, ad_mau_inter_time);
         Debug.Log($"[AdManager] 插屏请求通过，count={requiredCount}/{requiredCount} -> 0, cooldown={insertClickCoolingTime:0.0}s");
 
-        //applovinMaxInterstitialOperator.OnClickInterstitialAd(isClick);
+        applovinMaxInterstitialOperator.OnClickInterstitialAd(isClick);
         //ShootSdk.Instance.PlayInterstitialAds(null);
     }
 

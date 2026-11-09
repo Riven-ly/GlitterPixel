@@ -70,19 +70,34 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\SolarEngineNet\iOS\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\Mintegral\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\1.2.186\Google.IOSResolver.dll" />
+    <None Include="Assets\MaxSdk\Mediation\Chartboost\Editor\Dependencies.xml" />
     <None Include="Assets\Editor\Console\GlitterDevelopmentConsole.uxml" />
+    <None Include="Assets\MaxSdk\AppLovin\Editor\Dependencies.xml" />
     <None Include="Assets\Adjust\Native\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\Google\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\Google.VersionHandler.dll" />
+    <None Include="Assets\MaxSdk\Mediation\ByteDance\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\BidMachine\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\1.2.186\Google.PackageManagerResolver.dll" />
+    <None Include="Assets\MaxSdk\Mediation\IronSource\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\1.2.186\Google.VersionHandlerImpl.dll" />
+    <None Include="Assets\MaxSdk\Mediation\UnityAds\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\external-dependency-manager_version-1.2.186_manifest.txt" />
     <None Include="Assets\Firebase\Editor\FirebaseAnalytics_version-13.2.0_manifest.txt" />
     <None Include="Assets\SolarEngineNet\Android\Editor\Dependencies.xml" />
     <None Include="Assets\ExternalDependencyManager\Editor\1.2.186\Google.JarResolver.dll" />
     <None Include="Assets\Firebase\Editor\AppDependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\BigoAds\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\InMobi\Editor\Dependencies.xml" />
     <None Include="Assets\Editor\Console\GlitterDevelopmentConsole.uss" />
+    <None Include="Assets\MaxSdk\Mediation\Vungle\Editor\Dependencies.xml" />
     <None Include="Assets\Firebase\Editor\AnalyticsDependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\Fyber\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\Facebook\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\GoogleAdManager\Editor\Dependencies.xml" />
+    <None Include="Assets\MaxSdk\Mediation\Moloco\Editor\Dependencies.xml" />
     <None Include="Assets\Firebase\Editor\Firebase.Editor.dll" />
   </ItemGroup>
   <ItemGroup>
@@ -1316,9 +1331,17 @@
       <Project>{D6800622-222A-DEF8-A965-6B165BCC974F}</Project>
       <Name>SolarEngineSDK.Editor</Name>
     </ProjectReference>
+    <ProjectReference Include="MaxSdk.Scripts.csproj">
+      <Project>{74C89507-7E91-51AB-BB62-BFCB355C0DB9}</Project>
+      <Name>MaxSdk.Scripts</Name>
+    </ProjectReference>
     <ProjectReference Include="AdjustSdk.Scripts.csproj">
       <Project>{F6A6DACD-2A6C-7048-4778-6C5AC1B99656}</Project>
       <Name>AdjustSdk.Scripts</Name>
+    </ProjectReference>
+    <ProjectReference Include="MaxSdk.Scripts.IntegrationManager.Editor.csproj">
+      <Project>{F0686F4A-9AE1-13CF-BB6C-438622D9B77F}</Project>
+      <Name>MaxSdk.Scripts.IntegrationManager.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="SolarEngineSDK.csproj">
       <Project>{4C840091-8893-60EE-9187-9ABE87AD6B06}</Project>

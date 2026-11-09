@@ -1181,9 +1181,17 @@
       <Project>{D6800622-222A-DEF8-A965-6B165BCC974F}</Project>
       <Name>SolarEngineSDK.Editor</Name>
     </ProjectReference>
+    <ProjectReference Include="MaxSdk.Scripts.csproj">
+      <Project>{74C89507-7E91-51AB-BB62-BFCB355C0DB9}</Project>
+      <Name>MaxSdk.Scripts</Name>
+    </ProjectReference>
     <ProjectReference Include="AdjustSdk.Scripts.csproj">
       <Project>{F6A6DACD-2A6C-7048-4778-6C5AC1B99656}</Project>
       <Name>AdjustSdk.Scripts</Name>
+    </ProjectReference>
+    <ProjectReference Include="MaxSdk.Scripts.IntegrationManager.Editor.csproj">
+      <Project>{F0686F4A-9AE1-13CF-BB6C-438622D9B77F}</Project>
+      <Name>MaxSdk.Scripts.IntegrationManager.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="SolarEngineSDK.csproj">
       <Project>{4C840091-8893-60EE-9187-9ABE87AD6B06}</Project>

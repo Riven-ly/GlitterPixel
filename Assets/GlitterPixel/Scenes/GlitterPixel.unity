@@ -1440,6 +1440,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1330623648}
   - component: {fileID: 1330623649}
+  - component: {fileID: 1330623651}
+  - component: {fileID: 1330623650}
   m_Layer: 0
   m_Name: AdManager
   m_TagString: Untagged
@@ -1472,6 +1474,32 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b660048e2d648da408ae289e5cc2a402, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  applovinMaxRewardOperator: {fileID: 1330623651}
+  applovinMaxInterstitialOperator: {fileID: 1330623650}
+--- !u!114 &1330623650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330623647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f37989c69539ff45b843d84b1ff4c6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1330623651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330623647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848938b741ebee743bd1d24c28647921, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &1564194468
