@@ -454,10 +454,12 @@ namespace GlitterPixel
         bool CanOfferLuckyBonus => !disposed && IsGameplayActive && !InputBlocked &&
             State != null && !State.Complete && record != null && record.luckyBonusCount < LuckyBonusLimit;
 
+        internal bool IsTimedLuckyBonusReady => CanOfferLuckyBonus && !Paused && record.elapsed >= record.luckyBonusAtElapsed;
+
         public bool TryOfferLuckyBonus(out int normalReward, out int fullReward)
         {
             normalReward = fullReward = 0;
-            if (!CanOfferLuckyBonus || Paused || record.elapsed < record.luckyBonusAtElapsed) return false;
+            if (!IsTimedLuckyBonusReady) return false;
 
             CreateLuckyBonusOffer(out normalReward, out fullReward);
             return true;

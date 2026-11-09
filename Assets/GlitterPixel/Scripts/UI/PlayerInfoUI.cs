@@ -6,7 +6,7 @@ namespace GlitterPixel
 {
     public sealed class PlayerInfoUI : GlitterUIPanel
     {
-        const int PopupCollectionSortingOrder = 780;
+        const int PopupCollectionSortingOrder = 790;
 
         public RectTransform root;
         public RectTransform point1, point2;

@@ -35,6 +35,8 @@ namespace GlitterPixel
         WithdrawalRuntime withdrawal;
         GlitterToolGrant grant;
         string collectionId;
+        Action pendingLuckyBonus;
+        long pendingLuckyBonusSessionId;
         int gallerySourceLevel;
         int routeVersion;
         int withdrawalIntroRoute = -1;
@@ -109,7 +111,7 @@ namespace GlitterPixel
                 // Previous completion presentation: gameplay.FireworksRequested += ShowFireworks;
                 gameplay.FireworksCancellationRequested += CancelFireworks;
                 gameplay.CompletionStarted += OnCompletionStarted; gameplay.ToastRequested += Toast; gameplay.SoundRequested += PlaySound;
-                gameplay.ColorCompleted += TryShowLuckyBonus;
+                gameplay.ColorCompleted += TryQueueLuckyBonus;
                 gameplay.ToolTutorialVisibilityChanged += SynchronizeGameplayState;
                 gameplay.PresentationLayoutChanged += OnGameplayLayoutChanged;
                 gameplay.ColorRewardFlightRunning = HasColorRewardFlights;
@@ -138,7 +140,7 @@ namespace GlitterPixel
             else if (panel is GlitterMoneyFlightPanel gold)
             { gold.Arrived += OnCoinArrived; gold.Finished += OnCoinsFinished; gold.Cancelled += OnCoinsCancelled; gold.SoundRequested += PlaySound; }
             else if (panel is GlitterColorMoneyFlightPanel colorMoney)
-            { colorMoney.Arrived += OnColorMoneyArrived; colorMoney.Finished += OnColorMoneyFinished; colorMoney.Cancelled += OnColorMoneyFinished; colorMoney.SoundRequested += PlaySound; }
+            { colorMoney.Arrived += OnColorMoneyArrived; colorMoney.Finished += OnColorMoneyFinished; colorMoney.Cancelled += OnColorMoneyCancelled; colorMoney.SoundRequested += PlaySound; }
             else if (panel is SettingPanel settings)
             { settings.Changed += ChangeSetting; settings.SoundRequested += PlaySound; }
             else if (panel is GlitterSkinPickerPanel skins)
@@ -163,6 +165,7 @@ namespace GlitterPixel
             var floating = FindPanel<GlitterFloatingHintPanel>();
             if (floating && floating.isOpen) floating.SetSuspended(blocked || tutorialVisible);
             TryShowWithdrawalIntro();
+            TryShowPendingLuckyBonus();
         }
         void OnGameplayLayoutChanged()
         {
@@ -191,6 +194,7 @@ namespace GlitterPixel
         void ChangePage(string name, bool resumeGameplay = false)
         {
             routeVersion++; CurrentPage = name; continuing = false;
+            pendingLuckyBonus = null;
             CancelLevelStart();
             CancelExport();
             if (name != "Completion") CancelColorRewards();
@@ -388,21 +392,52 @@ namespace GlitterPixel
         bool CanShowLuckyBonus => IsInitialized && Session != null && CurrentPage == "Gameplay" &&
             !BlocksGameplayInput && UIManager.Instance;
 
-        void TryShowLuckyBonus()
+        void TryQueueLuckyBonus()
         {
-            if (!CanShowLuckyBonus || !Session.TryOfferLuckyBonus(out int normalReward, out int fullReward)) return;
-            ShowLuckyBonus(normalReward, fullReward);
+            if (!CanShowLuckyBonus || !Session.IsTimedLuckyBonusReady) return;
+            QueueLuckyBonus(() =>
+            {
+                if (Session.TryOfferLuckyBonus(out int normalReward, out int fullReward))
+                    ShowLuckyBonus(normalReward, fullReward);
+            });
         }
 
 #if UNITY_EDITOR
-        public bool CanDebugShowLuckyBonus => CanShowLuckyBonus && Session.CanDebugOfferLuckyBonus;
+        public bool CanDebugShowLuckyBonus => pendingLuckyBonus == null && CanShowLuckyBonus && Session.CanDebugOfferLuckyBonus;
 
         public void DebugShowLuckyBonus()
         {
-            if (!CanDebugShowLuckyBonus || !Session.TryDebugOfferLuckyBonus(out int normalReward, out int fullReward)) return;
-            ShowLuckyBonus(normalReward, fullReward);
+            if (!CanDebugShowLuckyBonus) return;
+            QueueLuckyBonus(() =>
+            {
+                if (Session.TryDebugOfferLuckyBonus(out int normalReward, out int fullReward))
+                    ShowLuckyBonus(normalReward, fullReward);
+            });
         }
 #endif
+
+        void QueueLuckyBonus(Action show)
+        {
+            if (pendingLuckyBonus != null) return;
+            pendingLuckyBonus = show;
+            pendingLuckyBonusSessionId = Session.SessionId;
+            TryShowPendingLuckyBonus();
+        }
+
+        void TryShowPendingLuckyBonus()
+        {
+            var show = pendingLuckyBonus;
+            if (show == null) return;
+            if (Session == null || Session.SessionId != pendingLuckyBonusSessionId || Session.HasCompletedBoard)
+            {
+                pendingLuckyBonus = null;
+                return;
+            }
+            if (HasColorRewardFlights() || !CanShowLuckyBonus) return;
+
+            pendingLuckyBonus = null;
+            show();
+        }
 
         void ShowLuckyBonus(int normalReward, int fullReward)
         {
@@ -462,6 +497,16 @@ namespace GlitterPixel
             Audio.VibrateCoin();
         }
         void OnColorMoneyFinished(string id)
+        {
+            FinishColorMoney(id);
+            TryShowPendingLuckyBonus();
+        }
+        void OnColorMoneyCancelled(string id)
+        {
+            pendingLuckyBonus = null;
+            FinishColorMoney(id);
+        }
+        void FinishColorMoney(string id)
         {
             if (!colorRewardFlights.Remove(id)) return;
             var playerInfo = FindPanel<PlayerInfoUI>();
@@ -555,6 +600,7 @@ namespace GlitterPixel
         void HideFloating() { var panel = FindPanel<GlitterFloatingHintPanel>(); if (panel) panel.Hide(); }
         void OnCompletionStarted()
         {
+            pendingLuckyBonus = null;
             HideFloating();
             var playerInfo = FindPanel<PlayerInfoUI>();
             playerInfo.HoldWallet();
@@ -815,7 +861,7 @@ namespace GlitterPixel
                 {
                     gameplay.ToolTutorialVisibilityChanged -= SynchronizeGameplayState;
                     gameplay.PresentationLayoutChanged -= OnGameplayLayoutChanged;
-                    gameplay.ColorCompleted -= TryShowLuckyBonus;
+                    gameplay.ColorCompleted -= TryQueueLuckyBonus;
                     gameplay.ColorRewardFlightRunning = null;
                 }
                 else if (panel is LevelSuccessPanel success && success)
@@ -827,7 +873,7 @@ namespace GlitterPixel
                 else if (panel is SettingPanel settings && settings)
                 { settings.Changed -= ChangeSetting; settings.SoundRequested -= PlaySound; }
                 else if (panel is GlitterColorMoneyFlightPanel colorMoney && colorMoney)
-                { colorMoney.Arrived -= OnColorMoneyArrived; colorMoney.Finished -= OnColorMoneyFinished; colorMoney.Cancelled -= OnColorMoneyFinished; colorMoney.SoundRequested -= PlaySound; }
+                { colorMoney.Arrived -= OnColorMoneyArrived; colorMoney.Finished -= OnColorMoneyFinished; colorMoney.Cancelled -= OnColorMoneyCancelled; colorMoney.SoundRequested -= PlaySound; }
                 else if (panel is PlayerInfoUI playerInfo && playerInfo)
                 { playerInfo.CoinAnchorChanged -= OnCoinAnchorChanged; }
             CancelColorRewards();
