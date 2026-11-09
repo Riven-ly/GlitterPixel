@@ -107,7 +107,7 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
     {
         if (!CanInteract) return;
         PlayClick();
-        AddCallback(OpenStore);
+        if (star >= 4) AddCallback(OpenStore);
         Hide();
     }
 

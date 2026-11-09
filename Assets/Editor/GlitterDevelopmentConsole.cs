@@ -11,6 +11,12 @@ namespace GlitterPixel.Editor
         static readonly string[] Skins = { "gem", "yarn", "shimmer" };
         [MenuItem("Glitter Pixel/开发控制台", false, 0)]
         static void Open() => GetWindow<GlitterDevelopmentConsole>("Glitter Pixel");
+
+        void OnInspectorUpdate()
+        {
+            if (EditorApplication.isPlaying) Repaint();
+        }
+
         void OnGUI()
         {
             level = Math.Max(1, EditorGUILayout.IntField("关卡", level));
@@ -34,9 +40,29 @@ namespace GlitterPixel.Editor
                 {
                     if (GUILayout.Button("触发悬浮提示")) flow.Session.DebugOfferFloating();
                 }
+                DrawLuckyBonusControls(flow, panel ? flow.Session : null);
                 if (GUILayout.Button("打开图库")) flow.ShowGallery();
             }
             EditorGUILayout.HelpBox("界面控件在各预制体内管理。独立运行使用临时档案；退出后恢复原存档入口。", MessageType.Info);
+        }
+
+        static void DrawLuckyBonusControls(GlitterUIFlow flow, GlitterGameSession session)
+        {
+            string status = "运行中显示";
+            if (session != null)
+            {
+                int remaining = session.DebugLuckyBonusOffersRemaining;
+                float seconds = session.DebugLuckyBonusSecondsRemaining;
+                if (session.HasCompletedBoard) status = "关卡已完成";
+                else if (remaining == 0) status = "本关次数已用完";
+                else if (seconds <= 0f) status = $"等待完成颜色（剩余 {remaining} 次）";
+                else status = $"{seconds:0.0} 秒（剩余 {remaining} 次）";
+            }
+            EditorGUILayout.LabelField("惊喜弹窗倒计时", status);
+            using (new EditorGUI.DisabledScope(session == null || !flow.CanDebugShowLuckyBonus))
+            {
+                if (GUILayout.Button("触发惊喜弹窗")) flow.DebugShowLuckyBonus();
+            }
         }
     }
 

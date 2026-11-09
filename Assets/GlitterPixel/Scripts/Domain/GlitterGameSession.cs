@@ -19,6 +19,7 @@ namespace GlitterPixel
     {
         public const int CompletionCurrencyUnitScale = 100;
         public const int ColorCompletionReward = 10;
+        const int LuckyBonusLimit = 3;
         sealed class Authorization { public long Session; public string Tool; public int Cell; }
         sealed class FillOperation { public long Session; public readonly HashSet<int> Pending = new HashSet<int>(); }
         readonly Dictionary<long, Authorization> tools = new Dictionary<long, Authorization>();
@@ -177,6 +178,8 @@ namespace GlitterPixel
             currentLevel = level;
             currentSource = source;
             State = new GlitterState(raw, ProgressStore.Load(level, raw, record).Order);
+            if (gameplay && !State.Complete && record.luckyBonusAtElapsed <= 0f)
+                ScheduleLuckyBonus();
             levelStepCount = 0;
             RememberLoadedColorRewards();
             record.order = State.Order.ToArray();
@@ -399,6 +402,8 @@ namespace GlitterPixel
             var frozen = ArtworkCache.ResolveStyle(CurrentLevel, record);
             CurrentArtworkJob = ArtworkCache.Ensure(CurrentLevel, State.Board, frozen.Skin);
             var summary = new GlitterCompletionSummary(record.elapsed, CurrentLevel.fill_steps, Config.AverageFillStepSeconds, onePass.MaxCombo, onePass.Grade, Skin, UnityEngine.Random.Range);
+            record.luckyBonusCount = 0;
+            record.luckyBonusAtElapsed = 0f;
             Player.RecordCompletion(record, LevelIndex);
             Save(); Player.Save(); WalletChanged?.Invoke(Player.coins);
             completion = new GlitterCompletionData { SessionId = SessionId, LevelIndex = LevelIndex, Board = State.Board, Order = State.Order.ToArray(), Skin = Skin, GemVariant = GemVariant, Summary = summary, Wallet = Player.coins };
@@ -415,7 +420,7 @@ namespace GlitterPixel
             var receipt = new GlitterCompletionReceipt
             {
                 version = 1, level_id = CurrentLevel.level_id,
-                @base = UnityEngine.Random.Range(200, 301), ad_multiplier = LevelIndex < 2 ? 3 : 10
+                @base = RollCashReward(), ad_multiplier = CashRewardMultiplier
             };
             Player.coins = checked(Player.coins + receipt.@base);
             data.Receipt = receipt;
@@ -440,7 +445,50 @@ namespace GlitterPixel
             Player.Save(); WalletChanged?.Invoke(Player.coins); return true;
         }
 
-        public void GrantWithdrawalBonus(int cents)
+        int CashRewardMultiplier => LevelIndex < 2 ? 3 : 10;
+
+        static int RollCashReward() => UnityEngine.Random.Range(200, 301);
+
+        void ScheduleLuckyBonus() => record.luckyBonusAtElapsed = record.elapsed + UnityEngine.Random.Range(45f, 60f);
+
+        bool CanOfferLuckyBonus => !disposed && IsGameplayActive && !InputBlocked &&
+            State != null && !State.Complete && record != null && record.luckyBonusCount < LuckyBonusLimit;
+
+        public bool TryOfferLuckyBonus(out int normalReward, out int fullReward)
+        {
+            normalReward = fullReward = 0;
+            if (!CanOfferLuckyBonus || Paused || record.elapsed < record.luckyBonusAtElapsed) return false;
+
+            CreateLuckyBonusOffer(out normalReward, out fullReward);
+            return true;
+        }
+
+        void CreateLuckyBonusOffer(out int normalReward, out int fullReward)
+        {
+            record.luckyBonusCount++;
+            ScheduleLuckyBonus();
+            Player.Save();
+            normalReward = RollCashReward();
+            fullReward = normalReward * CashRewardMultiplier;
+        }
+
+#if UNITY_EDITOR
+        public int DebugLuckyBonusOffersRemaining => Math.Max(0, LuckyBonusLimit - (record?.luckyBonusCount ?? 0));
+        public float DebugLuckyBonusSecondsRemaining => record == null ? 0f : Math.Max(0f, record.luckyBonusAtElapsed - record.elapsed);
+        internal bool CanDebugOfferLuckyBonus => CanOfferLuckyBonus;
+
+        internal bool TryDebugOfferLuckyBonus(out int normalReward, out int fullReward)
+        {
+            normalReward = fullReward = 0;
+            if (!CanDebugOfferLuckyBonus) return false;
+
+            // The Game view may lose focus when the editor button is clicked.
+            CreateLuckyBonusOffer(out normalReward, out fullReward);
+            return true;
+        }
+#endif
+
+        public void GrantCashBonus(int cents)
         {
             if (disposed || cents <= 0) return;
             Player.coins = checked(Player.coins + cents);

@@ -246,6 +246,8 @@ namespace GlitterPixel
         public GlitterOnePassSnapshot onePass=new GlitterOnePassSnapshot();
         public int replayCount,floatingAttempt;
         public string floatingSeen="";
+        public int luckyBonusCount;
+        public float luckyBonusAtElapsed;
         public float elapsed;
     }
     [Serializable] public partial class GlitterPlayer

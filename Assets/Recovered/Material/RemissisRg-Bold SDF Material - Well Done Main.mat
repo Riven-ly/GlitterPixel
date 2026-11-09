@@ -45,7 +45,7 @@ Material:
         m_Offset: {x: 5.52, y: -5.92}
     m_Ints: []
     m_Floats:
-    - _ActivationTime: 12.940667
+    - _ActivationTime: 6.077944
     - _Ambient: 1
     - _Bevel: 0.47
     - _BevelClamp: 0

@@ -6,6 +6,8 @@ namespace GlitterPixel
 {
     public sealed class PlayerInfoUI : GlitterUIPanel
     {
+        const int PopupCollectionSortingOrder = 780;
+
         public RectTransform root;
         public RectTransform point1, point2;
         public GlitterCompletionCoinBalance balance;
@@ -80,10 +82,13 @@ namespace GlitterPixel
         }
         public void ReceiveCoin(string receiptId, int amount)
         { if (receiptId == collectingId) balance.AddArrival(amount); }
-        public void FinishCollection(string receiptId, int wallet)
+        public void FinishCollection(string receiptId, int wallet, bool keepLayerRaised = true)
         {
             if (receiptId != collectingId) return;
-            collectingId = null; balance.Release(VisibleWallet(wallet)); ApplySorting();
+            collectingId = null;
+            collectionLayerRaised = keepLayerRaised;
+            balance.Release(VisibleWallet(wallet));
+            ApplySorting();
         }
         public void CancelCollection(int wallet)
         {
@@ -95,7 +100,10 @@ namespace GlitterPixel
         {
             if (!goldCanvas) return;
             goldCanvas.overrideSorting = true;
-            goldCanvas.sortingOrder = GoldRaised ? 750 : 610;
+            if (collectionLayerRaised)
+                goldCanvas.sortingOrder = PopupCollectionSortingOrder;
+            else
+                goldCanvas.sortingOrder = GoldRaised ? 750 : 610;
         }
 
         void LateUpdate()

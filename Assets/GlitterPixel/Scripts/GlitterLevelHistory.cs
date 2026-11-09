@@ -15,6 +15,7 @@ namespace GlitterPixel
             target.statisticsVersion=source.statisticsVersion;target.statisticsLegacyInferred=source.statisticsLegacyInferred;target.elapsedMs=source.elapsedMs;target.playSessions=source.playSessions==null?new System.Collections.Generic.List<GlitterPlaySession>():source.playSessions.Select(session=>session.Copy()).ToList();
             target.maxCombo=source.maxCombo;target.onePassColors=source.onePassColors;target.onePass=JsonUtility.FromJson<GlitterOnePassSnapshot>(JsonUtility.ToJson(source.onePass??new GlitterOnePassSnapshot()));
             target.floatingAttempt=source.floatingAttempt;target.floatingSeen=source.floatingSeen;
+            target.luckyBonusCount=source.luckyBonusCount;target.luckyBonusAtElapsed=source.luckyBonusAtElapsed;
             target.rewardedColorGroups=source.rewardedColorGroups==null?new List<int>():new List<int>(source.rewardedColorGroups);
             target.completed=source.completed;
             target.completionSkin=source.completionSkin;target.completionVariant=source.completionVariant;target.completionStyleInferred=source.completionStyleInferred;

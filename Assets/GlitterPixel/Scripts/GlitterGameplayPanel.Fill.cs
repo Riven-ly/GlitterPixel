@@ -7,6 +7,7 @@ namespace GlitterPixel
 {
     public sealed partial class GlitterGameplayPanel
     {
+        public event Action ColorCompleted;
         readonly Dictionary<int,long> operationByCell=new Dictionary<int,long>();
         readonly Dictionary<long,Vector2> requestSources=new Dictionary<long,Vector2>();
         readonly Dictionary<int,bool> arrivalEffects=new Dictionary<int,bool>();
@@ -81,6 +82,7 @@ namespace GlitterPixel
             if(wait<=0&&session.Skin=="gem")StartGroupFeedback(group);
             else{feedbacks++;StartCoroutine(GroupFeedbackSequence(group,wait,generation,feedbackGeneration));}
             StartCoroutine(RemovePaletteLater(generation));
+            ColorCompleted?.Invoke();
         }
         void OnBoardFilled()
         {if(silentPresentation||Completing||!isActiveAndEnabled)return;Completing=true;StartCoroutine(CompleteLevel(generation));}
