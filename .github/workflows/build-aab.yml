@@ -8,23 +8,6 @@ jobs:
     name: Build Android AAB ✨
     runs-on: ubuntu-latest
     steps:
-      - name: Check Android signing secrets
-        shell: bash
-        env:
-          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          ANDROID_KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
-        run: |
-          missing_signing_secret=0
-          for secret_name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASS ANDROID_KEY_ALIAS ANDROID_KEY_PASS; do
-            if [[ -z "${!secret_name}" ]]; then
-              echo "::error::Required GitHub Secret ${secret_name} is not configured."
-              missing_signing_secret=1
-            fi
-          done
-          exit "$missing_signing_secret"
-
       # 🚀 释放虚拟机磁盘空间
       - name: Free Disk Space (清理磁盘空间)
         run: |
@@ -35,7 +18,7 @@ jobs:
           sudo rm -rf /usr/shadowbi
           docker image prune --all --force
 
-      # 1. 检出代码；签名文件由 GitHub Secret 提供。
+      # 1. 检出代码（Keystore 跟着项目一起被同步下来）
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
@@ -49,8 +32,7 @@ jobs:
           restore-keys: |
             Library-Android-
 
-      # 3. 开始打包，GameCI 从 Secret 临时恢复既有签名文件。
-      # Android 批处理构建前，Editor 构建回调自动执行 GlitterRegressionChecks.Run。
+      # 3. 开始打包（直接读取项目内的签名文件）
       - name: Build project
         uses: game-ci/unity-builder@v4
         env:
@@ -63,19 +45,14 @@ jobs:
           unityVersion: 2022.3.62f3 
           androidExportType: 'androidAppBundle'
 
-          androidKeystoreName: ci-signing.keystore
-          androidKeystoreBase64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          # 🎯 修复 2：将路径指向项目 Assets 下的实际相对路径（请根据你的真实文件名修改）
+          androidKeystoreName: Assets/mySignKey.keystore
 
           # 🔐 敏感的密码依然从 GitHub Secrets 安全拉取
           androidKeystorePass: ${{ secrets.ANDROID_KEYSTORE_PASS }}
           androidKeyaliasName: ${{ secrets.ANDROID_KEY_ALIAS }}
           androidKeyaliasPass: ${{ secrets.ANDROID_KEY_PASS }}
           androidTargetSdkVersion: AndroidApiLevelAuto
-
-      - name: Remove temporary signing file
-        if: always()
-        shell: bash
-        run: rm -f -- ci-signing.keystore
 
       # 4. 上传生成的 AAB 文件
       - uses: actions/upload-artifact@v4
