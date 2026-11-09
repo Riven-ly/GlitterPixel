@@ -6151,6 +6151,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3865747992493321367}
   - component: {fileID: 2739102494671703309}
+  - component: {fileID: 2515322874997328241}
   m_Layer: 0
   m_Name: GlitterJudgmentFeedbackPanel
   m_TagString: Untagged
@@ -6196,3 +6197,26 @@ MonoBehaviour:
   BlocksGameplayInput: 0
   root: {fileID: 4862066929883203099}
   View: {fileID: 8545179436887097980}
+--- !u!223 &2515322874997328241
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9079954346690707071}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 2
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 1
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 760
+  m_TargetDisplay: 0
