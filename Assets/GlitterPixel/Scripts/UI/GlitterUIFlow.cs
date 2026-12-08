@@ -240,8 +240,12 @@ namespace GlitterPixel
             UIManager.Instance.OpenUI<GlitterGameplayPanel>(new GlitterGameplayPageData { Session = Session, Audio = Audio, Resume = !showLevelStart, DeferStartGuides = deferGuides });
             if (token != routeVersion || CurrentPage != "Gameplay") return;
             SynchronizeGameplayState();OnGameplayLayoutChanged();
-            if (!deferGuides) return;
             var gameplay = FindPanel<GlitterGameplayPanel>();
+            if (!deferGuides)
+            {
+                if (showLevelStart) gameplay?.TryPresentDifficultyUp();
+                return;
+            }
             if (!IsCurrentLevelStart(token, withdrawalIntroSession, gameplay))
             { CancelLevelStart(); SynchronizeGameplayState(); return; }
             if (showIntro)
@@ -288,6 +292,7 @@ namespace GlitterPixel
             CancelLevelStart();
             gameplay.ReleaseLevelStartGuides();
             SynchronizeGameplayState();
+            gameplay.TryPresentDifficultyUp();
         }
         void CancelLevelStart()
         {

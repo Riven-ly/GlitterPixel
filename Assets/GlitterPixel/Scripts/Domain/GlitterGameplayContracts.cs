@@ -7,7 +7,7 @@ namespace GlitterPixel
     {
         TutorialDone, ZoomTutorialDone, NavigationDone, NavigationSuppressedOnUpgrade,
         AutoColorExplained, DoubleTapPending, DoubleTapHandled, DoubleTapLearned,
-        ZoomHintShown, PinchZoomed, ZoomButtonsShown, ZoomButtonUsed, StyleTipShown
+        ZoomHintShown, PinchZoomed, ZoomButtonsShown, ZoomButtonUsed, StyleTipShown, DifficultyUpShown
     }
 
     public interface IGlitterTutorialProgress

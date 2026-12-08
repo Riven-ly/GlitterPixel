@@ -12,7 +12,7 @@ namespace GlitterPixel
             var hard = manager.GetUI<GlitterHardLevelIntroductionPanel>();
             var judgment = manager.GetUI<GlitterJudgmentFeedbackPanel>();
             if (!tutorial || !tutorial.View || !tutorial.Capture || !tutorial.Blocker ||
-                !idle || !idle.View || !hard || !hard.Card || !hard.Opacity || !hard.Message ||
+                !idle || !idle.View || !hard || !hard.Card || !hard.Opacity || !hard.Message || !hard.DifficultyUpBanner ||
                 !judgment || !judgment.View)
                 throw new InvalidOperationException("Gameplay requires its registered guide panels.");
             guidePanel = tutorial.gameObject;
@@ -24,6 +24,7 @@ namespace GlitterPixel
             hardIntroCard = hard.Card;
             hardIntroOpacity = hard.Opacity;
             hardIntroMessage = hard.Message;
+            difficultyUpBanner = hard.DifficultyUpBanner;
             judgmentFeedback = judgment.View;
             guideCapture.Filter = GuideBlocksPoint;
         }

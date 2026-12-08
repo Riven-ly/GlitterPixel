@@ -1,5 +1,10 @@
 namespace GlitterPixel
 {
+    public partial class GlitterPlayer
+    {
+        public bool difficultyUpShown;
+    }
+
     public sealed partial class GlitterGameSession
     {
         public bool Read(GlitterTutorialFlag flag)
@@ -19,6 +24,7 @@ namespace GlitterPixel
                 case GlitterTutorialFlag.ZoomButtonsShown: return Player.zoomButtonsShown;
                 case GlitterTutorialFlag.ZoomButtonUsed: return Player.zoomButtonUsed;
                 case GlitterTutorialFlag.StyleTipShown: return Player.styleTipShown;
+                case GlitterTutorialFlag.DifficultyUpShown: return Player.difficultyUpShown;
                 default: return false;
             }
         }
@@ -39,6 +45,7 @@ namespace GlitterPixel
                 case GlitterTutorialFlag.ZoomButtonsShown: Player.zoomButtonsShown = value; break;
                 case GlitterTutorialFlag.ZoomButtonUsed: Player.zoomButtonUsed = value; break;
                 case GlitterTutorialFlag.StyleTipShown: Player.styleTipShown = value; break;
+                case GlitterTutorialFlag.DifficultyUpShown: Player.difficultyUpShown = value; break;
             }
             Player.Save();
         }

@@ -8,6 +8,7 @@ namespace GlitterPixel
         public RectTransform Card;
         public CanvasGroup Opacity;
         public Text Message;
+        public CanvasGroup DifficultyUpBanner;
 
         public override void Show() => UIManager.Instance.OpenUI<GlitterHardLevelIntroductionPanel>();
     }
