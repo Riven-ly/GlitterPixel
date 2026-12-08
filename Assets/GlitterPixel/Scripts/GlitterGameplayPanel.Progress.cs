@@ -24,7 +24,7 @@ namespace GlitterPixel
         void OnProgressMilestone(int index)
         {
             if(!milestoneSources.TryGetValue(index,out Vector2 source))return;milestoneSources.Remove(index);if(!gameObject.activeInHierarchy)return;
-            progressView.Defer(index);if(applicationPaused||!progressRibbons.Launch(source,progressView.MilestoneScreen(index),index))progressView.Reveal(index,false);
+            progressView.Defer(index);if(applicationPaused||!progressRibbons.Launch(source,progressView.MilestoneScreen(index),index))progressView.Reveal(index,!applicationPaused);
         }
         internal void ClearProgressFlights()
         {

@@ -27,21 +27,18 @@ namespace GlitterPixel
         static readonly Vector2[] Unbelievable={new Vector2(0,0),new Vector2(1f/6,1.1f),new Vector2(1f/3,1)};
         static readonly Vector2[] CounterScale={new Vector2(.25f,3),new Vector2(.25f+1f/6,.8f),new Vector2(.5f,1)};
         static readonly Vector2[] ExitScale={new Vector2(7f/6,1),new Vector2(37f/30,1.1f),new Vector2(4f/3,0)};
+        float DisplaySeconds => Tier >= 6 ? 1.73f : 1.4f;
         public float Play(int tier)
         {
             Tier=tier;Elapsed=0;Playing=true;BuildContent();GlitterGameplayGuidePanel.SetVisible(gameObject,true);particles.Play(tier);ApplyPose();lastClock=Time.realtimeSinceStartup;
-            return tier>=6?4f/3:1;
+            return DisplaySeconds;
         }
         public void Stop(){Playing=false;particles.Stop();GlitterGameplayGuidePanel.SetVisible(gameObject,false);}
         public void Pause(bool paused){if(!paused)lastClock=Time.realtimeSinceStartup;}
         public void Tick()
         {
             if(!Playing)return;float now=Time.realtimeSinceStartup;Elapsed+=now-lastClock;lastClock=now;
-            if(Elapsed>=1.35f){Stop();return;}ApplyPose();
-        }
-        void LayoutReference()
-        {
-            var size=((RectTransform)transform).rect.size;reference.localScale=Vector3.one*Mathf.Min(size.x/1080,size.y/1920);
+            if(Elapsed>=DisplaySeconds){Stop();return;}ApplyPose();
         }
         static void Place(RectTransform rect,Vector2 position,Vector2 size)
         {rect.sizeDelta=size;rect.anchoredPosition=new Vector2(position.x+size.x*.5f,-position.y-size.y*.5f);}
@@ -49,7 +46,7 @@ namespace GlitterPixel
         {Vector2 factor=to/from;return new Rect(ink.position*factor,ink.size*factor);}
         void BuildContent()
         {
-            LayoutReference();int index=Mathf.Min(Tier-1,5);title.sprite=titles[index];titleSize=TitleSizes[index];titleInk=titleInks[index];fit=1;
+            int index=Mathf.Min(Tier-1,5);title.sprite=titles[index];titleSize=TitleSizes[index];titleInk=titleInks[index];fit=1;
             foreach(var glyph in glyphs)glyph.gameObject.SetActive(false);
             counter.gameObject.SetActive(Tier>=7);titleRest=(new Vector2(800,230)-titleSize)*.5f;
             if(Tier<7)return;
@@ -79,7 +76,11 @@ namespace GlitterPixel
         }
         void ApplyPose()
         {
-            LayoutReference();float age=Elapsed;content.localScale=Vector3.one*(fit*.9f);effect.localScale=Vector3.one*ControlScale(Tier>=6?Track(ExitScale,age):1);
+            // Hold the settled title while the particles continue moving.
+            float age = Elapsed < .55f ? Elapsed : Mathf.Max(.55f, Elapsed - .38f);
+            float scale = Tier >= 7 ? fit * .54f : Mathf.Min(.94f, 545f / titleSize.x);
+            content.localScale = Vector3.one * scale;
+            effect.localScale = Vector3.one * ControlScale(Tier >= 6 ? Track(ExitScale, age) : 1);
             float coreScale=ControlScale(Track(Tier>=6?Unbelievable:Standard,age));title.rectTransform.localScale=Vector3.one*coreScale;var titlePosition=titleRest;
             if(Tier>=7)
             {
@@ -91,7 +92,7 @@ namespace GlitterPixel
                 var position=counterRest;position.x=limit-counterSize.x*.5f-(counterInk.xMax-counterSize.x*.5f)*counterScale;Place(counter,position,counterSize);NumberAnchor=position+counterSize*.5f-new Vector2(400,115);
             }
             else {counterOpacity.alpha=0;counter.localScale=Vector3.one;CounterRequestedScale=1;NumberAnchor=Vector2.zero;}
-            Place(title.rectTransform,titlePosition,titleSize);particles.Render(age,NumberAnchor);
+            Place(title.rectTransform,titlePosition,titleSize);particles.Render(Elapsed,NumberAnchor);
         }
     }
 }

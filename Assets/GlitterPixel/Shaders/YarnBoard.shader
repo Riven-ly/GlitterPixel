@@ -542,7 +542,7 @@ void GodotFragment() {
 					clamp(yarn_group_complete_frame, 0, 11));
 				float3 group_base_srgb = yarn_color_to_srgb(final_color.rgb);
 				final_color.rgb = yarn_srgb_to_output(lerp(
-					group_base_srgb, yarn_color_to_srgb(group_feather.rgb),
+					lerp(group_base_srgb, float3(1.0, .96, .83), .32 * saturate(1.0 - abs(yarn_group_complete_frame - 4.0) / 4.0)), yarn_color_to_srgb(group_feather.rgb),
 					group_feather.a));
 				final_color.a = max(final_color.a,
 					group_feather.a * original_color.a);

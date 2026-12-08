@@ -53,7 +53,7 @@ namespace GlitterPixel
         IEnumerator CompleteLevel(int token)
         {
             CompletionStarted?.Invoke();CloseHardIntro();CancelTool();SetLocalActive(guidePanel,false);hintGeneration++;CancelHint();board.CancelMove();
-            while(ColorRewardFlightRunning!=null&&ColorRewardFlightRunning())
+            while(feedbacks > 0 || judgmentFeedback.Playing || progressView.Processing || (ColorRewardFlightRunning?.Invoke() ?? false))
             {
                 if(token!=generation||session==null||!isActiveAndEnabled)yield break;
                 yield return null;

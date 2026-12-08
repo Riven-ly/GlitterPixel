@@ -12,6 +12,10 @@ namespace GlitterPixel
         readonly Dictionary<long,Vector2> requestSources=new Dictionary<long,Vector2>();
         readonly Dictionary<int,bool> arrivalEffects=new Dictionary<int,bool>();
         readonly Dictionary<int,Vector2> colorRewardSources=new Dictionary<int,Vector2>();
+        readonly HashSet<int> arrivingGroups = new HashSet<int>();
+        readonly Dictionary<int,int> shimmerJudgmentTiers = new Dictionary<int,int>();
+        const int OpeningGemBatchLimit = 48;
+        const float OpeningGemLaunchWindow = .65f;
         public bool TryTakeColorRewardSource(int group,out Vector2 source)
         {
             source=Vector2.zero;
@@ -20,11 +24,10 @@ namespace GlitterPixel
             colorRewardSources.Remove(group);return true;
         }
         bool Pending(int cell)=>operationByCell.ContainsKey(cell)&&!State.Arrived[cell];
-        void Fill(List<int> targets,int seed,string tool,Vector2 source)
+        void Fill(int seed, Vector2 source)
         {
-            if(targets.Count==0)return;
             long request=--nextRequestId;requestSources[request]=source;
-            if(!session.TryFill(seed,tool,request))requestSources.Remove(request);
+            if(!session.TryFill(seed,"",request))requestSources.Remove(request);
         }
         void OnFillCommitted(GlitterFillCommitted message)
         {
@@ -57,15 +60,20 @@ namespace GlitterPixel
             if(message.SessionId!=session.SessionId)return;
             var cells=message.Cells.ToList();
             if(!silentPresentation)
-                foreach(int group in cells.Select(cell=>(int)State.Board.Groups[cell]).Distinct())
+            {
+                arrivingGroups.Clear();
+                foreach (int cell in cells) arrivingGroups.Add(State.Board.Groups[cell]);
+                foreach(int group in arrivingGroups)
                     if(!State.Hidden[group]&&State.VisibleCount[group]>=State.Board.Pixels[group].Count)
                         colorRewardSources[group]=PaletteSource(group);
+            }
             foreach(int cell in cells){operationByCell.Remove(cell);if(!silentPresentation)board.OnArrival(cell,arrivalEffects.TryGetValue(cell,out var effect)?effect:session.Skin!="shimmer");arrivalEffects.Remove(cell);}
             if(silentPresentation)return;
             board.NotifyArrivals(cells);float now=Time.unscaledTime;
             if(now-lastPlaced>=.04f){if(session.Skin!="yarn")PlaySound("assets/audio/sfx/gem_land",.7f);lastPlaced=now;}
             ProgressArrived(cells);
-            UpdatePaletteState();progressView.SetProgress(State.Progress,true,.12f);
+            foreach (int group in arrivingGroups) UpdatePaletteItem(group);
+            progressView.SetProgress(State.Progress,true,.12f);
         }
         void OnColorCompleted(GlitterColorCompleted message)
         {
@@ -76,18 +84,32 @@ namespace GlitterPixel
             UpdatePaletteState();
             if(session.AutoSwitch&&Selected==group)StartCoroutine(AutoSelect(group,selectionGeneration,generation));
             else if(Selected==group)session.SelectGroup(-1,false);
-            bool judged=LevelIndex>=1&&message.CompletedBlocks>=6&&message.JudgmentTier>0;
-            float wait=judged?judgmentFeedback.Play(message.JudgmentTier):0;
-            if(judged)PlaySound("assets/audio/sfx/judgment/fb_v0"+Mathf.Min(message.JudgmentTier,6),.7f);
-            if(wait<=0&&session.Skin=="gem")StartGroupFeedback(group);
-            else{feedbacks++;StartCoroutine(GroupFeedbackSequence(group,wait,generation,feedbackGeneration));}
+            int tier = Mathf.Max(1, message.JudgmentTier);
+            if (session.Skin == "shimmer") shimmerJudgmentTiers[group] = tier;
+            else PlayColorJudgment(tier);
+            feedbacks++;
+            StartCoroutine(GroupFeedbackSequence(group,generation,feedbackGeneration));
             StartCoroutine(RemovePaletteLater(generation));
             ColorCompleted?.Invoke();
+        }
+        void PlayColorJudgment(int tier)
+        {
+            judgmentFeedback.Play(tier);
+            PlaySound("assets/audio/sfx/judgment/fb_v0" + Mathf.Min(tier, 6), .75f);
+        }
+        void OnShimmerGroupStarted(int group)
+        {
+            if (shimmerJudgmentTiers.TryGetValue(group, out int tier))
+            {
+                shimmerJudgmentTiers.Remove(group);
+                PlayColorJudgment(tier);
+            }
+            PlaySound("assets/audio/sfx/color_complete",1.05f);
         }
         void OnBoardFilled()
         {if(silentPresentation||Completing||!isActiveAndEnabled)return;Completing=true;StartCoroutine(CompleteLevel(generation));}
         void ClearVisualFlights()
-        {Flights.Clear();Threads.Clear();bombWaves.Clear();colorRewardSources.Clear();if(shimmerFill!=null)shimmerFill.Clear();if(effects!=null)effects.ClearToolImpacts();audioFeedback?.StopLoop();audioFeedback?.StopTool();audioFeedback?.StopCompletion();yarnLoop=false;nextFlightSequence=0;nextGemLane=0;}
+        {Flights.Clear();Threads.Clear();bombWaves.Clear();colorRewardSources.Clear();shimmerJudgmentTiers.Clear();if(shimmerFill!=null)shimmerFill.Clear();if(effects!=null)effects.ClearToolImpacts();audioFeedback?.StopLoop();audioFeedback?.StopTool();audioFeedback?.StopCompletion();yarnLoop=false;nextFlightSequence=0;nextGemLane=0;}
         string visualVariant="";
         void UpdateVisualFrames()
         {
@@ -133,7 +155,7 @@ namespace GlitterPixel
                 if(!State.CanFill(target)||State.Board.Groups[target]!=Selected)target=GlitterRules.Nearest(State,p,Selected,board.Zoom);
                 if(State.CanFill(target)&&State.Board.Groups[target]==Selected)
                 {
-                    Fill(GlitterRules.Connected(State,target),target,"",screen);ClearDoubleTap();return;
+                    Fill(target,screen);ClearDoubleTap();return;
                 }
             }
             if(tutorialPhase==3)return;
@@ -152,6 +174,22 @@ namespace GlitterPixel
             if(session.Skin=="shimmer")
             {
                 shimmerFill.Schedule(targets,n,group,start,interval,batch,source,size,color);ScheduleTail(targets,n,start+((n-1)/batch)*interval+.3f,group);return;
+            }
+            if (LevelIndex < 10 && targets.Count > OpeningGemBatchLimit)
+            {
+                // One flying gem leads each batch of cells in the fill traversal order.
+                int batchSize = Mathf.CeilToInt(targets.Count / (float)OpeningGemBatchLimit);
+                for (int offset = 0; offset < targets.Count; offset += batchSize)
+                {
+                    var cells = targets.GetRange(offset, Math.Min(batchSize, targets.Count - offset));
+                    Flights.Add(new GlitterFlight
+                    {
+                        cell = cells[0], group = group, arrivalBatch = cells, sequence = nextFlightSequence++,
+                        launch = start + OpeningGemLaunchWindow * offset / targets.Count,
+                        source = source, size = size, color = color
+                    });
+                }
+                return;
             }
             for(int j=0;j<n;j++)Flights.Add(new GlitterFlight{cell=targets[j],group=group,sequence=nextFlightSequence++,launch=start+(j/batch)*interval,source=source,size=size,color=color});
             ScheduleTail(targets,n,start+((n-1)/batch)*interval+.3f,group);
@@ -184,7 +222,8 @@ namespace GlitterPixel
         }
         void TickFlights(float now)
         {
-            TickBombWaves(now);
+            if (bombWaves.Count > 0) TickBombWaves(now);
+            if (Flights.Count == 0 && Threads.Count == 0 && session.Skin != "shimmer") return;
             var arrived=new List<int>();Vector2 source=Vector2.zero;
             if(session.Skin=="shimmer")shimmerFill.Tick(now,arrived,ref source);
             Flights.Sort(GlitterRules.CompareFlights);
@@ -194,6 +233,16 @@ namespace GlitterPixel
                 if(now<f.launch+.3f){remainingFlights.Add(f);continue;}
                 if(f.tailLimited){dueTail.Add(f);continue;}
                 if(f.shine)PlayShine();
+                if (f.arrivalBatch != null)
+                {
+                    foreach (int cell in f.arrivalBatch)
+                    {
+                        if (!Pending(cell)) continue;
+                        arrived.Add(cell);
+                        arrivalEffects[cell] = cell == f.cell;
+                    }
+                    continue;
+                }
                 if(Pending(f.cell)){arrived.Add(f.cell);arrivalEffects[f.cell]=f.effect;source=f.source;}
             }
             Flights.Clear();Flights.AddRange(remainingFlights);
@@ -256,9 +305,8 @@ namespace GlitterPixel
             if(session.Skin!="shimmer")PlaySound(session.Skin=="yarn"?"assets/skins/yarn/audio/yarn_group_complete":"assets/audio/sfx/color_complete",1.05f);
             return duration;
         }
-        IEnumerator GroupFeedbackSequence(int group,float wait,int token,int feedbackToken)
+        IEnumerator GroupFeedbackSequence(int group,int token,int feedbackToken)
         {
-            float until=JudgmentClock+wait;while(JudgmentClock<until)yield return null;
             if(token!=generation||feedbackToken!=feedbackGeneration)yield break;
             string skin=session.Skin;float duration=StartGroupFeedback(group),at=Time.unscaledTime;int groupVersion=board.GroupFeedbackVersion;
             while(skin=="shimmer"?board.GroupFeedbackPending(group):Time.unscaledTime-at<duration&&(skin!="yarn"||board.GroupFeedbackVersion==groupVersion))

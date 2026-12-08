@@ -311,7 +311,7 @@ namespace GlitterPixel
             if (tool.Length == 0)
             {
                 judgment.RecordBlock(primary, State.IsComplete(primary));
-                if (LevelIndex >= 1 && judgment.UnassignedCompletedCount(primary) >= 6) judgment.SetCompletedTier(primary, ++combo);
+                if (judgment.UnassignedCompletedCount(primary) > 0) judgment.SetCompletedTier(primary, ++combo);
             }
             foreach (int group in before.Keys)
             { onePass.BeginFill(group, before[group], tool.Length == 0 || group == Selected); onePass.FinishFill(group, State.IsComplete(group)); }

@@ -477,7 +477,11 @@ void GodotFragment() {
 					? group_splash_columns : splash_columns;
 				int splash_rows_parameter = is_group_complete
 					? group_splash_rows : splash_rows;
-				float splash_scale_parameter = is_group_complete
+				if (is_group_complete) {
+                    float glint = saturate(1.0 - abs(splash_frame - 8.0) / 8.0);
+                    final_color.rgb = lerp(final_color.rgb, float3(1.0, .96, .83), glint * .43);
+                }
+                float splash_scale_parameter = is_group_complete
 					? group_splash_scale : splash_scale;
 				float2 splash_uv = splash_frame_uv(
 					pixel_fraction, splash_frame,

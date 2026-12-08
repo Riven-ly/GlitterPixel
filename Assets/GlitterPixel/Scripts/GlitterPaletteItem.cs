@@ -91,7 +91,7 @@ namespace GlitterPixel
             }
             float done=count>0?(float)(count-left)/count:0;if(ring.progress!=done){ring.progress=done;ring.SetVerticesDirty();}
             int visible=Mathf.CeilToInt(left*5f/Mathf.Max(1,count));
-            for(int i=0;i<yarnLayers.Length;i++)yarnLayers[i].gameObject.SetActive(i<visible);
+            for(int i=0;i<yarnLayers.Length;i++)yarnLayers[i].gameObject.SetActive(i<visible||Removing);
         }
         public void ApplySkin()
         {
@@ -135,11 +135,14 @@ namespace GlitterPixel
         }
         void ApplyIconPose(float removal)
         {
+            const float popEnd = .45f;
             float selectedScale=skin=="yarn"?.96f:.9f;
             float scale=Mathf.Lerp(.8f,selectedScale,selectionValue);
-            iconRoot.localScale=Vector3.one*(scale*(1-removal*.5f));
-            iconRoot.anchoredPosition=new Vector2(82.5f,-162.75f+removal*(1-scale*.25f)*165);
-            iconOpacity.alpha=1-removal;
+            float pop = 1 + .32f * Mathf.Sin(Mathf.Clamp01(removal / popEnd) * Mathf.PI);
+            float exit = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(popEnd, 1, removal));
+            iconRoot.localScale = Vector3.one * (scale * pop * (1 - .65f * exit));
+            iconRoot.anchoredPosition = new Vector2(82.5f, -162.75f + exit * 110);
+            iconOpacity.alpha = 1 - exit;
         }
         void ApplyShake(float angle)
         {

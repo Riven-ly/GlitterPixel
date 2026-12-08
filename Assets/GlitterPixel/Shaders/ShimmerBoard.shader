@@ -343,7 +343,7 @@ float4 shimmer_apply(float4 base, float2 cell, float2 fraction, float2 footprint
 			stars = max(stars, L_shimmer_star_tex( local, 0.0).a * star.w);
 		}
 	}
-	float flash = index == shimmer_group_index ? shimmer_group_strength : 0.0;
+	float flash = index == shimmer_group_index ? shimmer_group_strength * 2.2 : 0.0;
 	if (shimmer_wave >= 0.0) {
 		float diagonal = (cell.x + cell.y) / max(dimensions.x + dimensions.y - 2.0, 1.0);
 		flash = max(flash, (1.0 - smoothstep(.0, .17, abs(diagonal - shimmer_wave))) * shimmer_wave_tail);

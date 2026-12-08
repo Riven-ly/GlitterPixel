@@ -95,8 +95,6 @@ namespace GlitterPixel
         public string PresentingTool=>presentingId;
         public float ToolAge=>presentingId.Length==0?-1:Time.unscaledTime-toolStarted;
         public int ToolCell=>toolCell;
-        float judgmentPausedAt,judgmentPausedSeconds;
-        float JudgmentClock=>(applicationPaused?judgmentPausedAt:Time.realtimeSinceStartup)-judgmentPausedSeconds;
         int scaleFrame=-1,scaleWidth,scaleHeight;
         Vector2 scaleSize;
         float cachedScale=1;
@@ -314,7 +312,6 @@ namespace GlitterPixel
         void ReadGuideInput(){if(levelStartGuidesHeld||session==null||State==null)return;TrackIdleHintInput();CaptureGuideInput();}
         void OnInteraction(){LastInteraction=Time.unscaledTime;ResetIdleHint();}
         void OnPaletteSelected(int group)=>SelectGroup(group,true);
-        void OnShimmerGroupStarted()=>PlaySound("assets/audio/sfx/color_complete",1.05f);
         void RefreshChrome()
         {
             RefreshInventory();progressView.Render();settingsEntry.SetActive(tutorialPhase==0&&LevelIndex!=0);zoomButton.SetActive(true);
@@ -339,8 +336,13 @@ namespace GlitterPixel
         void UpdatePaletteState()
         {
             paletteMotion.Selected=Selected;
-            for(int g=0;g<Math.Min(paletteItems.Length,State.Board.Pixels.Length);g++)paletteItems[g].SetState(State.Board.Pixels[g].Count,State.Board.Pixels[g].Count-State.VisibleCount[g],Selected==g,session.Skin,State.Hidden[g]);
+            for(int g=0;g<Math.Min(paletteItems.Length,State.Board.Pixels.Length);g++)UpdatePaletteItem(g);
             paletteMotion.RefreshLayout();
+        }
+        void UpdatePaletteItem(int group)
+        {
+            int total = State.Board.Pixels[group].Count;
+            paletteItems[group].SetState(total, total - State.VisibleCount[group], Selected == group, session.Skin, State.Hidden[group]);
         }
         void PlacePalette()=>paletteMotion.RefreshLayout();
         void EnsurePaletteVisible(int group)=>paletteMotion.EnsureSelectedVisible();
@@ -394,7 +396,6 @@ namespace GlitterPixel
         protected override void OnDestroy(){DisconnectButtons();DisconnectSession();HideGuidePanels();base.OnDestroy();}
         void OnApplicationPause(bool paused)
         {
-            if(paused!=applicationPaused){if(paused)judgmentPausedAt=Time.realtimeSinceStartup;else judgmentPausedSeconds+=Time.realtimeSinceStartup-judgmentPausedAt;}
             applicationPaused=paused;if(board!=null)board.SurfacePaused=paused;if(session==null)return;
             PauseHardIntro(paused);judgmentFeedback.Pause(paused);NavigationFocusChanged(!paused&&applicationFocused);ToolTutorialFocusChanged(!paused&&applicationFocused);IdleHintApplicationChanged(!paused&&applicationFocused);
             if(paused){ClearProgressFlights();CancelTool();StopToolPresentation();effects.ClearToolImpacts();ClearDoubleTap();hintGeneration++;CancelHint();board.ClearHint();if(board.IsHintMove)board.CancelMove();InterruptTutorialFocus();session.Save();}

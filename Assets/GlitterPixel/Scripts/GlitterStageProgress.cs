@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -21,7 +22,11 @@ namespace GlitterPixel
         public bool Animating {get;private set;}
         public bool Processing {get;private set;}
         public float[] Pulses {get;}=new float[3];
+        const float FeedbackSeconds = 1.45f;
+        const float BadgePulseSeconds = .65f;
+        readonly Queue<int> pendingFeedback = new Queue<int>();
         float from,age,duration=.42f;int feedbackIndex=-1;
+        float feedbackRemaining;
         bool rendering;
         static readonly Rect[] Ink={new Rect(12,13.5f,49.5f,40.5f),new Rect(18,0,46.5f,48),new Rect(19.5f,9,55.5f,43.5f)};
         static readonly float[] Milestones={.3f,.6f,.9f};
@@ -31,6 +36,7 @@ namespace GlitterPixel
             if(!animate)
             {
                 Progress=Displayed=value;ReachedMask=DeferredMask=0;Array.Clear(Pulses,0,3);feedbackIndex=-1;Animating=Processing=false;
+                pendingFeedback.Clear();feedbackRemaining=0;
                 for(int i=0;i<3;i++)if(value>=Milestones[i])ReachedMask|=1<<i;LitMask=ReachedMask;Render();return;
             }
             if(Progress==value||Mathf.Abs(Progress-value)<.00001f)return;
@@ -40,22 +46,43 @@ namespace GlitterPixel
         public void Reveal(int index,bool animate=true)
         {
             int bit=1<<index;if((ReachedMask&bit)==0)return;DeferredMask&=~bit;if((LitMask&bit)!=0)return;LitMask|=bit;
-            if(animate){Pulses[index]=.65f;feedbackIndex=index;Processing=true;}Render();
+            if(animate){Pulses[index]=BadgePulseSeconds;Processing=true;}Render();
         }
         public void CompleteFlight(int index){if((DeferredMask&(1<<index))!=0)Reveal(index);}
         public void SettleFlights(){LitMask|=DeferredMask;DeferredMask=0;Render();}
         public void Tick(float delta)
         {
             if(!Processing)return;
+            if (feedbackIndex >= 0)
+            {
+                feedbackRemaining -= delta;
+                if (feedbackRemaining <= 0)
+                {
+                    feedbackIndex = pendingFeedback.Count > 0 ? pendingFeedback.Dequeue() : -1;
+                    feedbackRemaining = feedbackIndex >= 0 ? FeedbackSeconds : 0;
+                }
+            }
             if(Animating){age+=delta;float t=Mathf.Min(age/duration,1);Displayed=Mathf.LerpUnclamped(from,Progress,1-Mathf.Pow(1-t,3));Animating=t<1;}
             bool active=Animating;
             for(int i=0;i<3;i++)
             {
-                int bit=1<<i;if(Displayed>=Milestones[i]&&(ReachedMask&bit)==0){ReachedMask|=bit;MilestoneReached?.Invoke(i);if((DeferredMask&bit)==0)Reveal(i);}
+                int bit=1<<i;
+                if(Displayed>=Milestones[i]&&(ReachedMask&bit)==0)
+                {
+                    ReachedMask|=bit;
+                    if (feedbackIndex < 0)
+                    {
+                        feedbackIndex = i;
+                        feedbackRemaining = FeedbackSeconds;
+                    }
+                    else pendingFeedback.Enqueue(i);
+                    MilestoneReached?.Invoke(i);
+                    if((DeferredMask&bit)==0)Reveal(i);
+                }
                 Pulses[i]=Mathf.Max(0,Pulses[i]-delta);
                 active|=Pulses[i]>0;
             }
-            Processing=active;
+            Processing=active||feedbackIndex>=0;
             Render();
         }
         float Unit
@@ -93,10 +120,10 @@ namespace GlitterPixel
             {
             caption.text=Mathf.FloorToInt(Displayed*100+.00001f)+"%";
             float u=Unit;
-            RenderFeedback(u);
+            RenderFeedback();
             if(badgeGem)
             {
-                float phase=Mathf.Max(Pulses[0],Mathf.Max(Pulses[1],Pulses[2]))/.65f;
+                float phase=Mathf.Max(Pulses[0],Mathf.Max(Pulses[1],Pulses[2]))/BadgePulseSeconds;
                 badgeGem.localScale=Vector3.one*(phase>0?1+Mathf.Sin((1-phase)*Mathf.PI)*.18f:1);
                 return;
             }
@@ -104,7 +131,7 @@ namespace GlitterPixel
             float width=Mathf.Max(((RectTransform)transform).rect.width-42*u,1);RectAt(track.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));RectAt(fill.rectTransform,new Vector2(21,57)*u,new Vector2(width,45*u));fill.fillAmount=Displayed;
             for(int i=0;i<3;i++)
             {
-                float phase=Pulses[i]/.65f,k=phase>0?1+Mathf.Sin((1-phase)*Mathf.PI)*.18f:1;nodes[i].sprite=(LitMask&(1<<i))!=0?reached[i]:locked[i];
+                float phase=Pulses[i]/BadgePulseSeconds,k=phase>0?1+Mathf.Sin((1-phase)*Mathf.PI)*.18f:1;nodes[i].sprite=(LitMask&(1<<i))!=0?reached[i]:locked[i];
                 Vector2 anchor=new Vector2(21*u+width*Milestones[i],58.125f*u),inkAnchor=new Vector2(Ink[i].center.x,Ink[i].yMax)*u*k;RectAt(nodes[i].rectTransform,anchor-inkAnchor,new Vector2(75,54)*u*k);
                 RectAt(dividers[i].rectTransform,new Vector2(anchor.x-1.5f*u,63*u),new Vector2(3,33)*u);
             }
@@ -112,18 +139,17 @@ namespace GlitterPixel
             }
             finally{rendering=false;}
         }
-        void RenderFeedback(float unit)
+        void RenderFeedback()
         {
-            bool show=feedbackIndex>=0&&Pulses[feedbackIndex]>0;
+            bool show=feedbackIndex>=0;
             feedbackImage.gameObject.SetActive(show);
             if(!show)return;
 
-            float phase=Pulses[feedbackIndex]/.65f;
-            Vector2 size=new Vector2(312,216)*unit*.7f*(.9f+Mathf.Sin((1-phase)*Mathf.PI)*.1f);
-            Vector2 center=new Vector2(((RectTransform)transform).rect.width*.5f,(217.5f-(1-phase)*33)*unit);
-            feedbackImage.sprite=feedback[feedbackIndex];
-            feedbackImage.color=new Color(1,1,1,Mathf.Min(phase*4,1));
-            RectAt(feedbackImage.rectTransform,center-size*.5f,size);
+            float entrance = Mathf.Clamp01((FeedbackSeconds - feedbackRemaining) / .22f);
+            float scale = Mathf.Lerp(.72f, 1f, entrance) + .18f * Mathf.Sin(entrance * Mathf.PI);
+            feedbackImage.sprite = feedback[feedbackIndex];
+            feedbackImage.rectTransform.localScale = Vector3.one * scale;
+            feedbackImage.color = new Color(1, 1, 1, Mathf.Clamp01(feedbackRemaining / .28f));
         }
     }
 }
