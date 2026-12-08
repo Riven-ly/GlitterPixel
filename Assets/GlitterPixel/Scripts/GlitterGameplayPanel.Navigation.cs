@@ -26,7 +26,8 @@ namespace GlitterPixel
         bool NavigationIdleReady=>navigationLastInput<0||Time.unscaledTime-navigationLastInput>=.5f;
         void ResetNavigation(bool gameplay)
         {
-            navigationInput=boardInput;navigationKind=NavigationKind.None;navigationDisabled=!gameplay||Tutorials.Read(GlitterTutorialFlag.NavigationSuppressedOnUpgrade);
+            navigationInput=boardInput;navigationKind=NavigationKind.None;
+            navigationDisabled = !gameplay || IsTulipOpening || Tutorials.Read(GlitterTutorialFlag.NavigationSuppressedOnUpgrade);
             navigationForced=navigationHasView=navigationHasSearch=navigationDoublePresented=false;navigationTarget=-1;navigationRead=0;navigationLastTick=navigationLastInput=-1;navigationCheck=0;navigationStable=-1;pendingAutoGroup=-1;
             navigationEntered=Time.unscaledTime;navigationButtonRead=0;navigationButtonLastTick=-1;navigationButtonSkipped=false;
             bool legacyComplete=Tutorials.NavigationVersion<2&&Tutorials.Read(GlitterTutorialFlag.ZoomButtonsShown)&&Tutorials.Read(GlitterTutorialFlag.DoubleTapLearned);

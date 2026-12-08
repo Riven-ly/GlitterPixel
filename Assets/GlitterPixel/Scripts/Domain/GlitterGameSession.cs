@@ -86,10 +86,10 @@ namespace GlitterPixel
         {
             Config = GlitterConfig.Load();
             Player = GlitterPlayer.Load(Config);
-            Levels = GlitterLevel.Load();
             ProfileDirectory = Path.GetDirectoryName(Player.ProfilePath);
             ArtworkCache = new GlitterArtworkCache(ProfileDirectory);
             ProgressStore = new GlitterProgressStore(ProfileDirectory, Player, ArtworkCache);
+            Levels = ProgressStore.LoadCampaign();
             LaunchEntries = new GlitterLaunchEntries(Player, Player.Save);
             bool userArguments = false;
             foreach (string argument in Environment.GetCommandLineArgs())
@@ -142,7 +142,8 @@ namespace GlitterPixel
                 grid_width = source.grid_width,
                 grid_height = source.grid_height,
                 difficulty = source.difficulty,
-                fill_steps = source.fill_steps
+                fill_steps = source.fill_steps,
+                artwork_revision = source.artwork_revision
             };
         }
 

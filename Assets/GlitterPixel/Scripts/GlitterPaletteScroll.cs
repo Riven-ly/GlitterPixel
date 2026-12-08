@@ -67,9 +67,11 @@ namespace GlitterPixel
         }
         void ReadInput()
         {
-            if(GlitterTouchInput.TouchCount>0||GlitterTouchInput.TouchSupported)
+            int touchCount = GlitterTouchInput.TouchCount;
+            if (touchCount > 0)
             {
-                for(int i=0;i<GlitterTouchInput.TouchCount;i++)
+                if (PointerDown && activePointer == -1) CancelPointer();
+                for (int i = 0; i < touchCount; i++)
                 {
                     var touch=GlitterTouchInput.GetTouch(i);
                     if(touch.phase==TouchPhase.Began&&!PointerDown&&Contains(touch.position))BeginPointer(touch.position,touch.fingerId);

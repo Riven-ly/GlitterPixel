@@ -10,6 +10,7 @@ namespace GlitterPixel
         public CanvasGroup zoomButtonOpacity;
         bool firstNextPending;
         bool FirstTutorialShowing=>tutorialPhase>0||firstNextPending;
+        bool IsTulipOpening => LevelIndex == 0 && session.CurrentLevel?.artwork_id == "symbol_spring_tulip";
         bool CanToggleZoom=>!levelStartGuidesHeld&&State!=null&&gameObject.activeInHierarchy&&!Completing&&!board.IsHintMove&&tutorialPhase==0&&!Modal&&!board.ButtonZoomActive;
 
         void ResetFirstTutorial()
@@ -42,6 +43,11 @@ namespace GlitterPixel
         void BeginTutorialFocus(int group)
         {
             tutorialPhase=2;SetLocalActive(guidePanel,false);guideTarget=TutorialTarget(group);board.HintTarget=guideTarget;
+            if (IsTulipOpening)
+            {
+                RevealTutorialTarget();
+                return;
+            }
             int target=guideTarget,token=++hintGeneration,page=generation;var b=State.Board;var p=b.Cell(target);
             const float minimumGuideCellSize=54f;
             float zoom=Mathf.Min(board.MaxZoom,Mathf.Max(1.8f,minimumGuideCellSize/Mathf.Max(.001f,board.BaseCell)));

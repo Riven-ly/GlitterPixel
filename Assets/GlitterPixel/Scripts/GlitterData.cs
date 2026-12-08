@@ -50,6 +50,7 @@ namespace GlitterPixel
     {
         public string level_id, artwork_id;
         public int grid_width, grid_height, difficulty, fill_steps;
+        public int artwork_revision;
         public bool IsHard=>difficulty>=3;
         public string CacheFingerprint
         {
@@ -60,7 +61,9 @@ namespace GlitterPixel
             }
         }
         [Serializable] class Catalog { public GlitterLevel[] levels; }
-        public static GlitterLevel[] Load() => JsonUtility.FromJson<Catalog>(GlitterAssets.Text("assets/data/campaign/level")).levels;
+        public static GlitterLevel[] Load() => LoadCatalog("level");
+        internal static GlitterLevel[] LoadLegacyIntro() => LoadCatalog("legacy_intro");
+        static GlitterLevel[] LoadCatalog(string name) => JsonUtility.FromJson<Catalog>(GlitterAssets.Text("assets/data/campaign/" + name)).levels;
     }
 
     public sealed class GlitterBoard

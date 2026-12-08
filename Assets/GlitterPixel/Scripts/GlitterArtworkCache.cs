@@ -26,7 +26,7 @@ namespace GlitterPixel
     {
         public sealed class GalleryFiles {public string Cover,Completion,Mapping;public bool Ready;}
         [Serializable] internal sealed class Mapping
-        {public int schema_version,image_version,cover_version,render_version;public string level_id,artwork_id,fingerprint,skin_id;}
+        {public int schema_version,image_version,cover_version,render_version,artwork_revision;public string level_id,artwork_id,fingerprint,skin_id;}
         internal sealed class Rendered {public byte[] completion,cover;public string error="";public bool reused;}
         readonly GlitterArtworkRenderer renderer=new GlitterArtworkRenderer();
         readonly Queue<GlitterArtworkJob> pending=new Queue<GlitterArtworkJob>();
@@ -47,11 +47,11 @@ namespace GlitterPixel
             foreach(string name in new[]{"pixel_art_progress.png","pixel_art_progress.png.tmp","pixel_art_progress.png.bak","pixel_art_progress.tmp.png","pixel_art_progress.png.cover.json","pixel_art_progress.png.cover.json.tmp","pixel_art_progress.png.generation"})
             {string path=Path.Combine(DirectoryFor(level),name);if(File.Exists(path))File.Delete(path);}
         }
-        Mapping ReadMapping(GlitterLevel level)
+        Mapping ReadMapping(GlitterLevel level, bool matchArtworkRevision = true)
         {
             string path=MappingPath(level.level_id);if(!File.Exists(path))return null;Mapping m;
             try{m=JsonUtility.FromJson<Mapping>(File.ReadAllText(path));}catch(ArgumentException){return null;}
-            return m!=null&&(m.schema_version==2||m.schema_version==3)&&m.level_id==level.level_id&&m.artwork_id==level.artwork_id&&m.fingerprint==level.CacheFingerprint&&(m.image_version==3||m.image_version==4)&&(m.skin_id=="gem"||m.skin_id=="yarn"||m.skin_id=="shimmer")?m:null;
+            return m!=null&&(m.schema_version==2||m.schema_version==3)&&m.level_id==level.level_id&&m.artwork_id==level.artwork_id&&m.fingerprint==level.CacheFingerprint&&(!matchArtworkRevision||m.artwork_revision==level.artwork_revision)&&(m.image_version==3||m.image_version==4)&&(m.skin_id=="gem"||m.skin_id=="yarn"||m.skin_id=="shimmer")?m:null;
         }
         public GalleryFiles DescribeGallery(GlitterLevel level)
         {
@@ -65,23 +65,27 @@ namespace GlitterPixel
         }
         public GlitterCompletedStyle ResolveStyle(GlitterLevel level,GlitterLevelSave record)
         {
-            var mapping=ReadMapping(level);string mapped=mapping!=null?mapping.skin_id:"",skin=mapped.Length>0?mapped:!string.IsNullOrEmpty(record.completionSkin)?record.completionSkin:"gem";
+            var mapping=ReadMapping(level, matchArtworkRevision:false);string mapped=mapping!=null?mapping.skin_id:"",skin=mapped.Length>0?mapped:!string.IsNullOrEmpty(record.completionSkin)?record.completionSkin:"gem";
             string variant=record.completionSkin==skin&&!string.IsNullOrEmpty(record.completionVariant)?record.completionVariant:DefaultVariant(skin);return new GlitterCompletedStyle(skin,variant,mapped.Length==0&&string.IsNullOrEmpty(record.completionSkin));
         }
         public GlitterArtworkJob Ensure(GlitterLevel level,GlitterBoard board,string skin)
         {
-            string key=level.level_id+"|"+level.CacheFingerprint+"|"+skin;var cached=ReadMapping(level);
+            string key=level.level_id+"|"+level.CacheFingerprint+"|"+level.artwork_revision+"|"+skin;var cached=ReadMapping(level);
             if(cached!=null&&cached.skin_id==skin&&cached.render_version==RenderVersion(skin)&&cached.cover_version==1&&ValidPng(ImagePath(cached),1024)&&ValidPng(CoverPath(cached.level_id),512))return new GlitterArtworkJob{LevelId=level.level_id,CompletionPath=ImagePath(cached),CoverPath=CoverPath(cached.level_id),Completed=true,Success=true,FromCache=true};
             if(jobs.TryGetValue(key,out var current)&&!current.Completed)return current;
-            var mapping=new Mapping{schema_version=3,image_version=4,cover_version=1,level_id=level.level_id,artwork_id=level.artwork_id,fingerprint=level.CacheFingerprint,skin_id=skin,render_version=RenderVersion(skin)};
+            var mapping=new Mapping{schema_version=3,image_version=4,cover_version=1,level_id=level.level_id,artwork_id=level.artwork_id,fingerprint=level.CacheFingerprint,skin_id=skin,render_version=RenderVersion(skin),artwork_revision=level.artwork_revision};
             var job=new GlitterArtworkJob{LevelId=level.level_id,mapping=mapping,recipe=GlitterArtworkRecipe.Completed(board),CompletionPath=ImagePath(mapping),CoverPath=CoverPath(level.level_id)};jobs[key]=job;pending.Enqueue(job);StartNext();return job;
         }
         public string GalleryCompletionCandidate(GlitterLevel level,string skin)
-        {var existing=ReadMapping(level);return existing!=null?ImagePath(existing):Path.Combine(DirectoryFor(level.level_id),skin+"_v"+RenderVersion(skin),"screenshot.png");}
+        {
+            var existing = ReadMapping(level);
+            return existing != null && existing.skin_id == skin ? ImagePath(existing) : string.Empty;
+        }
         public GlitterArtworkJob EnsureGallery(GlitterLevel level,GlitterArtworkRecipe recipe,string skin)
         {
-            var existing=ReadMapping(level);var mapping=new Mapping{schema_version=3,image_version=4,cover_version=1,level_id=level.level_id,artwork_id=level.artwork_id,fingerprint=level.CacheFingerprint,skin_id=skin,render_version=RenderVersion(skin)};
-            var job=new GlitterArtworkJob{LevelId=level.level_id,mapping=mapping,recipe=recipe,gallery=true,existingMapping=existing,existingCompletion=GalleryCompletionCandidate(level,skin),CompletionPath=ImagePath(mapping),CoverPath=CoverPath(level.level_id)};pending.Enqueue(job);StartNext();return job;
+            var existing=ReadMapping(level);var mapping=new Mapping{schema_version=3,image_version=4,cover_version=1,level_id=level.level_id,artwork_id=level.artwork_id,fingerprint=level.CacheFingerprint,skin_id=skin,render_version=RenderVersion(skin),artwork_revision=level.artwork_revision};
+            string existingCompletion = existing != null && existing.skin_id == skin ? ImagePath(existing) : string.Empty;
+            var job=new GlitterArtworkJob{LevelId=level.level_id,mapping=mapping,recipe=recipe,gallery=true,existingMapping=existing,existingCompletion=existingCompletion,CompletionPath=ImagePath(mapping),CoverPath=CoverPath(level.level_id)};pending.Enqueue(job);StartNext();return job;
         }
         Rendered RenderGallery(GlitterArtworkJob job)
         {

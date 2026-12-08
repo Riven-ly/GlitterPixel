@@ -2,21 +2,45 @@
   "levels": [
     {
       "level_id": "level_008",
-      "artwork_id": "artwork_006",
-      "grid_width": 100,
-      "grid_height": 100,
+      "artwork_id": "symbol_spring_tulip",
+      "grid_width": 48,
+      "grid_height": 48,
       "category_ids": [
         "campaign"
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 45
+      "fill_steps": 4
     },
     {
       "level_id": "level_001",
-      "artwork_id": "artwork_sy_0",
-      "grid_width": 43,
-      "grid_height": 38,
+      "artwork_id": "ramp_harbor_sail",
+      "grid_width": 48,
+      "grid_height": 48,
+      "category_ids": [
+        "campaign"
+      ],
+      "publish_at": "",
+      "difficulty": 1,
+      "fill_steps": 6
+    },
+    {
+      "level_id": "level_a_002",
+      "artwork_id": "ramp_summer_melon",
+      "grid_width": 52,
+      "grid_height": 52,
+      "category_ids": [
+        "campaign"
+      ],
+      "publish_at": "",
+      "difficulty": 1,
+      "fill_steps": 9
+    },
+    {
+      "level_id": "level_002",
+      "artwork_id": "ramp_breeze_kite",
+      "grid_width": 56,
+      "grid_height": 56,
       "category_ids": [
         "campaign"
       ],
@@ -25,32 +49,8 @@
       "fill_steps": 13
     },
     {
-      "level_id": "level_a_002",
-      "artwork_id": "artwork_074",
-      "grid_width": 64,
-      "grid_height": 64,
-      "category_ids": [
-        "campaign"
-      ],
-      "publish_at": "",
-      "difficulty": 1,
-      "fill_steps": 46
-    },
-    {
-      "level_id": "level_002",
-      "artwork_id": "artwork_169",
-      "grid_width": 59,
-      "grid_height": 59,
-      "category_ids": [
-        "campaign"
-      ],
-      "publish_at": "",
-      "difficulty": 1,
-      "fill_steps": 33
-    },
-    {
       "level_id": "level_a_003",
-      "artwork_id": "artwork_076",
+      "artwork_id": "ramp_gable_house",
       "grid_width": 64,
       "grid_height": 64,
       "category_ids": [
@@ -58,35 +58,59 @@
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 77
+      "fill_steps": 20
     },
     {
       "level_id": "level_003",
-      "artwork_id": "artwork_171",
-      "grid_width": 59,
-      "grid_height": 59,
+      "artwork_id": "ramp_cloud_rainbow",
+      "grid_width": 72,
+      "grid_height": 72,
       "category_ids": [
         "campaign"
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 32
+      "fill_steps": 28
     },
     {
       "level_id": "level_a_004",
-      "artwork_id": "artwork_075",
-      "grid_width": 64,
-      "grid_height": 64,
+      "artwork_id": "ramp_lift_off",
+      "grid_width": 80,
+      "grid_height": 80,
       "category_ids": [
         "campaign"
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 97
+      "fill_steps": 36
     },
     {
       "level_id": "level_004",
-      "artwork_id": "artwork_002",
+      "artwork_id": "ramp_snap_camera",
+      "grid_width": 88,
+      "grid_height": 88,
+      "category_ids": [
+        "campaign"
+      ],
+      "publish_at": "",
+      "difficulty": 1,
+      "fill_steps": 48
+    },
+    {
+      "level_id": "level_a_005",
+      "artwork_id": "ramp_little_locomotive",
+      "grid_width": 96,
+      "grid_height": 96,
+      "category_ids": [
+        "campaign"
+      ],
+      "publish_at": "",
+      "difficulty": 1,
+      "fill_steps": 61
+    },
+    {
+      "level_id": "level_005",
+      "artwork_id": "ramp_sky_balloon",
       "grid_width": 100,
       "grid_height": 100,
       "category_ids": [
@@ -94,31 +118,7 @@
       ],
       "publish_at": "",
       "difficulty": 1,
-      "fill_steps": 45
-    },
-    {
-      "level_id": "level_a_005",
-      "artwork_id": "artwork_013",
-      "grid_width": 101,
-      "grid_height": 101,
-      "category_ids": [
-        "campaign"
-      ],
-      "publish_at": "",
-      "difficulty": 1,
-      "fill_steps": 65
-    },
-    {
-      "level_id": "level_005",
-      "artwork_id": "artwork_172",
-      "grid_width": 59,
-      "grid_height": 59,
-      "category_ids": [
-        "campaign"
-      ],
-      "publish_at": "",
-      "difficulty": 1,
-      "fill_steps": 35
+      "fill_steps": 73
     },
     {
       "level_id": "level_a_006",
