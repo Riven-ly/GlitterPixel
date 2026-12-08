@@ -60,7 +60,7 @@ public sealed class EvaluationGamePanel : GlitterUIPanel
         foreach (var button in buttons) button.interactable = true;
         bg1.gameObject.SetActive(false);
         bg2.gameObject.SetActive(true);
-        SetStar(0);
+        SetStar(5);
     }
 
     bool CanInteract => !ratingClosing && isOpen && isActiveAndEnabled;
