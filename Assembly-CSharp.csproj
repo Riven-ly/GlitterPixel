@@ -286,6 +286,7 @@
     <None Include="Assets\GlitterPixel\ThirdPartyNotices\Godot.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\GlitterPixel\Shaders\ShimmerHomePreview.shader" />
+    <None Include="Assets\GlitterPixel\Shaders\BoardSelectionGlow.cginc" />
     <None Include="Assets\GlitterPixel\Shaders\GemHomePreview.shader" />
     <None Include="Assets\MaxSdk\Mediation\MediationAdapters.txt" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />

@@ -51,6 +51,7 @@ Pass { CGPROGRAM
 #pragma multi_compile_local _ UNITY_UI_CLIP_RECT
 #include "UnityCG.cginc"
 #include "UnityUI.cginc"
+#include "BoardSelectionGlow.cginc"
 struct appdata { float4 vertex:POSITION;float2 uv:TEXCOORD0;float4 color:COLOR; };
 struct v2f { float4 vertex:SV_POSITION;float2 uv:TEXCOORD0;float4 color:COLOR;float4 world:TEXCOORD1;float4 screen:TEXCOORD2; };
 float4 _ClipRect;
@@ -513,6 +514,8 @@ void GodotFragment() {
 			float3 dynamic_srgb = linear_to_srgb(dynamic_color.rgb);
 			float3 dyn_color_srgb = lerp(dynamic_srgb, V3(204.0 / 255.0), scale_factor);
 			final_color = float4(srgb_to_linear(dyn_color_srgb), 1.0);
+			if (pixel_mode == 2)
+				final_color.rgb = board_selection_glow(final_color.rgb, pixel_fraction, cell_pixel_footprint, pixel_data.b);
 		}
 	}
 

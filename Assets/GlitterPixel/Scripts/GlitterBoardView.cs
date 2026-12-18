@@ -156,9 +156,31 @@ namespace GlitterPixel
                 var shown=g<0?new Color32(0,0,0,0):State.Arrived[i]?c:new Color32(gray,gray,gray,c.a);
                 colorBytes[(2*h-1-y)*w+x]=shown;colorBytes[(h-1-y)*w+x]=g<0?new Color32():c;
                 byte mode=State.Arrived[i]?(byte)0:State.Committed[i]?(byte)192:Highlight&&g==Selected&&!ToolArmed?(byte)255:(byte)128;
-                dataBytes[(h-1-y)*w+x]=g<0?new Color32():new Color32((byte)g,mode,0,255);
+                dataBytes[(h-1-y)*w+x] = g < 0 ? default :
+                    new Color32((byte)g, mode, mode == 255 ? SelectionBoundary(x, y) : (byte)0, 255);
             }
             UploadCellTextures();
+        }
+        // Cache the outline on state changes so all three board shaders can use it
+        // without sampling neighbouring cells per fragment. See BoardSelectionGlow.cginc.
+        byte SelectionBoundary(int x, int y)
+        {
+            bool Outside(int nx, int ny)
+            {
+                int cell = State.Board.Index(nx, ny);
+                return !State.CanFill(cell) || State.Board.Groups[cell] != Selected;
+            }
+
+            byte mask = 0;
+            if (Outside(x - 1, y)) mask |= 1;
+            if (Outside(x + 1, y)) mask |= 2;
+            if (Outside(x, y - 1)) mask |= 4;
+            if (Outside(x, y + 1)) mask |= 8;
+            if (Outside(x - 1, y - 1)) mask |= 16;
+            if (Outside(x + 1, y - 1)) mask |= 32;
+            if (Outside(x - 1, y + 1)) mask |= 64;
+            if (Outside(x + 1, y + 1)) mask |= 128;
+            return mask;
         }
         void UploadCellTextures()
         {
